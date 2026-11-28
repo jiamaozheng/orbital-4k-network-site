@@ -1,0 +1,596 @@
+/* Orbital 4K Network — Zero-Dependency, XSS-Safe, Data-Driven Frontend */
+(function () {
+  "use strict";
+
+  const state = {
+    data: null,
+    lang: (navigator.language || "").toLowerCase().startsWith("zh") ? "zh" : "en",
+    universe: "all",
+    search: "",
+    screeningKind: "all",
+    matcherLang: "ALL",
+    matcherUniverses: new Set(["cinema", "finance"]),
+  };
+
+  const I18N = {
+    en: {
+      nav_matcher: "Find Your Channel",
+      nav_channels: "Channels",
+      nav_screening: "4K Screening Room",
+      nav_schedule: "Release Schedule",
+      nav_craft: "Studio Standard",
+      nav_cta: "Join on YouTube",
+      hero_eyebrow: "100% FREE ON YOUTUBE · TRUE 4K UHD · NEW DROPS EVERY DAY",
+      hero_title: "Independent 4K Cinema, Finance, Tech, Science & Music — All in One Network.",
+      hero_lead: "Skip algorithmic noise. Explore our curated collective of free True 4K YouTube channels spanning 10–60 minute investigations, serialized Sci-Fi & Xianxia movies, and original Chinese & Cantopop music.",
+      hero_cta_match: "✨ Find Your Channel in 10s",
+      hero_cta_browse: "Explore All Channels ↓",
+      matcher_tag: "INTERACTIVE DISCOVERY",
+      matcher_title: "What do you want to watch tonight?",
+      matcher_sub: "Pick your favorite universes and language — we’ll match you to the exact YouTube channels built for you.",
+      lang_all: "All Languages",
+      dir_tag: "CHANNEL DIRECTORY",
+      dir_sub: "Organized across 5 universes. Click any channel to preview its full 4K catalog or subscribe directly on YouTube.",
+      screen_tag: "IN-PAGE 4K SCREENING ROOM",
+      screen_title: "Latest 4K Premieres, Mega-Movies & Shorts",
+      screen_sub: "Watch any premiere right here with privacy-enhanced playback, then jump straight to the channel to subscribe.",
+      tab_latest: "All Premieres",
+      tab_mega: "Mega-Movies & 1-Hr Mixes",
+      tab_shorts: "4K Shorts Strip",
+      sched_tag: "ALWAYS SOMETHING NEW",
+      sched_title: "Weekly Global Drop Calendar",
+      sched_sub: "Fresh 4K episodes, movies, and 1-hour music mixes drop every single day — subscribe & tap the bell so you never miss a premiere.",
+      craft_tag: "WHY VIEWERS SUBSCRIBE",
+      craft_title: "The 4K Studio Standard",
+      craft_sub: "Every channel in our network is engineered around viewer respect, cinematic craft, and zero filler.",
+      cta_tag: "JOIN THE COMMUNITY",
+      cta_title: "Ready to upgrade your YouTube feed?",
+      cta_sub: "Pick 1, 3, or every channel — 100% free, True 4K UHD, daily drops, and built to grow with new channels launching soon.",
+      cta_btn_pick: "Pick Your Channels ↑",
+      cta_btn_quiz: "Take 10s Channel Match",
+      back_top: "Back to top ↑",
+      watch_on_yt: "Open on YouTube ↗",
+      sub_channel: "▶ Subscribe on YouTube",
+      browse_catalog: "Full Catalog",
+      watch_sample: "▶ Watch Sample",
+      all_universes: "All Universes",
+      latest_label: "Latest Premiere:",
+      no_results: "No channels match your filter — try clearing the search box.",
+      stat_channels: "Active 4K Channels",
+      stat_releases: "Public 4K Releases",
+      stat_universes: "Content Universes",
+      stat_languages: "Languages (EN/中/粵)",
+      days: ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+      today_lbl: "TODAY",
+      craft_items: [
+        { icon: "🎥", title: "True 4K UHD Mastering", body: "Every movie, deep dive, music video, and vertical Short is mastered in crisp 4K UHD for both living-room TVs and mobile screens." },
+        { icon: "🎚️", title: "Broadcast -14 LUFS & Zero-Drift Captions", body: "Balanced studio loudness and frame-accurate multilingual .SRT subtitles across English, Traditional Chinese, and Simplified Chinese." },
+        { icon: "📐", title: "10–60+ Min Substance-First Depth", body: "Zero clickbait padding or slowed narration — real SEC filings, NASA/NTSB telemetry, peer-reviewed studies, and full 5-act stories." },
+        { icon: "⚡", title: "Paired 4K Shorts + Binge Mega-Cuts", body: "Short on time? Sample any episode via its 4K Short, or binge 40-minute 5-episode Mega-Movies and 1-hour weekend music sets." },
+      ],
+    },
+    zh: {
+      nav_matcher: "10秒找頻道",
+      nav_channels: "頻道矩陣",
+      nav_screening: "4K 放映室",
+      nav_schedule: "每週更新表",
+      nav_craft: "製作標準",
+      nav_cta: "前往 YouTube 訂閱",
+      hero_eyebrow: "YouTube 100% 免費觀看 · 真 4K UHD · 每日持續更新",
+      hero_title: "原創 4K 科幻仙俠電影、華爾街算帳、硬核科技與華語音樂矩陣。",
+      hero_lead: "告別演算法標題黨。一站探索 12+ 個免費真 4K YouTube 頻道：10–60 分鐘深度財報解剖、五幕式科幻與仙俠大電影、以及固定歌手原創港風粵語與國風音樂。",
+      hero_cta_match: "✨ 10 秒匹配你的專屬頻道",
+      hero_cta_browse: "瀏覽全部頻道 ↓",
+      matcher_tag: "互動頻道推薦",
+      matcher_title: "今晚想看點什麼？",
+      matcher_sub: "點選感興趣的主題與語言，立即為你推薦最適合訂閱的 4K YouTube 頻道。",
+      lang_all: "全部語言",
+      dir_tag: "全矩陣頻道導覽",
+      dir_sub: "五大內容宇宙一目了然。點擊任一頻道即可預覽完整 4K 片庫，或一鍵前往 YouTube 訂閱。",
+      screen_tag: "線上 4K 放映室",
+      screen_title: "最新 4K 首播、合輯大電影與短片",
+      screen_sub: "直接在站內預覽最新 4K 影片，喜歡即可一鍵跳轉頻道訂閱追更。",
+      tab_latest: "最新正片",
+      tab_mega: "大電影 & 1小時歌單",
+      tab_shorts: "4K 豎屏短片",
+      sched_tag: "天天有新片",
+      sched_title: "每週全球更新行事曆",
+      sched_sub: "週一至週日天天都有 4K 深度長片、電影或 1 小時金曲更新，訂閱並開啟小鈴鐺不錯過任何首播。",
+      craft_tag: "為什麼值得訂閱",
+      craft_title: "全矩陣 4K 工作室標準",
+      craft_sub: "每一個頻道都堅持高資訊密度、電影級視聽標準與零注水承諾。",
+      cta_tag: "加入觀眾社群",
+      cta_title: "準備好升級你的 YouTube 首頁了嗎？",
+      cta_sub: "無論是財經、科技、懸案、4K 電影還是華語音樂，全部免費訂閱，未來新頻道也將持續自動上線。",
+      cta_btn_pick: "挑選頻道訂閱 ↑",
+      cta_btn_quiz: "10 秒頻道匹配",
+      back_top: "回到頂部 ↑",
+      watch_on_yt: "在 YouTube 觀看 ↗",
+      sub_channel: "▶ 前往 YouTube 訂閱",
+      browse_catalog: "完整片庫",
+      watch_sample: "▶ 試看精選",
+      all_universes: "全部宇宙",
+      latest_label: "最新上線：",
+      no_results: "找不到符合條件的頻道，請嘗試清空搜尋框。",
+      stat_channels: "活躍 4K 頻道",
+      stat_releases: "公開 4K 影片與短片",
+      stat_universes: "大內容宇宙",
+      stat_languages: "種語言 (英/中/粵)",
+      days: ["週一", "週二", "週三", "週四", "週五", "週六", "週日"],
+      today_lbl: "今天",
+      craft_items: [
+        { icon: "🎥", title: "真 4K UHD 母帶製作", body: "從 16:9 長片、電影合輯到 9:16 豎屏短片，全線真 4K 超高清輸出，電視大螢幕與手機皆清晰銳利。" },
+        { icon: "🎚️", title: "廣播級 -14 LUFS 音效與零漂移字幕", body: "統一廣播響度標準與精準對齊繁/簡/英多語 .SRT 字幕，長時間觀看耳朵也輕鬆舒適。" },
+        { icon: "📐", title: "10–60+ 分鐘硬核乾貨零注水", body: "拒絕拖時長與空洞口水，直擊 SEC 財報、NASA/NTSB 檔案、臨床論文與完整五幕式電影劇情。" },
+        { icon: "⚡", title: "長短片聯動 + 電影合輯連播", body: "通勤先看 4K 短片精華，週末暢看 40 分鐘五集仙俠大電影與 1 小時無間斷粵語/國風金曲。" },
+      ],
+    },
+  };
+
+  function t(key) {
+    return (I18N[state.lang] && I18N[state.lang][key]) || I18N.en[key] || key;
+  }
+
+  function esc(val) {
+    return String(val == null ? "" : val).replace(/[&<>"']/g, (c) => (
+      { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]
+    ));
+  }
+
+  function safeHref(url) {
+    const s = String(url == null ? "" : url).trim();
+    return /^https?:\/\//i.test(s) ? esc(s) : "#";
+  }
+
+  function ytThumbTag(video, alt) {
+    const src = safeHref(video.thumb);
+    const fb = safeHref(video.thumb_fallback || video.thumb);
+    return `<img src="${src}" alt="${esc(alt)}" loading="lazy" decoding="async" onerror="if(this.dataset.fbDone)return;this.dataset.fbDone='1';this.src='${fb}';" />`;
+  }
+
+  function applyStaticI18n() {
+    document.documentElement.lang = state.lang === "zh" ? "zh-Hant" : "en";
+    document.querySelectorAll("[data-i18n]").forEach((el) => {
+      const k = el.getAttribute("data-i18n");
+      if (k) el.textContent = t(k);
+    });
+    const net = (state.data && state.data.network) || {};
+    document.getElementById("brand-name").textContent = state.lang === "zh" ? (net.brand_zh || net.brand_en || "星嶼 4K 影音矩陣") : (net.brand_en || "ORBITAL 4K NETWORK");
+    document.getElementById("footer-brand").textContent = document.getElementById("brand-name").textContent;
+    document.getElementById("hero-eyebrow").textContent = t("hero_eyebrow");
+    document.getElementById("hero-title").textContent = t("hero_title");
+    document.getElementById("hero-lead").textContent = t("hero_lead");
+    document.getElementById("lang-toggle").textContent = state.lang === "zh" ? "Switch to EN" : "切換繁體中文";
+    const cnt = (state.data && state.data.channels && state.data.channels.length) || 12;
+    document.getElementById("dir-title").textContent = state.lang === "zh"
+      ? `探索全部 ${cnt} 個活躍 4K YouTube 頻道`
+      : `Explore All ${cnt} Active 4K YouTube Channels`;
+  }
+
+  function renderStatsAndHero() {
+    const d = state.data;
+    const s = d.stats || {};
+    document.getElementById("stats-bar").innerHTML = `
+      <div class="stat-pill"><strong>${Number(s.active_channels || 0)}</strong><span>${esc(t("stat_channels"))}</span></div>
+      <div class="stat-pill"><strong>${Number(s.total_public_releases || 0)}+</strong><span>${esc(t("stat_releases"))}</span></div>
+      <div class="stat-pill"><strong>${Number(s.universes || 5)}</strong><span>${esc(t("stat_universes"))}</span></div>
+      <div class="stat-pill"><strong>${(s.languages || []).length || 4}</strong><span>${esc(t("stat_languages"))}</span></div>
+    `;
+
+    const featSlug = (d.network && d.network.hero_featured_channel) || "";
+    const featCh = d.channels.find((c) => c.slug === featSlug && c.hero_video) || d.channels.find((c) => c.hero_video) || d.channels[0];
+    const heroBox = document.getElementById("hero-feature");
+    if (!featCh || !featCh.hero_video) {
+      heroBox.innerHTML = "";
+      return;
+    }
+    const hv = featCh.hero_video;
+    heroBox.innerHTML = `
+      <div class="hero-poster" data-open-video="${esc(hv.id)}" data-ch-slug="${esc(featCh.slug)}">
+        ${ytThumbTag(hv, hv.title)}
+        <div class="play-fab" aria-hidden="true">▶</div>
+      </div>
+      <div class="hero-feature-body">
+        <div class="hero-feature-meta">
+          <span class="pill" style="border-color:${esc(featCh.accent)};color:${esc(featCh.accent)};">${esc(featCh.handle)}</span>
+          <span style="color:#94a3b8;">${esc(hv.badge || "Featured 4K Premiere")} ${hv.duration ? "· " + esc(hv.duration) : ""}</span>
+        </div>
+        <h3 class="hero-feature-title">${esc(hv.title)}</h3>
+        <div class="hero-feature-actions">
+          <button class="btn btn-primary btn-sm" type="button" data-open-video="${esc(hv.id)}" data-ch-slug="${esc(featCh.slug)}">${esc(t("watch_sample"))}</button>
+          <a class="btn btn-yt btn-sm" href="${safeHref(featCh.youtube_url)}" target="_blank" rel="noopener noreferrer">${esc(t("sub_channel"))}</a>
+        </div>
+      </div>
+    `;
+  }
+
+  function renderMatcher() {
+    const d = state.data;
+    const pillsEl = document.getElementById("matcher-interest-pills");
+    pillsEl.innerHTML = (d.universes || []).map((u) => {
+      const on = state.matcherUniverses.has(u.id);
+      const lbl = state.lang === "zh" ? u.name_zh : u.name_en;
+      return `<button class="chip ${on ? "active" : ""}" data-mu="${esc(u.id)}" type="button">${esc(u.icon)} ${esc(lbl)}</button>`;
+    }).join("");
+
+    document.querySelectorAll("#matcher-lang-pills .chip").forEach((b) => {
+      b.classList.toggle("active", b.getAttribute("data-lang") === state.matcherLang);
+    });
+
+    const matches = (d.channels || []).filter((ch) => {
+      const uOk = state.matcherUniverses.size === 0 || state.matcherUniverses.has(ch.universe);
+      const lOk = state.matcherLang === "ALL" || ch.language === state.matcherLang;
+      return uOk && lOk;
+    });
+    const ranked = (matches.length ? matches : d.channels).slice(0, 3);
+    document.getElementById("matcher-results").innerHTML = ranked.map((ch) => {
+      const pitch = state.lang === "zh" ? ch.pitch_zh : ch.pitch_en;
+      const langLbl = state.lang === "zh" ? ch.language_label_zh : ch.language_label_en;
+      const sampleId = ch.hero_video ? ch.hero_video.id : "";
+      return `
+        <div class="match-card" style="--ch-accent:${esc(ch.accent)};">
+          <div class="match-top">
+            <a class="match-handle" href="${safeHref(ch.youtube_url)}" target="_blank" rel="noopener noreferrer" style="color:${esc(ch.accent)};">${esc(ch.handle)}</a>
+            <span class="pill">${esc(langLbl)}</span>
+          </div>
+          <div style="font-size:12.5px;color:#94a3b8;font-weight:600;">${esc(ch.name)}</div>
+          <p class="match-pitch">${esc(pitch)}</p>
+          <div class="match-actions">
+            ${sampleId ? `<button class="btn btn-ghost btn-sm" type="button" data-open-video="${esc(sampleId)}" data-ch-slug="${esc(ch.slug)}">${esc(t("watch_sample"))}</button>` : ""}
+            <a class="btn btn-yt btn-sm" href="${safeHref(ch.youtube_url)}" target="_blank" rel="noopener noreferrer">${esc(t("sub_channel"))}</a>
+          </div>
+        </div>
+      `;
+    }).join("");
+  }
+
+  function renderDirectory() {
+    const d = state.data;
+    const counts = { all: d.channels.length };
+    d.channels.forEach((c) => { counts[c.universe] = (counts[c.universe] || 0) + 1; });
+
+    const tabsEl = document.getElementById("universe-tabs");
+    tabsEl.innerHTML = [
+      `<button class="u-tab ${state.universe === "all" ? "active" : ""}" data-u="all" type="button">🌐 ${esc(t("all_universes"))} <span class="cnt">${counts.all}</span></button>`,
+      ...(d.universes || []).map((u) => {
+        const lbl = state.lang === "zh" ? u.name_zh : u.name_en;
+        return `<button class="u-tab ${state.universe === u.id ? "active" : ""}" data-u="${esc(u.id)}" type="button">${esc(u.icon)} ${esc(lbl)} <span class="cnt">${counts[u.id] || 0}</span></button>`;
+      }),
+    ].join("");
+
+    const q = state.search.trim().toLowerCase();
+    const filtered = d.channels.filter((ch) => {
+      if (state.universe !== "all" && ch.universe !== state.universe) return false;
+      if (!q) return true;
+      const hay = [
+        ch.handle, ch.name, ch.pitch_en, ch.pitch_zh,
+        ...(ch.tags || []),
+        ...((ch.videos || []).slice(0, 6).map((v) => v.title)),
+      ].join(" ").toLowerCase();
+      return hay.includes(q);
+    });
+
+    const gridEl = document.getElementById("channels-grid");
+    if (!filtered.length) {
+      gridEl.innerHTML = `<p style="color:#94a3b8;grid-column:1/-1;">${esc(t("no_results"))}</p>`;
+      return;
+    }
+
+    gridEl.innerHTML = filtered.map((ch) => {
+      const hv = ch.hero_video;
+      const pitch = state.lang === "zh" ? ch.pitch_zh : ch.pitch_en;
+      const cad = state.lang === "zh" ? ch.cadence_zh : ch.cadence_en;
+      const langLbl = state.lang === "zh" ? ch.language_label_zh : ch.language_label_en;
+      return `
+        <article class="ch-card" id="channel-${esc(ch.slug)}" style="--ch-accent:${esc(ch.accent)};">
+          <div class="ch-thumb" ${hv ? `data-open-video="${esc(hv.id)}" data-ch-slug="${esc(ch.slug)}"` : ""}>
+            ${hv ? ytThumbTag(hv, hv.title) : ""}
+            <div class="ch-thumb-overlay">
+              <div class="ch-thumb-top">
+                <span class="pill">${esc(langLbl)}</span>
+                <span class="pill">${Number(ch.total_releases || 0)} 4K</span>
+              </div>
+              ${hv ? `<span class="ch-play-mini">▶ ${esc(hv.duration || "4K Preview")}</span>` : ""}
+            </div>
+          </div>
+          <div class="ch-body">
+            <div class="ch-head">
+              <div>
+                <a class="ch-handle" href="${safeHref(ch.youtube_url)}" target="_blank" rel="noopener noreferrer">${esc(ch.handle)}</a>
+                <div class="ch-name">${esc(ch.name)}</div>
+              </div>
+            </div>
+            <p class="ch-pitch">${esc(pitch)}</p>
+            <div class="ch-cadence">🗓 ${esc(cad)}</div>
+            <div class="ch-tags">${(ch.tags || []).map((tg) => `<span class="tag">${esc(tg)}</span>`).join("")}</div>
+            ${hv ? `<div class="ch-latest">${esc(t("latest_label"))}<button type="button" data-open-video="${esc(hv.id)}" data-ch-slug="${esc(ch.slug)}">${esc(hv.title)}</button></div>` : ""}
+            <div class="ch-actions">
+              <button class="btn btn-ghost btn-sm" type="button" data-open-channel="${esc(ch.slug)}">${esc(t("browse_catalog"))} (${Number(ch.long_count || 0)})</button>
+              <a class="btn btn-yt btn-sm" href="${safeHref(ch.youtube_url)}" target="_blank" rel="noopener noreferrer">${esc(t("sub_channel"))}</a>
+            </div>
+          </div>
+        </article>
+      `;
+    }).join("");
+  }
+
+  function renderScreeningRoom() {
+    const d = state.data;
+    const gridEl = document.getElementById("screening-grid");
+    document.querySelectorAll("#screening-tabs .tab-btn").forEach((b) => {
+      b.classList.toggle("active", b.getAttribute("data-kind") === state.screeningKind);
+    });
+
+    if (state.screeningKind === "shorts") {
+      gridEl.classList.add("shorts-mode");
+      gridEl.innerHTML = (d.featured_shorts || []).slice(0, 12).map((sh) => `
+        <article class="vid-card is-short" data-open-short="${esc(sh.id)}" data-ch-handle="${esc(sh.channel_handle)}" data-ch-name="${esc(sh.channel_name)}" data-ch-url="${esc(sh.channel_url)}" data-title="${esc(sh.parent_title)}">
+          <div class="vid-thumb">
+            ${ytThumbTag({ thumb: sh.thumb, thumb_fallback: sh.thumb }, sh.parent_title)}
+            <span class="vid-badge">4K Short</span>
+          </div>
+          <div class="vid-info">
+            <h3 class="vid-title">${esc(sh.parent_title)}</h3>
+            <div class="vid-meta">
+              <span style="color:${esc(sh.channel_accent)};font-weight:700;">${esc(sh.channel_handle)}</span>
+              <span>${esc(sh.date)}</span>
+            </div>
+          </div>
+        </article>
+      `).join("");
+      return;
+    }
+
+    gridEl.classList.remove("shorts-mode");
+    const srcList = state.screeningKind === "mega"
+      ? (d.featured_videos || []).filter((v) => v.kind === "mega")
+      : (d.featured_videos || []);
+    gridEl.innerHTML = srcList.slice(0, 12).map((v) => `
+      <article class="vid-card" data-open-video="${esc(v.id)}" data-ch-slug="${esc(v.channel_slug)}">
+        <div class="vid-thumb">
+          ${ytThumbTag(v, v.title)}
+          ${v.badge ? `<span class="vid-badge">${esc(v.badge)}</span>` : ""}
+          ${v.duration ? `<span class="vid-dur">${esc(v.duration)}</span>` : ""}
+        </div>
+        <div class="vid-info">
+          <h3 class="vid-title">${esc(v.title)}</h3>
+          <div class="vid-meta">
+            <span style="color:${esc(v.channel_accent)};font-weight:700;">${esc(v.channel_handle)}</span>
+            <span>${esc(v.date)}</span>
+          </div>
+        </div>
+      </article>
+    `).join("");
+  }
+
+  function renderSchedule() {
+    const d = state.data;
+    const jsDay = new Date().getDay(); // 0=Sun..6=Sat
+    const todayDow = jsDay === 0 ? 7 : jsDay; // 1=Mon..7=Sun
+    const dayNames = t("days");
+    document.getElementById("week-grid").innerHTML = [1, 2, 3, 4, 5, 6, 7].map((dow, i) => {
+      const slots = (d.channels || []).filter((ch) => (ch.schedule_dows || []).includes(dow));
+      const isToday = dow === todayDow;
+      return `
+        <div class="day-col ${isToday ? "today" : ""}">
+          <div class="day-title">
+            <span>${esc(dayNames[i])}</span>
+            ${isToday ? `<span style="color:#38bdf8;font-size:10.5px;">${esc(t("today_lbl"))}</span>` : `<span style="color:#64748b;font-size:11px;">${slots.length}</span>`}
+          </div>
+          ${slots.map((ch) => `
+            <a class="day-slot" style="--ch-accent:${esc(ch.accent)};" href="${safeHref(ch.youtube_url)}" target="_blank" rel="noopener noreferrer">
+              <strong style="color:${esc(ch.accent)};">${esc(ch.handle)}</strong>
+              <span>${esc(ch.schedule_time_cst)}</span>
+            </a>
+          `).join("")}
+        </div>
+      `;
+    }).join("");
+  }
+
+  function renderCraft() {
+    const items = t("craft_items");
+    document.getElementById("craft-grid").innerHTML = items.map((it) => `
+      <div class="craft-card">
+        <div class="craft-icon">${esc(it.icon)}</div>
+        <h3>${esc(it.title)}</h3>
+        <p>${esc(it.body)}</p>
+      </div>
+    `).join("");
+  }
+
+  function openVideoModal(videoId, chSlug, fallbackMeta) {
+    const ch = chSlug ? (state.data.channels || []).find((c) => c.slug === chSlug) : null;
+    const vid = ch ? (ch.videos || []).find((v) => v.id === videoId) : null;
+    const title = (vid && vid.title) || (fallbackMeta && fallbackMeta.title) || "4K Premiere";
+    const handle = (ch && ch.handle) || (fallbackMeta && fallbackMeta.handle) || "";
+    const chName = (ch && ch.name) || (fallbackMeta && fallbackMeta.name) || "";
+    const chUrl = (ch && ch.youtube_url) || (fallbackMeta && fallbackMeta.url) || "https://www.youtube.com";
+    const ytWatch = (vid && vid.url) || (fallbackMeta && fallbackMeta.isShort ? `https://youtube.com/shorts/${videoId}` : `https://youtu.be/${videoId}`);
+
+    document.getElementById("modal-badge").textContent = (vid && vid.badge) || (fallbackMeta && fallbackMeta.isShort ? "4K YouTube Short" : "4K Video");
+    document.getElementById("modal-title").textContent = title;
+    document.getElementById("modal-ch-name").textContent = chName;
+    document.getElementById("modal-ch-handle").textContent = handle;
+    document.getElementById("modal-watch-yt").href = ytWatch;
+    document.getElementById("modal-sub-yt").href = chUrl;
+    document.getElementById("modal-player").innerHTML = `
+      <iframe
+        src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(videoId)}?autoplay=1&rel=0"
+        title="${esc(title)}"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen
+      ></iframe>
+    `;
+    const shortsEl = document.getElementById("modal-shorts");
+    const shList = (vid && vid.shorts) || [];
+    shortsEl.innerHTML = shList.length
+      ? shList.map((s) => `<a class="btn btn-ghost btn-sm" href="${safeHref(s.url)}" target="_blank" rel="noopener noreferrer">📱 ${esc(s.label)} ↗</a>`).join("")
+      : "";
+
+    const modal = document.getElementById("video-modal");
+    modal.hidden = false;
+    modal.setAttribute("aria-hidden", "false");
+  }
+
+  function closeVideoModal() {
+    const modal = document.getElementById("video-modal");
+    modal.hidden = true;
+    modal.setAttribute("aria-hidden", "true");
+    document.getElementById("modal-player").innerHTML = "";
+  }
+
+  function openChannelModal(slug) {
+    const ch = (state.data.channels || []).find((c) => c.slug === slug);
+    if (!ch) return;
+    document.getElementById("ch-modal-badge").textContent = state.lang === "zh" ? ch.language_label_zh : ch.language_label_en;
+    document.getElementById("ch-modal-title").textContent = `${ch.handle} · ${ch.name}`;
+    document.getElementById("ch-modal-pitch").textContent = state.lang === "zh" ? ch.pitch_zh : ch.pitch_en;
+    document.getElementById("ch-modal-meta").textContent = `${ch.long_count} 4K Features · ${ch.shorts_count} 4K Shorts · ${state.lang === "zh" ? ch.cadence_zh : ch.cadence_en}`;
+    document.getElementById("ch-modal-sub").href = ch.youtube_url;
+    document.getElementById("ch-modal-grid").innerHTML = (ch.videos || []).map((v) => `
+      <article class="vid-card" data-open-video="${esc(v.id)}" data-ch-slug="${esc(ch.slug)}">
+        <div class="vid-thumb">
+          ${ytThumbTag(v, v.title)}
+          ${v.badge ? `<span class="vid-badge">${esc(v.badge)}</span>` : ""}
+          ${v.duration ? `<span class="vid-dur">${esc(v.duration)}</span>` : ""}
+        </div>
+        <div class="vid-info">
+          <h3 class="vid-title">${esc(v.title)}</h3>
+          <div class="vid-meta">
+            <span>${esc(v.date)}</span>
+            <span>${(v.shorts || []).length ? `📱 ${v.shorts.length} Shorts` : "4K"}</span>
+          </div>
+        </div>
+      </article>
+    `).join("");
+
+    const modal = document.getElementById("channel-modal");
+    modal.hidden = false;
+    modal.setAttribute("aria-hidden", "false");
+  }
+
+  function closeChannelModal() {
+    const modal = document.getElementById("channel-modal");
+    modal.hidden = true;
+    modal.setAttribute("aria-hidden", "true");
+  }
+
+  function injectJsonLd(d) {
+    const ld = {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      name: (d.network && d.network.brand_en) || "ORBITAL 4K NETWORK",
+      url: (d.network && d.network.domain) || window.location.origin,
+      sameAs: (d.channels || []).map((c) => c.youtube_url).filter(Boolean),
+    };
+    const sc = document.createElement("script");
+    sc.type = "application/ld+json";
+    sc.textContent = JSON.stringify(ld);
+    document.head.appendChild(sc);
+  }
+
+  function renderAll() {
+    applyStaticI18n();
+    renderStatsAndHero();
+    renderMatcher();
+    renderDirectory();
+    renderScreeningRoom();
+    renderSchedule();
+    renderCraft();
+    if (state.data && state.data.generated_at) {
+      document.getElementById("footer-updated").textContent = `Catalog synced: ${state.data.generated_at.replace("T", " ").replace("Z", " UTC")}`;
+    }
+  }
+
+  function bindEvents() {
+    document.getElementById("lang-toggle").addEventListener("click", () => {
+      state.lang = state.lang === "en" ? "zh" : "en";
+      renderAll();
+    });
+
+    document.getElementById("channel-search").addEventListener("input", (e) => {
+      state.search = e.target.value || "";
+      renderDirectory();
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        closeVideoModal();
+        closeChannelModal();
+      } else if (e.key === "/" && document.activeElement.tagName !== "INPUT") {
+        e.preventDefault();
+        document.getElementById("channel-search").focus();
+      }
+    });
+
+    document.addEventListener("click", (e) => {
+      const muBtn = e.target.closest("[data-mu]");
+      if (muBtn) {
+        const id = muBtn.getAttribute("data-mu");
+        if (state.matcherUniverses.has(id)) state.matcherUniverses.delete(id);
+        else state.matcherUniverses.add(id);
+        renderMatcher();
+        return;
+      }
+      const mlBtn = e.target.closest("#matcher-lang-pills [data-lang]");
+      if (mlBtn) {
+        state.matcherLang = mlBtn.getAttribute("data-lang");
+        renderMatcher();
+        return;
+      }
+      const uBtn = e.target.closest("#universe-tabs [data-u]");
+      if (uBtn) {
+        state.universe = uBtn.getAttribute("data-u");
+        renderDirectory();
+        return;
+      }
+      const sBtn = e.target.closest("#screening-tabs [data-kind]");
+      if (sBtn) {
+        state.screeningKind = sBtn.getAttribute("data-kind");
+        renderScreeningRoom();
+        return;
+      }
+      const chBtn = e.target.closest("[data-open-channel]");
+      if (chBtn) {
+        openChannelModal(chBtn.getAttribute("data-open-channel"));
+        return;
+      }
+      const shEl = e.target.closest("[data-open-short]");
+      if (shEl) {
+        openVideoModal(shEl.getAttribute("data-open-short"), null, {
+          isShort: true,
+          title: shEl.getAttribute("data-title"),
+          handle: shEl.getAttribute("data-ch-handle"),
+          name: shEl.getAttribute("data-ch-name"),
+          url: shEl.getAttribute("data-ch-url"),
+        });
+        return;
+      }
+      const vEl = e.target.closest("[data-open-video]");
+      if (vEl) {
+        closeChannelModal();
+        openVideoModal(vEl.getAttribute("data-open-video"), vEl.getAttribute("data-ch-slug"));
+        return;
+      }
+      if (e.target.id === "video-modal" || e.target.id === "modal-close") closeVideoModal();
+      if (e.target.id === "channel-modal" || e.target.id === "ch-modal-close") closeChannelModal();
+    });
+  }
+
+  async function init() {
+    bindEvents();
+    const res = await fetch("./data/network_manifest.json", { cache: "no-cache" });
+    state.data = await res.json();
+    injectJsonLd(state.data);
+    renderAll();
+    if (window.location.hash && window.location.hash.startsWith("#channel-")) {
+      const target = document.querySelector(window.location.hash);
+      if (target) target.scrollIntoView({ behavior: "smooth" });
+    }
+  }
+
+  init().catch((err) => {
+    console.error("Failed to load network manifest:", err);
+  });
+})();

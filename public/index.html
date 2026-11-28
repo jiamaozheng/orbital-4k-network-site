@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ORBITAL 4K NETWORK · Independent 4K Cinema, Finance, Tech, Science & Music on YouTube</title>
+  <meta name="description" content="Explore 12+ free True 4K YouTube channels across Sci-Fi & Xianxia Cinema, Wall Street Finance Forensics, Frontier Tech & AI, Longevity & Mysteries, and Original 4K Chinese & Cantopop Music." />
+  <meta property="og:title" content="ORBITAL 4K NETWORK · Free True 4K YouTube Studio Collective" />
+  <meta property="og:description" content="12+ active 4K YouTube channels · 270+ public 4K features, Mega-Movies, 1-hour mixes & paired 4K Shorts in English, Mandarin & Cantonese." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#07090f" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2338bdf8'/%3E%3Cstop offset='1' stop-color='%23a855f7'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23g)'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='26' fill='%23030712'%3E4K%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;700;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="bg-orb orb-1" aria-hidden="true"></div>
+  <div class="bg-orb orb-2" aria-hidden="true"></div>
+  <div class="bg-orb orb-3" aria-hidden="true"></div>
+
+  <header class="site-nav" id="top">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="Orbital 4K Network Home">
+        <span class="brand-mark">4K</span>
+        <span class="brand-text">
+          <strong id="brand-name">ORBITAL 4K NETWORK</strong>
+          <small id="brand-sub">YOUTUBE STUDIO COLLECTIVE</small>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#matcher" data-i18n="nav_matcher">Find Your Channel</a>
+        <a href="#channels" data-i18n="nav_channels">Channels</a>
+        <a href="#screening" data-i18n="nav_screening">4K Screening Room</a>
+        <a href="#schedule" data-i18n="nav_schedule">Release Schedule</a>
+        <a href="#craft" data-i18n="nav_craft">Studio Standard</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Switch Language">中文 / EN</button>
+        <a class="btn btn-primary btn-sm" href="#channels" data-i18n="nav_cta">Join on YouTube</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- CINEMATIC HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="pulse-dot"></span>
+            <span id="hero-eyebrow">100% FREE ON YOUTUBE · TRUE 4K UHD · NEW DROPS EVERY DAY</span>
+          </div>
+          <h1 id="hero-title">Independent 4K Cinema, Finance, Tech, Science &amp; Music — All in One Network.</h1>
+          <p class="hero-lead" id="hero-lead">
+            Skip algorithmic clickbait. Discover our curated collective of 12+ original 4K YouTube channels delivering 10–60 minute deep dives, serialized Sci-Fi &amp; Xianxia movies, and original Cantopop &amp; Guofeng music — completely free.
+          </p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary btn-lg" href="#matcher" data-i18n="hero_cta_match">✨ Find Your Channel in 10s</a>
+            <a class="btn btn-ghost btn-lg" href="#channels" data-i18n="hero_cta_browse">Explore All Channels ↓</a>
+          </div>
+          <div class="stats-bar" id="stats-bar" aria-label="Network Statistics"></div>
+        </div>
+        <div class="hero-feature" id="hero-feature">
+          <div class="hero-feature-skeleton">Loading Featured 4K Premiere…</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE 10-SECOND TASTE MATCHER -->
+    <section class="section" id="matcher">
+      <div class="container">
+        <div class="matcher-card">
+          <div class="matcher-head">
+            <div>
+              <span class="section-tag" data-i18n="matcher_tag">INTERACTIVE DISCOVERY</span>
+              <h2 data-i18n="matcher_title">What do you want to watch tonight?</h2>
+              <p class="section-sub" data-i18n="matcher_sub">Pick your favorite topics and language — we’ll match you to the exact channels you’ll love subscribing to.</p>
+            </div>
+            <div class="lang-pills" id="matcher-lang-pills" role="group" aria-label="Preferred Language">
+              <button class="chip active" data-lang="ALL" type="button" data-i18n="lang_all">All Languages</button>
+              <button class="chip" data-lang="EN" type="button">English</button>
+              <button class="chip" data-lang="ZH" type="button">中文 / 粵語</button>
+            </div>
+          </div>
+          <div class="interest-pills" id="matcher-interest-pills" role="group" aria-label="Content Interests"></div>
+          <div class="matcher-results" id="matcher-results"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5-UNIVERSE CHANNEL DIRECTORY -->
+    <section class="section" id="channels">
+      <div class="container">
+        <div class="section-hdr">
+          <div>
+            <span class="section-tag" data-i18n="dir_tag">CHANNEL DIRECTORY</span>
+            <h2 id="dir-title">Explore All 12 Active 4K YouTube Channels</h2>
+            <p class="section-sub" data-i18n="dir_sub">Organized across 5 universes. Click any channel to preview its full 4K catalog or subscribe directly on YouTube.</p>
+          </div>
+          <div class="dir-controls">
+            <div class="search-wrap">
+              <input id="channel-search" type="search" placeholder="Search channels, topics, episodes… ( / )" aria-label="Search channels and videos" />
+            </div>
+          </div>
+        </div>
+        <div class="universe-tabs" id="universe-tabs" role="tablist" aria-label="Filter by Universe"></div>
+        <div class="channels-grid" id="channels-grid"></div>
+      </div>
+    </section>
+
+    <!-- 4K SCREENING ROOM & SHORTS STRIP -->
+    <section class="section section-alt" id="screening">
+      <div class="container">
+        <div class="section-hdr">
+          <div>
+            <span class="section-tag" data-i18n="screen_tag">IN-PAGE 4K SCREENING ROOM</span>
+            <h2 data-i18n="screen_title">Latest 4K Premieres, Mega-Movies &amp; Shorts</h2>
+            <p class="section-sub" data-i18n="screen_sub">Watch any premiere right here with privacy-enhanced playback, then jump straight to the channel to subscribe.</p>
+          </div>
+          <div class="tab-switch" id="screening-tabs" role="tablist">
+            <button class="tab-btn active" data-kind="all" type="button" data-i18n="tab_latest">All Premieres</button>
+            <button class="tab-btn" data-kind="mega" type="button" data-i18n="tab_mega">Mega-Movies &amp; 1-Hr Mixes</button>
+            <button class="tab-btn" data-kind="shorts" type="button" data-i18n="tab_shorts">4K Shorts Strip</button>
+          </div>
+        </div>
+        <div class="video-grid" id="screening-grid"></div>
+      </div>
+    </section>
+
+    <!-- WEEKLY RELEASE CALENDAR -->
+    <section class="section" id="schedule">
+      <div class="container">
+        <div class="section-hdr">
+          <div>
+            <span class="section-tag" data-i18n="sched_tag">ALWAYS SOMETHING NEW</span>
+            <h2 data-i18n="sched_title">Weekly Global Drop Calendar</h2>
+            <p class="section-sub" data-i18n="sched_sub">Fresh 4K episodes, movies, and 1-hour music mixes drop every single day of the week — subscribe &amp; tap the bell so you never miss a premiere.</p>
+          </div>
+        </div>
+        <div class="week-grid" id="week-grid"></div>
+      </div>
+    </section>
+
+    <!-- THE 4K STUDIO STANDARD -->
+    <section class="section section-alt" id="craft">
+      <div class="container">
+        <div class="section-hdr">
+          <div>
+            <span class="section-tag" data-i18n="craft_tag">WHY VIEWERS SUBSCRIBE</span>
+            <h2 data-i18n="craft_title">The 4K Studio Standard</h2>
+            <p class="section-sub" data-i18n="craft_sub">Every channel in our network is engineered around viewer respect, cinematic craft, and zero filler.</p>
+          </div>
+        </div>
+        <div class="craft-grid" id="craft-grid"></div>
+      </div>
+    </section>
+
+    <!-- FINAL CONVERSION BANNER -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <span class="section-tag" data-i18n="cta_tag">JOIN THE COMMUNITY</span>
+            <h2 data-i18n="cta_title">Ready to upgrade your YouTube feed?</h2>
+            <p data-i18n="cta_sub">Pick 1, 3, or all 12 channels — 100% free, True 4K UHD, new drops every day, and built to grow with brand-new channels launching soon.</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-primary btn-lg" href="#channels" data-i18n="cta_btn_pick">Pick Your Channels ↑</a>
+            <a class="btn btn-ghost btn-lg" href="#matcher" data-i18n="cta_btn_quiz">Take 10s Channel Match</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong id="footer-brand">ORBITAL 4K NETWORK</strong>
+        <p class="footer-note" id="footer-note">Independent Multi-Channel 4K YouTube Studio Collective · Auto-synced catalog · Extensible for future channels.</p>
+      </div>
+      <div class="footer-meta">
+        <span id="footer-updated"></span>
+        <a href="#top" data-i18n="back_top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- IN-PAGE VIDEO LIGHTBOX MODAL -->
+  <div class="modal-backdrop" id="video-modal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <div class="modal-top">
+        <div>
+          <span class="modal-badge" id="modal-badge"></span>
+          <h3 id="modal-title"></h3>
+        </div>
+        <button class="modal-close" id="modal-close" type="button" aria-label="Close video player">✕</button>
+      </div>
+      <div class="modal-player" id="modal-player"></div>
+      <div class="modal-shorts" id="modal-shorts"></div>
+      <div class="modal-cta-bar">
+        <div class="modal-ch-info">
+          <strong id="modal-ch-name"></strong>
+          <span id="modal-ch-handle"></span>
+        </div>
+        <div class="modal-cta-btns">
+          <a class="btn btn-ghost btn-sm" id="modal-watch-yt" href="#" target="_blank" rel="noopener noreferrer" data-i18n="watch_on_yt">Open on YouTube ↗</a>
+          <a class="btn btn-yt btn-sm" id="modal-sub-yt" href="#" target="_blank" rel="noopener noreferrer" data-i18n="sub_channel">▶ Subscribe to Channel</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CHANNEL ARCHIVE DRAWER MODAL -->
+  <div class="modal-backdrop" id="channel-modal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="ch-modal-title">
+    <div class="modal-dialog modal-wide">
+      <div class="modal-top">
+        <div>
+          <span class="modal-badge" id="ch-modal-badge"></span>
+          <h3 id="ch-modal-title"></h3>
+          <p class="ch-modal-pitch" id="ch-modal-pitch"></p>
+        </div>
+        <button class="modal-close" id="ch-modal-close" type="button" aria-label="Close channel catalog">✕</button>
+      </div>
+      <div class="ch-modal-bar">
+        <span id="ch-modal-meta"></span>
+        <a class="btn btn-yt btn-sm" id="ch-modal-sub" href="#" target="_blank" rel="noopener noreferrer" data-i18n="sub_channel">▶ Subscribe to Channel</a>
+      </div>
+      <div class="ch-modal-grid" id="ch-modal-grid"></div>
+    </div>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
