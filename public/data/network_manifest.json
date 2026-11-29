@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T09:36:23Z",
+  "generated_at": "2026-11-29T10:34:27Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -200,7 +200,7 @@
               "likes": 2
             }
           ],
-          "views": 101,
+          "views": 104,
           "likes": 2
         },
         {
@@ -223,7 +223,7 @@
               "likes": 2
             }
           ],
-          "views": 38,
+          "views": 37,
           "likes": 0
         }
       ]
@@ -348,7 +348,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/-1o84kpC8rI",
               "thumb": "https://i.ytimg.com/vi/-1o84kpC8rI/hqdefault.jpg",
-              "views": 56,
+              "views": 59,
               "likes": 0
             },
             {
@@ -356,7 +356,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/kH3e1GTWXpM",
               "thumb": "https://i.ytimg.com/vi/kH3e1GTWXpM/hqdefault.jpg",
-              "views": 145,
+              "views": 149,
               "likes": 1
             },
             {
@@ -364,7 +364,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/5YbbxccX-4E",
               "thumb": "https://i.ytimg.com/vi/5YbbxccX-4E/hqdefault.jpg",
-              "views": 117,
+              "views": 118,
               "likes": 0
             }
           ],
@@ -641,7 +641,7 @@
               "likes": 5
             }
           ],
-          "views": 55,
+          "views": 52,
           "likes": 1
         },
         {
@@ -2163,7 +2163,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/s_q4C24E9no",
             "thumb": "https://i.ytimg.com/vi/s_q4C24E9no/hqdefault.jpg",
-            "views": 43,
+            "views": 44,
             "likes": 1
           }
         ],
@@ -2187,7 +2187,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/s_q4C24E9no",
               "thumb": "https://i.ytimg.com/vi/s_q4C24E9no/hqdefault.jpg",
-              "views": 43,
+              "views": 44,
               "likes": 1
             }
           ],
@@ -2467,7 +2467,7 @@
             "label": "Short",
             "url": "https://youtube.com/shorts/Smenfps5kUw",
             "thumb": "https://i.ytimg.com/vi/Smenfps5kUw/hqdefault.jpg",
-            "views": 104,
+            "views": 108,
             "likes": 0
           }
         ],
@@ -2491,7 +2491,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/Smenfps5kUw",
               "thumb": "https://i.ytimg.com/vi/Smenfps5kUw/hqdefault.jpg",
-              "views": 104,
+              "views": 108,
               "likes": 0
             }
           ],
@@ -2652,7 +2652,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/8aBNEe6Vtn4",
               "thumb": "https://i.ytimg.com/vi/8aBNEe6Vtn4/hqdefault.jpg",
-              "views": 7,
+              "views": 8,
               "likes": 0
             }
           ],
@@ -2721,7 +2721,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/dbzmog8lUMM",
               "thumb": "https://i.ytimg.com/vi/dbzmog8lUMM/hqdefault.jpg",
-              "views": 280,
+              "views": 283,
               "likes": 2
             }
           ],
@@ -2840,7 +2840,7 @@
               "likes": 3
             }
           ],
-          "views": 12,
+          "views": 13,
           "likes": 1
         },
         {
@@ -2951,7 +2951,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/_U1LvrIzLts",
               "thumb": "https://i.ytimg.com/vi/_U1LvrIzLts/hqdefault.jpg",
-              "views": 43,
+              "views": 44,
               "likes": 0
             }
           ],
@@ -3001,7 +3001,7 @@
               "likes": 0
             }
           ],
-          "views": 12,
+          "views": 20,
           "likes": 0
         },
         {
@@ -3081,7 +3081,7 @@
             "likes": 6
           }
         ],
-        "views": 64,
+        "views": 61,
         "likes": 0
       },
       "videos": [
@@ -3105,7 +3105,7 @@
               "likes": 6
             }
           ],
-          "views": 64,
+          "views": 61,
           "likes": 0
         },
         {
@@ -3596,6 +3596,37 @@
       "rank": 4
     },
     {
+      "id": "SFr8tTisFRo",
+      "title": "STARSHIP APEX: PROTOCOL ARES — Full 4K Space Sci-Fi Movie",
+      "kind": "long",
+      "url": "https://youtu.be/SFr8tTisFRo",
+      "thumb": "https://i.ytimg.com/vi/SFr8tTisFRo/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/SFr8tTisFRo/hqdefault.jpg",
+      "date": "2026-11-14",
+      "duration": "27:21",
+      "badge": "Ep 01 · 4K Feature",
+      "shorts": [
+        {
+          "id": "Pcrv5KA4UqM",
+          "label": "Short A",
+          "url": "https://youtube.com/shorts/Pcrv5KA4UqM",
+          "thumb": "https://i.ytimg.com/vi/Pcrv5KA4UqM/hqdefault.jpg",
+          "views": 3,
+          "likes": 2
+        }
+      ],
+      "views": 104,
+      "likes": 2,
+      "channel_slug": "scifi_cinema",
+      "channel_handle": "@CyberOrbitCinema",
+      "channel_name": "Cyber & Orbit Cinema",
+      "channel_url": "https://www.youtube.com/@CyberOrbitCinema",
+      "channel_accent": "#a855f7",
+      "universe": "cinema",
+      "language": "EN",
+      "rank": 5
+    },
+    {
       "id": "kRCr7IkVqcc",
       "title": "「晚安馬航370」後消失的7小時：3.6萬公里衛星七次詭異握手，硬核還原MH370幽靈大折返與深海終局！",
       "kind": "long",
@@ -3624,37 +3655,6 @@
       "channel_accent": "#64748b",
       "universe": "science",
       "language": "ZH",
-      "rank": 5
-    },
-    {
-      "id": "SFr8tTisFRo",
-      "title": "STARSHIP APEX: PROTOCOL ARES — Full 4K Space Sci-Fi Movie",
-      "kind": "long",
-      "url": "https://youtu.be/SFr8tTisFRo",
-      "thumb": "https://i.ytimg.com/vi/SFr8tTisFRo/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/SFr8tTisFRo/hqdefault.jpg",
-      "date": "2026-11-14",
-      "duration": "27:21",
-      "badge": "Ep 01 · 4K Feature",
-      "shorts": [
-        {
-          "id": "Pcrv5KA4UqM",
-          "label": "Short A",
-          "url": "https://youtube.com/shorts/Pcrv5KA4UqM",
-          "thumb": "https://i.ytimg.com/vi/Pcrv5KA4UqM/hqdefault.jpg",
-          "views": 3,
-          "likes": 2
-        }
-      ],
-      "views": 101,
-      "likes": 2,
-      "channel_slug": "scifi_cinema",
-      "channel_handle": "@CyberOrbitCinema",
-      "channel_name": "Cyber & Orbit Cinema",
-      "channel_url": "https://www.youtube.com/@CyberOrbitCinema",
-      "channel_accent": "#a855f7",
-      "universe": "cinema",
-      "language": "EN",
       "rank": 6
     }
   ],
@@ -3785,7 +3785,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/Smenfps5kUw",
           "thumb": "https://i.ytimg.com/vi/Smenfps5kUw/hqdefault.jpg",
-          "views": 104,
+          "views": 108,
           "likes": 0
         }
       ],
@@ -3935,7 +3935,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/s_q4C24E9no",
           "thumb": "https://i.ytimg.com/vi/s_q4C24E9no/hqdefault.jpg",
-          "views": 43,
+          "views": 44,
           "likes": 1
         }
       ],
@@ -4269,7 +4269,7 @@
           "likes": 6
         }
       ],
-      "views": 64,
+      "views": 61,
       "likes": 0,
       "channel_slug": "mystery_files",
       "channel_handle": "@SingularityFiles4K",
@@ -4616,7 +4616,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/s_q4C24E9no",
       "thumb": "https://i.ytimg.com/vi/s_q4C24E9no/hqdefault.jpg",
-      "views": 43,
+      "views": 44,
       "likes": 1,
       "parent_title": "為什麼手握百萬現金也買不到愛馬仕？拆解 Hermès 配貨經濟學與 41% 營業利潤率印鈔機！",
       "date": "2026-11-28",
@@ -4632,7 +4632,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/Smenfps5kUw",
       "thumb": "https://i.ytimg.com/vi/Smenfps5kUw/hqdefault.jpg",
-      "views": 104,
+      "views": 108,
       "likes": 0,
       "parent_title": "【深夜粵語歌單 · 1小時無損循環】前奏一響瞬間回到90年代香港雨夜🌧️ 當背景音樂聽到第一首直接淪陷｜《歲月如詩》《霧散霓虹》港風獨唱×對唱｜讀書工作開車BGM",
       "date": "2026-11-28",
