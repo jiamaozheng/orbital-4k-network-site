@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T13:04:28Z",
+  "generated_at": "2026-11-29T13:49:29Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 12,
-    "long_videos": 127,
-    "shorts": 175,
+    "long_videos": 128,
+    "shorts": 176,
     "mega_movies_and_mixes": 9,
-    "total_public_releases": 302,
+    "total_public_releases": 304,
     "universes": 5,
     "languages": [
       "English",
@@ -348,7 +348,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/-1o84kpC8rI",
               "thumb": "https://i.ytimg.com/vi/-1o84kpC8rI/hqdefault.jpg",
-              "views": 59,
+              "views": 61,
               "likes": 0
             },
             {
@@ -862,7 +862,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/bd56wQWRDgY",
               "thumb": "https://i.ytimg.com/vi/bd56wQWRDgY/hqdefault.jpg",
-              "views": 11,
+              "views": 12,
               "likes": 0
             }
           ],
@@ -912,7 +912,7 @@
               "likes": 0
             }
           ],
-          "views": 121,
+          "views": 122,
           "likes": 0
         },
         {
@@ -981,7 +981,7 @@
               "likes": 0
             }
           ],
-          "views": 233,
+          "views": 234,
           "likes": 0
         },
         {
@@ -1027,7 +1027,7 @@
               "likes": 3
             }
           ],
-          "views": 165,
+          "views": 166,
           "likes": 2
         },
         {
@@ -1937,7 +1937,7 @@
               "likes": 3
             }
           ],
-          "views": 19,
+          "views": 18,
           "likes": 0
         },
         {
@@ -2014,36 +2014,59 @@
         "ETF",
         "長期複利"
       ],
-      "long_count": 3,
-      "shorts_count": 3,
+      "long_count": 4,
+      "shorts_count": 4,
       "mega_count": 0,
-      "total_releases": 6,
+      "total_releases": 8,
       "channel_views": 227,
       "subscribers": 2,
       "hero_video": {
-        "id": "8n8sF3BRS78",
-        "title": "博通 AVGO 能幹掉輝達 NVDA 嗎？拆解四大雲端 7,000 億 AI 折舊牆與 SMH 槓鈴算帳！",
+        "id": "DU7iRGl3hX8",
+        "title": "特斯拉 TSLA 1.47 兆估值貴爆了嗎？拆解 Q3 財報、33% 儲能毛利、Cybercab 與 TSLY 陷阱算帳！",
         "kind": "long",
-        "url": "https://youtu.be/8n8sF3BRS78",
-        "thumb": "https://i.ytimg.com/vi/8n8sF3BRS78/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/8n8sF3BRS78/hqdefault.jpg",
-        "date": "2026-11-27",
-        "duration": "11:19",
+        "url": "https://youtu.be/DU7iRGl3hX8",
+        "thumb": "https://i.ytimg.com/vi/DU7iRGl3hX8/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/DU7iRGl3hX8/hqdefault.jpg",
+        "date": "2026-11-29",
+        "duration": "11:11",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "WnQ9xVoIG80",
+            "id": "w4iwRxdxulM",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/WnQ9xVoIG80",
-            "thumb": "https://i.ytimg.com/vi/WnQ9xVoIG80/hqdefault.jpg",
+            "url": "https://youtube.com/shorts/w4iwRxdxulM",
+            "thumb": "https://i.ytimg.com/vi/w4iwRxdxulM/hqdefault.jpg",
             "views": 2,
             "likes": 0
           }
         ],
-        "views": 8,
-        "likes": 1
+        "views": 0,
+        "likes": 0
       },
       "videos": [
+        {
+          "id": "DU7iRGl3hX8",
+          "title": "特斯拉 TSLA 1.47 兆估值貴爆了嗎？拆解 Q3 財報、33% 儲能毛利、Cybercab 與 TSLY 陷阱算帳！",
+          "kind": "long",
+          "url": "https://youtu.be/DU7iRGl3hX8",
+          "thumb": "https://i.ytimg.com/vi/DU7iRGl3hX8/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/DU7iRGl3hX8/hqdefault.jpg",
+          "date": "2026-11-29",
+          "duration": "11:11",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "w4iwRxdxulM",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/w4iwRxdxulM",
+              "thumb": "https://i.ytimg.com/vi/w4iwRxdxulM/hqdefault.jpg",
+              "views": 2,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "8n8sF3BRS78",
           "title": "博通 AVGO 能幹掉輝達 NVDA 嗎？拆解四大雲端 7,000 億 AI 折舊牆與 SMH 槓鈴算帳！",
@@ -2167,7 +2190,7 @@
             "likes": 0
           }
         ],
-        "views": 0,
+        "views": 1,
         "likes": 0
       },
       "videos": [
@@ -2191,7 +2214,7 @@
               "likes": 0
             }
           ],
-          "views": 0,
+          "views": 1,
           "likes": 0
         },
         {
@@ -2698,7 +2721,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/8aBNEe6Vtn4",
               "thumb": "https://i.ytimg.com/vi/8aBNEe6Vtn4/hqdefault.jpg",
-              "views": 8,
+              "views": 9,
               "likes": 0
             }
           ],
@@ -2767,7 +2790,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/dbzmog8lUMM",
               "thumb": "https://i.ytimg.com/vi/dbzmog8lUMM/hqdefault.jpg",
-              "views": 281,
+              "views": 283,
               "likes": 2
             }
           ],
@@ -3047,7 +3070,7 @@
               "likes": 0
             }
           ],
-          "views": 21,
+          "views": 22,
           "likes": 0
         }
       ]
@@ -3227,11 +3250,11 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/iosJ6WHrkRI",
             "thumb": "https://i.ytimg.com/vi/iosJ6WHrkRI/hqdefault.jpg",
-            "views": 521,
+            "views": 502,
             "likes": 6
           }
         ],
-        "views": 83,
+        "views": 84,
         "likes": 0
       },
       "videos": [
@@ -3251,11 +3274,11 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/iosJ6WHrkRI",
               "thumb": "https://i.ytimg.com/vi/iosJ6WHrkRI/hqdefault.jpg",
-              "views": 521,
+              "views": 502,
               "likes": 6
             }
           ],
-          "views": 83,
+          "views": 84,
           "likes": 0
         },
         {
@@ -3823,6 +3846,36 @@
       "language": "ZH"
     },
     {
+      "id": "DU7iRGl3hX8",
+      "title": "特斯拉 TSLA 1.47 兆估值貴爆了嗎？拆解 Q3 財報、33% 儲能毛利、Cybercab 與 TSLY 陷阱算帳！",
+      "kind": "long",
+      "url": "https://youtu.be/DU7iRGl3hX8",
+      "thumb": "https://i.ytimg.com/vi/DU7iRGl3hX8/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/DU7iRGl3hX8/hqdefault.jpg",
+      "date": "2026-11-29",
+      "duration": "11:11",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "w4iwRxdxulM",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/w4iwRxdxulM",
+          "thumb": "https://i.ytimg.com/vi/w4iwRxdxulM/hqdefault.jpg",
+          "views": 2,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "silicon_alpha_zh",
+      "channel_handle": "@SiliconAlpha4K",
+      "channel_name": "矽谷美股算帳 SiliconAlpha 4K",
+      "channel_url": "https://www.youtube.com/@SiliconAlpha4K",
+      "channel_accent": "#22c55e",
+      "universe": "finance",
+      "language": "ZH"
+    },
+    {
       "id": "Tlke1fsn3qM",
       "title": "成本15元盲盒毛利竟超台積電與愛馬仕？拆解泡泡瑪特72%暴利與Labubu371億印鈔機！",
       "kind": "long",
@@ -3842,7 +3895,7 @@
           "likes": 0
         }
       ],
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "channel_slug": "biz_autopsy_zh",
       "channel_handle": "@BizAutopsy4K",
@@ -3928,7 +3981,7 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/bd56wQWRDgY",
           "thumb": "https://i.ytimg.com/vi/bd56wQWRDgY/hqdefault.jpg",
-          "views": 11,
+          "views": 12,
           "likes": 0
         }
       ],
@@ -4048,11 +4101,11 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/iosJ6WHrkRI",
           "thumb": "https://i.ytimg.com/vi/iosJ6WHrkRI/hqdefault.jpg",
-          "views": 521,
+          "views": 502,
           "likes": 6
         }
       ],
-      "views": 83,
+      "views": 84,
       "likes": 0,
       "channel_slug": "blackbox_files",
       "channel_handle": "@BlackBoxFiles4K",
@@ -4262,7 +4315,7 @@
           "likes": 3
         }
       ],
-      "views": 19,
+      "views": 18,
       "likes": 0,
       "channel_slug": "localstack_ai",
       "channel_handle": "@LocalStackAI",
@@ -4481,39 +4534,25 @@
       "channel_accent": "#6366f1",
       "universe": "tech",
       "language": "EN"
-    },
-    {
-      "id": "rnxhy2QwQOE",
-      "title": "Why 'Normal' HbA1c Misses Insulin Resistance for 10 Years (Fasting Insulin & TG/HDL Lab Math)",
-      "kind": "long",
-      "url": "https://youtu.be/rnxhy2QwQOE",
-      "thumb": "https://i.ytimg.com/vi/rnxhy2QwQOE/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/rnxhy2QwQOE/hqdefault.jpg",
-      "date": "2026-11-24",
-      "duration": "12:14",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "_B624Zjld5A",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/_B624Zjld5A",
-          "thumb": "https://i.ytimg.com/vi/_B624Zjld5A/hqdefault.jpg",
-          "views": 40,
-          "likes": 0
-        }
-      ],
-      "views": 6,
-      "likes": 0,
-      "channel_slug": "clearspan_longevity",
-      "channel_handle": "@ClearSpanLongevity",
-      "channel_name": "ClearSpan Longevity",
-      "channel_url": "https://www.youtube.com/@ClearSpanLongevity",
-      "channel_accent": "#14b8a6",
-      "universe": "science",
-      "language": "EN"
     }
   ],
   "featured_shorts": [
+    {
+      "id": "w4iwRxdxulM",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/w4iwRxdxulM",
+      "thumb": "https://i.ytimg.com/vi/w4iwRxdxulM/hqdefault.jpg",
+      "views": 2,
+      "likes": 0,
+      "parent_title": "特斯拉 TSLA 1.47 兆估值貴爆了嗎？拆解 Q3 財報、33% 儲能毛利、Cybercab 與 TSLY 陷阱算帳！",
+      "date": "2026-11-29",
+      "channel_handle": "@SiliconAlpha4K",
+      "channel_name": "矽谷美股算帳 SiliconAlpha 4K",
+      "channel_url": "https://www.youtube.com/@SiliconAlpha4K",
+      "channel_accent": "#22c55e",
+      "universe": "finance",
+      "language": "ZH"
+    },
     {
       "id": "Gky-cHjm6tI",
       "label": "4K Short",
@@ -4623,7 +4662,7 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/bd56wQWRDgY",
       "thumb": "https://i.ytimg.com/vi/bd56wQWRDgY/hqdefault.jpg",
-      "views": 11,
+      "views": 12,
       "likes": 0,
       "parent_title": "Why Tesla Is Buying EMAG's Gear Tech for Optimus",
       "date": "2026-11-28",
@@ -4703,7 +4742,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/iosJ6WHrkRI",
       "thumb": "https://i.ytimg.com/vi/iosJ6WHrkRI/hqdefault.jpg",
-      "views": 521,
+      "views": 502,
       "likes": 6,
       "parent_title": "F-16戰機升空攔截「幽靈航班」！機長離奇失蹤、全機121人沉睡，太陽神522號黑匣揭開空服員最後14分鐘！",
       "date": "2026-11-28",
@@ -4776,22 +4815,6 @@
       "channel_url": "https://www.youtube.com/@SiliconAlpha4K",
       "channel_accent": "#22c55e",
       "universe": "finance",
-      "language": "ZH"
-    },
-    {
-      "id": "wN0TM90HAi0",
-      "label": "Chorus Short",
-      "url": "https://youtube.com/shorts/wN0TM90HAi0",
-      "thumb": "https://i.ytimg.com/vi/wN0TM90HAi0/hqdefault.jpg",
-      "views": 99,
-      "likes": 1,
-      "parent_title": "深夜銅鑼灣街頭雨傘下聽哭了多少戀人【蘇晚 Su Wan】《傷心銅鑼灣》『愛到情深處 終須各散東』【4K動態歌詞MV】",
-      "date": "2026-11-27",
-      "channel_handle": "@StarIsleMusic4K",
-      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
-      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
-      "channel_accent": "#f59e0b",
-      "universe": "music",
       "language": "ZH"
     }
   ]
