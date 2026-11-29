@@ -34,6 +34,7 @@
       </a>
       <nav class="nav-links" aria-label="Primary Navigation">
         <a href="#matcher" data-i18n="nav_matcher">Find Your Channel</a>
+        <a href="#popular" data-i18n="nav_popular">Most Popular</a>
         <a href="#channels" data-i18n="nav_channels">Channels</a>
         <a href="#screening" data-i18n="nav_screening">4K Screening Room</a>
         <a href="#schedule" data-i18n="nav_schedule">Release Schedule</a>
@@ -90,6 +91,25 @@
           <div class="interest-pills" id="matcher-interest-pills" role="group" aria-label="Content Interests"></div>
           <div class="matcher-results" id="matcher-results"></div>
         </div>
+      </div>
+    </section>
+
+    <!-- MOST POPULAR CHANNELS & VIDEOS LEADERBOARD -->
+    <section class="section section-alt" id="popular">
+      <div class="container">
+        <div class="section-hdr">
+          <div>
+            <span class="section-tag" data-i18n="pop_tag">🔥 LIVE AUDIENCE FAVORITES</span>
+            <h2 data-i18n="pop_title">Most Popular Channels &amp; Top 4K Premieres</h2>
+            <p class="section-sub" data-i18n="pop_sub">Automatically ranked from live YouTube audience views &amp; engagement — start with what viewers love most.</p>
+          </div>
+          <div class="tab-switch" id="popular-tabs" role="tablist">
+            <button class="tab-btn active" data-pop="channels" type="button" data-i18n="pop_tab_channels">Top Channels</button>
+            <button class="tab-btn" data-pop="videos" type="button" data-i18n="pop_tab_videos">Top 4K Videos</button>
+            <button class="tab-btn" data-pop="shorts" type="button" data-i18n="pop_tab_shorts">Top 4K Shorts</button>
+          </div>
+        </div>
+        <div class="popular-grid" id="popular-grid"></div>
       </div>
     </section>
 

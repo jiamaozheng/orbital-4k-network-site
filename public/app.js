@@ -7,6 +7,7 @@
     lang: (navigator.language || "").toLowerCase().startsWith("zh") ? "zh" : "en",
     universe: "all",
     search: "",
+    popularTab: "channels",
     screeningKind: "all",
     matcherLang: "ALL",
     matcherUniverses: new Set(["cinema", "finance"]),
@@ -15,11 +16,19 @@
   const I18N = {
     en: {
       nav_matcher: "Find Your Channel",
+      nav_popular: "Most Popular",
       nav_channels: "Channels",
       nav_screening: "4K Screening Room",
       nav_schedule: "Release Schedule",
       nav_craft: "Studio Standard",
       nav_cta: "Join on YouTube",
+      pop_tag: "🔥 LIVE AUDIENCE FAVORITES",
+      pop_title: "Most Popular Channels & Top 4K Premieres",
+      pop_sub: "Automatically ranked from live YouTube audience views & engagement — start with what viewers love most.",
+      pop_tab_channels: "Top Channels",
+      pop_tab_videos: "Top 4K Videos",
+      pop_tab_shorts: "Top 4K Shorts",
+      pop_top_pick: "Top Watch:",
       hero_eyebrow: "100% FREE ON YOUTUBE · TRUE 4K UHD · NEW DROPS EVERY DAY",
       hero_title: "Independent 4K Cinema, Finance, Tech, Science & Music — All in One Network.",
       hero_lead: "Skip algorithmic noise. Explore our curated collective of free True 4K YouTube channels spanning 10–60 minute investigations, serialized Sci-Fi & Xianxia movies, and original Chinese & Cantopop music.",
@@ -71,11 +80,19 @@
     },
     zh: {
       nav_matcher: "10秒找頻道",
+      nav_popular: "熱門排行",
       nav_channels: "頻道矩陣",
       nav_screening: "4K 放映室",
       nav_schedule: "每週更新表",
       nav_craft: "製作標準",
       nav_cta: "前往 YouTube 訂閱",
+      pop_tag: "🔥 即時熱門排行",
+      pop_title: "最受歡迎頻道 & 人氣 4K 精選",
+      pop_sub: "依據 YouTube 即時觀看與互動數據自動排序，帶你一秒入坑觀眾最愛的 4K 頻道與代表作。",
+      pop_tab_channels: "人氣頻道榜",
+      pop_tab_videos: "熱門 4K 長片",
+      pop_tab_shorts: "人氣 4K 短片",
+      pop_top_pick: "代表作：",
       hero_eyebrow: "YouTube 100% 免費觀看 · 真 4K UHD · 每日持續更新",
       hero_title: "原創 4K 科幻仙俠電影、華爾街算帳、硬核科技與華語音樂矩陣。",
       hero_lead: "告別演算法標題黨。一站探索全部免費真 4K YouTube 頻道：10–60 分鐘深度財報解剖、五幕式科幻與仙俠大電影、以及固定歌手原創港風粵語與國風音樂。",
@@ -244,6 +261,130 @@
     }).join("");
   }
 
+  function fmtCompact(n) {
+    const v = Number(n || 0);
+    if (v >= 1000000) return `${(v / 1000000).toFixed(1).replace(/\.0$/, "")}M`;
+    if (v >= 1000) return `${(v / 1000).toFixed(1).replace(/\.0$/, "")}K`;
+    return String(v);
+  }
+
+  function popularityBadge(rank, views, subs, isChannel) {
+    const zh = state.lang === "zh";
+    const v = Number(views || 0);
+    const s = Number(subs || 0);
+    if (isChannel) {
+      if (v >= 100 && s >= 50) return zh ? `${fmtCompact(v)} 觀看 · ${fmtCompact(s)} 訂閱` : `${fmtCompact(v)} views · ${fmtCompact(s)} subs`;
+      if (v >= 100) return zh ? `${fmtCompact(v)} 總觀看` : `${fmtCompact(v)} views`;
+      if (s >= 50) return zh ? `${fmtCompact(s)} 訂閱` : `${fmtCompact(s)} subs`;
+    } else if (v >= 100) {
+      return zh ? `${fmtCompact(v)} 觀看` : `${fmtCompact(v)} views`;
+    }
+    const labelsEn = ["🔥 #1 Trending", "⭐ Top Watched", "⚡ Fan Favorite", "🎬 Staff Pick", "✨ Rising Hit", "🎥 Viewer Pick"];
+    const labelsZh = ["🔥 熱門第 1 名", "⭐ 觀眾最愛", "⚡ 高人氣精選", "🎬 編輯推薦", "✨ 強勢上升", "🎥 口碑精選"];
+    const arr = zh ? labelsZh : labelsEn;
+    return arr[(Math.max(1, Number(rank || 1)) - 1) % arr.length];
+  }
+
+  function renderPopular() {
+    const d = state.data;
+    const sec = document.getElementById("popular");
+    const grid = document.getElementById("popular-grid");
+    if (!sec || !grid) return;
+    const popChs = d.popular_channels || [];
+    const popVids = d.popular_videos || [];
+    const popShs = d.popular_shorts || [];
+    if (!popChs.length && !popVids.length && !popShs.length) {
+      sec.hidden = true;
+      return;
+    }
+    sec.hidden = false;
+    document.querySelectorAll("#popular-tabs .tab-btn").forEach((b) => {
+      b.classList.toggle("active", b.getAttribute("data-pop") === state.popularTab);
+    });
+    grid.classList.remove("videos-mode", "shorts-mode");
+
+    if (state.popularTab === "videos") {
+      grid.classList.add("videos-mode");
+      grid.innerHTML = popVids.map((v, i) => {
+        const rk = Number(v.rank || i + 1);
+        const rkCls = rk <= 3 ? `rank-${rk}` : "rank-other";
+        const metric = popularityBadge(rk, v.views, 0, false);
+        return `
+          <article class="vid-card" data-open-video="${esc(v.id)}" data-ch-slug="${esc(v.channel_slug)}">
+            <div class="vid-thumb">
+              <span class="rank-badge ${rkCls}">#${rk}</span>
+              ${ytThumbTag(v, v.title)}
+              ${v.duration ? `<span class="vid-dur">${esc(v.duration)}</span>` : ""}
+            </div>
+            <div class="vid-info">
+              <h3 class="vid-title">${esc(v.title)}</h3>
+              <div class="vid-meta">
+                <span style="color:${esc(v.channel_accent)};font-weight:700;">${esc(v.channel_handle)}</span>
+                <span class="pop-metric">${esc(metric)}</span>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+      return;
+    }
+
+    if (state.popularTab === "shorts") {
+      grid.classList.add("shorts-mode");
+      grid.innerHTML = popShs.map((sh, i) => {
+        const rk = Number(sh.rank || i + 1);
+        const rkCls = rk <= 3 ? `rank-${rk}` : "rank-other";
+        const metric = popularityBadge(rk, sh.views, 0, false);
+        return `
+          <article class="vid-card is-short" data-open-short="${esc(sh.id)}" data-ch-handle="${esc(sh.channel_handle)}" data-ch-name="${esc(sh.channel_name)}" data-ch-url="${esc(sh.channel_url)}" data-title="${esc(sh.parent_title)}">
+            <div class="vid-thumb">
+              <span class="rank-badge ${rkCls}">#${rk}</span>
+              ${ytThumbTag({ thumb: sh.thumb, thumb_fallback: sh.thumb }, sh.parent_title)}
+            </div>
+            <div class="vid-info">
+              <h3 class="vid-title">${esc(sh.parent_title)}</h3>
+              <div class="vid-meta">
+                <span style="color:${esc(sh.channel_accent)};font-weight:700;">${esc(sh.channel_handle)}</span>
+                <span class="pop-metric">${esc(metric)}</span>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+      return;
+    }
+
+    // Default tab: Top Channels
+    grid.innerHTML = popChs.map((ch, i) => {
+      const rk = Number(ch.rank || i + 1);
+      const rkCls = rk <= 3 ? `rank-${rk}` : "rank-other";
+      const tv = ch.top_video;
+      const pitch = state.lang === "zh" ? ch.pitch_zh : ch.pitch_en;
+      const metric = popularityBadge(rk, ch.channel_views, ch.subscribers, true);
+      return `
+        <article class="pop-ch-card" style="--ch-accent:${esc(ch.accent)};">
+          <div class="pop-ch-thumb" ${tv ? `data-open-video="${esc(tv.id)}" data-ch-slug="${esc(ch.slug)}"` : ""}>
+            <span class="rank-badge ${rkCls}">#${rk}</span>
+            ${tv ? ytThumbTag(tv, tv.title) : ""}
+          </div>
+          <div class="pop-ch-body">
+            <div class="pop-ch-top">
+              <a class="ch-handle" href="${safeHref(ch.youtube_url)}" target="_blank" rel="noopener noreferrer" style="font-size:15.5px;">${esc(ch.handle)}</a>
+              <span class="pop-metric">${esc(metric)}</span>
+            </div>
+            <div class="ch-name" style="font-size:12.5px;">${esc(ch.name)}</div>
+            <p class="ch-pitch" style="font-size:12.5px;-webkit-line-clamp:2;display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden;">${esc(pitch)}</p>
+            ${tv ? `<div class="ch-latest">${esc(t("pop_top_pick"))} <button type="button" data-open-video="${esc(tv.id)}" data-ch-slug="${esc(ch.slug)}">${esc(tv.title)}</button></div>` : ""}
+            <div class="ch-actions" style="margin-top:auto;">
+              <button class="btn btn-ghost btn-sm" type="button" data-open-channel="${esc(ch.slug)}">${esc(t("browse_catalog"))} (${Number(ch.total_releases || 0)})</button>
+              <a class="btn btn-yt btn-sm" href="${safeHref(ch.youtube_url)}" target="_blank" rel="noopener noreferrer">${esc(t("sub_channel"))}</a>
+            </div>
+          </div>
+        </article>
+      `;
+    }).join("");
+  }
+
   function renderDirectory() {
     const d = state.data;
     const counts = { all: d.channels.length };
@@ -305,7 +446,7 @@
             <div class="ch-tags">${(ch.tags || []).map((tg) => `<span class="tag">${esc(tg)}</span>`).join("")}</div>
             ${hv ? `<div class="ch-latest">${esc(t("latest_label"))}<button type="button" data-open-video="${esc(hv.id)}" data-ch-slug="${esc(ch.slug)}">${esc(hv.title)}</button></div>` : ""}
             <div class="ch-actions">
-              <button class="btn btn-ghost btn-sm" type="button" data-open-channel="${esc(ch.slug)}">${esc(t("browse_catalog"))} (${Number(ch.long_count || 0)})</button>
+              <button class="btn btn-ghost btn-sm" type="button" data-open-channel="${esc(ch.slug)}">${esc(t("browse_catalog"))} (${Number((ch.videos || []).length || ch.total_releases || 0)})</button>
               <a class="btn btn-yt btn-sm" href="${safeHref(ch.youtube_url)}" target="_blank" rel="noopener noreferrer">${esc(t("sub_channel"))}</a>
             </div>
           </div>
@@ -494,6 +635,7 @@
     applyStaticI18n();
     renderStatsAndHero();
     renderMatcher();
+    renderPopular();
     renderDirectory();
     renderScreeningRoom();
     renderSchedule();
@@ -543,6 +685,12 @@
       if (uBtn) {
         state.universe = uBtn.getAttribute("data-u");
         renderDirectory();
+        return;
+      }
+      const pBtn = e.target.closest("#popular-tabs [data-pop]");
+      if (pBtn) {
+        state.popularTab = pBtn.getAttribute("data-pop");
+        renderPopular();
         return;
       }
       const sBtn = e.target.closest("#screening-tabs [data-kind]");
