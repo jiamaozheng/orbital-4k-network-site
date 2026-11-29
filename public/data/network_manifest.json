@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T08:43:25Z",
+  "generated_at": "2026-11-29T09:01:31Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 12,
-    "long_videos": 129,
-    "shorts": 153,
+    "long_videos": 126,
+    "shorts": 149,
     "mega_movies_and_mixes": 8,
-    "total_public_releases": 282,
+    "total_public_releases": 275,
     "universes": 5,
     "languages": [
       "English",
@@ -665,10 +665,10 @@
         "Starship",
         "Daily News"
       ],
-      "long_count": 47,
-      "shorts_count": 47,
+      "long_count": 44,
+      "shorts_count": 43,
       "mega_count": 0,
-      "total_releases": 94,
+      "total_releases": 87,
       "hero_video": {
         "id": "vxhdou3QHgo",
         "title": "Why TSLA Ripped +15% While SPCX Stayed Below IPO",
@@ -1675,7 +1675,7 @@
       "language_label_zh": "繁體中文 · 矽谷美股算帳",
       "accent": "#22c55e",
       "cadence_en": "Mon / Thu / Sun · 06:15 CT (20:15 CST / 19:15 CDT HKT)",
-      "cadence_zh": "每週一 / 四 / 日 · 20:15 HKT (06:15 CT)",
+      "cadence_zh": "每週一 / 四 / 日 · 20:15/19:15 HKT (06:15 CT)",
       "schedule_dows": [
         1,
         4,
@@ -1784,7 +1784,7 @@
       "language_label_zh": "繁體中文 · 商業解剖室 4K",
       "accent": "#f97316",
       "cadence_en": "Tue / Fri / Sun · 06:35 CT (20:35 CST / 19:35 CDT HKT)",
-      "cadence_zh": "每週二 / 五 / 日 · 20:35 HKT (06:35 CT)",
+      "cadence_zh": "每週二 / 五 / 日 · 20:35/19:35 HKT (06:35 CT)",
       "schedule_dows": [
         2,
         5,
