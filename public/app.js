@@ -30,7 +30,7 @@
       matcher_sub: "Pick your favorite universes and language — we’ll match you to the exact YouTube channels built for you.",
       lang_all: "All Languages",
       dir_tag: "CHANNEL DIRECTORY",
-      dir_sub: "Organized across 5 universes. Click any channel to preview its full 4K catalog or subscribe directly on YouTube.",
+      dir_sub: "Organized by content universe. Click any channel to preview its full live 4K catalog or subscribe directly on YouTube.",
       screen_tag: "IN-PAGE 4K SCREENING ROOM",
       screen_title: "Latest 4K Premieres, Mega-Movies & Shorts",
       screen_sub: "Watch any premiere right here with privacy-enhanced playback, then jump straight to the channel to subscribe.",
@@ -78,7 +78,7 @@
       nav_cta: "前往 YouTube 訂閱",
       hero_eyebrow: "YouTube 100% 免費觀看 · 真 4K UHD · 每日持續更新",
       hero_title: "原創 4K 科幻仙俠電影、華爾街算帳、硬核科技與華語音樂矩陣。",
-      hero_lead: "告別演算法標題黨。一站探索 12+ 個免費真 4K YouTube 頻道：10–60 分鐘深度財報解剖、五幕式科幻與仙俠大電影、以及固定歌手原創港風粵語與國風音樂。",
+      hero_lead: "告別演算法標題黨。一站探索全部免費真 4K YouTube 頻道：10–60 分鐘深度財報解剖、五幕式科幻與仙俠大電影、以及固定歌手原創港風粵語與國風音樂。",
       hero_cta_match: "✨ 10 秒匹配你的專屬頻道",
       hero_cta_browse: "瀏覽全部頻道 ↓",
       matcher_tag: "互動頻道推薦",
@@ -86,7 +86,7 @@
       matcher_sub: "點選感興趣的主題與語言，立即為你推薦最適合訂閱的 4K YouTube 頻道。",
       lang_all: "全部語言",
       dir_tag: "全矩陣頻道導覽",
-      dir_sub: "五大內容宇宙一目了然。點擊任一頻道即可預覽完整 4K 片庫，或一鍵前往 YouTube 訂閱。",
+      dir_sub: "依內容宇宙分類導覽。點擊任一頻道即可預覽即時同步的完整 4K 片庫，或一鍵前往 YouTube 訂閱。",
       screen_tag: "線上 4K 放映室",
       screen_title: "最新 4K 首播、合輯大電影與短片",
       screen_sub: "直接在站內預覽最新 4K 影片，喜歡即可一鍵跳轉頻道訂閱追更。",
@@ -161,7 +161,7 @@
     document.getElementById("hero-title").textContent = t("hero_title");
     document.getElementById("hero-lead").textContent = t("hero_lead");
     document.getElementById("lang-toggle").textContent = state.lang === "zh" ? "Switch to EN" : "切換繁體中文";
-    const cnt = (state.data && state.data.channels && state.data.channels.length) || 12;
+    const cnt = state.data && Array.isArray(state.data.channels) ? state.data.channels.length : 0;
     document.getElementById("dir-title").textContent = state.lang === "zh"
       ? `探索全部 ${cnt} 個活躍 4K YouTube 頻道`
       : `Explore All ${cnt} Active 4K YouTube Channels`;
@@ -171,9 +171,9 @@
     const d = state.data;
     const s = d.stats || {};
     document.getElementById("stats-bar").innerHTML = `
-      <div class="stat-pill"><strong>${Number(s.active_channels || 0)}</strong><span>${esc(t("stat_channels"))}</span></div>
-      <div class="stat-pill"><strong>${Number(s.total_public_releases || 0)}+</strong><span>${esc(t("stat_releases"))}</span></div>
-      <div class="stat-pill"><strong>${Number(s.universes || 5)}</strong><span>${esc(t("stat_universes"))}</span></div>
+      <div class="stat-pill"><strong>${Number(s.active_channels != null ? s.active_channels : 0)}</strong><span>${esc(t("stat_channels"))}</span></div>
+      <div class="stat-pill"><strong>${Number(s.total_public_releases != null ? s.total_public_releases : 0)}+</strong><span>${esc(t("stat_releases"))}</span></div>
+      <div class="stat-pill"><strong>${Number(s.universes != null ? s.universes : 0)}</strong><span>${esc(t("stat_universes"))}</span></div>
       <div class="stat-pill"><strong>${(s.languages || []).length || 4}</strong><span>${esc(t("stat_languages"))}</span></div>
     `;
 
@@ -580,8 +580,18 @@
 
   async function init() {
     bindEvents();
-    const res = await fetch("./data/network_manifest.json", { cache: "no-cache" });
+    const cacheBucket = Math.floor(Date.now() / 600000);
+    const res = await fetch(`./data/network_manifest.json?v=${cacheBucket}`, { cache: "no-cache" });
     state.data = await res.json();
+    // Prune matcher & directory universe filters against currently active universes (prevents ghost IDs on universe retirement!)
+    const activeUnivIds = new Set((state.data.universes || []).map((u) => u.id));
+    state.matcherUniverses = new Set([...state.matcherUniverses].filter((id) => activeUnivIds.has(id)));
+    if (state.matcherUniverses.size === 0 && activeUnivIds.size > 0) {
+      [...activeUnivIds].slice(0, 2).forEach((id) => state.matcherUniverses.add(id));
+    }
+    if (state.universe !== "all" && !activeUnivIds.has(state.universe)) {
+      state.universe = "all";
+    }
     injectJsonLd(state.data);
     renderAll();
     if (window.location.hash && window.location.hash.startsWith("#channel-")) {
