@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T12:04:27Z",
+  "generated_at": "2026-11-29T13:04:28Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 12,
-    "long_videos": 126,
-    "shorts": 174,
+    "long_videos": 127,
+    "shorts": 175,
     "mega_movies_and_mixes": 9,
-    "total_public_releases": 300,
+    "total_public_releases": 302,
     "universes": 5,
     "languages": [
       "English",
@@ -356,7 +356,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/kH3e1GTWXpM",
               "thumb": "https://i.ytimg.com/vi/kH3e1GTWXpM/hqdefault.jpg",
-              "views": 147,
+              "views": 150,
               "likes": 1
             },
             {
@@ -395,7 +395,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/S1ZyWKgI-jM",
               "thumb": "https://i.ytimg.com/vi/S1ZyWKgI-jM/hqdefault.jpg",
-              "views": 30,
+              "views": 31,
               "likes": 0
             },
             {
@@ -699,7 +699,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/6FwGnLBcioE",
               "thumb": "https://i.ytimg.com/vi/6FwGnLBcioE/hqdefault.jpg",
-              "views": 209,
+              "views": 210,
               "likes": 5
             },
             {
@@ -746,7 +746,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/MP1eefMyFF0",
               "thumb": "https://i.ytimg.com/vi/MP1eefMyFF0/hqdefault.jpg",
-              "views": 28,
+              "views": 29,
               "likes": 2
             },
             {
@@ -815,7 +815,7 @@
             "label": "Short 1",
             "url": "https://youtube.com/shorts/MJDAD4SYKDg",
             "thumb": "https://i.ytimg.com/vi/MJDAD4SYKDg/hqdefault.jpg",
-            "views": 8,
+            "views": 10,
             "likes": 0
           }
         ],
@@ -839,7 +839,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/MJDAD4SYKDg",
               "thumb": "https://i.ytimg.com/vi/MJDAD4SYKDg/hqdefault.jpg",
-              "views": 8,
+              "views": 10,
               "likes": 0
             }
           ],
@@ -1564,7 +1564,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/5sVMeLp3QTI",
               "thumb": "https://i.ytimg.com/vi/5sVMeLp3QTI/hqdefault.jpg",
-              "views": 15,
+              "views": 17,
               "likes": 0
             }
           ],
@@ -1937,7 +1937,7 @@
               "likes": 3
             }
           ],
-          "views": 18,
+          "views": 19,
           "likes": 0
         },
         {
@@ -1983,7 +1983,7 @@
               "likes": 0
             }
           ],
-          "views": 24,
+          "views": 25,
           "likes": 2
         }
       ]
@@ -2141,36 +2141,59 @@
         "暴利真相",
         "深度紀錄片"
       ],
-      "long_count": 3,
-      "shorts_count": 3,
+      "long_count": 4,
+      "shorts_count": 4,
       "mega_count": 0,
-      "total_releases": 6,
+      "total_releases": 8,
       "channel_views": 613,
       "subscribers": 1,
       "hero_video": {
-        "id": "Ote5QDExX0k",
-        "title": "為什麼手握百萬現金也買不到愛馬仕？拆解 Hermès 配貨經濟學與 41% 營業利潤率印鈔機！",
+        "id": "Tlke1fsn3qM",
+        "title": "成本15元盲盒毛利竟超台積電與愛馬仕？拆解泡泡瑪特72%暴利與Labubu371億印鈔機！",
         "kind": "long",
-        "url": "https://youtu.be/Ote5QDExX0k",
-        "thumb": "https://i.ytimg.com/vi/Ote5QDExX0k/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/Ote5QDExX0k/hqdefault.jpg",
-        "date": "2026-11-28",
-        "duration": "12:17",
+        "url": "https://youtu.be/Tlke1fsn3qM",
+        "thumb": "https://i.ytimg.com/vi/Tlke1fsn3qM/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/Tlke1fsn3qM/hqdefault.jpg",
+        "date": "2026-11-29",
+        "duration": "12:25",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "s_q4C24E9no",
+            "id": "Gky-cHjm6tI",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/s_q4C24E9no",
-            "thumb": "https://i.ytimg.com/vi/s_q4C24E9no/hqdefault.jpg",
-            "views": 45,
-            "likes": 1
+            "url": "https://youtube.com/shorts/Gky-cHjm6tI",
+            "thumb": "https://i.ytimg.com/vi/Gky-cHjm6tI/hqdefault.jpg",
+            "views": 0,
+            "likes": 0
           }
         ],
-        "views": 26,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "Tlke1fsn3qM",
+          "title": "成本15元盲盒毛利竟超台積電與愛馬仕？拆解泡泡瑪特72%暴利與Labubu371億印鈔機！",
+          "kind": "long",
+          "url": "https://youtu.be/Tlke1fsn3qM",
+          "thumb": "https://i.ytimg.com/vi/Tlke1fsn3qM/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/Tlke1fsn3qM/hqdefault.jpg",
+          "date": "2026-11-29",
+          "duration": "12:25",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "Gky-cHjm6tI",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/Gky-cHjm6tI",
+              "thumb": "https://i.ytimg.com/vi/Gky-cHjm6tI/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "Ote5QDExX0k",
           "title": "為什麼手握百萬現金也買不到愛馬仕？拆解 Hermès 配貨經濟學與 41% 營業利潤率印鈔機！",
@@ -2191,7 +2214,7 @@
               "likes": 1
             }
           ],
-          "views": 26,
+          "views": 38,
           "likes": 0
         },
         {
@@ -2467,7 +2490,7 @@
             "label": "Short",
             "url": "https://youtube.com/shorts/Pxiiby4aDQw",
             "thumb": "https://i.ytimg.com/vi/Pxiiby4aDQw/hqdefault.jpg",
-            "views": 0,
+            "views": 1,
             "likes": 0
           }
         ],
@@ -2491,7 +2514,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/Pxiiby4aDQw",
               "thumb": "https://i.ytimg.com/vi/Pxiiby4aDQw/hqdefault.jpg",
-              "views": 0,
+              "views": 1,
               "likes": 0
             }
           ],
@@ -2633,7 +2656,7 @@
               "likes": 0
             }
           ],
-          "views": 31,
+          "views": 37,
           "likes": 0
         },
         {
@@ -2652,7 +2675,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/t-NZRyjJHzw",
               "thumb": "https://i.ytimg.com/vi/t-NZRyjJHzw/hqdefault.jpg",
-              "views": 123,
+              "views": 125,
               "likes": 3
             }
           ],
@@ -2905,7 +2928,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/TIcA0FsyprI",
               "thumb": "https://i.ytimg.com/vi/TIcA0FsyprI/hqdefault.jpg",
-              "views": 522,
+              "views": 523,
               "likes": 7
             }
           ],
@@ -2997,7 +3020,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/OGTNlSIAKvA",
               "thumb": "https://i.ytimg.com/vi/OGTNlSIAKvA/hqdefault.jpg",
-              "views": 20,
+              "views": 26,
               "likes": 1
             }
           ],
@@ -3081,7 +3104,7 @@
             "likes": 6
           }
         ],
-        "views": 64,
+        "views": 66,
         "likes": 0
       },
       "videos": [
@@ -3105,7 +3128,7 @@
               "likes": 6
             }
           ],
-          "views": 64,
+          "views": 66,
           "likes": 0
         },
         {
@@ -3411,7 +3434,7 @@
             "label": "Short B",
             "url": "https://youtube.com/shorts/MP1eefMyFF0",
             "thumb": "https://i.ytimg.com/vi/MP1eefMyFF0/hqdefault.jpg",
-            "views": 28,
+            "views": 29,
             "likes": 2
           },
           {
@@ -3785,7 +3808,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/Pxiiby4aDQw",
           "thumb": "https://i.ytimg.com/vi/Pxiiby4aDQw/hqdefault.jpg",
-          "views": 0,
+          "views": 1,
           "likes": 0
         }
       ],
@@ -3797,6 +3820,36 @@
       "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
       "channel_accent": "#f59e0b",
       "universe": "music",
+      "language": "ZH"
+    },
+    {
+      "id": "Tlke1fsn3qM",
+      "title": "成本15元盲盒毛利竟超台積電與愛馬仕？拆解泡泡瑪特72%暴利與Labubu371億印鈔機！",
+      "kind": "long",
+      "url": "https://youtu.be/Tlke1fsn3qM",
+      "thumb": "https://i.ytimg.com/vi/Tlke1fsn3qM/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/Tlke1fsn3qM/hqdefault.jpg",
+      "date": "2026-11-29",
+      "duration": "12:25",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "Gky-cHjm6tI",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/Gky-cHjm6tI",
+          "thumb": "https://i.ytimg.com/vi/Gky-cHjm6tI/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "biz_autopsy_zh",
+      "channel_handle": "@BizAutopsy4K",
+      "channel_name": "商業解剖室 BizAutopsy 4K",
+      "channel_url": "https://www.youtube.com/@BizAutopsy4K",
+      "channel_accent": "#f97316",
+      "universe": "finance",
       "language": "ZH"
     },
     {
@@ -3845,7 +3898,7 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/MJDAD4SYKDg",
           "thumb": "https://i.ytimg.com/vi/MJDAD4SYKDg/hqdefault.jpg",
-          "views": 8,
+          "views": 10,
           "likes": 0
         }
       ],
@@ -3969,7 +4022,7 @@
           "likes": 1
         }
       ],
-      "views": 26,
+      "views": 38,
       "likes": 0,
       "channel_slug": "biz_autopsy_zh",
       "channel_handle": "@BizAutopsy4K",
@@ -4209,7 +4262,7 @@
           "likes": 3
         }
       ],
-      "views": 18,
+      "views": 19,
       "likes": 0,
       "channel_slug": "localstack_ai",
       "channel_handle": "@LocalStackAI",
@@ -4269,7 +4322,7 @@
           "likes": 6
         }
       ],
-      "views": 64,
+      "views": 66,
       "likes": 0,
       "channel_slug": "mystery_files",
       "channel_handle": "@SingularityFiles4K",
@@ -4458,45 +4511,31 @@
       "channel_accent": "#14b8a6",
       "universe": "science",
       "language": "EN"
-    },
-    {
-      "id": "kRCr7IkVqcc",
-      "title": "「晚安馬航370」後消失的7小時：3.6萬公里衛星七次詭異握手，硬核還原MH370幽靈大折返與深海終局！",
-      "kind": "long",
-      "url": "https://youtu.be/kRCr7IkVqcc",
-      "thumb": "https://i.ytimg.com/vi/kRCr7IkVqcc/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/kRCr7IkVqcc/hqdefault.jpg",
-      "date": "2026-11-24",
-      "duration": "13:44",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "aBw1B3M8T2E",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/aBw1B3M8T2E",
-          "thumb": "https://i.ytimg.com/vi/aBw1B3M8T2E/hqdefault.jpg",
-          "views": 56,
-          "likes": 0
-        }
-      ],
-      "views": 134,
-      "likes": 0,
-      "channel_slug": "blackbox_files",
-      "channel_handle": "@BlackBoxFiles4K",
-      "channel_name": "黑匣檔案 4K",
-      "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
-      "channel_accent": "#64748b",
-      "universe": "science",
-      "language": "ZH"
     }
   ],
   "featured_shorts": [
+    {
+      "id": "Gky-cHjm6tI",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/Gky-cHjm6tI",
+      "thumb": "https://i.ytimg.com/vi/Gky-cHjm6tI/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "成本15元盲盒毛利竟超台積電與愛馬仕？拆解泡泡瑪特72%暴利與Labubu371億印鈔機！",
+      "date": "2026-11-29",
+      "channel_handle": "@BizAutopsy4K",
+      "channel_name": "商業解剖室 BizAutopsy 4K",
+      "channel_url": "https://www.youtube.com/@BizAutopsy4K",
+      "channel_accent": "#f97316",
+      "universe": "finance",
+      "language": "ZH"
+    },
     {
       "id": "Pxiiby4aDQw",
       "label": "Short",
       "url": "https://youtube.com/shorts/Pxiiby4aDQw",
       "thumb": "https://i.ytimg.com/vi/Pxiiby4aDQw/hqdefault.jpg",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "parent_title": "【國風戲腔×古詩搖滾 · 1小時無損歌單】戲腔一開頭皮發麻🔥 千古名篇《滿江紅》《青玉案》不間斷循環｜讀書工作開車超燃BGM【4K動態MV】",
       "date": "2026-11-29",
@@ -4568,7 +4607,7 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/MJDAD4SYKDg",
       "thumb": "https://i.ytimg.com/vi/MJDAD4SYKDg/hqdefault.jpg",
-      "views": 8,
+      "views": 10,
       "likes": 0,
       "parent_title": "Why TSLA Ripped +15% While SPCX Stayed Below IPO",
       "date": "2026-11-28",
@@ -4747,22 +4786,6 @@
       "views": 99,
       "likes": 1,
       "parent_title": "深夜銅鑼灣街頭雨傘下聽哭了多少戀人【蘇晚 Su Wan】《傷心銅鑼灣》『愛到情深處 終須各散東』【4K動態歌詞MV】",
-      "date": "2026-11-27",
-      "channel_handle": "@StarIsleMusic4K",
-      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
-      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
-      "channel_accent": "#f59e0b",
-      "universe": "music",
-      "language": "ZH"
-    },
-    {
-      "id": "Baui88NcdZU",
-      "label": "Chorus Short",
-      "url": "https://youtube.com/shorts/Baui88NcdZU",
-      "thumb": "https://i.ytimg.com/vi/Baui88NcdZU/hqdefault.jpg",
-      "views": 55,
-      "likes": 0,
-      "parent_title": "90年代經典港風粵語對唱，訴說深情海角之戀 【蘇晚 × 陸辰】《海角情深》『夜雨維港，情深不移』【4K動態歌詞MV】",
       "date": "2026-11-27",
       "channel_handle": "@StarIsleMusic4K",
       "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
