@@ -261,11 +261,17 @@
     }).join("");
   }
 
+  function safeRawUrl(u) {
+    const s = String(u == null ? "" : u).trim();
+    return /^https?:\/\//i.test(s) ? s : "#";
+  }
+
   function fmtCompact(n) {
     const v = Number(n || 0);
-    if (v >= 1000000) return `${(v / 1000000).toFixed(1).replace(/\.0$/, "")}M`;
+    if (!Number.isFinite(v) || v < 0) return "0";
+    if (v >= 999950) return `${(v / 1000000).toFixed(1).replace(/\.0$/, "")}M`;
     if (v >= 1000) return `${(v / 1000).toFixed(1).replace(/\.0$/, "")}K`;
-    return String(v);
+    return String(Math.round(v));
   }
 
   function popularityBadge(rank, views, subs, isChannel) {
@@ -289,7 +295,7 @@
     const d = state.data;
     const sec = document.getElementById("popular");
     const grid = document.getElementById("popular-grid");
-    if (!sec || !grid) return;
+    if (!d || !sec || !grid) return;
     const popChs = d.popular_channels || [];
     const popVids = d.popular_videos || [];
     const popShs = d.popular_shorts || [];
@@ -298,13 +304,23 @@
       return;
     }
     sec.hidden = false;
+    const tabMap = { channels: popChs, videos: popVids, shorts: popShs };
+    if (!(tabMap[state.popularTab] || []).length) {
+      state.popularTab = popChs.length ? "channels" : (popVids.length ? "videos" : "shorts");
+    }
     document.querySelectorAll("#popular-tabs .tab-btn").forEach((b) => {
-      b.classList.toggle("active", b.getAttribute("data-pop") === state.popularTab);
+      const k = b.getAttribute("data-pop");
+      b.hidden = !(tabMap[k] || []).length;
+      b.classList.toggle("active", k === state.popularTab);
     });
     grid.classList.remove("videos-mode", "shorts-mode");
 
     if (state.popularTab === "videos") {
       grid.classList.add("videos-mode");
+      if (!popVids.length) {
+        grid.innerHTML = `<p style="color:#94a3b8;grid-column:1/-1;">${esc(t("no_results"))}</p>`;
+        return;
+      }
       grid.innerHTML = popVids.map((v, i) => {
         const rk = Number(v.rank || i + 1);
         const rkCls = rk <= 3 ? `rank-${rk}` : "rank-other";
@@ -331,6 +347,10 @@
 
     if (state.popularTab === "shorts") {
       grid.classList.add("shorts-mode");
+      if (!popShs.length) {
+        grid.innerHTML = `<p style="color:#94a3b8;grid-column:1/-1;">${esc(t("no_results"))}</p>`;
+        return;
+      }
       grid.innerHTML = popShs.map((sh, i) => {
         const rk = Number(sh.rank || i + 1);
         const rkCls = rk <= 3 ? `rank-${rk}` : "rank-other";
@@ -361,9 +381,14 @@
       const tv = ch.top_video;
       const pitch = state.lang === "zh" ? ch.pitch_zh : ch.pitch_en;
       const metric = popularityBadge(rk, ch.channel_views, ch.subscribers, true);
+      const openAttrs = tv
+        ? (tv.kind === "short"
+          ? `data-open-short="${esc(tv.id)}" data-ch-handle="${esc(ch.handle)}" data-ch-name="${esc(ch.name)}" data-ch-url="${esc(ch.youtube_url)}" data-title="${esc(tv.title)}"`
+          : `data-open-video="${esc(tv.id)}" data-ch-slug="${esc(ch.slug)}"`)
+        : "";
       return `
         <article class="pop-ch-card" style="--ch-accent:${esc(ch.accent)};">
-          <div class="pop-ch-thumb" ${tv ? `data-open-video="${esc(tv.id)}" data-ch-slug="${esc(ch.slug)}"` : ""}>
+          <div class="pop-ch-thumb" ${openAttrs}>
             <span class="rank-badge ${rkCls}">#${rk}</span>
             ${tv ? ytThumbTag(tv, tv.title) : ""}
           </div>
@@ -374,7 +399,7 @@
             </div>
             <div class="ch-name" style="font-size:12.5px;">${esc(ch.name)}</div>
             <p class="ch-pitch" style="font-size:12.5px;-webkit-line-clamp:2;display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden;">${esc(pitch)}</p>
-            ${tv ? `<div class="ch-latest">${esc(t("pop_top_pick"))} <button type="button" data-open-video="${esc(tv.id)}" data-ch-slug="${esc(ch.slug)}">${esc(tv.title)}</button></div>` : ""}
+            ${tv ? `<div class="ch-latest">${esc(t("pop_top_pick"))} <button type="button" ${openAttrs}>${esc(tv.title)}</button></div>` : ""}
             <div class="ch-actions" style="margin-top:auto;">
               <button class="btn btn-ghost btn-sm" type="button" data-open-channel="${esc(ch.slug)}">${esc(t("browse_catalog"))} (${Number(ch.total_releases || 0)})</button>
               <a class="btn btn-yt btn-sm" href="${safeHref(ch.youtube_url)}" target="_blank" rel="noopener noreferrer">${esc(t("sub_channel"))}</a>
@@ -541,20 +566,28 @@
   }
 
   function openVideoModal(videoId, chSlug, fallbackMeta) {
+    if (!state.data) return;
     const ch = chSlug ? (state.data.channels || []).find((c) => c.slug === chSlug) : null;
-    const vid = ch ? (ch.videos || []).find((v) => v.id === videoId) : null;
+    const vid =
+      (ch && (ch.videos || []).find((v) => v.id === videoId)) ||
+      (state.data.popular_videos || []).find((v) => v.id === videoId) ||
+      (state.data.featured_videos || []).find((v) => v.id === videoId) ||
+      (state.data.popular_channels || []).map((c) => c.top_video).find((v) => v && v.id === videoId) ||
+      null;
+    const isShort = Boolean((vid && vid.kind === "short") || (fallbackMeta && fallbackMeta.isShort));
     const title = (vid && vid.title) || (fallbackMeta && fallbackMeta.title) || "4K Premiere";
     const handle = (ch && ch.handle) || (fallbackMeta && fallbackMeta.handle) || "";
     const chName = (ch && ch.name) || (fallbackMeta && fallbackMeta.name) || "";
     const chUrl = (ch && ch.youtube_url) || (fallbackMeta && fallbackMeta.url) || "https://www.youtube.com";
-    const ytWatch = (vid && vid.url) || (fallbackMeta && fallbackMeta.isShort ? `https://youtube.com/shorts/${videoId}` : `https://youtu.be/${videoId}`);
+    const encId = encodeURIComponent(videoId);
+    const ytWatch = (vid && vid.url) || (isShort ? `https://youtube.com/shorts/${encId}` : `https://youtu.be/${encId}`);
 
-    document.getElementById("modal-badge").textContent = (vid && vid.badge) || (fallbackMeta && fallbackMeta.isShort ? "4K YouTube Short" : "4K Video");
+    document.getElementById("modal-badge").textContent = (vid && vid.badge) || (isShort ? "4K YouTube Short" : "4K Video");
     document.getElementById("modal-title").textContent = title;
     document.getElementById("modal-ch-name").textContent = chName;
     document.getElementById("modal-ch-handle").textContent = handle;
-    document.getElementById("modal-watch-yt").href = ytWatch;
-    document.getElementById("modal-sub-yt").href = chUrl;
+    document.getElementById("modal-watch-yt").href = safeRawUrl(ytWatch);
+    document.getElementById("modal-sub-yt").href = safeRawUrl(chUrl);
     document.getElementById("modal-player").innerHTML = `
       <iframe
         src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(videoId)}?autoplay=1&rel=0"
@@ -588,7 +621,7 @@
     document.getElementById("ch-modal-title").textContent = `${ch.handle} · ${ch.name}`;
     document.getElementById("ch-modal-pitch").textContent = state.lang === "zh" ? ch.pitch_zh : ch.pitch_en;
     document.getElementById("ch-modal-meta").textContent = `${ch.long_count} 4K Features · ${ch.shorts_count} 4K Shorts · ${state.lang === "zh" ? ch.cadence_zh : ch.cadence_en}`;
-    document.getElementById("ch-modal-sub").href = ch.youtube_url;
+    document.getElementById("ch-modal-sub").href = safeRawUrl(ch.youtube_url);
     document.getElementById("ch-modal-grid").innerHTML = (ch.videos || []).map((v) => `
       <article class="vid-card" data-open-video="${esc(v.id)}" data-ch-slug="${esc(ch.slug)}">
         <div class="vid-thumb">
