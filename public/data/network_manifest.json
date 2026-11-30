@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T13:25:57Z",
+  "generated_at": "2026-11-30T13:55:58Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 12,
-    "long_videos": 134,
-    "shorts": 184,
+    "long_videos": 135,
+    "shorts": 185,
     "mega_movies_and_mixes": 9,
-    "total_public_releases": 318,
+    "total_public_releases": 320,
     "universes": 5,
     "languages": [
       "English",
@@ -117,7 +117,7 @@
             "label": "Short A",
             "url": "https://youtube.com/shorts/4jT2WJluG-k",
             "thumb": "https://i.ytimg.com/vi/4jT2WJluG-k/hqdefault.jpg",
-            "views": 18,
+            "views": 27,
             "likes": 1
           },
           {
@@ -133,11 +133,11 @@
             "label": "Short C",
             "url": "https://youtube.com/shorts/vJz6gF1U6k4",
             "thumb": "https://i.ytimg.com/vi/vJz6gF1U6k4/hqdefault.jpg",
-            "views": 9,
+            "views": 11,
             "likes": 0
           }
         ],
-        "views": 4,
+        "views": 5,
         "likes": 0
       },
       "videos": [
@@ -157,7 +157,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/4jT2WJluG-k",
               "thumb": "https://i.ytimg.com/vi/4jT2WJluG-k/hqdefault.jpg",
-              "views": 18,
+              "views": 27,
               "likes": 1
             },
             {
@@ -173,11 +173,11 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/vJz6gF1U6k4",
               "thumb": "https://i.ytimg.com/vi/vJz6gF1U6k4/hqdefault.jpg",
-              "views": 9,
+              "views": 11,
               "likes": 0
             }
           ],
-          "views": 4,
+          "views": 5,
           "likes": 0
         },
         {
@@ -321,7 +321,7 @@
             "likes": 1
           }
         ],
-        "views": 5,
+        "views": 6,
         "likes": 0
       },
       "videos": [
@@ -345,7 +345,7 @@
               "likes": 1
             }
           ],
-          "views": 5,
+          "views": 6,
           "likes": 0
         },
         {
@@ -403,7 +403,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/5YbbxccX-4E",
               "thumb": "https://i.ytimg.com/vi/5YbbxccX-4E/hqdefault.jpg",
-              "views": 128,
+              "views": 129,
               "likes": 0
             }
           ],
@@ -637,7 +637,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/R09gm98_tLs",
               "thumb": "https://i.ytimg.com/vi/R09gm98_tLs/hqdefault.jpg",
-              "views": 98,
+              "views": 99,
               "likes": 4
             }
           ],
@@ -699,7 +699,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/lnfZaifgLGs",
               "thumb": "https://i.ytimg.com/vi/lnfZaifgLGs/hqdefault.jpg",
-              "views": 19,
+              "views": 20,
               "likes": 3
             },
             {
@@ -797,7 +797,7 @@
               "likes": 6
             }
           ],
-          "views": 98,
+          "views": 99,
           "likes": 2
         }
       ]
@@ -858,7 +858,7 @@
             "likes": 0
           }
         ],
-        "views": 3,
+        "views": 4,
         "likes": 0
       },
       "videos": [
@@ -882,7 +882,7 @@
               "likes": 0
             }
           ],
-          "views": 3,
+          "views": 4,
           "likes": 0
         },
         {
@@ -1776,36 +1776,59 @@
         "4% Rule",
         "Personal Finance"
       ],
-      "long_count": 4,
-      "shorts_count": 4,
+      "long_count": 5,
+      "shorts_count": 5,
       "mega_count": 0,
-      "total_releases": 8,
+      "total_releases": 10,
       "channel_views": 65,
       "subscribers": 2,
       "hero_video": {
-        "id": "A1ZfRumWVzo",
-        "title": "Why $1,000,000 Fails the 4% Rule (3-Bucket Test)",
+        "id": "0fP5eNePZvg",
+        "title": "Can You Retire on $750,000? ($300K-$1M Real Budgets)",
         "kind": "long",
-        "url": "https://youtu.be/A1ZfRumWVzo",
-        "thumb": "https://i.ytimg.com/vi/A1ZfRumWVzo/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/A1ZfRumWVzo/hqdefault.jpg",
-        "date": "2026-11-27",
-        "duration": "12:10",
+        "url": "https://youtu.be/0fP5eNePZvg",
+        "thumb": "https://i.ytimg.com/vi/0fP5eNePZvg/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/0fP5eNePZvg/hqdefault.jpg",
+        "date": "2026-11-30",
+        "duration": "11:44",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "pgDJJuBrR_c",
+            "id": "WIm8imy7Jhg",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/pgDJJuBrR_c",
-            "thumb": "https://i.ytimg.com/vi/pgDJJuBrR_c/hqdefault.jpg",
-            "views": 14,
+            "url": "https://youtube.com/shorts/WIm8imy7Jhg",
+            "thumb": "https://i.ytimg.com/vi/WIm8imy7Jhg/hqdefault.jpg",
+            "views": 0,
             "likes": 0
           }
         ],
-        "views": 2,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "0fP5eNePZvg",
+          "title": "Can You Retire on $750,000? ($300K-$1M Real Budgets)",
+          "kind": "long",
+          "url": "https://youtu.be/0fP5eNePZvg",
+          "thumb": "https://i.ytimg.com/vi/0fP5eNePZvg/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/0fP5eNePZvg/hqdefault.jpg",
+          "date": "2026-11-30",
+          "duration": "11:44",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "WIm8imy7Jhg",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/WIm8imy7Jhg",
+              "thumb": "https://i.ytimg.com/vi/WIm8imy7Jhg/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "A1ZfRumWVzo",
           "title": "Why $1,000,000 Fails the 4% Rule (3-Bucket Test)",
@@ -1948,7 +1971,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/Y9F8QE1y-tc",
             "thumb": "https://i.ytimg.com/vi/Y9F8QE1y-tc/hqdefault.jpg",
-            "views": 19,
+            "views": 23,
             "likes": 1
           }
         ],
@@ -1972,7 +1995,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/Y9F8QE1y-tc",
               "thumb": "https://i.ytimg.com/vi/Y9F8QE1y-tc/hqdefault.jpg",
-              "views": 19,
+              "views": 23,
               "likes": 1
             }
           ],
@@ -2098,7 +2121,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/w4iwRxdxulM",
             "thumb": "https://i.ytimg.com/vi/w4iwRxdxulM/hqdefault.jpg",
-            "views": 34,
+            "views": 35,
             "likes": 1
           }
         ],
@@ -2122,7 +2145,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/w4iwRxdxulM",
               "thumb": "https://i.ytimg.com/vi/w4iwRxdxulM/hqdefault.jpg",
-              "views": 34,
+              "views": 35,
               "likes": 1
             }
           ],
@@ -2668,7 +2691,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/wN0TM90HAi0",
               "thumb": "https://i.ytimg.com/vi/wN0TM90HAi0/hqdefault.jpg",
-              "views": 107,
+              "views": 109,
               "likes": 1
             }
           ],
@@ -3151,7 +3174,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/pmn2uZRk80E",
               "thumb": "https://i.ytimg.com/vi/pmn2uZRk80E/hqdefault.jpg",
-              "views": 60,
+              "views": 58,
               "likes": 0
             }
           ],
@@ -3278,7 +3301,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/nNRZCgJu3cc",
               "thumb": "https://i.ytimg.com/vi/nNRZCgJu3cc/hqdefault.jpg",
-              "views": 1137,
+              "views": 1131,
               "likes": 12
             }
           ],
@@ -3405,7 +3428,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/iosJ6WHrkRI",
               "thumb": "https://i.ytimg.com/vi/iosJ6WHrkRI/hqdefault.jpg",
-              "views": 813,
+              "views": 831,
               "likes": 11
             }
           ],
@@ -3600,7 +3623,7 @@
             "likes": 6
           }
         ],
-        "views": 98,
+        "views": 99,
         "likes": 2
       }
     },
@@ -3757,7 +3780,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/nNRZCgJu3cc",
           "thumb": "https://i.ytimg.com/vi/nNRZCgJu3cc/hqdefault.jpg",
-          "views": 1137,
+          "views": 1131,
           "likes": 12
         }
       ],
@@ -3859,7 +3882,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/nNRZCgJu3cc",
       "thumb": "https://i.ytimg.com/vi/nNRZCgJu3cc/hqdefault.jpg",
-      "views": 1137,
+      "views": 1131,
       "likes": 12,
       "parent_title": "人類曾差點滅絕只剩1280人？DNA驚現「未知幽靈人種」與第2號染色體神秘焊接，揭開人類大腦暴漲3倍真相！",
       "date": "2026-11-25",
@@ -3891,6 +3914,24 @@
       "rank": 3
     },
     {
+      "id": "iosJ6WHrkRI",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/iosJ6WHrkRI",
+      "thumb": "https://i.ytimg.com/vi/iosJ6WHrkRI/hqdefault.jpg",
+      "views": 831,
+      "likes": 11,
+      "parent_title": "F-16戰機升空攔截「幽靈航班」！機長離奇失蹤、全機121人沉睡，太陽神522號黑匣揭開空服員最後14分鐘！",
+      "date": "2026-11-28",
+      "channel_slug": "blackbox_files",
+      "channel_handle": "@BlackBoxFiles4K",
+      "channel_name": "黑匣檔案 4K",
+      "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
+      "channel_accent": "#64748b",
+      "universe": "science",
+      "language": "ZH",
+      "rank": 4
+    },
+    {
       "id": "dOLF7GqsmE0",
       "label": "Short 1",
       "url": "https://youtube.com/shorts/dOLF7GqsmE0",
@@ -3906,24 +3947,6 @@
       "channel_accent": "#38bdf8",
       "universe": "tech",
       "language": "EN",
-      "rank": 4
-    },
-    {
-      "id": "iosJ6WHrkRI",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/iosJ6WHrkRI",
-      "thumb": "https://i.ytimg.com/vi/iosJ6WHrkRI/hqdefault.jpg",
-      "views": 813,
-      "likes": 11,
-      "parent_title": "F-16戰機升空攔截「幽靈航班」！機長離奇失蹤、全機121人沉睡，太陽神522號黑匣揭開空服員最後14分鐘！",
-      "date": "2026-11-28",
-      "channel_slug": "blackbox_files",
-      "channel_handle": "@BlackBoxFiles4K",
-      "channel_name": "黑匣檔案 4K",
-      "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
-      "channel_accent": "#64748b",
-      "universe": "science",
-      "language": "ZH",
       "rank": 5
     },
     {
@@ -3962,7 +3985,7 @@
           "label": "Short A",
           "url": "https://youtube.com/shorts/4jT2WJluG-k",
           "thumb": "https://i.ytimg.com/vi/4jT2WJluG-k/hqdefault.jpg",
-          "views": 18,
+          "views": 27,
           "likes": 1
         },
         {
@@ -3978,11 +4001,11 @@
           "label": "Short C",
           "url": "https://youtube.com/shorts/vJz6gF1U6k4",
           "thumb": "https://i.ytimg.com/vi/vJz6gF1U6k4/hqdefault.jpg",
-          "views": 9,
+          "views": 11,
           "likes": 0
         }
       ],
-      "views": 4,
+      "views": 5,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -3990,6 +4013,36 @@
       "channel_url": "https://www.youtube.com/@CyberOrbitCinema",
       "channel_accent": "#a855f7",
       "universe": "cinema",
+      "language": "EN"
+    },
+    {
+      "id": "0fP5eNePZvg",
+      "title": "Can You Retire on $750,000? ($300K-$1M Real Budgets)",
+      "kind": "long",
+      "url": "https://youtu.be/0fP5eNePZvg",
+      "thumb": "https://i.ytimg.com/vi/0fP5eNePZvg/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/0fP5eNePZvg/hqdefault.jpg",
+      "date": "2026-11-30",
+      "duration": "11:44",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "WIm8imy7Jhg",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/WIm8imy7Jhg",
+          "thumb": "https://i.ytimg.com/vi/WIm8imy7Jhg/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "clearyield_math",
+      "channel_handle": "@ClearYieldMath",
+      "channel_name": "ClearYield Retirement",
+      "channel_url": "https://www.youtube.com/@ClearYieldMath",
+      "channel_accent": "#10b981",
+      "universe": "finance",
       "language": "EN"
     },
     {
@@ -4072,7 +4125,7 @@
           "likes": 0
         }
       ],
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "channel_slug": "cyber_orbit",
       "channel_handle": "@CyberAndOrbit",
@@ -4128,7 +4181,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/w4iwRxdxulM",
           "thumb": "https://i.ytimg.com/vi/w4iwRxdxulM/hqdefault.jpg",
-          "views": 34,
+          "views": 35,
           "likes": 1
         }
       ],
@@ -4368,7 +4421,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/Y9F8QE1y-tc",
           "thumb": "https://i.ytimg.com/vi/Y9F8QE1y-tc/hqdefault.jpg",
-          "views": 19,
+          "views": 23,
           "likes": 1
         }
       ],
@@ -4428,7 +4481,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/iosJ6WHrkRI",
           "thumb": "https://i.ytimg.com/vi/iosJ6WHrkRI/hqdefault.jpg",
-          "views": 813,
+          "views": 831,
           "likes": 11
         }
       ],
@@ -4548,7 +4601,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/wN0TM90HAi0",
           "thumb": "https://i.ytimg.com/vi/wN0TM90HAi0/hqdefault.jpg",
-          "views": 107,
+          "views": 109,
           "likes": 1
         }
       ],
@@ -4651,36 +4704,6 @@
       "channel_accent": "#06b6d4",
       "universe": "science",
       "language": "ZH"
-    },
-    {
-      "id": "C2wsVU8Iey0",
-      "title": "The Roth Conversion Trap Costing Retirees $142,000",
-      "kind": "long",
-      "url": "https://youtu.be/C2wsVU8Iey0",
-      "thumb": "https://i.ytimg.com/vi/C2wsVU8Iey0/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/C2wsVU8Iey0/hqdefault.jpg",
-      "date": "2026-11-25",
-      "duration": "12:42",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "lGs-MN6SAsQ",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/lGs-MN6SAsQ",
-          "thumb": "https://i.ytimg.com/vi/lGs-MN6SAsQ/hqdefault.jpg",
-          "views": 0,
-          "likes": 0
-        }
-      ],
-      "views": 1,
-      "likes": 0,
-      "channel_slug": "clearyield_math",
-      "channel_handle": "@ClearYieldMath",
-      "channel_name": "ClearYield Retirement",
-      "channel_url": "https://www.youtube.com/@ClearYieldMath",
-      "channel_accent": "#10b981",
-      "universe": "finance",
-      "language": "EN"
     }
   ],
   "featured_shorts": [
@@ -4689,7 +4712,7 @@
       "label": "Short A",
       "url": "https://youtube.com/shorts/4jT2WJluG-k",
       "thumb": "https://i.ytimg.com/vi/4jT2WJluG-k/hqdefault.jpg",
-      "views": 18,
+      "views": 27,
       "likes": 1,
       "parent_title": "3 Stealth Dreadnoughts Trap 1 Starship in Saturn's Rings | Saturn Ring Ambush (4K Sci-Fi Movie)",
       "date": "2026-11-30",
@@ -4721,7 +4744,7 @@
       "label": "Short C",
       "url": "https://youtube.com/shorts/vJz6gF1U6k4",
       "thumb": "https://i.ytimg.com/vi/vJz6gF1U6k4/hqdefault.jpg",
-      "views": 9,
+      "views": 11,
       "likes": 0,
       "parent_title": "3 Stealth Dreadnoughts Trap 1 Starship in Saturn's Rings | Saturn Ring Ambush (4K Sci-Fi Movie)",
       "date": "2026-11-30",
@@ -4730,6 +4753,22 @@
       "channel_url": "https://www.youtube.com/@CyberOrbitCinema",
       "channel_accent": "#a855f7",
       "universe": "cinema",
+      "language": "EN"
+    },
+    {
+      "id": "WIm8imy7Jhg",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/WIm8imy7Jhg",
+      "thumb": "https://i.ytimg.com/vi/WIm8imy7Jhg/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "Can You Retire on $750,000? ($300K-$1M Real Budgets)",
+      "date": "2026-11-30",
+      "channel_handle": "@ClearYieldMath",
+      "channel_name": "ClearYield Retirement",
+      "channel_url": "https://www.youtube.com/@ClearYieldMath",
+      "channel_accent": "#10b981",
+      "universe": "finance",
       "language": "EN"
     },
     {
@@ -4813,7 +4852,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/w4iwRxdxulM",
       "thumb": "https://i.ytimg.com/vi/w4iwRxdxulM/hqdefault.jpg",
-      "views": 34,
+      "views": 35,
       "likes": 1,
       "parent_title": "特斯拉 TSLA 1.47 兆估值貴爆了嗎？拆解 Q3 財報、33% 儲能毛利、Cybercab 與 TSLY 陷阱算帳！",
       "date": "2026-11-29",
@@ -4946,22 +4985,6 @@
       "channel_url": "https://www.youtube.com/@CyberAndOrbit",
       "channel_accent": "#38bdf8",
       "universe": "tech",
-      "language": "EN"
-    },
-    {
-      "id": "EGfIxlBCEY0",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/EGfIxlBCEY0",
-      "thumb": "https://i.ytimg.com/vi/EGfIxlBCEY0/hqdefault.jpg",
-      "views": 28,
-      "likes": 0,
-      "parent_title": "Why Car Dealerships Barely Make Money Selling Cars (The $50B F&I & Franchise Monopoly)",
-      "date": "2026-11-28",
-      "channel_handle": "@MarginAutopsy4K",
-      "channel_name": "Margin Autopsy",
-      "channel_url": "https://www.youtube.com/@MarginAutopsy4K",
-      "channel_accent": "#ef4444",
-      "universe": "finance",
       "language": "EN"
     }
   ]
