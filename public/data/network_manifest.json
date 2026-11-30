@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T14:40:59Z",
+  "generated_at": "2026-11-30T15:10:58Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 12,
-    "long_videos": 136,
-    "shorts": 185,
+    "long_videos": 137,
+    "shorts": 186,
     "mega_movies_and_mixes": 9,
-    "total_public_releases": 321,
+    "total_public_releases": 323,
     "universes": 5,
     "languages": [
       "English",
@@ -125,7 +125,7 @@
             "label": "Short B",
             "url": "https://youtube.com/shorts/YW5kzBiCtWY",
             "thumb": "https://i.ytimg.com/vi/YW5kzBiCtWY/hqdefault.jpg",
-            "views": 33,
+            "views": 44,
             "likes": 0
           },
           {
@@ -165,7 +165,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/YW5kzBiCtWY",
               "thumb": "https://i.ytimg.com/vi/YW5kzBiCtWY/hqdefault.jpg",
-              "views": 33,
+              "views": 44,
               "likes": 0
             },
             {
@@ -395,7 +395,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/kH3e1GTWXpM",
               "thumb": "https://i.ytimg.com/vi/kH3e1GTWXpM/hqdefault.jpg",
-              "views": 166,
+              "views": 167,
               "likes": 1
             },
             {
@@ -504,7 +504,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/r7M8KHOlMKM",
               "thumb": "https://i.ytimg.com/vi/r7M8KHOlMKM/hqdefault.jpg",
-              "views": 97,
+              "views": 98,
               "likes": 2
             },
             {
@@ -699,7 +699,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/lnfZaifgLGs",
               "thumb": "https://i.ytimg.com/vi/lnfZaifgLGs/hqdefault.jpg",
-              "views": 19,
+              "views": 20,
               "likes": 3
             },
             {
@@ -1108,7 +1108,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/c0M9DrbXhNg",
               "thumb": "https://i.ytimg.com/vi/c0M9DrbXhNg/hqdefault.jpg",
-              "views": 109,
+              "views": 110,
               "likes": 3
             }
           ],
@@ -1442,29 +1442,29 @@
         "Private Equity",
         "Economics"
       ],
-      "long_count": 12,
-      "shorts_count": 12,
+      "long_count": 13,
+      "shorts_count": 13,
       "mega_count": 0,
-      "total_releases": 24,
+      "total_releases": 26,
       "channel_views": 305,
       "subscribers": 0,
       "hero_video": {
-        "id": "3vimLG-F-yM",
-        "title": "Why Airlines Are Actually Credit Card Banks (The $25B Frequent Flyer Monopoly)",
+        "id": "gwNSeG0dJtw",
+        "title": "How Visa & Mastercard Quietly Tax Every Swipe in America ($198B Duopoly Autopsy)",
         "kind": "long",
-        "url": "https://youtu.be/3vimLG-F-yM",
-        "thumb": "https://i.ytimg.com/vi/3vimLG-F-yM/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/3vimLG-F-yM/hqdefault.jpg",
-        "date": "2026-11-29",
-        "duration": "13:11",
+        "url": "https://youtu.be/gwNSeG0dJtw",
+        "thumb": "https://i.ytimg.com/vi/gwNSeG0dJtw/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/gwNSeG0dJtw/hqdefault.jpg",
+        "date": "2026-11-30",
+        "duration": "13:10",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "T__c_Hu3AdA",
+            "id": "Hpnst5mgWmI",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/T__c_Hu3AdA",
-            "thumb": "https://i.ytimg.com/vi/T__c_Hu3AdA/hqdefault.jpg",
-            "views": 4,
+            "url": "https://youtube.com/shorts/Hpnst5mgWmI",
+            "thumb": "https://i.ytimg.com/vi/Hpnst5mgWmI/hqdefault.jpg",
+            "views": 0,
             "likes": 0
           }
         ],
@@ -1472,6 +1472,29 @@
         "likes": 0
       },
       "videos": [
+        {
+          "id": "gwNSeG0dJtw",
+          "title": "How Visa & Mastercard Quietly Tax Every Swipe in America ($198B Duopoly Autopsy)",
+          "kind": "long",
+          "url": "https://youtu.be/gwNSeG0dJtw",
+          "thumb": "https://i.ytimg.com/vi/gwNSeG0dJtw/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/gwNSeG0dJtw/hqdefault.jpg",
+          "date": "2026-11-30",
+          "duration": "13:10",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "Hpnst5mgWmI",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/Hpnst5mgWmI",
+              "thumb": "https://i.ytimg.com/vi/Hpnst5mgWmI/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "3vimLG-F-yM",
           "title": "Why Airlines Are Actually Credit Card Banks (The $25B Frequent Flyer Monopoly)",
@@ -1745,7 +1768,7 @@
               "likes": 1
             }
           ],
-          "views": 0,
+          "views": 2,
           "likes": 0
         }
       ]
@@ -2421,7 +2444,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/R206oS4WZfc",
             "thumb": "https://i.ytimg.com/vi/R206oS4WZfc/hqdefault.jpg",
-            "views": 39,
+            "views": 46,
             "likes": 1
           }
         ],
@@ -2445,7 +2468,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/R206oS4WZfc",
               "thumb": "https://i.ytimg.com/vi/R206oS4WZfc/hqdefault.jpg",
-              "views": 39,
+              "views": 46,
               "likes": 1
             }
           ],
@@ -3151,7 +3174,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/OGTNlSIAKvA",
               "thumb": "https://i.ytimg.com/vi/OGTNlSIAKvA/hqdefault.jpg",
-              "views": 52,
+              "views": 59,
               "likes": 1
             }
           ],
@@ -3324,7 +3347,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/WQ41RKVXdNc",
               "thumb": "https://i.ytimg.com/vi/WQ41RKVXdNc/hqdefault.jpg",
-              "views": 1228,
+              "views": 1229,
               "likes": 17
             }
           ],
@@ -3428,7 +3451,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/iosJ6WHrkRI",
               "thumb": "https://i.ytimg.com/vi/iosJ6WHrkRI/hqdefault.jpg",
-              "views": 877,
+              "views": 814,
               "likes": 11
             }
           ],
@@ -3661,7 +3684,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/WQ41RKVXdNc",
             "thumb": "https://i.ytimg.com/vi/WQ41RKVXdNc/hqdefault.jpg",
-            "views": 1228,
+            "views": 1229,
             "likes": 17
           }
         ],
@@ -3749,7 +3772,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/WQ41RKVXdNc",
           "thumb": "https://i.ytimg.com/vi/WQ41RKVXdNc/hqdefault.jpg",
-          "views": 1228,
+          "views": 1229,
           "likes": 17
         }
       ],
@@ -3864,7 +3887,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/WQ41RKVXdNc",
       "thumb": "https://i.ytimg.com/vi/WQ41RKVXdNc/hqdefault.jpg",
-      "views": 1228,
+      "views": 1229,
       "likes": 17,
       "parent_title": "太陽系邊緣驚現「五萬度火牆」？航海家號飛出245億公里傳回詭異數據，揭開費米悖論與地球被保護真相！",
       "date": "2026-11-23",
@@ -3896,24 +3919,6 @@
       "rank": 2
     },
     {
-      "id": "iosJ6WHrkRI",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/iosJ6WHrkRI",
-      "thumb": "https://i.ytimg.com/vi/iosJ6WHrkRI/hqdefault.jpg",
-      "views": 877,
-      "likes": 11,
-      "parent_title": "F-16戰機升空攔截「幽靈航班」！機長離奇失蹤、全機121人沉睡，太陽神522號黑匣揭開空服員最後14分鐘！",
-      "date": "2026-11-28",
-      "channel_slug": "blackbox_files",
-      "channel_handle": "@BlackBoxFiles4K",
-      "channel_name": "黑匣檔案 4K",
-      "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
-      "channel_accent": "#64748b",
-      "universe": "science",
-      "language": "ZH",
-      "rank": 3
-    },
-    {
       "id": "HZJO6iMpaSQ",
       "label": "Short 1",
       "url": "https://youtube.com/shorts/HZJO6iMpaSQ",
@@ -3929,7 +3934,7 @@
       "channel_accent": "#38bdf8",
       "universe": "tech",
       "language": "EN",
-      "rank": 4
+      "rank": 3
     },
     {
       "id": "dOLF7GqsmE0",
@@ -3947,6 +3952,24 @@
       "channel_accent": "#38bdf8",
       "universe": "tech",
       "language": "EN",
+      "rank": 4
+    },
+    {
+      "id": "iosJ6WHrkRI",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/iosJ6WHrkRI",
+      "thumb": "https://i.ytimg.com/vi/iosJ6WHrkRI/hqdefault.jpg",
+      "views": 814,
+      "likes": 11,
+      "parent_title": "F-16戰機升空攔截「幽靈航班」！機長離奇失蹤、全機121人沉睡，太陽神522號黑匣揭開空服員最後14分鐘！",
+      "date": "2026-11-28",
+      "channel_slug": "blackbox_files",
+      "channel_handle": "@BlackBoxFiles4K",
+      "channel_name": "黑匣檔案 4K",
+      "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
+      "channel_accent": "#64748b",
+      "universe": "science",
+      "language": "ZH",
       "rank": 5
     },
     {
@@ -3993,7 +4016,7 @@
           "label": "Short B",
           "url": "https://youtube.com/shorts/YW5kzBiCtWY",
           "thumb": "https://i.ytimg.com/vi/YW5kzBiCtWY/hqdefault.jpg",
-          "views": 33,
+          "views": 44,
           "likes": 0
         },
         {
@@ -4043,6 +4066,36 @@
       "channel_url": "https://www.youtube.com/@CyberAndOrbit",
       "channel_accent": "#38bdf8",
       "universe": "tech",
+      "language": "EN"
+    },
+    {
+      "id": "gwNSeG0dJtw",
+      "title": "How Visa & Mastercard Quietly Tax Every Swipe in America ($198B Duopoly Autopsy)",
+      "kind": "long",
+      "url": "https://youtu.be/gwNSeG0dJtw",
+      "thumb": "https://i.ytimg.com/vi/gwNSeG0dJtw/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/gwNSeG0dJtw/hqdefault.jpg",
+      "date": "2026-11-30",
+      "duration": "13:10",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "Hpnst5mgWmI",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/Hpnst5mgWmI",
+          "thumb": "https://i.ytimg.com/vi/Hpnst5mgWmI/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "margin_autopsy",
+      "channel_handle": "@MarginAutopsy4K",
+      "channel_name": "Margin Autopsy",
+      "channel_url": "https://www.youtube.com/@MarginAutopsy4K",
+      "channel_accent": "#ef4444",
+      "universe": "finance",
       "language": "EN"
     },
     {
@@ -4271,7 +4324,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/R206oS4WZfc",
           "thumb": "https://i.ytimg.com/vi/R206oS4WZfc/hqdefault.jpg",
-          "views": 39,
+          "views": 46,
           "likes": 1
         }
       ],
@@ -4481,7 +4534,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/iosJ6WHrkRI",
           "thumb": "https://i.ytimg.com/vi/iosJ6WHrkRI/hqdefault.jpg",
-          "views": 877,
+          "views": 814,
           "likes": 11
         }
       ],
@@ -4494,36 +4547,6 @@
       "channel_accent": "#64748b",
       "universe": "science",
       "language": "ZH"
-    },
-    {
-      "id": "D-MYM9HMl5o",
-      "title": "How 3 Secret Middlemen Mark Up Your Prescriptions by 1,000% (The $580B PBM Cartel)",
-      "kind": "long",
-      "url": "https://youtu.be/D-MYM9HMl5o",
-      "thumb": "https://i.ytimg.com/vi/D-MYM9HMl5o/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/D-MYM9HMl5o/hqdefault.jpg",
-      "date": "2026-11-27",
-      "duration": "14:34",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "zaGiOyBmO-U",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/zaGiOyBmO-U",
-          "thumb": "https://i.ytimg.com/vi/zaGiOyBmO-U/hqdefault.jpg",
-          "views": 2,
-          "likes": 0
-        }
-      ],
-      "views": 1,
-      "likes": 0,
-      "channel_slug": "margin_autopsy",
-      "channel_handle": "@MarginAutopsy4K",
-      "channel_name": "Margin Autopsy",
-      "channel_url": "https://www.youtube.com/@MarginAutopsy4K",
-      "channel_accent": "#ef4444",
-      "universe": "finance",
-      "language": "EN"
     },
     {
       "id": "A1ZfRumWVzo",
@@ -4728,7 +4751,7 @@
       "label": "Short B",
       "url": "https://youtube.com/shorts/YW5kzBiCtWY",
       "thumb": "https://i.ytimg.com/vi/YW5kzBiCtWY/hqdefault.jpg",
-      "views": 33,
+      "views": 44,
       "likes": 0,
       "parent_title": "3 Stealth Dreadnoughts Trap 1 Starship in Saturn's Rings | Saturn Ring Ambush (4K Sci-Fi Movie)",
       "date": "2026-11-30",
@@ -4769,6 +4792,22 @@
       "channel_url": "https://www.youtube.com/@CyberAndOrbit",
       "channel_accent": "#38bdf8",
       "universe": "tech",
+      "language": "EN"
+    },
+    {
+      "id": "Hpnst5mgWmI",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/Hpnst5mgWmI",
+      "thumb": "https://i.ytimg.com/vi/Hpnst5mgWmI/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "How Visa & Mastercard Quietly Tax Every Swipe in America ($198B Duopoly Autopsy)",
+      "date": "2026-11-30",
+      "channel_handle": "@MarginAutopsy4K",
+      "channel_name": "Margin Autopsy",
+      "channel_url": "https://www.youtube.com/@MarginAutopsy4K",
+      "channel_accent": "#ef4444",
+      "universe": "finance",
       "language": "EN"
     },
     {
@@ -4900,7 +4939,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/R206oS4WZfc",
       "thumb": "https://i.ytimg.com/vi/R206oS4WZfc/hqdefault.jpg",
-      "views": 39,
+      "views": 46,
       "likes": 1,
       "parent_title": "Why 'Normal' Creatinine Misses Kidney Aging After 45 (Cystatin C, eGFR & uACR Math)",
       "date": "2026-11-29",
@@ -4963,22 +5002,6 @@
       "url": "https://youtube.com/shorts/qZ6agosQfKk",
       "thumb": "https://i.ytimg.com/vi/qZ6agosQfKk/hqdefault.jpg",
       "parent_title": "Why TSLA Reclaimed $400 Before Its Big Vote",
-      "date": "2026-11-28",
-      "channel_handle": "@CyberAndOrbit",
-      "channel_name": "Cyber & Orbit",
-      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
-      "channel_accent": "#38bdf8",
-      "universe": "tech",
-      "language": "EN"
-    },
-    {
-      "id": "MJDAD4SYKDg",
-      "label": "Short 1",
-      "url": "https://youtube.com/shorts/MJDAD4SYKDg",
-      "thumb": "https://i.ytimg.com/vi/MJDAD4SYKDg/hqdefault.jpg",
-      "views": 12,
-      "likes": 0,
-      "parent_title": "Why TSLA Ripped +15% While SPCX Stayed Below IPO",
       "date": "2026-11-28",
       "channel_handle": "@CyberAndOrbit",
       "channel_name": "Cyber & Orbit",
