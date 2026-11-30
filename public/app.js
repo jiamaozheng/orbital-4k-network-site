@@ -245,7 +245,7 @@
       const langLbl = state.lang === "zh" ? ch.language_label_zh : ch.language_label_en;
       const sampleId = ch.hero_video ? ch.hero_video.id : "";
       return `
-        <div class="match-card" style="--ch-accent:${esc(ch.accent)};">
+        <div class="match-card" data-ch-handle="${esc(ch.handle)}" style="--ch-accent:${esc(ch.accent)};">
           <div class="match-top">
             <a class="match-handle" href="${safeHref(ch.youtube_url)}" target="_blank" rel="noopener noreferrer" style="color:${esc(ch.accent)};">${esc(ch.handle)}</a>
             <span class="pill">${esc(langLbl)}</span>
@@ -387,7 +387,7 @@
           : `data-open-video="${esc(tv.id)}" data-ch-slug="${esc(ch.slug)}"`)
         : "";
       return `
-        <article class="pop-ch-card" style="--ch-accent:${esc(ch.accent)};">
+        <article class="pop-ch-card" data-ch-handle="${esc(ch.handle)}" style="--ch-accent:${esc(ch.accent)};">
           <div class="pop-ch-thumb" ${openAttrs}>
             <span class="rank-badge ${rkCls}">#${rk}</span>
             ${tv ? ytThumbTag(tv, tv.title) : ""}
@@ -448,7 +448,7 @@
       const cad = state.lang === "zh" ? ch.cadence_zh : ch.cadence_en;
       const langLbl = state.lang === "zh" ? ch.language_label_zh : ch.language_label_en;
       return `
-        <article class="ch-card" id="channel-${esc(ch.slug)}" style="--ch-accent:${esc(ch.accent)};">
+        <article class="ch-card" id="channel-${esc(ch.slug)}" data-ch-handle="${esc(ch.handle)}" style="--ch-accent:${esc(ch.accent)};">
           <div class="ch-thumb" ${hv ? `data-open-video="${esc(hv.id)}" data-ch-slug="${esc(ch.slug)}"` : ""}>
             ${hv ? ytThumbTag(hv, hv.title) : ""}
             <div class="ch-thumb-overlay">
@@ -648,6 +648,7 @@
     `).join("");
 
     const modal = document.getElementById("channel-modal");
+    modal.setAttribute("data-ch-handle", ch.handle || "");
     modal.hidden = false;
     modal.setAttribute("aria-hidden", "false");
     if (window.dsaieeeAnalytics) {

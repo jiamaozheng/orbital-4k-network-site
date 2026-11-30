@@ -18,6 +18,7 @@
   );
 
   const ATTR_KEY = "dsaieee_attribution_v1";
+  const IS_FILE_PROTO = window.location.protocol === "file:";
 
   function safeTrim(val, maxLen) {
     const s = String(val == null ? "" : val).trim();
@@ -26,6 +27,11 @@
 
   function sanitizeToken(val, maxLen) {
     return safeTrim(val, maxLen).replace(/[^A-Za-z0-9_@.\-:/ ]+/g, "");
+  }
+
+  function isYouTubeHost(host) {
+    const h = String(host || "").toLowerCase();
+    return h === "youtube.com" || h.endsWith(".youtube.com") || h === "youtu.be";
   }
 
   function readAttribution() {
@@ -47,18 +53,37 @@
       if (document.referrer) refHost = new URL(document.referrer).hostname.toLowerCase();
     } catch (_) {}
 
+    const freshYtRef = isYouTubeHost(refHost);
+    const freshEntrySource = qSrc || (qCh ? "youtube" : (freshYtRef ? "youtube" : ""));
+    const freshEntryMedium = qMed || (qCh ? "youtube_link" : (freshYtRef ? "referral" : ""));
+    const freshEntryCampaign = qCamp || qCh || "";
+
     const next = {
       origin_channel: qCh || qCamp || stored.origin_channel || "",
-      utm_source: qSrc || stored.utm_source || (refHost.includes("youtube.") || refHost === "youtu.be" ? "youtube" : ""),
-      utm_medium: qMed || stored.utm_medium || (qCh ? "youtube_link" : ""),
-      utm_campaign: qCamp || qCh || stored.utm_campaign || "",
+      utm_source: freshEntrySource || stored.utm_source || "",
+      utm_medium: freshEntryMedium || stored.utm_medium || "",
+      utm_campaign: freshEntryCampaign || stored.utm_campaign || "",
       utm_content: qCont || stored.utm_content || "",
       first_referrer: stored.first_referrer || refHost || "direct",
       landing_host: stored.landing_host || window.location.hostname.toLowerCase(),
       landing_path: stored.landing_path || window.location.pathname || "/",
+      has_fresh_campaign_override: Boolean(!qSrc && (qCh || freshYtRef)),
+      fresh_source: freshEntrySource,
+      fresh_medium: freshEntryMedium,
+      fresh_campaign: freshEntryCampaign,
+      fresh_content: qCont,
     };
     try {
-      sessionStorage.setItem(ATTR_KEY, JSON.stringify(next));
+      sessionStorage.setItem(ATTR_KEY, JSON.stringify({
+        origin_channel: next.origin_channel,
+        utm_source: next.utm_source,
+        utm_medium: next.utm_medium,
+        utm_campaign: next.utm_campaign,
+        utm_content: next.utm_content,
+        first_referrer: next.first_referrer,
+        landing_host: next.landing_host,
+        landing_path: next.landing_path,
+      }));
     } catch (_) {}
     return next;
   }
@@ -66,6 +91,7 @@
   const attribution = readAttribution();
 
   function ensureGtag() {
+    if (IS_FILE_PROTO) return;
     window.dataLayer = window.dataLayer || [];
     if (typeof window.gtag !== "function") {
       window.gtag = function () {
@@ -81,32 +107,37 @@
     if (CFG.ga4Id && !window.__dsaieeeGaConfigured) {
       window.__dsaieeeGaConfigured = true;
       window.gtag("js", new Date());
+      // Set user_properties BEFORE gtag("config") so the very first page_view / session_start captures origin_channel!
+      if (attribution.origin_channel) {
+        window.gtag("set", "user_properties", {
+          origin_channel: attribution.origin_channel,
+        });
+      }
       const hostLow = window.location.hostname.toLowerCase();
       const effCookieDomain = hostLow === CFG.cookieDomain || hostLow.endsWith("." + CFG.cookieDomain) ? CFG.cookieDomain : "auto";
+      const cookieFlags = window.location.protocol === "https:" ? "SameSite=Lax;Secure" : "SameSite=Lax";
       const cfgParams = {
         cookie_domain: effCookieDomain,
-        cookie_flags: "SameSite=None;Secure",
+        cookie_flags: cookieFlags,
         send_page_view: true,
         site_host: hostLow,
       };
       if (attribution.origin_channel) {
         cfgParams.origin_channel = attribution.origin_channel;
       }
-      if (attribution.utm_source && !new URLSearchParams(window.location.search).get("utm_source")) {
-        cfgParams.campaign_source = attribution.utm_source;
-        if (attribution.utm_medium) cfgParams.campaign_medium = attribution.utm_medium;
-        if (attribution.utm_campaign) cfgParams.campaign_name = attribution.utm_campaign;
+      // Translate clean ?ch=@Handle (even with empty mobile-app referrer!) or fresh YouTube referrer into GA4 campaign fields
+      if (attribution.has_fresh_campaign_override && attribution.fresh_source) {
+        cfgParams.campaign_source = attribution.fresh_source;
+        if (attribution.fresh_medium) cfgParams.campaign_medium = attribution.fresh_medium;
+        if (attribution.fresh_campaign) cfgParams.campaign_name = attribution.fresh_campaign;
+        if (attribution.fresh_content) cfgParams.campaign_content = attribution.fresh_content;
       }
       window.gtag("config", CFG.ga4Id, cfgParams);
-      if (attribution.origin_channel) {
-        window.gtag("set", "user_properties", {
-          origin_channel: attribution.origin_channel,
-        });
-      }
     }
   }
 
   function loadOptionalBeacons() {
+    if (IS_FILE_PROTO) return;
     // 1. Optional Microsoft Clarity (heatmaps & session recordings — activates only when valid ID configured)
     const cid = safeTrim(CFG.clarityProjectId, 32);
     if (cid && /^[A-Za-z0-9_-]{6,32}$/.test(cid) && !window.clarity) {
@@ -133,11 +164,11 @@
   }
 
   function track(eventName, params) {
-    if (!CFG.ga4Id || typeof window.gtag !== "function") return;
+    if (IS_FILE_PROTO || !CFG.ga4Id || typeof window.gtag !== "function") return;
     const payload = Object.assign(
       {
         site_host: window.location.hostname.toLowerCase(),
-        page_path: window.location.pathname || "/",
+        page_path: safeTrim(window.location.pathname || "/", 100),
       },
       attribution.origin_channel ? { origin_channel: attribution.origin_channel } : {},
       params || {}
@@ -176,27 +207,29 @@
     document.addEventListener("click", (e) => {
       const a = e.target && e.target.closest ? e.target.closest("a[href]") : null;
       if (!a) return;
-      const rawHref = a.getAttribute("href") || "";
+      const rawHref = safeTrim(a.getAttribute("href"), 512);
       if (!rawHref || rawHref.startsWith("#") || rawHref.startsWith("mailto:") || rawHref.startsWith("javascript:")) {
         return;
       }
       let parsed;
       try {
-        parsed = new URL(rawHref, window.location.origin);
+        parsed = new URL(rawHref, window.location.href);
       } catch (_) {
         return;
       }
+      if (parsed.protocol !== "http:" && parsed.protocol !== "https:") return;
       const dstHost = parsed.hostname.toLowerCase();
       const curHost = window.location.hostname.toLowerCase();
       const sec = inferSection(a);
 
       // 1. Outbound clicks to YouTube channels, videos, or Shorts
-      if (dstHost === "youtu.be" || dstHost.endsWith(".youtube.com") || dstHost === "youtube.com") {
+      if (isYouTubeHost(dstHost)) {
         const yt = parseYouTubeTarget(parsed);
-        const card = a.closest("[data-ch-handle], article, .ch-card, .channel-card, .matcher-card-item");
+        const card = a.closest("[data-ch-handle], .ch-card, .pop-ch-card, .match-card, .hero-feature, #channel-modal, article");
         const fallbackHandle =
           (card && card.getAttribute && card.getAttribute("data-ch-handle")) ||
-          (document.getElementById("modal-ch-handle") && sec === "video-modal" ? document.getElementById("modal-ch-handle").textContent : "") ||
+          (sec === "video-modal" && document.getElementById("modal-ch-handle") ? document.getElementById("modal-ch-handle").textContent : "") ||
+          (sec === "channel-modal" && document.getElementById("channel-modal") ? document.getElementById("channel-modal").getAttribute("data-ch-handle") : "") ||
           "";
         track("youtube_channel_click", {
           link_kind: yt.kind,
@@ -204,7 +237,7 @@
           video_id: safeTrim(yt.video_id, 24),
           source_section: sec,
           link_text: safeTrim(a.textContent, 64),
-          target_url: safeTrim(parsed.origin + parsed.pathname, 140),
+          target_url: safeTrim(parsed.origin + parsed.pathname, 100),
         });
         return;
       }
@@ -214,7 +247,7 @@
         track("cross_site_click", {
           from_host: curHost,
           to_host: dstHost,
-          target_path: safeTrim(parsed.pathname + parsed.hash, 120),
+          target_path: safeTrim(parsed.pathname + parsed.hash, 100),
           source_section: sec,
           link_text: safeTrim(a.textContent, 64),
         });
