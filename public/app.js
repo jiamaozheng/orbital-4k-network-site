@@ -605,6 +605,14 @@
     const modal = document.getElementById("video-modal");
     modal.hidden = false;
     modal.setAttribute("aria-hidden", "false");
+    if (window.dsaieeeAnalytics) {
+      window.dsaieeeAnalytics.track("screening_play", {
+        video_id: videoId,
+        channel_handle: handle,
+        is_short: isShort ? "true" : "false",
+        ui_lang: state.lang,
+      });
+    }
   }
 
   function closeVideoModal() {
@@ -642,6 +650,13 @@
     const modal = document.getElementById("channel-modal");
     modal.hidden = false;
     modal.setAttribute("aria-hidden", "false");
+    if (window.dsaieeeAnalytics) {
+      window.dsaieeeAnalytics.track("channel_catalog_open", {
+        channel_slug: ch.slug || "",
+        channel_handle: ch.handle || "",
+        ui_lang: state.lang,
+      });
+    }
   }
 
   function closeChannelModal() {
@@ -678,10 +693,17 @@
     }
   }
 
+  function _trackUi(eventName, params) {
+    if (window.dsaieeeAnalytics) {
+      window.dsaieeeAnalytics.track(eventName, Object.assign({ ui_lang: state.lang }, params || {}));
+    }
+  }
+
   function bindEvents() {
     document.getElementById("lang-toggle").addEventListener("click", () => {
       state.lang = state.lang === "en" ? "zh" : "en";
       renderAll();
+      _trackUi("lang_toggle", { to_lang: state.lang });
     });
 
     document.getElementById("channel-search").addEventListener("input", (e) => {
@@ -706,30 +728,35 @@
         if (state.matcherUniverses.has(id)) state.matcherUniverses.delete(id);
         else state.matcherUniverses.add(id);
         renderMatcher();
+        _trackUi("matcher_interact", { filter_type: "universe", value: id, selected: state.matcherUniverses.has(id) ? "on" : "off" });
         return;
       }
       const mlBtn = e.target.closest("#matcher-lang-pills [data-lang]");
       if (mlBtn) {
         state.matcherLang = mlBtn.getAttribute("data-lang");
         renderMatcher();
+        _trackUi("matcher_interact", { filter_type: "language", value: state.matcherLang });
         return;
       }
       const uBtn = e.target.closest("#universe-tabs [data-u]");
       if (uBtn) {
         state.universe = uBtn.getAttribute("data-u");
         renderDirectory();
+        _trackUi("directory_filter", { universe: state.universe });
         return;
       }
       const pBtn = e.target.closest("#popular-tabs [data-pop]");
       if (pBtn) {
         state.popularTab = pBtn.getAttribute("data-pop");
         renderPopular();
+        _trackUi("popular_tab_switch", { tab: state.popularTab });
         return;
       }
       const sBtn = e.target.closest("#screening-tabs [data-kind]");
       if (sBtn) {
         state.screeningKind = sBtn.getAttribute("data-kind");
         renderScreeningRoom();
+        _trackUi("screening_tab_switch", { kind: state.screeningKind });
         return;
       }
       const chBtn = e.target.closest("[data-open-channel]");
