@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T07:34:35Z",
+  "generated_at": "2026-11-30T08:34:37Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -11,9 +11,9 @@
   "stats": {
     "active_channels": 12,
     "long_videos": 133,
-    "shorts": 182,
+    "shorts": 183,
     "mega_movies_and_mixes": 9,
-    "total_public_releases": 315,
+    "total_public_releases": 316,
     "universes": 5,
     "languages": [
       "English",
@@ -96,9 +96,9 @@
         "Action"
       ],
       "long_count": 4,
-      "shorts_count": 7,
+      "shorts_count": 8,
       "mega_count": 0,
-      "total_releases": 11,
+      "total_releases": 12,
       "channel_views": 421,
       "subscribers": 2,
       "hero_video": {
@@ -125,7 +125,15 @@
             "label": "Short B",
             "url": "https://youtube.com/shorts/YW5kzBiCtWY",
             "thumb": "https://i.ytimg.com/vi/YW5kzBiCtWY/hqdefault.jpg",
-            "views": 14,
+            "views": 28,
+            "likes": 0
+          },
+          {
+            "id": "vJz6gF1U6k4",
+            "label": "Short C",
+            "url": "https://youtube.com/shorts/vJz6gF1U6k4",
+            "thumb": "https://i.ytimg.com/vi/vJz6gF1U6k4/hqdefault.jpg",
+            "views": 0,
             "likes": 0
           }
         ],
@@ -157,7 +165,15 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/YW5kzBiCtWY",
               "thumb": "https://i.ytimg.com/vi/YW5kzBiCtWY/hqdefault.jpg",
-              "views": 14,
+              "views": 28,
+              "likes": 0
+            },
+            {
+              "id": "vJz6gF1U6k4",
+              "label": "Short C",
+              "url": "https://youtube.com/shorts/vJz6gF1U6k4",
+              "thumb": "https://i.ytimg.com/vi/vJz6gF1U6k4/hqdefault.jpg",
+              "views": 0,
               "likes": 0
             }
           ],
@@ -371,7 +387,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/-1o84kpC8rI",
               "thumb": "https://i.ytimg.com/vi/-1o84kpC8rI/hqdefault.jpg",
-              "views": 65,
+              "views": 66,
               "likes": 1
             },
             {
@@ -457,7 +473,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/K3TiIgI0GfA",
               "thumb": "https://i.ytimg.com/vi/K3TiIgI0GfA/hqdefault.jpg",
-              "views": 14,
+              "views": 13,
               "likes": 2
             },
             {
@@ -504,7 +520,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/zJGYkBncP9s",
               "thumb": "https://i.ytimg.com/vi/zJGYkBncP9s/hqdefault.jpg",
-              "views": 111,
+              "views": 112,
               "likes": 5
             }
           ],
@@ -1096,7 +1112,7 @@
               "likes": 3
             }
           ],
-          "views": 473,
+          "views": 474,
           "likes": 7
         },
         {
@@ -2236,7 +2252,7 @@
             "likes": 0
           }
         ],
-        "views": 11,
+        "views": 20,
         "likes": 0
       },
       "videos": [
@@ -2260,7 +2276,7 @@
               "likes": 0
             }
           ],
-          "views": 11,
+          "views": 20,
           "likes": 0
         },
         {
@@ -2382,7 +2398,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/R206oS4WZfc",
             "thumb": "https://i.ytimg.com/vi/R206oS4WZfc/hqdefault.jpg",
-            "views": 28,
+            "views": 31,
             "likes": 1
           }
         ],
@@ -2406,7 +2422,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/R206oS4WZfc",
               "thumb": "https://i.ytimg.com/vi/R206oS4WZfc/hqdefault.jpg",
-              "views": 28,
+              "views": 31,
               "likes": 1
             }
           ],
@@ -2586,7 +2602,7 @@
             "likes": 0
           }
         ],
-        "views": 14,
+        "views": 15,
         "likes": 0
       },
       "videos": [
@@ -2610,7 +2626,7 @@
               "likes": 0
             }
           ],
-          "views": 14,
+          "views": 15,
           "likes": 0
         },
         {
@@ -2748,7 +2764,7 @@
               "likes": 0
             }
           ],
-          "views": 55,
+          "views": 56,
           "likes": 0
         },
         {
@@ -3020,7 +3036,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/TIcA0FsyprI",
               "thumb": "https://i.ytimg.com/vi/TIcA0FsyprI/hqdefault.jpg",
-              "views": 523,
+              "views": 524,
               "likes": 7
             }
           ],
@@ -3112,7 +3128,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/OGTNlSIAKvA",
               "thumb": "https://i.ytimg.com/vi/OGTNlSIAKvA/hqdefault.jpg",
-              "views": 48,
+              "views": 50,
               "likes": 1
             }
           ],
@@ -3931,7 +3947,15 @@
           "label": "Short B",
           "url": "https://youtube.com/shorts/YW5kzBiCtWY",
           "thumb": "https://i.ytimg.com/vi/YW5kzBiCtWY/hqdefault.jpg",
-          "views": 14,
+          "views": 28,
+          "likes": 0
+        },
+        {
+          "id": "vJz6gF1U6k4",
+          "label": "Short C",
+          "url": "https://youtube.com/shorts/vJz6gF1U6k4",
+          "thumb": "https://i.ytimg.com/vi/vJz6gF1U6k4/hqdefault.jpg",
+          "views": 0,
           "likes": 0
         }
       ],
@@ -3965,7 +3989,7 @@
           "likes": 0
         }
       ],
-      "views": 14,
+      "views": 15,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -4085,7 +4109,7 @@
           "likes": 0
         }
       ],
-      "views": 11,
+      "views": 20,
       "likes": 0,
       "channel_slug": "biz_autopsy_zh",
       "channel_handle": "@BizAutopsy4K",
@@ -4111,7 +4135,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/R206oS4WZfc",
           "thumb": "https://i.ytimg.com/vi/R206oS4WZfc/hqdefault.jpg",
-          "views": 28,
+          "views": 31,
           "likes": 1
         }
       ],
@@ -4658,7 +4682,23 @@
       "label": "Short B",
       "url": "https://youtube.com/shorts/YW5kzBiCtWY",
       "thumb": "https://i.ytimg.com/vi/YW5kzBiCtWY/hqdefault.jpg",
-      "views": 14,
+      "views": 28,
+      "likes": 0,
+      "parent_title": "3 Stealth Dreadnoughts Trap 1 Starship in Saturn's Rings | Saturn Ring Ambush (4K Sci-Fi Movie)",
+      "date": "2026-11-30",
+      "channel_handle": "@CyberOrbitCinema",
+      "channel_name": "Cyber & Orbit Cinema",
+      "channel_url": "https://www.youtube.com/@CyberOrbitCinema",
+      "channel_accent": "#a855f7",
+      "universe": "cinema",
+      "language": "EN"
+    },
+    {
+      "id": "vJz6gF1U6k4",
+      "label": "Short C",
+      "url": "https://youtube.com/shorts/vJz6gF1U6k4",
+      "thumb": "https://i.ytimg.com/vi/vJz6gF1U6k4/hqdefault.jpg",
+      "views": 0,
       "likes": 0,
       "parent_title": "3 Stealth Dreadnoughts Trap 1 Starship in Saturn's Rings | Saturn Ring Ambush (4K Sci-Fi Movie)",
       "date": "2026-11-30",
@@ -4766,7 +4806,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/R206oS4WZfc",
       "thumb": "https://i.ytimg.com/vi/R206oS4WZfc/hqdefault.jpg",
-      "views": 28,
+      "views": 31,
       "likes": 1,
       "parent_title": "Why 'Normal' Creatinine Misses Kidney Aging After 45 (Cystatin C, eGFR & uACR Math)",
       "date": "2026-11-29",
@@ -4900,22 +4940,6 @@
       "channel_accent": "#6366f1",
       "universe": "tech",
       "language": "EN"
-    },
-    {
-      "id": "s_q4C24E9no",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/s_q4C24E9no",
-      "thumb": "https://i.ytimg.com/vi/s_q4C24E9no/hqdefault.jpg",
-      "views": 52,
-      "likes": 1,
-      "parent_title": "為什麼手握百萬現金也買不到愛馬仕？拆解 Hermès 配貨經濟學與 41% 營業利潤率印鈔機！",
-      "date": "2026-11-28",
-      "channel_handle": "@BizAutopsy4K",
-      "channel_name": "商業解剖室 BizAutopsy 4K",
-      "channel_url": "https://www.youtube.com/@BizAutopsy4K",
-      "channel_accent": "#f97316",
-      "universe": "finance",
-      "language": "ZH"
     }
   ]
 }
