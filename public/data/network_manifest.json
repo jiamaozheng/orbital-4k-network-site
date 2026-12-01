@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T19:35:42Z",
+  "generated_at": "2026-12-01T20:20:42Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -204,7 +204,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/Dp-r1K9jOx4",
               "thumb": "https://i.ytimg.com/vi/Dp-r1K9jOx4/hqdefault.jpg",
-              "views": 106,
+              "views": 109,
               "likes": 5
             },
             {
@@ -2040,7 +2040,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/Smtqs_qCeMs",
             "thumb": "https://i.ytimg.com/vi/Smtqs_qCeMs/hqdefault.jpg",
-            "views": 1,
+            "views": 10,
             "likes": 0
           }
         ],
@@ -2064,7 +2064,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/Smtqs_qCeMs",
               "thumb": "https://i.ytimg.com/vi/Smtqs_qCeMs/hqdefault.jpg",
-              "views": 1,
+              "views": 10,
               "likes": 0
             }
           ],
@@ -2160,7 +2160,7 @@
               "likes": 0
             }
           ],
-          "views": 31,
+          "views": 32,
           "likes": 2
         }
       ]
@@ -2260,7 +2260,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/WnQ9xVoIG80",
               "thumb": "https://i.ytimg.com/vi/WnQ9xVoIG80/hqdefault.jpg",
-              "views": 9,
+              "views": 8,
               "likes": 0
             }
           ],
@@ -2363,7 +2363,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/2mh8TNbAQPA",
             "thumb": "https://i.ytimg.com/vi/2mh8TNbAQPA/hqdefault.jpg",
-            "views": 0,
+            "views": 1,
             "likes": 0
           }
         ],
@@ -2387,7 +2387,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/2mh8TNbAQPA",
               "thumb": "https://i.ytimg.com/vi/2mh8TNbAQPA/hqdefault.jpg",
-              "views": 0,
+              "views": 1,
               "likes": 0
             }
           ],
@@ -3369,7 +3369,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/5Nw7kCiQ4C4",
             "thumb": "https://i.ytimg.com/vi/5Nw7kCiQ4C4/hqdefault.jpg",
-            "views": 6,
+            "views": 1,
             "likes": 0
           }
         ],
@@ -3393,7 +3393,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/5Nw7kCiQ4C4",
               "thumb": "https://i.ytimg.com/vi/5Nw7kCiQ4C4/hqdefault.jpg",
-              "views": 6,
+              "views": 1,
               "likes": 0
             }
           ],
@@ -3420,7 +3420,7 @@
               "likes": 0
             }
           ],
-          "views": 29,
+          "views": 31,
           "likes": 0
         },
         {
@@ -4206,7 +4206,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/Smtqs_qCeMs",
           "thumb": "https://i.ytimg.com/vi/Smtqs_qCeMs/hqdefault.jpg",
-          "views": 1,
+          "views": 10,
           "likes": 0
         }
       ],
@@ -4236,7 +4236,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/2mh8TNbAQPA",
           "thumb": "https://i.ytimg.com/vi/2mh8TNbAQPA/hqdefault.jpg",
-          "views": 0,
+          "views": 1,
           "likes": 0
         }
       ],
@@ -4296,7 +4296,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/5Nw7kCiQ4C4",
           "thumb": "https://i.ytimg.com/vi/5Nw7kCiQ4C4/hqdefault.jpg",
-          "views": 6,
+          "views": 1,
           "likes": 0
         }
       ],
@@ -4736,7 +4736,7 @@
           "likes": 0
         }
       ],
-      "views": 29,
+      "views": 31,
       "likes": 0,
       "channel_slug": "mystery_files",
       "channel_handle": "@SingularityFiles4K",
@@ -4869,6 +4869,20 @@
   ],
   "featured_shorts": [
     {
+      "id": "TxPnJP8pkk0",
+      "label": "Why 1,000+ Texas Cybercabs Face a Federal ",
+      "url": "https://youtube.com/shorts/TxPnJP8pkk0",
+      "thumb": "https://i.ytimg.com/vi/TxPnJP8pkk0/hqdefault.jpg",
+      "parent_title": "Why 1,000+ Texas Cybercabs Face a Federal Audit",
+      "date": "2026-12-01",
+      "channel_handle": "@CyberAndOrbit",
+      "channel_name": "Cyber & Orbit",
+      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
+      "channel_accent": "#38bdf8",
+      "universe": "tech",
+      "language": "EN"
+    },
+    {
       "id": "hExTxNV973k",
       "label": "Why Kimbal Musk Just Backed a $3.5T Tesla ",
       "url": "https://youtube.com/shorts/hExTxNV973k",
@@ -4919,7 +4933,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/Smtqs_qCeMs",
       "thumb": "https://i.ytimg.com/vi/Smtqs_qCeMs/hqdefault.jpg",
-      "views": 1,
+      "views": 10,
       "likes": 0,
       "parent_title": "Ollama vs vLLM vs LM Studio vs MLX: Real Speed Math",
       "date": "2026-12-01",
@@ -4935,7 +4949,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/2mh8TNbAQPA",
       "thumb": "https://i.ytimg.com/vi/2mh8TNbAQPA/hqdefault.jpg",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "parent_title": "造假22億退市竟反超星巴克？拆解瑞幸咖啡9.9元賣出62%毛利與493億供應鏈印鈔機！",
       "date": "2026-12-01",
@@ -4967,7 +4981,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/5Nw7kCiQ4C4",
       "thumb": "https://i.ytimg.com/vi/5Nw7kCiQ4C4/hqdefault.jpg",
-      "views": 6,
+      "views": 1,
       "likes": 0,
       "parent_title": "2022諾貝爾獎證明「宇宙並不真實」？雙縫實驗與78億年前星光實測，揭開量子糾纏與模擬宇宙真相！",
       "date": "2026-12-01",
@@ -5126,22 +5140,6 @@
       "views": 52,
       "likes": 0,
       "parent_title": "90年代復古港風粵語男女深情對唱經典回憶殺【蘇晚 × 陸辰】《星海情深》『繁星之中有你相依相伴，歲月長流愛意永不枯乾』【4K動態歌詞MV】",
-      "date": "2026-11-30",
-      "channel_handle": "@StarIsleMusic4K",
-      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
-      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
-      "channel_accent": "#f59e0b",
-      "universe": "music",
-      "language": "ZH"
-    },
-    {
-      "id": "uj3jZplPYJ4",
-      "label": "Chorus Short",
-      "url": "https://youtube.com/shorts/uj3jZplPYJ4",
-      "thumb": "https://i.ytimg.com/vi/uj3jZplPYJ4/hqdefault.jpg",
-      "views": 174,
-      "likes": 5,
-      "parent_title": "絕美高音戲腔一開嗓秒入化境！【青鸞 Qingluan】《霜月孤燈》『霜月照影寒燈影 琵琶弦斷淚滿衣』【4K動態歌詞MV】",
       "date": "2026-11-30",
       "channel_handle": "@StarIsleMusic4K",
       "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
