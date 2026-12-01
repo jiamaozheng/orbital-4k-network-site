@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T10:41:15Z",
+  "generated_at": "2026-12-01T12:27:40Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -11,9 +11,9 @@
   "stats": {
     "active_channels": 12,
     "long_videos": 140,
-    "shorts": 189,
+    "shorts": 191,
     "mega_movies_and_mixes": 9,
-    "total_public_releases": 329,
+    "total_public_releases": 331,
     "universes": 5,
     "languages": [
       "English",
@@ -133,11 +133,11 @@
             "label": "Short C",
             "url": "https://youtube.com/shorts/vJz6gF1U6k4",
             "thumb": "https://i.ytimg.com/vi/vJz6gF1U6k4/hqdefault.jpg",
-            "views": 45,
+            "views": 46,
             "likes": 0
           }
         ],
-        "views": 22,
+        "views": 24,
         "likes": 0
       },
       "videos": [
@@ -173,11 +173,11 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/vJz6gF1U6k4",
               "thumb": "https://i.ytimg.com/vi/vJz6gF1U6k4/hqdefault.jpg",
-              "views": 45,
+              "views": 46,
               "likes": 0
             }
           ],
-          "views": 22,
+          "views": 24,
           "likes": 0
         },
         {
@@ -262,7 +262,7 @@
               "likes": 2
             }
           ],
-          "views": 59,
+          "views": 61,
           "likes": 0
         }
       ]
@@ -699,7 +699,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/lnfZaifgLGs",
               "thumb": "https://i.ytimg.com/vi/lnfZaifgLGs/hqdefault.jpg",
-              "views": 20,
+              "views": 21,
               "likes": 3
             },
             {
@@ -777,7 +777,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/KOsW_gyD-uc",
               "thumb": "https://i.ytimg.com/vi/KOsW_gyD-uc/hqdefault.jpg",
-              "views": 47,
+              "views": 48,
               "likes": 3
             },
             {
@@ -1464,7 +1464,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/Hpnst5mgWmI",
             "thumb": "https://i.ytimg.com/vi/Hpnst5mgWmI/hqdefault.jpg",
-            "views": 9,
+            "views": 10,
             "likes": 0
           }
         ],
@@ -1488,7 +1488,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/Hpnst5mgWmI",
               "thumb": "https://i.ytimg.com/vi/Hpnst5mgWmI/hqdefault.jpg",
-              "views": 9,
+              "views": 10,
               "likes": 0
             }
           ],
@@ -1538,7 +1538,7 @@
               "likes": 0
             }
           ],
-          "views": 5,
+          "views": 6,
           "likes": 0
         },
         {
@@ -2345,7 +2345,7 @@
               "likes": 1
             }
           ],
-          "views": 65,
+          "views": 66,
           "likes": 0
         },
         {
@@ -2444,7 +2444,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/R206oS4WZfc",
             "thumb": "https://i.ytimg.com/vi/R206oS4WZfc/hqdefault.jpg",
-            "views": 57,
+            "views": 58,
             "likes": 1
           }
         ],
@@ -2468,7 +2468,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/R206oS4WZfc",
               "thumb": "https://i.ytimg.com/vi/R206oS4WZfc/hqdefault.jpg",
-              "views": 57,
+              "views": 58,
               "likes": 1
             }
           ],
@@ -2623,9 +2623,9 @@
         "1小時歌單"
       ],
       "long_count": 34,
-      "shorts_count": 32,
+      "shorts_count": 34,
       "mega_count": 7,
-      "total_releases": 66,
+      "total_releases": 68,
       "channel_views": 7584,
       "subscribers": 4,
       "hero_video": {
@@ -2638,7 +2638,16 @@
         "date": "2026-11-30",
         "duration": "3:03",
         "badge": "蘇晚 × 陸辰",
-        "shorts": [],
+        "shorts": [
+          {
+            "id": "EnEe6U9KUDE",
+            "label": "Chorus Short",
+            "url": "https://youtube.com/shorts/EnEe6U9KUDE",
+            "thumb": "https://i.ytimg.com/vi/EnEe6U9KUDE/hqdefault.jpg",
+            "views": 0,
+            "likes": 0
+          }
+        ],
         "views": 0,
         "likes": 0
       },
@@ -2653,7 +2662,16 @@
           "date": "2026-11-30",
           "duration": "3:03",
           "badge": "蘇晚 × 陸辰",
-          "shorts": [],
+          "shorts": [
+            {
+              "id": "EnEe6U9KUDE",
+              "label": "Chorus Short",
+              "url": "https://youtube.com/shorts/EnEe6U9KUDE",
+              "thumb": "https://i.ytimg.com/vi/EnEe6U9KUDE/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
           "views": 0,
           "likes": 0
         },
@@ -2667,7 +2685,16 @@
           "date": "2026-11-30",
           "duration": "3:02",
           "badge": "青鸞 Qingluan",
-          "shorts": [],
+          "shorts": [
+            {
+              "id": "uj3jZplPYJ4",
+              "label": "Chorus Short",
+              "url": "https://youtube.com/shorts/uj3jZplPYJ4",
+              "thumb": "https://i.ytimg.com/vi/uj3jZplPYJ4/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
           "views": 0,
           "likes": 0
         },
@@ -2710,11 +2737,11 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/Pxiiby4aDQw",
               "thumb": "https://i.ytimg.com/vi/Pxiiby4aDQw/hqdefault.jpg",
-              "views": 98,
+              "views": 99,
               "likes": 0
             }
           ],
-          "views": 35,
+          "views": 36,
           "likes": 0
         },
         {
@@ -2829,7 +2856,7 @@
               "likes": 1
             }
           ],
-          "views": 8,
+          "views": 9,
           "likes": 0
         },
         {
@@ -2852,7 +2879,7 @@
               "likes": 0
             }
           ],
-          "views": 56,
+          "views": 57,
           "likes": 0
         },
         {
@@ -2940,7 +2967,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/Wa6JC487qhE",
               "thumb": "https://i.ytimg.com/vi/Wa6JC487qhE/hqdefault.jpg",
-              "views": 191,
+              "views": 193,
               "likes": 1
             }
           ],
@@ -3231,7 +3258,7 @@
             "likes": 0
           }
         ],
-        "views": 20,
+        "views": 21,
         "likes": 0
       },
       "videos": [
@@ -3255,7 +3282,7 @@
               "likes": 0
             }
           ],
-          "views": 20,
+          "views": 21,
           "likes": 0
         },
         {
@@ -3377,7 +3404,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/zcB7zzCjnU8",
             "thumb": "https://i.ytimg.com/vi/zcB7zzCjnU8/hqdefault.jpg",
-            "views": 17,
+            "views": 19,
             "likes": 0
           }
         ],
@@ -3401,7 +3428,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/zcB7zzCjnU8",
               "thumb": "https://i.ytimg.com/vi/zcB7zzCjnU8/hqdefault.jpg",
-              "views": 17,
+              "views": 19,
               "likes": 0
             }
           ],
@@ -3538,7 +3565,7 @@
       "pitch_zh": "固定歌手宇宙打造 90 年代港風粵語、絕美國風戲腔與古詩搖滾 4K 動態歌詞 MV，週末推出 1 小時無間斷金曲。",
       "cadence_en": "Mon–Fri 4 Daily MVs · Sat Cantonese 1-Hr · Sun Guofeng 1-Hr",
       "cadence_zh": "週一至五 4 支 4K MV · 週六粵語 1 小時 · 週日國風 1 小時",
-      "total_releases": 66,
+      "total_releases": 68,
       "channel_views": 7584,
       "subscribers": 4,
       "top_video": {
@@ -3599,7 +3626,7 @@
             "label": "Short A",
             "url": "https://youtube.com/shorts/KOsW_gyD-uc",
             "thumb": "https://i.ytimg.com/vi/KOsW_gyD-uc/hqdefault.jpg",
-            "views": 47,
+            "views": 48,
             "likes": 3
           },
           {
@@ -3997,11 +4024,11 @@
           "label": "Short C",
           "url": "https://youtube.com/shorts/vJz6gF1U6k4",
           "thumb": "https://i.ytimg.com/vi/vJz6gF1U6k4/hqdefault.jpg",
-          "views": 45,
+          "views": 46,
           "likes": 0
         }
       ],
-      "views": 22,
+      "views": 24,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -4057,7 +4084,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/Hpnst5mgWmI",
           "thumb": "https://i.ytimg.com/vi/Hpnst5mgWmI/hqdefault.jpg",
-          "views": 9,
+          "views": 10,
           "likes": 0
         }
       ],
@@ -4111,7 +4138,16 @@
       "date": "2026-11-30",
       "duration": "3:03",
       "badge": "蘇晚 × 陸辰",
-      "shorts": [],
+      "shorts": [
+        {
+          "id": "EnEe6U9KUDE",
+          "label": "Chorus Short",
+          "url": "https://youtube.com/shorts/EnEe6U9KUDE",
+          "thumb": "https://i.ytimg.com/vi/EnEe6U9KUDE/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
       "views": 0,
       "likes": 0,
       "channel_slug": "star_isle_music",
@@ -4132,7 +4168,16 @@
       "date": "2026-11-30",
       "duration": "3:02",
       "badge": "青鸞 Qingluan",
-      "shorts": [],
+      "shorts": [
+        {
+          "id": "uj3jZplPYJ4",
+          "label": "Chorus Short",
+          "url": "https://youtube.com/shorts/uj3jZplPYJ4",
+          "thumb": "https://i.ytimg.com/vi/uj3jZplPYJ4/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
       "views": 0,
       "likes": 0,
       "channel_slug": "star_isle_music",
@@ -4189,7 +4234,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/zcB7zzCjnU8",
           "thumb": "https://i.ytimg.com/vi/zcB7zzCjnU8/hqdefault.jpg",
-          "views": 17,
+          "views": 19,
           "likes": 0
         }
       ],
@@ -4339,7 +4384,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/R206oS4WZfc",
           "thumb": "https://i.ytimg.com/vi/R206oS4WZfc/hqdefault.jpg",
-          "views": 57,
+          "views": 58,
           "likes": 1
         }
       ],
@@ -4373,7 +4418,7 @@
           "likes": 0
         }
       ],
-      "views": 20,
+      "views": 21,
       "likes": 0,
       "channel_slug": "mystery_files",
       "channel_handle": "@SingularityFiles4K",
@@ -4433,7 +4478,7 @@
           "likes": 0
         }
       ],
-      "views": 5,
+      "views": 6,
       "likes": 0,
       "channel_slug": "margin_autopsy",
       "channel_handle": "@MarginAutopsy4K",
@@ -4493,7 +4538,7 @@
           "likes": 1
         }
       ],
-      "views": 65,
+      "views": 66,
       "likes": 0,
       "channel_slug": "biz_autopsy_zh",
       "channel_handle": "@BizAutopsy4K",
@@ -4722,7 +4767,7 @@
       "label": "Short C",
       "url": "https://youtube.com/shorts/vJz6gF1U6k4",
       "thumb": "https://i.ytimg.com/vi/vJz6gF1U6k4/hqdefault.jpg",
-      "views": 45,
+      "views": 46,
       "likes": 0,
       "parent_title": "3 Stealth Dreadnoughts Trap 1 Starship in Saturn's Rings | Saturn Ring Ambush (4K Sci-Fi Movie)",
       "date": "2026-11-30",
@@ -4782,7 +4827,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/Hpnst5mgWmI",
       "thumb": "https://i.ytimg.com/vi/Hpnst5mgWmI/hqdefault.jpg",
-      "views": 9,
+      "views": 10,
       "likes": 0,
       "parent_title": "How Visa & Mastercard Quietly Tax Every Swipe in America ($198B Duopoly Autopsy)",
       "date": "2026-11-30",
@@ -4810,6 +4855,38 @@
       "language": "EN"
     },
     {
+      "id": "EnEe6U9KUDE",
+      "label": "Chorus Short",
+      "url": "https://youtube.com/shorts/EnEe6U9KUDE",
+      "thumb": "https://i.ytimg.com/vi/EnEe6U9KUDE/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "90年代復古港風粵語男女深情對唱經典回憶殺【蘇晚 × 陸辰】《星海情深》『繁星之中有你相依相伴，歲月長流愛意永不枯乾』【4K動態歌詞MV】",
+      "date": "2026-11-30",
+      "channel_handle": "@StarIsleMusic4K",
+      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
+      "channel_accent": "#f59e0b",
+      "universe": "music",
+      "language": "ZH"
+    },
+    {
+      "id": "uj3jZplPYJ4",
+      "label": "Chorus Short",
+      "url": "https://youtube.com/shorts/uj3jZplPYJ4",
+      "thumb": "https://i.ytimg.com/vi/uj3jZplPYJ4/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "絕美高音戲腔一開嗓秒入化境！【青鸞 Qingluan】《霜月孤燈》『霜月照影寒燈影 琵琶弦斷淚滿衣』【4K動態歌詞MV】",
+      "date": "2026-11-30",
+      "channel_handle": "@StarIsleMusic4K",
+      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
+      "channel_accent": "#f59e0b",
+      "universe": "music",
+      "language": "ZH"
+    },
+    {
       "id": "8J_B0jCjjtY",
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/8J_B0jCjjtY",
@@ -4830,7 +4907,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/zcB7zzCjnU8",
       "thumb": "https://i.ytimg.com/vi/zcB7zzCjnU8/hqdefault.jpg",
-      "views": 17,
+      "views": 19,
       "likes": 0,
       "parent_title": "兩架超音速戰機跟丟劫機犯！波音727萬呎暴風雨開尾門跳傘，55年後一條領帶微粒竟鎖定波音內鬼？D.B.庫珀懸案！",
       "date": "2026-11-30",
@@ -4931,38 +5008,6 @@
       "channel_url": "https://www.youtube.com/@BizAutopsy4K",
       "channel_accent": "#f97316",
       "universe": "finance",
-      "language": "ZH"
-    },
-    {
-      "id": "R206oS4WZfc",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/R206oS4WZfc",
-      "thumb": "https://i.ytimg.com/vi/R206oS4WZfc/hqdefault.jpg",
-      "views": 57,
-      "likes": 1,
-      "parent_title": "Why 'Normal' Creatinine Misses Kidney Aging After 45 (Cystatin C, eGFR & uACR Math)",
-      "date": "2026-11-29",
-      "channel_handle": "@ClearSpanLongevity",
-      "channel_name": "ClearSpan Longevity",
-      "channel_url": "https://www.youtube.com/@ClearSpanLongevity",
-      "channel_accent": "#14b8a6",
-      "universe": "science",
-      "language": "EN"
-    },
-    {
-      "id": "Pxiiby4aDQw",
-      "label": "Short",
-      "url": "https://youtube.com/shorts/Pxiiby4aDQw",
-      "thumb": "https://i.ytimg.com/vi/Pxiiby4aDQw/hqdefault.jpg",
-      "views": 98,
-      "likes": 0,
-      "parent_title": "【國風戲腔×古詩搖滾 · 1小時無損歌單】戲腔一開頭皮發麻🔥 千古名篇《滿江紅》《青玉案》不間斷循環｜讀書工作開車超燃BGM【4K動態MV】",
-      "date": "2026-11-29",
-      "channel_handle": "@StarIsleMusic4K",
-      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
-      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
-      "channel_accent": "#f59e0b",
-      "universe": "music",
       "language": "ZH"
     }
   ]
