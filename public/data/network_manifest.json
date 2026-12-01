@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T12:27:40Z",
+  "generated_at": "2026-12-01T14:12:42Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 12,
-    "long_videos": 140,
-    "shorts": 191,
+    "long_videos": 141,
+    "shorts": 192,
     "mega_movies_and_mixes": 9,
-    "total_public_releases": 331,
+    "total_public_releases": 333,
     "universes": 5,
     "languages": [
       "English",
@@ -125,7 +125,7 @@
             "label": "Short B",
             "url": "https://youtube.com/shorts/YW5kzBiCtWY",
             "thumb": "https://i.ytimg.com/vi/YW5kzBiCtWY/hqdefault.jpg",
-            "views": 57,
+            "views": 58,
             "likes": 1
           },
           {
@@ -133,11 +133,11 @@
             "label": "Short C",
             "url": "https://youtube.com/shorts/vJz6gF1U6k4",
             "thumb": "https://i.ytimg.com/vi/vJz6gF1U6k4/hqdefault.jpg",
-            "views": 46,
+            "views": 45,
             "likes": 0
           }
         ],
-        "views": 24,
+        "views": 28,
         "likes": 0
       },
       "videos": [
@@ -165,7 +165,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/YW5kzBiCtWY",
               "thumb": "https://i.ytimg.com/vi/YW5kzBiCtWY/hqdefault.jpg",
-              "views": 57,
+              "views": 58,
               "likes": 1
             },
             {
@@ -173,11 +173,11 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/vJz6gF1U6k4",
               "thumb": "https://i.ytimg.com/vi/vJz6gF1U6k4/hqdefault.jpg",
-              "views": 46,
+              "views": 45,
               "likes": 0
             }
           ],
-          "views": 24,
+          "views": 28,
           "likes": 0
         },
         {
@@ -204,7 +204,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/Dp-r1K9jOx4",
               "thumb": "https://i.ytimg.com/vi/Dp-r1K9jOx4/hqdefault.jpg",
-              "views": 105,
+              "views": 106,
               "likes": 5
             },
             {
@@ -239,7 +239,7 @@
               "likes": 2
             }
           ],
-          "views": 155,
+          "views": 156,
           "likes": 3
         },
         {
@@ -364,7 +364,7 @@
               "label": "Mega Short",
               "url": "https://youtube.com/shorts/sNhkmK3D9fs",
               "thumb": "https://i.ytimg.com/vi/sNhkmK3D9fs/hqdefault.jpg",
-              "views": 21,
+              "views": 22,
               "likes": 2
             }
           ],
@@ -504,7 +504,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/r7M8KHOlMKM",
               "thumb": "https://i.ytimg.com/vi/r7M8KHOlMKM/hqdefault.jpg",
-              "views": 99,
+              "views": 100,
               "likes": 2
             },
             {
@@ -512,7 +512,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/7kndNAPYlRo",
               "thumb": "https://i.ytimg.com/vi/7kndNAPYlRo/hqdefault.jpg",
-              "views": 72,
+              "views": 73,
               "likes": 3
             },
             {
@@ -602,7 +602,7 @@
               "likes": 4
             }
           ],
-          "views": 36,
+          "views": 38,
           "likes": 3
         },
         {
@@ -951,7 +951,7 @@
               "likes": 0
             }
           ],
-          "views": 9,
+          "views": 10,
           "likes": 0
         },
         {
@@ -1464,7 +1464,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/Hpnst5mgWmI",
             "thumb": "https://i.ytimg.com/vi/Hpnst5mgWmI/hqdefault.jpg",
-            "views": 10,
+            "views": 18,
             "likes": 0
           }
         ],
@@ -1488,7 +1488,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/Hpnst5mgWmI",
               "thumb": "https://i.ytimg.com/vi/Hpnst5mgWmI/hqdefault.jpg",
-              "views": 10,
+              "views": 18,
               "likes": 0
             }
           ],
@@ -1649,7 +1649,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/5sVMeLp3QTI",
               "thumb": "https://i.ytimg.com/vi/5sVMeLp3QTI/hqdefault.jpg",
-              "views": 21,
+              "views": 22,
               "likes": 0
             }
           ],
@@ -2298,7 +2298,7 @@
             "likes": 0
           }
         ],
-        "views": 48,
+        "views": 53,
         "likes": 0
       },
       "videos": [
@@ -2322,7 +2322,7 @@
               "likes": 0
             }
           ],
-          "views": 48,
+          "views": 53,
           "likes": 0
         },
         {
@@ -2422,36 +2422,59 @@
         "Clinical Science",
         "Healthspan"
       ],
-      "long_count": 6,
-      "shorts_count": 6,
+      "long_count": 7,
+      "shorts_count": 7,
       "mega_count": 0,
-      "total_releases": 12,
+      "total_releases": 14,
       "channel_views": 303,
       "subscribers": 2,
       "hero_video": {
-        "id": "cQRx8RcA1vs",
-        "title": "Why 'Normal' Creatinine Misses Kidney Aging After 45 (Cystatin C, eGFR & uACR Math)",
+        "id": "xRqVIysb6io",
+        "title": "Why Losing Deep Sleep After 45 Predicts Dementia Faster Than Sleep Hours (Glymphatic Math)",
         "kind": "long",
-        "url": "https://youtu.be/cQRx8RcA1vs",
-        "thumb": "https://i.ytimg.com/vi/cQRx8RcA1vs/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/cQRx8RcA1vs/hqdefault.jpg",
-        "date": "2026-11-29",
-        "duration": "13:07",
+        "url": "https://youtu.be/xRqVIysb6io",
+        "thumb": "https://i.ytimg.com/vi/xRqVIysb6io/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/xRqVIysb6io/hqdefault.jpg",
+        "date": "2026-12-01",
+        "duration": "12:15",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "R206oS4WZfc",
+            "id": "PR5RpW4pFx8",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/R206oS4WZfc",
-            "thumb": "https://i.ytimg.com/vi/R206oS4WZfc/hqdefault.jpg",
-            "views": 58,
-            "likes": 1
+            "url": "https://youtube.com/shorts/PR5RpW4pFx8",
+            "thumb": "https://i.ytimg.com/vi/PR5RpW4pFx8/hqdefault.jpg",
+            "views": 0,
+            "likes": 0
           }
         ],
-        "views": 3,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "xRqVIysb6io",
+          "title": "Why Losing Deep Sleep After 45 Predicts Dementia Faster Than Sleep Hours (Glymphatic Math)",
+          "kind": "long",
+          "url": "https://youtu.be/xRqVIysb6io",
+          "thumb": "https://i.ytimg.com/vi/xRqVIysb6io/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/xRqVIysb6io/hqdefault.jpg",
+          "date": "2026-12-01",
+          "duration": "12:15",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "PR5RpW4pFx8",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/PR5RpW4pFx8",
+              "thumb": "https://i.ytimg.com/vi/PR5RpW4pFx8/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "cQRx8RcA1vs",
           "title": "Why 'Normal' Creatinine Misses Kidney Aging After 45 (Cystatin C, eGFR & uACR Math)",
@@ -2468,7 +2491,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/R206oS4WZfc",
               "thumb": "https://i.ytimg.com/vi/R206oS4WZfc/hqdefault.jpg",
-              "views": 58,
+              "views": 59,
               "likes": 1
             }
           ],
@@ -2644,7 +2667,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/EnEe6U9KUDE",
             "thumb": "https://i.ytimg.com/vi/EnEe6U9KUDE/hqdefault.jpg",
-            "views": 0,
+            "views": 28,
             "likes": 0
           }
         ],
@@ -2668,7 +2691,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/EnEe6U9KUDE",
               "thumb": "https://i.ytimg.com/vi/EnEe6U9KUDE/hqdefault.jpg",
-              "views": 0,
+              "views": 28,
               "likes": 0
             }
           ],
@@ -2691,8 +2714,8 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/uj3jZplPYJ4",
               "thumb": "https://i.ytimg.com/vi/uj3jZplPYJ4/hqdefault.jpg",
-              "views": 0,
-              "likes": 0
+              "views": 44,
+              "likes": 2
             }
           ],
           "views": 0,
@@ -2714,7 +2737,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/8J_B0jCjjtY",
               "thumb": "https://i.ytimg.com/vi/8J_B0jCjjtY/hqdefault.jpg",
-              "views": 36,
+              "views": 59,
               "likes": 0
             }
           ],
@@ -2741,7 +2764,7 @@
               "likes": 0
             }
           ],
-          "views": 36,
+          "views": 41,
           "likes": 0
         },
         {
@@ -2760,7 +2783,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/Smenfps5kUw",
               "thumb": "https://i.ytimg.com/vi/Smenfps5kUw/hqdefault.jpg",
-              "views": 175,
+              "views": 177,
               "likes": 0
             }
           ],
@@ -2783,7 +2806,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/wN0TM90HAi0",
               "thumb": "https://i.ytimg.com/vi/wN0TM90HAi0/hqdefault.jpg",
-              "views": 109,
+              "views": 110,
               "likes": 1
             }
           ],
@@ -2875,7 +2898,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/MKhORskSro0",
               "thumb": "https://i.ytimg.com/vi/MKhORskSro0/hqdefault.jpg",
-              "views": 61,
+              "views": 63,
               "likes": 0
             }
           ],
@@ -2925,7 +2948,7 @@
               "likes": 0
             }
           ],
-          "views": 4,
+          "views": 5,
           "likes": 0
         },
         {
@@ -2971,7 +2994,7 @@
               "likes": 1
             }
           ],
-          "views": 7,
+          "views": 10,
           "likes": 1
         },
         {
@@ -3086,7 +3109,7 @@
               "likes": 1
             }
           ],
-          "views": 3,
+          "views": 4,
           "likes": 0
         },
         {
@@ -3155,7 +3178,7 @@
               "likes": 7
             }
           ],
-          "views": 10,
+          "views": 11,
           "likes": 1
         },
         {
@@ -3258,7 +3281,7 @@
             "likes": 0
           }
         ],
-        "views": 21,
+        "views": 25,
         "likes": 0
       },
       "videos": [
@@ -3282,7 +3305,7 @@
               "likes": 0
             }
           ],
-          "views": 21,
+          "views": 25,
           "likes": 0
         },
         {
@@ -3347,7 +3370,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/WQ41RKVXdNc",
               "thumb": "https://i.ytimg.com/vi/WQ41RKVXdNc/hqdefault.jpg",
-              "views": 1229,
+              "views": 1230,
               "likes": 17
             }
           ],
@@ -3451,7 +3474,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/iosJ6WHrkRI",
               "thumb": "https://i.ytimg.com/vi/iosJ6WHrkRI/hqdefault.jpg",
-              "views": 912,
+              "views": 913,
               "likes": 11
             }
           ],
@@ -3501,7 +3524,7 @@
               "likes": 0
             }
           ],
-          "views": 136,
+          "views": 137,
           "likes": 0
         }
       ]
@@ -3684,7 +3707,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/WQ41RKVXdNc",
             "thumb": "https://i.ytimg.com/vi/WQ41RKVXdNc/hqdefault.jpg",
-            "views": 1229,
+            "views": 1230,
             "likes": 17
           }
         ],
@@ -3772,7 +3795,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/WQ41RKVXdNc",
           "thumb": "https://i.ytimg.com/vi/WQ41RKVXdNc/hqdefault.jpg",
-          "views": 1229,
+          "views": 1230,
           "likes": 17
         }
       ],
@@ -3838,7 +3861,7 @@
           "likes": 2
         }
       ],
-      "views": 155,
+      "views": 156,
       "likes": 3,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -3869,7 +3892,7 @@
           "likes": 0
         }
       ],
-      "views": 136,
+      "views": 137,
       "likes": 0,
       "channel_slug": "blackbox_files",
       "channel_handle": "@BlackBoxFiles4K",
@@ -3887,7 +3910,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/WQ41RKVXdNc",
       "thumb": "https://i.ytimg.com/vi/WQ41RKVXdNc/hqdefault.jpg",
-      "views": 1229,
+      "views": 1230,
       "likes": 17,
       "parent_title": "太陽系邊緣驚現「五萬度火牆」？航海家號飛出245億公里傳回詭異數據，揭開費米悖論與地球被保護真相！",
       "date": "2026-11-23",
@@ -3923,7 +3946,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/iosJ6WHrkRI",
       "thumb": "https://i.ytimg.com/vi/iosJ6WHrkRI/hqdefault.jpg",
-      "views": 912,
+      "views": 913,
       "likes": 11,
       "parent_title": "F-16戰機升空攔截「幽靈航班」！機長離奇失蹤、全機121人沉睡，太陽神522號黑匣揭開空服員最後14分鐘！",
       "date": "2026-11-28",
@@ -3993,6 +4016,36 @@
   ],
   "featured_videos": [
     {
+      "id": "xRqVIysb6io",
+      "title": "Why Losing Deep Sleep After 45 Predicts Dementia Faster Than Sleep Hours (Glymphatic Math)",
+      "kind": "long",
+      "url": "https://youtu.be/xRqVIysb6io",
+      "thumb": "https://i.ytimg.com/vi/xRqVIysb6io/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/xRqVIysb6io/hqdefault.jpg",
+      "date": "2026-12-01",
+      "duration": "12:15",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "PR5RpW4pFx8",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/PR5RpW4pFx8",
+          "thumb": "https://i.ytimg.com/vi/PR5RpW4pFx8/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "clearspan_longevity",
+      "channel_handle": "@ClearSpanLongevity",
+      "channel_name": "ClearSpan Longevity",
+      "channel_url": "https://www.youtube.com/@ClearSpanLongevity",
+      "channel_accent": "#14b8a6",
+      "universe": "science",
+      "language": "EN"
+    },
+    {
       "id": "sJY-tFJloLg",
       "title": "3 Stealth Dreadnoughts Trap 1 Starship in Saturn's Rings | Saturn Ring Ambush (4K Sci-Fi Movie)",
       "kind": "long",
@@ -4016,7 +4069,7 @@
           "label": "Short B",
           "url": "https://youtube.com/shorts/YW5kzBiCtWY",
           "thumb": "https://i.ytimg.com/vi/YW5kzBiCtWY/hqdefault.jpg",
-          "views": 57,
+          "views": 58,
           "likes": 1
         },
         {
@@ -4024,11 +4077,11 @@
           "label": "Short C",
           "url": "https://youtube.com/shorts/vJz6gF1U6k4",
           "thumb": "https://i.ytimg.com/vi/vJz6gF1U6k4/hqdefault.jpg",
-          "views": 46,
+          "views": 45,
           "likes": 0
         }
       ],
-      "views": 24,
+      "views": 28,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -4084,7 +4137,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/Hpnst5mgWmI",
           "thumb": "https://i.ytimg.com/vi/Hpnst5mgWmI/hqdefault.jpg",
-          "views": 10,
+          "views": 18,
           "likes": 0
         }
       ],
@@ -4144,7 +4197,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/EnEe6U9KUDE",
           "thumb": "https://i.ytimg.com/vi/EnEe6U9KUDE/hqdefault.jpg",
-          "views": 0,
+          "views": 28,
           "likes": 0
         }
       ],
@@ -4174,8 +4227,8 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/uj3jZplPYJ4",
           "thumb": "https://i.ytimg.com/vi/uj3jZplPYJ4/hqdefault.jpg",
-          "views": 0,
-          "likes": 0
+          "views": 44,
+          "likes": 2
         }
       ],
       "views": 0,
@@ -4204,7 +4257,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/8J_B0jCjjtY",
           "thumb": "https://i.ytimg.com/vi/8J_B0jCjjtY/hqdefault.jpg",
-          "views": 36,
+          "views": 59,
           "likes": 0
         }
       ],
@@ -4358,7 +4411,7 @@
           "likes": 0
         }
       ],
-      "views": 48,
+      "views": 53,
       "likes": 0,
       "channel_slug": "biz_autopsy_zh",
       "channel_handle": "@BizAutopsy4K",
@@ -4384,7 +4437,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/R206oS4WZfc",
           "thumb": "https://i.ytimg.com/vi/R206oS4WZfc/hqdefault.jpg",
-          "views": 58,
+          "views": 59,
           "likes": 1
         }
       ],
@@ -4418,7 +4471,7 @@
           "likes": 0
         }
       ],
-      "views": 21,
+      "views": 25,
       "likes": 0,
       "channel_slug": "mystery_files",
       "channel_handle": "@SingularityFiles4K",
@@ -4564,7 +4617,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/iosJ6WHrkRI",
           "thumb": "https://i.ytimg.com/vi/iosJ6WHrkRI/hqdefault.jpg",
-          "views": 912,
+          "views": 913,
           "likes": 11
         }
       ],
@@ -4697,39 +4750,25 @@
       "channel_accent": "#14b8a6",
       "universe": "science",
       "language": "EN"
-    },
-    {
-      "id": "XXVZ5a-ZsCA",
-      "title": "2000年前海底驚現「青銅超級電腦」？30枚精密齒輪領先人類1500年，揭開安提基特拉機械與失落黑科技真相！",
-      "kind": "long",
-      "url": "https://youtu.be/XXVZ5a-ZsCA",
-      "thumb": "https://i.ytimg.com/vi/XXVZ5a-ZsCA/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/XXVZ5a-ZsCA/hqdefault.jpg",
-      "date": "2026-11-26",
-      "duration": "11:45",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "Rcifc6hKi7w",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/Rcifc6hKi7w",
-          "thumb": "https://i.ytimg.com/vi/Rcifc6hKi7w/hqdefault.jpg",
-          "views": 956,
-          "likes": 6
-        }
-      ],
-      "views": 77,
-      "likes": 0,
-      "channel_slug": "mystery_files",
-      "channel_handle": "@SingularityFiles4K",
-      "channel_name": "奇點檔案 4K",
-      "channel_url": "https://www.youtube.com/@SingularityFiles4K",
-      "channel_accent": "#06b6d4",
-      "universe": "science",
-      "language": "ZH"
     }
   ],
   "featured_shorts": [
+    {
+      "id": "PR5RpW4pFx8",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/PR5RpW4pFx8",
+      "thumb": "https://i.ytimg.com/vi/PR5RpW4pFx8/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "Why Losing Deep Sleep After 45 Predicts Dementia Faster Than Sleep Hours (Glymphatic Math)",
+      "date": "2026-12-01",
+      "channel_handle": "@ClearSpanLongevity",
+      "channel_name": "ClearSpan Longevity",
+      "channel_url": "https://www.youtube.com/@ClearSpanLongevity",
+      "channel_accent": "#14b8a6",
+      "universe": "science",
+      "language": "EN"
+    },
     {
       "id": "4jT2WJluG-k",
       "label": "Short A",
@@ -4751,7 +4790,7 @@
       "label": "Short B",
       "url": "https://youtube.com/shorts/YW5kzBiCtWY",
       "thumb": "https://i.ytimg.com/vi/YW5kzBiCtWY/hqdefault.jpg",
-      "views": 57,
+      "views": 58,
       "likes": 1,
       "parent_title": "3 Stealth Dreadnoughts Trap 1 Starship in Saturn's Rings | Saturn Ring Ambush (4K Sci-Fi Movie)",
       "date": "2026-11-30",
@@ -4767,7 +4806,7 @@
       "label": "Short C",
       "url": "https://youtube.com/shorts/vJz6gF1U6k4",
       "thumb": "https://i.ytimg.com/vi/vJz6gF1U6k4/hqdefault.jpg",
-      "views": 46,
+      "views": 45,
       "likes": 0,
       "parent_title": "3 Stealth Dreadnoughts Trap 1 Starship in Saturn's Rings | Saturn Ring Ambush (4K Sci-Fi Movie)",
       "date": "2026-11-30",
@@ -4827,7 +4866,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/Hpnst5mgWmI",
       "thumb": "https://i.ytimg.com/vi/Hpnst5mgWmI/hqdefault.jpg",
-      "views": 10,
+      "views": 18,
       "likes": 0,
       "parent_title": "How Visa & Mastercard Quietly Tax Every Swipe in America ($198B Duopoly Autopsy)",
       "date": "2026-11-30",
@@ -4859,7 +4898,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/EnEe6U9KUDE",
       "thumb": "https://i.ytimg.com/vi/EnEe6U9KUDE/hqdefault.jpg",
-      "views": 0,
+      "views": 28,
       "likes": 0,
       "parent_title": "90年代復古港風粵語男女深情對唱經典回憶殺【蘇晚 × 陸辰】《星海情深》『繁星之中有你相依相伴，歲月長流愛意永不枯乾』【4K動態歌詞MV】",
       "date": "2026-11-30",
@@ -4875,8 +4914,8 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/uj3jZplPYJ4",
       "thumb": "https://i.ytimg.com/vi/uj3jZplPYJ4/hqdefault.jpg",
-      "views": 0,
-      "likes": 0,
+      "views": 44,
+      "likes": 2,
       "parent_title": "絕美高音戲腔一開嗓秒入化境！【青鸞 Qingluan】《霜月孤燈》『霜月照影寒燈影 琵琶弦斷淚滿衣』【4K動態歌詞MV】",
       "date": "2026-11-30",
       "channel_handle": "@StarIsleMusic4K",
@@ -4891,7 +4930,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/8J_B0jCjjtY",
       "thumb": "https://i.ytimg.com/vi/8J_B0jCjjtY/hqdefault.jpg",
-      "views": 36,
+      "views": 59,
       "likes": 0,
       "parent_title": "滄桑煙嗓燃唱中秋問月！【沈墨 Shen Mo】《水調歌頭》『舉杯問長夜明月照千山，縱隔萬重煙水共此一輪寒』【4K動態歌詞MV】",
       "date": "2026-11-30",
@@ -4991,22 +5030,6 @@
       "channel_name": "矽谷美股算帳 SiliconAlpha 4K",
       "channel_url": "https://www.youtube.com/@SiliconAlpha4K",
       "channel_accent": "#22c55e",
-      "universe": "finance",
-      "language": "ZH"
-    },
-    {
-      "id": "Gky-cHjm6tI",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/Gky-cHjm6tI",
-      "thumb": "https://i.ytimg.com/vi/Gky-cHjm6tI/hqdefault.jpg",
-      "views": 24,
-      "likes": 0,
-      "parent_title": "成本15元盲盒毛利竟超台積電與愛馬仕？拆解泡泡瑪特72%暴利與Labubu371億印鈔機！",
-      "date": "2026-11-29",
-      "channel_handle": "@BizAutopsy4K",
-      "channel_name": "商業解剖室 BizAutopsy 4K",
-      "channel_url": "https://www.youtube.com/@BizAutopsy4K",
-      "channel_accent": "#f97316",
       "universe": "finance",
       "language": "ZH"
     }
