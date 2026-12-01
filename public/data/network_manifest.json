@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T18:35:40Z",
+  "generated_at": "2026-12-01T19:20:40Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 12,
-    "long_videos": 147,
+    "long_videos": 148,
     "shorts": 197,
     "mega_movies_and_mixes": 9,
-    "total_public_releases": 344,
+    "total_public_releases": 345,
     "universes": 5,
     "languages": [
       "English",
@@ -99,7 +99,7 @@
       "shorts_count": 8,
       "mega_count": 0,
       "total_releases": 12,
-      "channel_views": 654,
+      "channel_views": 608,
       "subscribers": 3,
       "hero_video": {
         "id": "sJY-tFJloLg",
@@ -295,36 +295,41 @@
         "Mega-Movies",
         "中文原聲"
       ],
-      "long_count": 13,
+      "long_count": 14,
       "shorts_count": 35,
       "mega_count": 2,
-      "total_releases": 48,
-      "channel_views": 4516,
+      "total_releases": 49,
+      "channel_views": 4551,
       "subscribers": 6,
       "hero_video": {
-        "id": "-TDFiNcAovQ",
-        "title": "《凡尘断剑录》【Vol.2 第6-10集超长合集·无缝纯享版】一口气看完！从横扫鸿蒙起源界到一剑定万界永恒！40分钟4K中文原声修仙爽剧大电影",
-        "kind": "mega",
-        "url": "https://youtu.be/-TDFiNcAovQ",
-        "thumb": "https://i.ytimg.com/vi/-TDFiNcAovQ/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/-TDFiNcAovQ/hqdefault.jpg",
-        "date": "",
-        "duration": "40m",
-        "badge": "Vol.2 Mega-Movie",
-        "shorts": [
-          {
-            "id": "UEb6JCW-O40",
-            "label": "Mega Short",
-            "url": "https://youtube.com/shorts/UEb6JCW-O40",
-            "thumb": "https://i.ytimg.com/vi/UEb6JCW-O40/hqdefault.jpg",
-            "views": 34,
-            "likes": 1
-          }
-        ],
-        "views": 6,
+        "id": "F5Ybz4PVjao",
+        "title": "《凡尘断剑录》【第12集】闯九阳星锻古域！清寒小雪双剑淬阳，林玄携双星剑主决战赤金剑圣重铸九阳圣剑！4K中文原声修仙爽剧",
+        "kind": "long",
+        "url": "https://youtu.be/F5Ybz4PVjao",
+        "thumb": "https://i.ytimg.com/vi/F5Ybz4PVjao/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/F5Ybz4PVjao/hqdefault.jpg",
+        "date": "2026-12-01",
+        "duration": "",
+        "badge": "4K Release",
+        "shorts": [],
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "F5Ybz4PVjao",
+          "title": "《凡尘断剑录》【第12集】闯九阳星锻古域！清寒小雪双剑淬阳，林玄携双星剑主决战赤金剑圣重铸九阳圣剑！4K中文原声修仙爽剧",
+          "kind": "long",
+          "url": "https://youtu.be/F5Ybz4PVjao",
+          "thumb": "https://i.ytimg.com/vi/F5Ybz4PVjao/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/F5Ybz4PVjao/hqdefault.jpg",
+          "date": "2026-12-01",
+          "duration": "",
+          "badge": "4K Release",
+          "shorts": [],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "-TDFiNcAovQ",
           "title": "《凡尘断剑录》【Vol.2 第6-10集超长合集·无缝纯享版】一口气看完！从横扫鸿蒙起源界到一剑定万界永恒！40分钟4K中文原声修仙爽剧大电影",
@@ -641,7 +646,7 @@
               "likes": 4
             }
           ],
-          "views": 28,
+          "views": 29,
           "likes": 2
         },
         {
@@ -758,7 +763,7 @@
               "likes": 7
             }
           ],
-          "views": 65,
+          "views": 66,
           "likes": 2
         },
         {
@@ -1089,7 +1094,7 @@
               "likes": 0
             }
           ],
-          "views": 245,
+          "views": 246,
           "likes": 0
         },
         {
@@ -1999,7 +2004,7 @@
       "shorts_count": 5,
       "mega_count": 0,
       "total_releases": 10,
-      "channel_views": 564,
+      "channel_views": 568,
       "subscribers": 2,
       "hero_video": {
         "id": "kUd20izsPZ4",
@@ -2137,7 +2142,7 @@
               "likes": 0
             }
           ],
-          "views": 31,
+          "views": 32,
           "likes": 2
         }
       ]
@@ -2513,7 +2518,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/PR5RpW4pFx8",
             "thumb": "https://i.ytimg.com/vi/PR5RpW4pFx8/hqdefault.jpg",
-            "views": 0,
+            "views": 2,
             "likes": 0
           }
         ],
@@ -2537,7 +2542,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/PR5RpW4pFx8",
               "thumb": "https://i.ytimg.com/vi/PR5RpW4pFx8/hqdefault.jpg",
-              "views": 0,
+              "views": 2,
               "likes": 0
             }
           ],
@@ -2718,7 +2723,7 @@
       "shorts_count": 35,
       "mega_count": 7,
       "total_releases": 70,
-      "channel_views": 7584,
+      "channel_views": 7724,
       "subscribers": 4,
       "hero_video": {
         "id": "e2cYx8Q0_bg",
@@ -2736,11 +2741,11 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/LgV-CYSqnjQ",
             "thumb": "https://i.ytimg.com/vi/LgV-CYSqnjQ/hqdefault.jpg",
-            "views": 1,
-            "likes": 0
+            "views": 35,
+            "likes": 1
           }
         ],
-        "views": 3,
+        "views": 4,
         "likes": 0
       },
       "videos": [
@@ -2760,11 +2765,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/LgV-CYSqnjQ",
               "thumb": "https://i.ytimg.com/vi/LgV-CYSqnjQ/hqdefault.jpg",
-              "views": 1,
-              "likes": 0
+              "views": 35,
+              "likes": 1
             }
           ],
-          "views": 3,
+          "views": 4,
           "likes": 0
         },
         {
@@ -2783,7 +2788,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/EnEe6U9KUDE",
               "thumb": "https://i.ytimg.com/vi/EnEe6U9KUDE/hqdefault.jpg",
-              "views": 48,
+              "views": 52,
               "likes": 0
             }
           ],
@@ -2806,8 +2811,8 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/uj3jZplPYJ4",
               "thumb": "https://i.ytimg.com/vi/uj3jZplPYJ4/hqdefault.jpg",
-              "views": 153,
-              "likes": 3
+              "views": 162,
+              "likes": 5
             }
           ],
           "views": 0,
@@ -2829,7 +2834,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/8J_B0jCjjtY",
               "thumb": "https://i.ytimg.com/vi/8J_B0jCjjtY/hqdefault.jpg",
-              "views": 99,
+              "views": 96,
               "likes": 0
             }
           ],
@@ -3328,7 +3333,7 @@
       "shorts_count": 5,
       "mega_count": 0,
       "total_releases": 10,
-      "channel_views": 3976,
+      "channel_views": 3983,
       "subscribers": 4,
       "hero_video": {
         "id": "aok1wHhk8lE",
@@ -3397,7 +3402,7 @@
               "likes": 0
             }
           ],
-          "views": 29,
+          "views": 30,
           "likes": 0
         },
         {
@@ -3420,7 +3425,7 @@
               "likes": 6
             }
           ],
-          "views": 78,
+          "views": 77,
           "likes": 0
         },
         {
@@ -3566,7 +3571,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/iosJ6WHrkRI",
               "thumb": "https://i.ytimg.com/vi/iosJ6WHrkRI/hqdefault.jpg",
-              "views": 915,
+              "views": 916,
               "likes": 11
             }
           ],
@@ -3681,7 +3686,7 @@
       "cadence_en": "Mon–Fri 4 Daily MVs · Sat Cantonese 1-Hr · Sun Guofeng 1-Hr",
       "cadence_zh": "週一至五 4 支 4K MV · 週六粵語 1 小時 · 週日國風 1 小時",
       "total_releases": 70,
-      "channel_views": 7584,
+      "channel_views": 7724,
       "subscribers": 4,
       "top_video": {
         "id": "0wPee-RYrf0",
@@ -3722,8 +3727,8 @@
       "pitch_zh": "連載原創 4K 東方修仙史詩《凡塵斷劍錄》，每五集推出 40+ 分鐘無縫大電影合輯。",
       "cadence_en": "Mon–Fri · 12:00 CT · Daily 4K Episode + 5-Ep Mega-Movies",
       "cadence_zh": "週一至週五 12:00 CT 日更 · 4K 仙俠正片 + 五集大電影",
-      "total_releases": 48,
-      "channel_views": 4516,
+      "total_releases": 49,
+      "channel_views": 4551,
       "subscribers": 6,
       "top_video": {
         "id": "O-YQvmVYpFs",
@@ -3781,7 +3786,7 @@
       "cadence_en": "Tue / Thu / Sun · 08:40 CT",
       "cadence_zh": "每週二 / 四 / 日 · 08:40 CT",
       "total_releases": 10,
-      "channel_views": 3976,
+      "channel_views": 3983,
       "subscribers": 4,
       "top_video": {
         "id": "NTryfNxmB6A",
@@ -4038,7 +4043,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/iosJ6WHrkRI",
       "thumb": "https://i.ytimg.com/vi/iosJ6WHrkRI/hqdefault.jpg",
-      "views": 915,
+      "views": 916,
       "likes": 11,
       "parent_title": "F-16戰機升空攔截「幽靈航班」！機長離奇失蹤、全機121人沉睡，太陽神522號黑匣揭開空服員最後14分鐘！",
       "date": "2026-11-28",
@@ -4107,6 +4112,27 @@
     }
   ],
   "featured_videos": [
+    {
+      "id": "F5Ybz4PVjao",
+      "title": "《凡尘断剑录》【第12集】闯九阳星锻古域！清寒小雪双剑淬阳，林玄携双星剑主决战赤金剑圣重铸九阳圣剑！4K中文原声修仙爽剧",
+      "kind": "long",
+      "url": "https://youtu.be/F5Ybz4PVjao",
+      "thumb": "https://i.ytimg.com/vi/F5Ybz4PVjao/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/F5Ybz4PVjao/hqdefault.jpg",
+      "date": "2026-12-01",
+      "duration": "",
+      "badge": "4K Release",
+      "shorts": [],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "immortal_cinema",
+      "channel_handle": "@ImmortalCinema4K",
+      "channel_name": "万剑仙侠剧场 · Immortal Cinema 4K",
+      "channel_url": "https://www.youtube.com/@ImmortalCinema4K",
+      "channel_accent": "#c084fc",
+      "universe": "cinema",
+      "language": "ZH"
+    },
     {
       "id": "wlundV-ybBg",
       "title": "Why SpaceX & Nvidia Just Put AI Data Centers in Space",
@@ -4243,7 +4269,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/PR5RpW4pFx8",
           "thumb": "https://i.ytimg.com/vi/PR5RpW4pFx8/hqdefault.jpg",
-          "views": 0,
+          "views": 2,
           "likes": 0
         }
       ],
@@ -4439,11 +4465,11 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/LgV-CYSqnjQ",
           "thumb": "https://i.ytimg.com/vi/LgV-CYSqnjQ/hqdefault.jpg",
-          "views": 1,
-          "likes": 0
+          "views": 35,
+          "likes": 1
         }
       ],
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -4469,7 +4495,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/EnEe6U9KUDE",
           "thumb": "https://i.ytimg.com/vi/EnEe6U9KUDE/hqdefault.jpg",
-          "views": 48,
+          "views": 52,
           "likes": 0
         }
       ],
@@ -4499,8 +4525,8 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/uj3jZplPYJ4",
           "thumb": "https://i.ytimg.com/vi/uj3jZplPYJ4/hqdefault.jpg",
-          "views": 153,
-          "likes": 3
+          "views": 162,
+          "likes": 5
         }
       ],
       "views": 0,
@@ -4713,7 +4739,7 @@
           "likes": 0
         }
       ],
-      "views": 29,
+      "views": 30,
       "likes": 0,
       "channel_slug": "mystery_files",
       "channel_handle": "@SingularityFiles4K",
@@ -4799,7 +4825,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/iosJ6WHrkRI",
           "thumb": "https://i.ytimg.com/vi/iosJ6WHrkRI/hqdefault.jpg",
-          "views": 915,
+          "views": 916,
           "likes": 11
         }
       ],
@@ -4812,36 +4838,6 @@
       "channel_accent": "#64748b",
       "universe": "science",
       "language": "ZH"
-    },
-    {
-      "id": "A1ZfRumWVzo",
-      "title": "Why $1,000,000 Fails the 4% Rule (3-Bucket Test)",
-      "kind": "long",
-      "url": "https://youtu.be/A1ZfRumWVzo",
-      "thumb": "https://i.ytimg.com/vi/A1ZfRumWVzo/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/A1ZfRumWVzo/hqdefault.jpg",
-      "date": "2026-11-27",
-      "duration": "12:10",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "pgDJJuBrR_c",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/pgDJJuBrR_c",
-          "thumb": "https://i.ytimg.com/vi/pgDJJuBrR_c/hqdefault.jpg",
-          "views": 14,
-          "likes": 0
-        }
-      ],
-      "views": 2,
-      "likes": 0,
-      "channel_slug": "clearyield_math",
-      "channel_handle": "@ClearYieldMath",
-      "channel_name": "ClearYield Retirement",
-      "channel_url": "https://www.youtube.com/@ClearYieldMath",
-      "channel_accent": "#10b981",
-      "universe": "finance",
-      "language": "EN"
     }
   ],
   "featured_shorts": [
@@ -4928,7 +4924,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/PR5RpW4pFx8",
       "thumb": "https://i.ytimg.com/vi/PR5RpW4pFx8/hqdefault.jpg",
-      "views": 0,
+      "views": 2,
       "likes": 0,
       "parent_title": "Why Losing Deep Sleep After 45 Predicts Dementia Faster Than Sleep Hours (Glymphatic Math)",
       "date": "2026-12-01",
@@ -5084,8 +5080,8 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/LgV-CYSqnjQ",
       "thumb": "https://i.ytimg.com/vi/LgV-CYSqnjQ/hqdefault.jpg",
-      "views": 1,
-      "likes": 0,
+      "views": 35,
+      "likes": 1,
       "parent_title": "90年代港風情歌天花板！失落銅鑼灣雨夜的破碎感【蘇晚 Su Wan】《痴心錯付》『幾多深情換來孤單背影，轉身之後眼淚濕透霓虹』【4K動態歌詞MV】",
       "date": "2026-11-30",
       "channel_handle": "@StarIsleMusic4K",
@@ -5100,7 +5096,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/EnEe6U9KUDE",
       "thumb": "https://i.ytimg.com/vi/EnEe6U9KUDE/hqdefault.jpg",
-      "views": 48,
+      "views": 52,
       "likes": 0,
       "parent_title": "90年代復古港風粵語男女深情對唱經典回憶殺【蘇晚 × 陸辰】《星海情深》『繁星之中有你相依相伴，歲月長流愛意永不枯乾』【4K動態歌詞MV】",
       "date": "2026-11-30",
@@ -5116,8 +5112,8 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/uj3jZplPYJ4",
       "thumb": "https://i.ytimg.com/vi/uj3jZplPYJ4/hqdefault.jpg",
-      "views": 153,
-      "likes": 3,
+      "views": 162,
+      "likes": 5,
       "parent_title": "絕美高音戲腔一開嗓秒入化境！【青鸞 Qingluan】《霜月孤燈》『霜月照影寒燈影 琵琶弦斷淚滿衣』【4K動態歌詞MV】",
       "date": "2026-11-30",
       "channel_handle": "@StarIsleMusic4K",
