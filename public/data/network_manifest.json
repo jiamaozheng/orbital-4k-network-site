@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T00:41:02Z",
+  "generated_at": "2026-12-01T04:41:03Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 12,
-    "long_videos": 138,
+    "long_videos": 139,
     "shorts": 189,
     "mega_movies_and_mixes": 9,
-    "total_public_releases": 327,
+    "total_public_releases": 328,
     "universes": 5,
     "languages": [
       "English",
@@ -125,7 +125,7 @@
             "label": "Short B",
             "url": "https://youtube.com/shorts/YW5kzBiCtWY",
             "thumb": "https://i.ytimg.com/vi/YW5kzBiCtWY/hqdefault.jpg",
-            "views": 54,
+            "views": 55,
             "likes": 0
           },
           {
@@ -133,11 +133,11 @@
             "label": "Short C",
             "url": "https://youtube.com/shorts/vJz6gF1U6k4",
             "thumb": "https://i.ytimg.com/vi/vJz6gF1U6k4/hqdefault.jpg",
-            "views": 41,
+            "views": 44,
             "likes": 0
           }
         ],
-        "views": 9,
+        "views": 13,
         "likes": 0
       },
       "videos": [
@@ -165,7 +165,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/YW5kzBiCtWY",
               "thumb": "https://i.ytimg.com/vi/YW5kzBiCtWY/hqdefault.jpg",
-              "views": 54,
+              "views": 55,
               "likes": 0
             },
             {
@@ -173,11 +173,11 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/vJz6gF1U6k4",
               "thumb": "https://i.ytimg.com/vi/vJz6gF1U6k4/hqdefault.jpg",
-              "views": 41,
+              "views": 44,
               "likes": 0
             }
           ],
-          "views": 9,
+          "views": 13,
           "likes": 0
         },
         {
@@ -204,7 +204,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/Dp-r1K9jOx4",
               "thumb": "https://i.ytimg.com/vi/Dp-r1K9jOx4/hqdefault.jpg",
-              "views": 103,
+              "views": 105,
               "likes": 5
             },
             {
@@ -239,7 +239,7 @@
               "likes": 2
             }
           ],
-          "views": 140,
+          "views": 143,
           "likes": 3
         },
         {
@@ -262,7 +262,7 @@
               "likes": 2
             }
           ],
-          "views": 57,
+          "views": 58,
           "likes": 0
         }
       ]
@@ -426,7 +426,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/H5H48pgGfss",
               "thumb": "https://i.ytimg.com/vi/H5H48pgGfss/hqdefault.jpg",
-              "views": 80,
+              "views": 81,
               "likes": 2
             },
             {
@@ -465,7 +465,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/c_MjWZWcu-s",
               "thumb": "https://i.ytimg.com/vi/c_MjWZWcu-s/hqdefault.jpg",
-              "views": 19,
+              "views": 21,
               "likes": 2
             },
             {
@@ -481,7 +481,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/DEsd9y73aXY",
               "thumb": "https://i.ytimg.com/vi/DEsd9y73aXY/hqdefault.jpg",
-              "views": 34,
+              "views": 38,
               "likes": 2
             }
           ],
@@ -512,7 +512,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/7kndNAPYlRo",
               "thumb": "https://i.ytimg.com/vi/7kndNAPYlRo/hqdefault.jpg",
-              "views": 66,
+              "views": 67,
               "likes": 3
             },
             {
@@ -520,7 +520,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/zJGYkBncP9s",
               "thumb": "https://i.ytimg.com/vi/zJGYkBncP9s/hqdefault.jpg",
-              "views": 112,
+              "views": 114,
               "likes": 5
             }
           ],
@@ -551,7 +551,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/82s9ikearkk",
               "thumb": "https://i.ytimg.com/vi/82s9ikearkk/hqdefault.jpg",
-              "views": 52,
+              "views": 53,
               "likes": 3
             },
             {
@@ -785,7 +785,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/MP1eefMyFF0",
               "thumb": "https://i.ytimg.com/vi/MP1eefMyFF0/hqdefault.jpg",
-              "views": 31,
+              "views": 32,
               "likes": 2
             },
             {
@@ -858,7 +858,7 @@
             "likes": 0
           }
         ],
-        "views": 6,
+        "views": 7,
         "likes": 0
       },
       "videos": [
@@ -882,7 +882,7 @@
               "likes": 0
             }
           ],
-          "views": 6,
+          "views": 7,
           "likes": 0
         },
         {
@@ -951,7 +951,7 @@
               "likes": 0
             }
           ],
-          "views": 6,
+          "views": 8,
           "likes": 0
         },
         {
@@ -1066,7 +1066,7 @@
               "likes": 0
             }
           ],
-          "views": 243,
+          "views": 244,
           "likes": 0
         },
         {
@@ -1446,7 +1446,7 @@
       "shorts_count": 13,
       "mega_count": 0,
       "total_releases": 26,
-      "channel_views": 308,
+      "channel_views": 319,
       "subscribers": 0,
       "hero_video": {
         "id": "gwNSeG0dJtw",
@@ -1803,7 +1803,7 @@
       "shorts_count": 5,
       "mega_count": 0,
       "total_releases": 10,
-      "channel_views": 65,
+      "channel_views": 69,
       "subscribers": 2,
       "hero_video": {
         "id": "0fP5eNePZvg",
@@ -1937,7 +1937,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/G7QAKBZJNuA",
               "thumb": "https://i.ytimg.com/vi/G7QAKBZJNuA/hqdefault.jpg",
-              "views": 6,
+              "views": 7,
               "likes": 1
             }
           ],
@@ -2068,7 +2068,7 @@
               "likes": 0
             }
           ],
-          "views": 75,
+          "views": 78,
           "likes": 0
         },
         {
@@ -2091,7 +2091,7 @@
               "likes": 0
             }
           ],
-          "views": 30,
+          "views": 31,
           "likes": 2
         }
       ]
@@ -2126,7 +2126,7 @@
       "shorts_count": 4,
       "mega_count": 0,
       "total_releases": 8,
-      "channel_views": 271,
+      "channel_views": 302,
       "subscribers": 2,
       "hero_video": {
         "id": "DU7iRGl3hX8",
@@ -2294,7 +2294,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/Gky-cHjm6tI",
             "thumb": "https://i.ytimg.com/vi/Gky-cHjm6tI/hqdefault.jpg",
-            "views": 22,
+            "views": 23,
             "likes": 0
           }
         ],
@@ -2318,7 +2318,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/Gky-cHjm6tI",
               "thumb": "https://i.ytimg.com/vi/Gky-cHjm6tI/hqdefault.jpg",
-              "views": 22,
+              "views": 23,
               "likes": 0
             }
           ],
@@ -2345,7 +2345,7 @@
               "likes": 1
             }
           ],
-          "views": 61,
+          "views": 62,
           "likes": 0
         },
         {
@@ -2426,7 +2426,7 @@
       "shorts_count": 6,
       "mega_count": 0,
       "total_releases": 12,
-      "channel_views": 287,
+      "channel_views": 303,
       "subscribers": 2,
       "hero_video": {
         "id": "cQRx8RcA1vs",
@@ -2444,7 +2444,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/R206oS4WZfc",
             "thumb": "https://i.ytimg.com/vi/R206oS4WZfc/hqdefault.jpg",
-            "views": 51,
+            "views": 55,
             "likes": 1
           }
         ],
@@ -2468,7 +2468,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/R206oS4WZfc",
               "thumb": "https://i.ytimg.com/vi/R206oS4WZfc/hqdefault.jpg",
-              "views": 51,
+              "views": 55,
               "likes": 1
             }
           ],
@@ -2622,36 +2622,41 @@
         "古詩搖滾",
         "1小時歌單"
       ],
-      "long_count": 32,
+      "long_count": 33,
       "shorts_count": 32,
       "mega_count": 7,
-      "total_releases": 64,
-      "channel_views": 7461,
+      "total_releases": 65,
+      "channel_views": 7584,
       "subscribers": 4,
       "hero_video": {
-        "id": "l6FPS9aUblQ",
-        "title": "滄桑煙嗓燃唱中秋問月！【沈墨 Shen Mo】《水調歌頭》『舉杯問長夜明月照千山，縱隔萬重煙水共此一輪寒』【4K動態歌詞MV】",
+        "id": "l7taGtrhWw0",
+        "title": "絕美高音戲腔一開嗓秒入化境！【青鸞 Qingluan】《霜月孤燈》『霜月照影寒燈影 琵琶弦斷淚滿衣』【4K動態歌詞MV】",
         "kind": "long",
-        "url": "https://youtu.be/l6FPS9aUblQ",
-        "thumb": "https://i.ytimg.com/vi/l6FPS9aUblQ/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/l6FPS9aUblQ/hqdefault.jpg",
+        "url": "https://youtu.be/l7taGtrhWw0",
+        "thumb": "https://i.ytimg.com/vi/l7taGtrhWw0/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/l7taGtrhWw0/hqdefault.jpg",
         "date": "2026-11-30",
-        "duration": "2:41",
-        "badge": "沈墨 Shen Mo",
-        "shorts": [
-          {
-            "id": "8J_B0jCjjtY",
-            "label": "Chorus Short",
-            "url": "https://youtube.com/shorts/8J_B0jCjjtY",
-            "thumb": "https://i.ytimg.com/vi/8J_B0jCjjtY/hqdefault.jpg",
-            "views": 0,
-            "likes": 0
-          }
-        ],
+        "duration": "3:02",
+        "badge": "青鸞 Qingluan",
+        "shorts": [],
         "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "l7taGtrhWw0",
+          "title": "絕美高音戲腔一開嗓秒入化境！【青鸞 Qingluan】《霜月孤燈》『霜月照影寒燈影 琵琶弦斷淚滿衣』【4K動態歌詞MV】",
+          "kind": "long",
+          "url": "https://youtu.be/l7taGtrhWw0",
+          "thumb": "https://i.ytimg.com/vi/l7taGtrhWw0/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/l7taGtrhWw0/hqdefault.jpg",
+          "date": "2026-11-30",
+          "duration": "3:02",
+          "badge": "青鸞 Qingluan",
+          "shorts": [],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "l6FPS9aUblQ",
           "title": "滄桑煙嗓燃唱中秋問月！【沈墨 Shen Mo】《水調歌頭》『舉杯問長夜明月照千山，縱隔萬重煙水共此一輪寒』【4K動態歌詞MV】",
@@ -2668,11 +2673,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/8J_B0jCjjtY",
               "thumb": "https://i.ytimg.com/vi/8J_B0jCjjtY/hqdefault.jpg",
-              "views": 0,
+              "views": 10,
               "likes": 0
             }
           ],
-          "views": 0,
+          "views": 5,
           "likes": 0
         },
         {
@@ -2691,11 +2696,11 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/Pxiiby4aDQw",
               "thumb": "https://i.ytimg.com/vi/Pxiiby4aDQw/hqdefault.jpg",
-              "views": 89,
+              "views": 97,
               "likes": 0
             }
           ],
-          "views": 31,
+          "views": 34,
           "likes": 0
         },
         {
@@ -2741,7 +2746,7 @@
               "likes": 1
             }
           ],
-          "views": 2,
+          "views": 3,
           "likes": 0
         },
         {
@@ -2764,7 +2769,7 @@
               "likes": 0
             }
           ],
-          "views": 7,
+          "views": 8,
           "likes": 0
         },
         {
@@ -2829,7 +2834,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/MKhORskSro0",
               "thumb": "https://i.ytimg.com/vi/MKhORskSro0/hqdefault.jpg",
-              "views": 60,
+              "views": 61,
               "likes": 0
             }
           ],
@@ -2875,7 +2880,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/8aBNEe6Vtn4",
               "thumb": "https://i.ytimg.com/vi/8aBNEe6Vtn4/hqdefault.jpg",
-              "views": 13,
+              "views": 15,
               "likes": 0
             }
           ],
@@ -2925,7 +2930,7 @@
               "likes": 1
             }
           ],
-          "views": 5,
+          "views": 6,
           "likes": 1
         },
         {
@@ -2944,7 +2949,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/dbzmog8lUMM",
               "thumb": "https://i.ytimg.com/vi/dbzmog8lUMM/hqdefault.jpg",
-              "views": 284,
+              "views": 285,
               "likes": 2
             }
           ],
@@ -3105,7 +3110,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/TIcA0FsyprI",
               "thumb": "https://i.ytimg.com/vi/TIcA0FsyprI/hqdefault.jpg",
-              "views": 524,
+              "views": 525,
               "likes": 7
             }
           ],
@@ -3132,7 +3137,7 @@
               "likes": 3
             }
           ],
-          "views": 21,
+          "views": 22,
           "likes": 1
         },
         {
@@ -3179,29 +3184,6 @@
             }
           ],
           "views": 2,
-          "likes": 0
-        },
-        {
-          "id": "NpXuIGbWwT8",
-          "title": "90年代復古港風男女深情對唱，回憶殺瞬間破防【蘇晚 × 陸辰】《歲月如詩》『幾許風雨相依，無悔今生愛你』【4K動態歌詞MV】",
-          "kind": "long",
-          "url": "https://youtu.be/NpXuIGbWwT8",
-          "thumb": "https://i.ytimg.com/vi/NpXuIGbWwT8/maxresdefault.jpg",
-          "thumb_fallback": "https://i.ytimg.com/vi/NpXuIGbWwT8/hqdefault.jpg",
-          "date": "2026-11-23",
-          "duration": "3:03",
-          "badge": "蘇晚 × 陸辰",
-          "shorts": [
-            {
-              "id": "OGTNlSIAKvA",
-              "label": "Chorus Short",
-              "url": "https://youtube.com/shorts/OGTNlSIAKvA",
-              "thumb": "https://i.ytimg.com/vi/OGTNlSIAKvA/hqdefault.jpg",
-              "views": 65,
-              "likes": 1
-            }
-          ],
-          "views": 31,
           "likes": 0
         }
       ]
@@ -3258,7 +3240,7 @@
             "likes": 0
           }
         ],
-        "views": 16,
+        "views": 18,
         "likes": 0
       },
       "videos": [
@@ -3282,7 +3264,7 @@
               "likes": 0
             }
           ],
-          "views": 16,
+          "views": 18,
           "likes": 0
         },
         {
@@ -3386,7 +3368,7 @@
       "shorts_count": 4,
       "mega_count": 0,
       "total_releases": 8,
-      "channel_views": 1176,
+      "channel_views": 1314,
       "subscribers": 1,
       "hero_video": {
         "id": "1L7Ix4sCGGQ",
@@ -3404,7 +3386,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/zcB7zzCjnU8",
             "thumb": "https://i.ytimg.com/vi/zcB7zzCjnU8/hqdefault.jpg",
-            "views": 9,
+            "views": 16,
             "likes": 0
           }
         ],
@@ -3428,7 +3410,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/zcB7zzCjnU8",
               "thumb": "https://i.ytimg.com/vi/zcB7zzCjnU8/hqdefault.jpg",
-              "views": 9,
+              "views": 16,
               "likes": 0
             }
           ],
@@ -3451,7 +3433,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/iosJ6WHrkRI",
               "thumb": "https://i.ytimg.com/vi/iosJ6WHrkRI/hqdefault.jpg",
-              "views": 906,
+              "views": 908,
               "likes": 11
             }
           ],
@@ -3497,11 +3479,11 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/aBw1B3M8T2E",
               "thumb": "https://i.ytimg.com/vi/aBw1B3M8T2E/hqdefault.jpg",
-              "views": 56,
+              "views": 57,
               "likes": 0
             }
           ],
-          "views": 135,
+          "views": 136,
           "likes": 0
         }
       ]
@@ -3565,8 +3547,8 @@
       "pitch_zh": "固定歌手宇宙打造 90 年代港風粵語、絕美國風戲腔與古詩搖滾 4K 動態歌詞 MV，週末推出 1 小時無間斷金曲。",
       "cadence_en": "Mon–Fri 4 Daily MVs · Sat Cantonese 1-Hr · Sun Guofeng 1-Hr",
       "cadence_zh": "週一至五 4 支 4K MV · 週六粵語 1 小時 · 週日國風 1 小時",
-      "total_releases": 64,
-      "channel_views": 7461,
+      "total_releases": 65,
+      "channel_views": 7584,
       "subscribers": 4,
       "top_video": {
         "id": "0wPee-RYrf0",
@@ -3634,7 +3616,7 @@
             "label": "Short B",
             "url": "https://youtube.com/shorts/MP1eefMyFF0",
             "thumb": "https://i.ytimg.com/vi/MP1eefMyFF0/hqdefault.jpg",
-            "views": 31,
+            "views": 32,
             "likes": 2
           },
           {
@@ -3838,7 +3820,7 @@
           "likes": 2
         }
       ],
-      "views": 140,
+      "views": 143,
       "likes": 3,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -3865,11 +3847,11 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/aBw1B3M8T2E",
           "thumb": "https://i.ytimg.com/vi/aBw1B3M8T2E/hqdefault.jpg",
-          "views": 56,
+          "views": 57,
           "likes": 0
         }
       ],
-      "views": 135,
+      "views": 136,
       "likes": 0,
       "channel_slug": "blackbox_files",
       "channel_handle": "@BlackBoxFiles4K",
@@ -3923,7 +3905,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/iosJ6WHrkRI",
       "thumb": "https://i.ytimg.com/vi/iosJ6WHrkRI/hqdefault.jpg",
-      "views": 906,
+      "views": 908,
       "likes": 11,
       "parent_title": "F-16戰機升空攔截「幽靈航班」！機長離奇失蹤、全機121人沉睡，太陽神522號黑匣揭開空服員最後14分鐘！",
       "date": "2026-11-28",
@@ -4016,7 +3998,7 @@
           "label": "Short B",
           "url": "https://youtube.com/shorts/YW5kzBiCtWY",
           "thumb": "https://i.ytimg.com/vi/YW5kzBiCtWY/hqdefault.jpg",
-          "views": 54,
+          "views": 55,
           "likes": 0
         },
         {
@@ -4024,11 +4006,11 @@
           "label": "Short C",
           "url": "https://youtube.com/shorts/vJz6gF1U6k4",
           "thumb": "https://i.ytimg.com/vi/vJz6gF1U6k4/hqdefault.jpg",
-          "views": 41,
+          "views": 44,
           "likes": 0
         }
       ],
-      "views": 9,
+      "views": 13,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -4058,7 +4040,7 @@
           "likes": 0
         }
       ],
-      "views": 6,
+      "views": 7,
       "likes": 0,
       "channel_slug": "cyber_orbit",
       "channel_handle": "@CyberAndOrbit",
@@ -4129,6 +4111,27 @@
       "language": "EN"
     },
     {
+      "id": "l7taGtrhWw0",
+      "title": "絕美高音戲腔一開嗓秒入化境！【青鸞 Qingluan】《霜月孤燈》『霜月照影寒燈影 琵琶弦斷淚滿衣』【4K動態歌詞MV】",
+      "kind": "long",
+      "url": "https://youtu.be/l7taGtrhWw0",
+      "thumb": "https://i.ytimg.com/vi/l7taGtrhWw0/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/l7taGtrhWw0/hqdefault.jpg",
+      "date": "2026-11-30",
+      "duration": "3:02",
+      "badge": "青鸞 Qingluan",
+      "shorts": [],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "star_isle_music",
+      "channel_handle": "@StarIsleMusic4K",
+      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
+      "channel_accent": "#f59e0b",
+      "universe": "music",
+      "language": "ZH"
+    },
+    {
       "id": "l6FPS9aUblQ",
       "title": "滄桑煙嗓燃唱中秋問月！【沈墨 Shen Mo】《水調歌頭》『舉杯問長夜明月照千山，縱隔萬重煙水共此一輪寒』【4K動態歌詞MV】",
       "kind": "long",
@@ -4144,11 +4147,11 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/8J_B0jCjjtY",
           "thumb": "https://i.ytimg.com/vi/8J_B0jCjjtY/hqdefault.jpg",
-          "views": 0,
+          "views": 10,
           "likes": 0
         }
       ],
-      "views": 0,
+      "views": 5,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -4174,7 +4177,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/zcB7zzCjnU8",
           "thumb": "https://i.ytimg.com/vi/zcB7zzCjnU8/hqdefault.jpg",
-          "views": 9,
+          "views": 16,
           "likes": 0
         }
       ],
@@ -4204,11 +4207,11 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/Pxiiby4aDQw",
           "thumb": "https://i.ytimg.com/vi/Pxiiby4aDQw/hqdefault.jpg",
-          "views": 89,
+          "views": 97,
           "likes": 0
         }
       ],
-      "views": 31,
+      "views": 34,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -4324,7 +4327,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/Gky-cHjm6tI",
           "thumb": "https://i.ytimg.com/vi/Gky-cHjm6tI/hqdefault.jpg",
-          "views": 22,
+          "views": 23,
           "likes": 0
         }
       ],
@@ -4354,7 +4357,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/R206oS4WZfc",
           "thumb": "https://i.ytimg.com/vi/R206oS4WZfc/hqdefault.jpg",
-          "views": 51,
+          "views": 55,
           "likes": 1
         }
       ],
@@ -4388,7 +4391,7 @@
           "likes": 0
         }
       ],
-      "views": 16,
+      "views": 18,
       "likes": 0,
       "channel_slug": "mystery_files",
       "channel_handle": "@SingularityFiles4K",
@@ -4396,36 +4399,6 @@
       "channel_url": "https://www.youtube.com/@SingularityFiles4K",
       "channel_accent": "#06b6d4",
       "universe": "science",
-      "language": "ZH"
-    },
-    {
-      "id": "-IJnLRgw1jg",
-      "title": "【深夜粵語歌單 · 1小時無損循環】前奏一響瞬間回到90年代香港雨夜🌧️ 當背景音樂聽到第一首直接淪陷｜《歲月如詩》《霧散霓虹》港風獨唱×對唱｜讀書工作開車BGM",
-      "kind": "mega",
-      "url": "https://youtu.be/-IJnLRgw1jg",
-      "thumb": "https://i.ytimg.com/vi/-IJnLRgw1jg/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/-IJnLRgw1jg/hqdefault.jpg",
-      "date": "2026-11-28",
-      "duration": "~60 min",
-      "badge": "1-Hr Mix",
-      "shorts": [
-        {
-          "id": "Smenfps5kUw",
-          "label": "Short",
-          "url": "https://youtube.com/shorts/Smenfps5kUw",
-          "thumb": "https://i.ytimg.com/vi/Smenfps5kUw/hqdefault.jpg",
-          "views": 173,
-          "likes": 0
-        }
-      ],
-      "views": 12,
-      "likes": 0,
-      "channel_slug": "star_isle_music",
-      "channel_handle": "@StarIsleMusic4K",
-      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
-      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
-      "channel_accent": "#f59e0b",
-      "universe": "music",
       "language": "ZH"
     },
     {
@@ -4538,7 +4511,7 @@
           "likes": 1
         }
       ],
-      "views": 61,
+      "views": 62,
       "likes": 0,
       "channel_slug": "biz_autopsy_zh",
       "channel_handle": "@BizAutopsy4K",
@@ -4564,7 +4537,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/iosJ6WHrkRI",
           "thumb": "https://i.ytimg.com/vi/iosJ6WHrkRI/hqdefault.jpg",
-          "views": 906,
+          "views": 908,
           "likes": 11
         }
       ],
@@ -4751,7 +4724,7 @@
       "label": "Short B",
       "url": "https://youtube.com/shorts/YW5kzBiCtWY",
       "thumb": "https://i.ytimg.com/vi/YW5kzBiCtWY/hqdefault.jpg",
-      "views": 54,
+      "views": 55,
       "likes": 0,
       "parent_title": "3 Stealth Dreadnoughts Trap 1 Starship in Saturn's Rings | Saturn Ring Ambush (4K Sci-Fi Movie)",
       "date": "2026-11-30",
@@ -4767,7 +4740,7 @@
       "label": "Short C",
       "url": "https://youtube.com/shorts/vJz6gF1U6k4",
       "thumb": "https://i.ytimg.com/vi/vJz6gF1U6k4/hqdefault.jpg",
-      "views": 41,
+      "views": 44,
       "likes": 0,
       "parent_title": "3 Stealth Dreadnoughts Trap 1 Starship in Saturn's Rings | Saturn Ring Ambush (4K Sci-Fi Movie)",
       "date": "2026-11-30",
@@ -4859,7 +4832,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/8J_B0jCjjtY",
       "thumb": "https://i.ytimg.com/vi/8J_B0jCjjtY/hqdefault.jpg",
-      "views": 0,
+      "views": 10,
       "likes": 0,
       "parent_title": "滄桑煙嗓燃唱中秋問月！【沈墨 Shen Mo】《水調歌頭》『舉杯問長夜明月照千山，縱隔萬重煙水共此一輪寒』【4K動態歌詞MV】",
       "date": "2026-11-30",
@@ -4875,7 +4848,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/zcB7zzCjnU8",
       "thumb": "https://i.ytimg.com/vi/zcB7zzCjnU8/hqdefault.jpg",
-      "views": 9,
+      "views": 16,
       "likes": 0,
       "parent_title": "兩架超音速戰機跟丟劫機犯！波音727萬呎暴風雨開尾門跳傘，55年後一條領帶微粒竟鎖定波音內鬼？D.B.庫珀懸案！",
       "date": "2026-11-30",
@@ -4967,7 +4940,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/Gky-cHjm6tI",
       "thumb": "https://i.ytimg.com/vi/Gky-cHjm6tI/hqdefault.jpg",
-      "views": 22,
+      "views": 23,
       "likes": 0,
       "parent_title": "成本15元盲盒毛利竟超台積電與愛馬仕？拆解泡泡瑪特72%暴利與Labubu371億印鈔機！",
       "date": "2026-11-29",
@@ -4983,7 +4956,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/R206oS4WZfc",
       "thumb": "https://i.ytimg.com/vi/R206oS4WZfc/hqdefault.jpg",
-      "views": 51,
+      "views": 55,
       "likes": 1,
       "parent_title": "Why 'Normal' Creatinine Misses Kidney Aging After 45 (Cystatin C, eGFR & uACR Math)",
       "date": "2026-11-29",
@@ -4999,7 +4972,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/Pxiiby4aDQw",
       "thumb": "https://i.ytimg.com/vi/Pxiiby4aDQw/hqdefault.jpg",
-      "views": 89,
+      "views": 97,
       "likes": 0,
       "parent_title": "【國風戲腔×古詩搖滾 · 1小時無損歌單】戲腔一開頭皮發麻🔥 千古名篇《滿江紅》《青玉案》不間斷循環｜讀書工作開車超燃BGM【4K動態MV】",
       "date": "2026-11-29",
