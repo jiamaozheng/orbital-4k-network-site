@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T14:45:01Z",
+  "generated_at": "2026-12-02T15:00:00Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 12,
-    "long_videos": 156,
-    "shorts": 208,
+    "long_videos": 158,
+    "shorts": 210,
     "mega_movies_and_mixes": 11,
-    "total_public_releases": 364,
+    "total_public_releases": 368,
     "universes": 5,
     "languages": [
       "English",
@@ -387,7 +387,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/JrNibrQk2cg",
               "thumb": "https://i.ytimg.com/vi/JrNibrQk2cg/hqdefault.jpg",
-              "views": 23,
+              "views": 22,
               "likes": 2
             },
             {
@@ -504,7 +504,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/c_MjWZWcu-s",
               "thumb": "https://i.ytimg.com/vi/c_MjWZWcu-s/hqdefault.jpg",
-              "views": 27,
+              "views": 26,
               "likes": 2
             },
             {
@@ -563,7 +563,7 @@
               "likes": 5
             }
           ],
-          "views": 51,
+          "views": 50,
           "likes": 2
         },
         {
@@ -871,36 +871,59 @@
         "Starship",
         "Daily News"
       ],
-      "long_count": 46,
-      "shorts_count": 70,
+      "long_count": 47,
+      "shorts_count": 71,
       "mega_count": 0,
-      "total_releases": 116,
+      "total_releases": 118,
       "channel_views": 23897,
       "subscribers": 38,
       "hero_video": {
-        "id": "wlundV-ybBg",
-        "title": "Why SpaceX & Nvidia Just Put AI Data Centers in Space",
+        "id": "Ji8WMG5u1tQ",
+        "title": "Why Tesla Surged to $424 While SpaceX Slipped?",
         "kind": "long",
-        "url": "https://youtu.be/wlundV-ybBg",
-        "thumb": "https://i.ytimg.com/vi/wlundV-ybBg/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/wlundV-ybBg/hqdefault.jpg",
-        "date": "2026-12-01",
-        "duration": "13:38",
+        "url": "https://youtu.be/Ji8WMG5u1tQ",
+        "thumb": "https://i.ytimg.com/vi/Ji8WMG5u1tQ/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/Ji8WMG5u1tQ/hqdefault.jpg",
+        "date": "2026-12-02",
+        "duration": "12:29",
         "badge": "Daily 4K Briefing",
         "shorts": [
           {
-            "id": "-20UvXDVLUc",
+            "id": "tTkjLPshU84",
             "label": "Short 1",
-            "url": "https://youtube.com/shorts/-20UvXDVLUc",
-            "thumb": "https://i.ytimg.com/vi/-20UvXDVLUc/hqdefault.jpg",
+            "url": "https://youtube.com/shorts/tTkjLPshU84",
+            "thumb": "https://i.ytimg.com/vi/tTkjLPshU84/hqdefault.jpg",
             "views": 0,
             "likes": 0
           }
         ],
-        "views": 4,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "Ji8WMG5u1tQ",
+          "title": "Why Tesla Surged to $424 While SpaceX Slipped?",
+          "kind": "long",
+          "url": "https://youtu.be/Ji8WMG5u1tQ",
+          "thumb": "https://i.ytimg.com/vi/Ji8WMG5u1tQ/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/Ji8WMG5u1tQ/hqdefault.jpg",
+          "date": "2026-12-02",
+          "duration": "12:29",
+          "badge": "Daily 4K Briefing",
+          "shorts": [
+            {
+              "id": "tTkjLPshU84",
+              "label": "Short 1",
+              "url": "https://youtube.com/shorts/tTkjLPshU84",
+              "thumb": "https://i.ytimg.com/vi/tTkjLPshU84/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "wlundV-ybBg",
           "title": "Why SpaceX & Nvidia Just Put AI Data Centers in Space",
@@ -1429,29 +1452,6 @@
           ],
           "views": 322,
           "likes": 3
-        },
-        {
-          "id": "1UjIudrytSY",
-          "title": "Is Tesla Safer Than a Human? Real FSD Crash Data vs Humans",
-          "kind": "long",
-          "url": "https://youtu.be/1UjIudrytSY",
-          "thumb": "https://i.ytimg.com/vi/1UjIudrytSY/maxresdefault.jpg",
-          "thumb_fallback": "https://i.ytimg.com/vi/1UjIudrytSY/hqdefault.jpg",
-          "date": "2026-11-16",
-          "duration": "10:51",
-          "badge": "Daily 4K Briefing",
-          "shorts": [
-            {
-              "id": "OwCPLsS1WPI",
-              "label": "Short 1",
-              "url": "https://youtube.com/shorts/OwCPLsS1WPI",
-              "thumb": "https://i.ytimg.com/vi/OwCPLsS1WPI/hqdefault.jpg",
-              "views": 136,
-              "likes": 2
-            }
-          ],
-          "views": 253,
-          "likes": 2
         }
       ]
     },
@@ -1481,36 +1481,59 @@
         "Private Equity",
         "Economics"
       ],
-      "long_count": 14,
-      "shorts_count": 14,
+      "long_count": 15,
+      "shorts_count": 15,
       "mega_count": 0,
-      "total_releases": 28,
+      "total_releases": 30,
       "channel_views": 352,
       "subscribers": 0,
       "hero_video": {
-        "id": "S1JJJKWQ-LQ",
-        "title": "Why American Hospital Bills Cost 10x More (The $75.6B HCA & Chargemaster Autopsy)",
+        "id": "lzb_4R3QXO0",
+        "title": "How Two Secret Giants Own Every Travel Site (The $41.7B Booking & Expedia Autopsy)",
         "kind": "long",
-        "url": "https://youtu.be/S1JJJKWQ-LQ",
-        "thumb": "https://i.ytimg.com/vi/S1JJJKWQ-LQ/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/S1JJJKWQ-LQ/hqdefault.jpg",
-        "date": "2026-12-01",
-        "duration": "13:41",
+        "url": "https://youtu.be/lzb_4R3QXO0",
+        "thumb": "https://i.ytimg.com/vi/lzb_4R3QXO0/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/lzb_4R3QXO0/hqdefault.jpg",
+        "date": "2026-12-02",
+        "duration": "13:00",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "I7OsmZLDpM8",
+            "id": "O7itq6HYAks",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/I7OsmZLDpM8",
-            "thumb": "https://i.ytimg.com/vi/I7OsmZLDpM8/hqdefault.jpg",
-            "views": 5,
+            "url": "https://youtube.com/shorts/O7itq6HYAks",
+            "thumb": "https://i.ytimg.com/vi/O7itq6HYAks/hqdefault.jpg",
+            "views": 0,
             "likes": 0
           }
         ],
-        "views": 1,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "lzb_4R3QXO0",
+          "title": "How Two Secret Giants Own Every Travel Site (The $41.7B Booking & Expedia Autopsy)",
+          "kind": "long",
+          "url": "https://youtu.be/lzb_4R3QXO0",
+          "thumb": "https://i.ytimg.com/vi/lzb_4R3QXO0/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/lzb_4R3QXO0/hqdefault.jpg",
+          "date": "2026-12-02",
+          "duration": "13:00",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "O7itq6HYAks",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/O7itq6HYAks",
+              "thumb": "https://i.ytimg.com/vi/O7itq6HYAks/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "S1JJJKWQ-LQ",
           "title": "Why American Hospital Bills Cost 10x More (The $75.6B HCA & Chargemaster Autopsy)",
@@ -1527,7 +1550,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/I7OsmZLDpM8",
               "thumb": "https://i.ytimg.com/vi/I7OsmZLDpM8/hqdefault.jpg",
-              "views": 5,
+              "views": 10,
               "likes": 0
             }
           ],
@@ -1646,7 +1669,7 @@
               "likes": 0
             }
           ],
-          "views": 14,
+          "views": 15,
           "likes": 0
         },
         {
@@ -1883,7 +1906,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/NyWChUg23ds",
             "thumb": "https://i.ytimg.com/vi/NyWChUg23ds/hqdefault.jpg",
-            "views": 0,
+            "views": 3,
             "likes": 0
           }
         ],
@@ -1907,7 +1930,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/NyWChUg23ds",
               "thumb": "https://i.ytimg.com/vi/NyWChUg23ds/hqdefault.jpg",
-              "views": 0,
+              "views": 3,
               "likes": 0
             }
           ],
@@ -2798,7 +2821,7 @@
             "label": "Short",
             "url": "https://youtube.com/shorts/emGDg4LaSOY",
             "thumb": "https://i.ytimg.com/vi/emGDg4LaSOY/hqdefault.jpg",
-            "views": 37,
+            "views": 26,
             "likes": 2
           }
         ],
@@ -2822,7 +2845,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/emGDg4LaSOY",
               "thumb": "https://i.ytimg.com/vi/emGDg4LaSOY/hqdefault.jpg",
-              "views": 37,
+              "views": 26,
               "likes": 2
             }
           ],
@@ -2868,7 +2891,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/LZ_e-cEcZH8",
               "thumb": "https://i.ytimg.com/vi/LZ_e-cEcZH8/hqdefault.jpg",
-              "views": 0,
+              "views": 1,
               "likes": 0
             }
           ],
@@ -2914,7 +2937,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/jjFj3mNbv_U",
               "thumb": "https://i.ytimg.com/vi/jjFj3mNbv_U/hqdefault.jpg",
-              "views": 87,
+              "views": 90,
               "likes": 3
             }
           ],
@@ -2937,8 +2960,8 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/dawegnqZ8xk",
               "thumb": "https://i.ytimg.com/vi/dawegnqZ8xk/hqdefault.jpg",
-              "views": 91,
-              "likes": 2
+              "views": 81,
+              "likes": 1
             }
           ],
           "views": 3,
@@ -2960,7 +2983,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/LgV-CYSqnjQ",
               "thumb": "https://i.ytimg.com/vi/LgV-CYSqnjQ/hqdefault.jpg",
-              "views": 91,
+              "views": 95,
               "likes": 3
             }
           ],
@@ -3328,7 +3351,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/ZUhIK6Yi3wg",
               "thumb": "https://i.ytimg.com/vi/ZUhIK6Yi3wg/hqdefault.jpg",
-              "views": 209,
+              "views": 210,
               "likes": 2
             }
           ],
@@ -3524,7 +3547,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/WQ41RKVXdNc",
               "thumb": "https://i.ytimg.com/vi/WQ41RKVXdNc/hqdefault.jpg",
-              "views": 1236,
+              "views": 1237,
               "likes": 17
             }
           ],
@@ -3581,7 +3604,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/WkOm3ZNb2u8",
             "thumb": "https://i.ytimg.com/vi/WkOm3ZNb2u8/hqdefault.jpg",
-            "views": 1,
+            "views": 2,
             "likes": 0
           }
         ],
@@ -3605,7 +3628,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/WkOm3ZNb2u8",
               "thumb": "https://i.ytimg.com/vi/WkOm3ZNb2u8/hqdefault.jpg",
-              "views": 1,
+              "views": 2,
               "likes": 0
             }
           ],
@@ -3723,7 +3746,7 @@
       "pitch_zh": "機構級 Tesla / SpaceX 每日工程與監管檔案追蹤，搭配每週六美股深度量化解析。",
       "cadence_en": "Daily 08:02 CT + Sat 09:50 CT $TSLA / $SPCX Deep Dive",
       "cadence_zh": "每日 08:02 CT 日更 + 週六 09:50 CT 美股深度研報",
-      "total_releases": 116,
+      "total_releases": 118,
       "channel_views": 23897,
       "subscribers": 38,
       "top_video": {
@@ -3884,7 +3907,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/WQ41RKVXdNc",
             "thumb": "https://i.ytimg.com/vi/WQ41RKVXdNc/hqdefault.jpg",
-            "views": 1236,
+            "views": 1237,
             "likes": 17
           }
         ],
@@ -3972,7 +3995,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/WQ41RKVXdNc",
           "thumb": "https://i.ytimg.com/vi/WQ41RKVXdNc/hqdefault.jpg",
-          "views": 1236,
+          "views": 1237,
           "likes": 17
         }
       ],
@@ -4103,7 +4126,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/WQ41RKVXdNc",
       "thumb": "https://i.ytimg.com/vi/WQ41RKVXdNc/hqdefault.jpg",
-      "views": 1236,
+      "views": 1237,
       "likes": 17,
       "parent_title": "太陽系邊緣驚現「五萬度火牆」？航海家號飛出245億公里傳回詭異數據，揭開費米悖論與地球被保護真相！",
       "date": "2026-11-23",
@@ -4224,7 +4247,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/emGDg4LaSOY",
           "thumb": "https://i.ytimg.com/vi/emGDg4LaSOY/hqdefault.jpg",
-          "views": 37,
+          "views": 26,
           "likes": 2
         }
       ],
@@ -4269,6 +4292,66 @@
       "language": "ZH"
     },
     {
+      "id": "Ji8WMG5u1tQ",
+      "title": "Why Tesla Surged to $424 While SpaceX Slipped?",
+      "kind": "long",
+      "url": "https://youtu.be/Ji8WMG5u1tQ",
+      "thumb": "https://i.ytimg.com/vi/Ji8WMG5u1tQ/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/Ji8WMG5u1tQ/hqdefault.jpg",
+      "date": "2026-12-02",
+      "duration": "12:29",
+      "badge": "Daily 4K Briefing",
+      "shorts": [
+        {
+          "id": "tTkjLPshU84",
+          "label": "Short 1",
+          "url": "https://youtube.com/shorts/tTkjLPshU84",
+          "thumb": "https://i.ytimg.com/vi/tTkjLPshU84/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "cyber_orbit",
+      "channel_handle": "@CyberAndOrbit",
+      "channel_name": "Cyber & Orbit",
+      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
+      "channel_accent": "#38bdf8",
+      "universe": "tech",
+      "language": "EN"
+    },
+    {
+      "id": "lzb_4R3QXO0",
+      "title": "How Two Secret Giants Own Every Travel Site (The $41.7B Booking & Expedia Autopsy)",
+      "kind": "long",
+      "url": "https://youtu.be/lzb_4R3QXO0",
+      "thumb": "https://i.ytimg.com/vi/lzb_4R3QXO0/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/lzb_4R3QXO0/hqdefault.jpg",
+      "date": "2026-12-02",
+      "duration": "13:00",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "O7itq6HYAks",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/O7itq6HYAks",
+          "thumb": "https://i.ytimg.com/vi/O7itq6HYAks/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "margin_autopsy",
+      "channel_handle": "@MarginAutopsy4K",
+      "channel_name": "Margin Autopsy",
+      "channel_url": "https://www.youtube.com/@MarginAutopsy4K",
+      "channel_accent": "#ef4444",
+      "universe": "finance",
+      "language": "EN"
+    },
+    {
       "id": "-rPI6nT2Bd4",
       "title": "SCHD vs JEPI vs JEPQ vs SGOV: $1,000,000 After-Tax Math",
       "kind": "long",
@@ -4284,7 +4367,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/NyWChUg23ds",
           "thumb": "https://i.ytimg.com/vi/NyWChUg23ds/hqdefault.jpg",
-          "views": 0,
+          "views": 3,
           "likes": 0
         }
       ],
@@ -4314,7 +4397,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/LZ_e-cEcZH8",
           "thumb": "https://i.ytimg.com/vi/LZ_e-cEcZH8/hqdefault.jpg",
-          "views": 0,
+          "views": 1,
           "likes": 0
         }
       ],
@@ -4344,7 +4427,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/WkOm3ZNb2u8",
           "thumb": "https://i.ytimg.com/vi/WkOm3ZNb2u8/hqdefault.jpg",
-          "views": 1,
+          "views": 2,
           "likes": 0
         }
       ],
@@ -4404,7 +4487,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/I7OsmZLDpM8",
           "thumb": "https://i.ytimg.com/vi/I7OsmZLDpM8/hqdefault.jpg",
-          "views": 5,
+          "views": 10,
           "likes": 0
         }
       ],
@@ -4705,66 +4788,6 @@
       "language": "ZH"
     },
     {
-      "id": "AFiSE2RbUrk",
-      "title": "Why Tesla Just Registered 1,107 Cybercabs in Texas",
-      "kind": "long",
-      "url": "https://youtu.be/AFiSE2RbUrk",
-      "thumb": "https://i.ytimg.com/vi/AFiSE2RbUrk/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/AFiSE2RbUrk/hqdefault.jpg",
-      "date": "2026-11-29",
-      "duration": "15:03",
-      "badge": "Daily 4K Briefing",
-      "shorts": [
-        {
-          "id": "1QN1fs5zMHE",
-          "label": "Short 1",
-          "url": "https://youtube.com/shorts/1QN1fs5zMHE",
-          "thumb": "https://i.ytimg.com/vi/1QN1fs5zMHE/hqdefault.jpg",
-          "views": 5,
-          "likes": 0
-        }
-      ],
-      "views": 10,
-      "likes": 0,
-      "channel_slug": "cyber_orbit",
-      "channel_handle": "@CyberAndOrbit",
-      "channel_name": "Cyber & Orbit",
-      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
-      "channel_accent": "#38bdf8",
-      "universe": "tech",
-      "language": "EN"
-    },
-    {
-      "id": "3vimLG-F-yM",
-      "title": "Why Airlines Are Actually Credit Card Banks (The $25B Frequent Flyer Monopoly)",
-      "kind": "long",
-      "url": "https://youtu.be/3vimLG-F-yM",
-      "thumb": "https://i.ytimg.com/vi/3vimLG-F-yM/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/3vimLG-F-yM/hqdefault.jpg",
-      "date": "2026-11-29",
-      "duration": "13:11",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "T__c_Hu3AdA",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/T__c_Hu3AdA",
-          "thumb": "https://i.ytimg.com/vi/T__c_Hu3AdA/hqdefault.jpg",
-          "views": 4,
-          "likes": 0
-        }
-      ],
-      "views": 1,
-      "likes": 0,
-      "channel_slug": "margin_autopsy",
-      "channel_handle": "@MarginAutopsy4K",
-      "channel_name": "Margin Autopsy",
-      "channel_url": "https://www.youtube.com/@MarginAutopsy4K",
-      "channel_accent": "#ef4444",
-      "universe": "finance",
-      "language": "EN"
-    },
-    {
       "id": "DU7iRGl3hX8",
       "title": "特斯拉 TSLA 1.47 兆估值貴爆了嗎？拆解 Q3 財報、33% 儲能毛利、Cybercab 與 TSLY 陷阱算帳！",
       "kind": "long",
@@ -4947,11 +4970,43 @@
   ],
   "featured_shorts": [
     {
+      "id": "tTkjLPshU84",
+      "label": "Short 1",
+      "url": "https://youtube.com/shorts/tTkjLPshU84",
+      "thumb": "https://i.ytimg.com/vi/tTkjLPshU84/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "Why Tesla Surged to $424 While SpaceX Slipped?",
+      "date": "2026-12-02",
+      "channel_handle": "@CyberAndOrbit",
+      "channel_name": "Cyber & Orbit",
+      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
+      "channel_accent": "#38bdf8",
+      "universe": "tech",
+      "language": "EN"
+    },
+    {
+      "id": "O7itq6HYAks",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/O7itq6HYAks",
+      "thumb": "https://i.ytimg.com/vi/O7itq6HYAks/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "How Two Secret Giants Own Every Travel Site (The $41.7B Booking & Expedia Autopsy)",
+      "date": "2026-12-02",
+      "channel_handle": "@MarginAutopsy4K",
+      "channel_name": "Margin Autopsy",
+      "channel_url": "https://www.youtube.com/@MarginAutopsy4K",
+      "channel_accent": "#ef4444",
+      "universe": "finance",
+      "language": "EN"
+    },
+    {
       "id": "NyWChUg23ds",
       "label": "4K Short",
       "url": "https://youtube.com/shorts/NyWChUg23ds",
       "thumb": "https://i.ytimg.com/vi/NyWChUg23ds/hqdefault.jpg",
-      "views": 0,
+      "views": 3,
       "likes": 0,
       "parent_title": "SCHD vs JEPI vs JEPQ vs SGOV: $1,000,000 After-Tax Math",
       "date": "2026-12-02",
@@ -4967,7 +5022,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/emGDg4LaSOY",
       "thumb": "https://i.ytimg.com/vi/emGDg4LaSOY/hqdefault.jpg",
-      "views": 37,
+      "views": 26,
       "likes": 2,
       "parent_title": "【國風戲腔×古詩搖滾 Vol.2 · 4K無損連播】戲腔一開頭皮發麻🔥 《定風波》《蘭舟夜》8首千古名篇超燃串燒｜開車讀書高燃BGM",
       "date": "2026-12-02",
@@ -4999,7 +5054,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/LZ_e-cEcZH8",
       "thumb": "https://i.ytimg.com/vi/LZ_e-cEcZH8/hqdefault.jpg",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "parent_title": "雨夜銅鑼灣街頭孤單倒影，觸動心弦的港樂金曲回憶【蘇晚 Su Wan】《錯過晚鐘》『誰在霧中等一個無歸人』【4K動態歌詞MV】",
       "date": "2026-12-02",
@@ -5031,7 +5086,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/WkOm3ZNb2u8",
       "thumb": "https://i.ytimg.com/vi/WkOm3ZNb2u8/hqdefault.jpg",
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "parent_title": "3.7秒刺耳無線電干擾吞掉救命警告！兩架波音747濃霧跑道世紀對撞，583人史上最慘特內里費空難黑匣還原！",
       "date": "2026-12-02",
@@ -5091,7 +5146,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/I7OsmZLDpM8",
       "thumb": "https://i.ytimg.com/vi/I7OsmZLDpM8/hqdefault.jpg",
-      "views": 5,
+      "views": 10,
       "likes": 0,
       "parent_title": "Why American Hospital Bills Cost 10x More (The $75.6B HCA & Chargemaster Autopsy)",
       "date": "2026-12-01",
@@ -5196,36 +5251,6 @@
       "channel_url": "https://www.youtube.com/@CyberOrbitCinema",
       "channel_accent": "#a855f7",
       "universe": "cinema",
-      "language": "EN"
-    },
-    {
-      "id": "vJz6gF1U6k4",
-      "label": "Short C",
-      "url": "https://youtube.com/shorts/vJz6gF1U6k4",
-      "thumb": "https://i.ytimg.com/vi/vJz6gF1U6k4/hqdefault.jpg",
-      "views": 47,
-      "likes": 0,
-      "parent_title": "3 Stealth Dreadnoughts Trap 1 Starship in Saturn's Rings | Saturn Ring Ambush (4K Sci-Fi Movie)",
-      "date": "2026-11-30",
-      "channel_handle": "@CyberOrbitCinema",
-      "channel_name": "Cyber & Orbit Cinema",
-      "channel_url": "https://www.youtube.com/@CyberOrbitCinema",
-      "channel_accent": "#a855f7",
-      "universe": "cinema",
-      "language": "EN"
-    },
-    {
-      "id": "anRUQVxvZDc",
-      "label": "Why Waymo Just Recalled 4,488 Robotaxis Na",
-      "url": "https://youtube.com/shorts/anRUQVxvZDc",
-      "thumb": "https://i.ytimg.com/vi/anRUQVxvZDc/hqdefault.jpg",
-      "parent_title": "Why Waymo Just Recalled 4,488 Robotaxis Nationwide",
-      "date": "2026-11-30",
-      "channel_handle": "@CyberAndOrbit",
-      "channel_name": "Cyber & Orbit",
-      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
-      "channel_accent": "#38bdf8",
-      "universe": "tech",
       "language": "EN"
     }
   ]
