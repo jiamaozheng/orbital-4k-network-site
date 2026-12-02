@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T04:35:49Z",
+  "generated_at": "2026-12-02T04:50:49Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -11,9 +11,9 @@
   "stats": {
     "active_channels": 12,
     "long_videos": 150,
-    "shorts": 201,
+    "shorts": 202,
     "mega_movies_and_mixes": 9,
-    "total_public_releases": 351,
+    "total_public_releases": 352,
     "universes": 5,
     "languages": [
       "English",
@@ -387,7 +387,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/JrNibrQk2cg",
               "thumb": "https://i.ytimg.com/vi/JrNibrQk2cg/hqdefault.jpg",
-              "views": 10,
+              "views": 8,
               "likes": 2
             },
             {
@@ -793,7 +793,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/MDWpygScYr4",
               "thumb": "https://i.ytimg.com/vi/MDWpygScYr4/hqdefault.jpg",
-              "views": 250,
+              "views": 251,
               "likes": 7
             }
           ],
@@ -2430,7 +2430,7 @@
               "likes": 0
             }
           ],
-          "views": 58,
+          "views": 57,
           "likes": 0
         },
         {
@@ -2754,9 +2754,9 @@
         "1小時歌單"
       ],
       "long_count": 37,
-      "shorts_count": 36,
+      "shorts_count": 37,
       "mega_count": 7,
-      "total_releases": 73,
+      "total_releases": 74,
       "channel_views": 7724,
       "subscribers": 5,
       "hero_video": {
@@ -2769,7 +2769,16 @@
         "date": "2026-12-02",
         "duration": "3:03",
         "badge": "青鸞 Qingluan",
-        "shorts": [],
+        "shorts": [
+          {
+            "id": "jjFj3mNbv_U",
+            "label": "Chorus Short",
+            "url": "https://youtube.com/shorts/jjFj3mNbv_U",
+            "thumb": "https://i.ytimg.com/vi/jjFj3mNbv_U/hqdefault.jpg",
+            "views": 1,
+            "likes": 0
+          }
+        ],
         "views": 0,
         "likes": 0
       },
@@ -2784,7 +2793,16 @@
           "date": "2026-12-02",
           "duration": "3:03",
           "badge": "青鸞 Qingluan",
-          "shorts": [],
+          "shorts": [
+            {
+              "id": "jjFj3mNbv_U",
+              "label": "Chorus Short",
+              "url": "https://youtube.com/shorts/jjFj3mNbv_U",
+              "thumb": "https://i.ytimg.com/vi/jjFj3mNbv_U/hqdefault.jpg",
+              "views": 1,
+              "likes": 0
+            }
+          ],
           "views": 0,
           "likes": 0
         },
@@ -2804,7 +2822,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/dawegnqZ8xk",
               "thumb": "https://i.ytimg.com/vi/dawegnqZ8xk/hqdefault.jpg",
-              "views": 5,
+              "views": 7,
               "likes": 0
             }
           ],
@@ -2827,11 +2845,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/LgV-CYSqnjQ",
               "thumb": "https://i.ytimg.com/vi/LgV-CYSqnjQ/hqdefault.jpg",
-              "views": 53,
+              "views": 50,
               "likes": 1
             }
           ],
-          "views": 6,
+          "views": 5,
           "likes": 0
         },
         {
@@ -2923,7 +2941,7 @@
               "likes": 0
             }
           ],
-          "views": 59,
+          "views": 60,
           "likes": 0
         },
         {
@@ -2992,7 +3010,7 @@
               "likes": 0
             }
           ],
-          "views": 9,
+          "views": 8,
           "likes": 0
         },
         {
@@ -3061,7 +3079,7 @@
               "likes": 0
             }
           ],
-          "views": 58,
+          "views": 57,
           "likes": 0
         },
         {
@@ -3701,7 +3719,7 @@
       "pitch_zh": "固定歌手宇宙打造 90 年代港風粵語、絕美國風戲腔與古詩搖滾 4K 動態歌詞 MV，週末推出 1 小時無間斷金曲。",
       "cadence_en": "Mon–Fri 4 Daily MVs · Sat Cantonese 1-Hr · Sun Guofeng 1-Hr",
       "cadence_zh": "週一至五 4 支 4K MV · 週六粵語 1 小時 · 週日國風 1 小時",
-      "total_releases": 73,
+      "total_releases": 74,
       "channel_views": 7724,
       "subscribers": 5,
       "top_video": {
@@ -4138,7 +4156,16 @@
       "date": "2026-12-02",
       "duration": "3:03",
       "badge": "青鸞 Qingluan",
-      "shorts": [],
+      "shorts": [
+        {
+          "id": "jjFj3mNbv_U",
+          "label": "Chorus Short",
+          "url": "https://youtube.com/shorts/jjFj3mNbv_U",
+          "thumb": "https://i.ytimg.com/vi/jjFj3mNbv_U/hqdefault.jpg",
+          "views": 1,
+          "likes": 0
+        }
+      ],
       "views": 0,
       "likes": 0,
       "channel_slug": "star_isle_music",
@@ -4165,7 +4192,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/dawegnqZ8xk",
           "thumb": "https://i.ytimg.com/vi/dawegnqZ8xk/hqdefault.jpg",
-          "views": 5,
+          "views": 7,
           "likes": 0
         }
       ],
@@ -4511,11 +4538,11 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/LgV-CYSqnjQ",
           "thumb": "https://i.ytimg.com/vi/LgV-CYSqnjQ/hqdefault.jpg",
-          "views": 53,
+          "views": 50,
           "likes": 1
         }
       ],
-      "views": 6,
+      "views": 5,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -4665,7 +4692,7 @@
           "likes": 0
         }
       ],
-      "views": 58,
+      "views": 57,
       "likes": 0,
       "channel_slug": "biz_autopsy_zh",
       "channel_handle": "@BizAutopsy4K",
@@ -4858,11 +4885,27 @@
   ],
   "featured_shorts": [
     {
+      "id": "jjFj3mNbv_U",
+      "label": "Chorus Short",
+      "url": "https://youtube.com/shorts/jjFj3mNbv_U",
+      "thumb": "https://i.ytimg.com/vi/jjFj3mNbv_U/hqdefault.jpg",
+      "views": 1,
+      "likes": 0,
+      "parent_title": "令人窒息的絕美國風心碎悲歌！【青鸞 Qingluan】《紅豆詞》『落花有意隨流水 流水無情戀落花』【4K動態歌詞MV】",
+      "date": "2026-12-02",
+      "channel_handle": "@StarIsleMusic4K",
+      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
+      "channel_accent": "#f59e0b",
+      "universe": "music",
+      "language": "ZH"
+    },
+    {
       "id": "dawegnqZ8xk",
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/dawegnqZ8xk",
       "thumb": "https://i.ytimg.com/vi/dawegnqZ8xk/hqdefault.jpg",
-      "views": 5,
+      "views": 7,
       "likes": 0,
       "parent_title": "李白名作蒼涼震撼！【沈墨 Shen Mo】《行路難》『長風破浪會有時，直掛雲帆濟滄海』史詩古風搖滾【4K動態歌詞MV】",
       "date": "2026-12-02",
@@ -5120,22 +5163,6 @@
       "channel_accent": "#10b981",
       "universe": "finance",
       "language": "EN"
-    },
-    {
-      "id": "LgV-CYSqnjQ",
-      "label": "Chorus Short",
-      "url": "https://youtube.com/shorts/LgV-CYSqnjQ",
-      "thumb": "https://i.ytimg.com/vi/LgV-CYSqnjQ/hqdefault.jpg",
-      "views": 53,
-      "likes": 1,
-      "parent_title": "90年代港風情歌天花板！失落銅鑼灣雨夜的破碎感【蘇晚 Su Wan】《痴心錯付》『幾多深情換來孤單背影，轉身之後眼淚濕透霓虹』【4K動態歌詞MV】",
-      "date": "2026-11-30",
-      "channel_handle": "@StarIsleMusic4K",
-      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
-      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
-      "channel_accent": "#f59e0b",
-      "universe": "music",
-      "language": "ZH"
     }
   ]
 }
