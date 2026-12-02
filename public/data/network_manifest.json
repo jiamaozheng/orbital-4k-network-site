@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T06:50:50Z",
+  "generated_at": "2026-12-02T08:03:06Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 12,
-    "long_videos": 150,
+    "long_videos": 152,
     "shorts": 202,
-    "mega_movies_and_mixes": 9,
-    "total_public_releases": 352,
+    "mega_movies_and_mixes": 11,
+    "total_public_releases": 354,
     "universes": 5,
     "languages": [
       "English",
@@ -137,7 +137,7 @@
             "likes": 0
           }
         ],
-        "views": 87,
+        "views": 93,
         "likes": 0
       },
       "videos": [
@@ -177,7 +177,7 @@
               "likes": 0
             }
           ],
-          "views": 87,
+          "views": 93,
           "likes": 0
         },
         {
@@ -403,7 +403,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/yGzdZLSeU0o",
               "thumb": "https://i.ytimg.com/vi/yGzdZLSeU0o/hqdefault.jpg",
-              "views": 1,
+              "views": 34,
               "likes": 0
             }
           ],
@@ -504,7 +504,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/c_MjWZWcu-s",
               "thumb": "https://i.ytimg.com/vi/c_MjWZWcu-s/hqdefault.jpg",
-              "views": 23,
+              "views": 24,
               "likes": 2
             },
             {
@@ -719,7 +719,7 @@
               "likes": 5
             }
           ],
-          "views": 60,
+          "views": 62,
           "likes": 1
         },
         {
@@ -836,7 +836,7 @@
               "likes": 6
             }
           ],
-          "views": 104,
+          "views": 105,
           "likes": 2
         }
       ]
@@ -2056,7 +2056,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/Smtqs_qCeMs",
             "thumb": "https://i.ytimg.com/vi/Smtqs_qCeMs/hqdefault.jpg",
-            "views": 37,
+            "views": 38,
             "likes": 0
           }
         ],
@@ -2080,7 +2080,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/Smtqs_qCeMs",
               "thumb": "https://i.ytimg.com/vi/Smtqs_qCeMs/hqdefault.jpg",
-              "views": 37,
+              "views": 38,
               "likes": 0
             }
           ],
@@ -2211,7 +2211,7 @@
       "shorts_count": 4,
       "mega_count": 0,
       "total_releases": 8,
-      "channel_views": 300,
+      "channel_views": 303,
       "subscribers": 2,
       "hero_video": {
         "id": "DU7iRGl3hX8",
@@ -2379,7 +2379,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/2mh8TNbAQPA",
             "thumb": "https://i.ytimg.com/vi/2mh8TNbAQPA/hqdefault.jpg",
-            "views": 9,
+            "views": 10,
             "likes": 1
           }
         ],
@@ -2403,7 +2403,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/2mh8TNbAQPA",
               "thumb": "https://i.ytimg.com/vi/2mh8TNbAQPA/hqdefault.jpg",
-              "views": 9,
+              "views": 10,
               "likes": 1
             }
           ],
@@ -2599,7 +2599,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/R206oS4WZfc",
               "thumb": "https://i.ytimg.com/vi/R206oS4WZfc/hqdefault.jpg",
-              "views": 62,
+              "views": 64,
               "likes": 1
             }
           ],
@@ -2753,36 +2753,55 @@
         "古詩搖滾",
         "1小時歌單"
       ],
-      "long_count": 37,
+      "long_count": 39,
       "shorts_count": 37,
-      "mega_count": 7,
-      "total_releases": 74,
+      "mega_count": 9,
+      "total_releases": 76,
       "channel_views": 8224,
       "subscribers": 5,
       "hero_video": {
-        "id": "ZMZgBwV5dCk",
-        "title": "令人窒息的絕美國風心碎悲歌！【青鸞 Qingluan】《紅豆詞》『落花有意隨流水 流水無情戀落花』【4K動態歌詞MV】",
-        "kind": "long",
-        "url": "https://youtu.be/ZMZgBwV5dCk",
-        "thumb": "https://i.ytimg.com/vi/ZMZgBwV5dCk/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/ZMZgBwV5dCk/hqdefault.jpg",
+        "id": "2F1lAphB5oo",
+        "title": "【國風戲腔×古詩搖滾 Vol.2 · 4K無損連播】戲腔一開頭皮發麻🔥 《定風波》《蘭舟夜》8首千古名篇超燃串燒｜開車讀書高燃BGM",
+        "kind": "mega",
+        "url": "https://youtu.be/2F1lAphB5oo",
+        "thumb": "https://i.ytimg.com/vi/2F1lAphB5oo/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/2F1lAphB5oo/hqdefault.jpg",
         "date": "2026-12-02",
-        "duration": "3:03",
-        "badge": "青鸞 Qingluan",
-        "shorts": [
-          {
-            "id": "jjFj3mNbv_U",
-            "label": "Chorus Short",
-            "url": "https://youtube.com/shorts/jjFj3mNbv_U",
-            "thumb": "https://i.ytimg.com/vi/jjFj3mNbv_U/hqdefault.jpg",
-            "views": 3,
-            "likes": 0
-          }
-        ],
-        "views": 2,
+        "duration": "8 Tracks",
+        "badge": "8-Track Album",
+        "shorts": [],
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "2F1lAphB5oo",
+          "title": "【國風戲腔×古詩搖滾 Vol.2 · 4K無損連播】戲腔一開頭皮發麻🔥 《定風波》《蘭舟夜》8首千古名篇超燃串燒｜開車讀書高燃BGM",
+          "kind": "mega",
+          "url": "https://youtu.be/2F1lAphB5oo",
+          "thumb": "https://i.ytimg.com/vi/2F1lAphB5oo/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/2F1lAphB5oo/hqdefault.jpg",
+          "date": "2026-12-02",
+          "duration": "8 Tracks",
+          "badge": "8-Track Album",
+          "shorts": [],
+          "views": 0,
+          "likes": 0
+        },
+        {
+          "id": "tdWFGqtuWnU",
+          "title": "【深夜港風粵語歌單 Vol.2 · 4K無損連播】前奏一響夢回90年代香港雨夜🌧️ 《長夜相依》《霧鎖情深》8首獨唱×對唱｜讀書工作深夜陪伴BGM",
+          "kind": "mega",
+          "url": "https://youtu.be/tdWFGqtuWnU",
+          "thumb": "https://i.ytimg.com/vi/tdWFGqtuWnU/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/tdWFGqtuWnU/hqdefault.jpg",
+          "date": "2026-12-02",
+          "duration": "8 Tracks",
+          "badge": "8-Track Album",
+          "shorts": [],
+          "views": 1,
+          "likes": 0
+        },
         {
           "id": "ZMZgBwV5dCk",
           "title": "令人窒息的絕美國風心碎悲歌！【青鸞 Qingluan】《紅豆詞》『落花有意隨流水 流水無情戀落花』【4K動態歌詞MV】",
@@ -2845,7 +2864,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/LgV-CYSqnjQ",
               "thumb": "https://i.ytimg.com/vi/LgV-CYSqnjQ/hqdefault.jpg",
-              "views": 53,
+              "views": 67,
               "likes": 1
             }
           ],
@@ -2868,8 +2887,8 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/EnEe6U9KUDE",
               "thumb": "https://i.ytimg.com/vi/EnEe6U9KUDE/hqdefault.jpg",
-              "views": 89,
-              "likes": 1
+              "views": 100,
+              "likes": 0
             }
           ],
           "views": 0,
@@ -2891,8 +2910,8 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/uj3jZplPYJ4",
               "thumb": "https://i.ytimg.com/vi/uj3jZplPYJ4/hqdefault.jpg",
-              "views": 249,
-              "likes": 6
+              "views": 256,
+              "likes": 5
             }
           ],
           "views": 0,
@@ -2937,7 +2956,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/Pxiiby4aDQw",
               "thumb": "https://i.ytimg.com/vi/Pxiiby4aDQw/hqdefault.jpg",
-              "views": 99,
+              "views": 100,
               "likes": 0
             }
           ],
@@ -2983,7 +3002,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/wN0TM90HAi0",
               "thumb": "https://i.ytimg.com/vi/wN0TM90HAi0/hqdefault.jpg",
-              "views": 110,
+              "views": 111,
               "likes": 1
             }
           ],
@@ -3010,7 +3029,7 @@
               "likes": 0
             }
           ],
-          "views": 8,
+          "views": 9,
           "likes": 0
         },
         {
@@ -3190,7 +3209,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/dbzmog8lUMM",
               "thumb": "https://i.ytimg.com/vi/dbzmog8lUMM/hqdefault.jpg",
-              "views": 287,
+              "views": 288,
               "likes": 2
             }
           ],
@@ -3287,52 +3306,6 @@
             }
           ],
           "views": 4,
-          "likes": 0
-        },
-        {
-          "id": "-z66gOa-CvE",
-          "title": "【蘇晚 Su Wan】《風雨長巷》『銅鑼灣夜雨霓虹燈下唱盡九十年代港風意難平』【4K動態歌詞MV】",
-          "kind": "long",
-          "url": "https://youtu.be/-z66gOa-CvE",
-          "thumb": "https://i.ytimg.com/vi/-z66gOa-CvE/maxresdefault.jpg",
-          "thumb_fallback": "https://i.ytimg.com/vi/-z66gOa-CvE/hqdefault.jpg",
-          "date": "2026-11-24",
-          "duration": "2:43",
-          "badge": "蘇晚 Su Wan",
-          "shorts": [
-            {
-              "id": "142I0J1m9V8",
-              "label": "Chorus Short",
-              "url": "https://youtube.com/shorts/142I0J1m9V8",
-              "thumb": "https://i.ytimg.com/vi/142I0J1m9V8/hqdefault.jpg",
-              "views": 332,
-              "likes": 3
-            }
-          ],
-          "views": 16,
-          "likes": 1
-        },
-        {
-          "id": "SSfaxrTy5iA",
-          "title": "90年代港風金曲！【蘇晚 × 陸辰】《深宵港灣》『燈火依稀相約在維港 歲月無聲深宵情未央』【4K動態歌詞MV】",
-          "kind": "long",
-          "url": "https://youtu.be/SSfaxrTy5iA",
-          "thumb": "https://i.ytimg.com/vi/SSfaxrTy5iA/maxresdefault.jpg",
-          "thumb_fallback": "https://i.ytimg.com/vi/SSfaxrTy5iA/hqdefault.jpg",
-          "date": "2026-11-24",
-          "duration": "2:51",
-          "badge": "蘇晚 × 陸辰",
-          "shorts": [
-            {
-              "id": "p8KnieIdxHs",
-              "label": "Chorus Short",
-              "url": "https://youtube.com/shorts/p8KnieIdxHs",
-              "thumb": "https://i.ytimg.com/vi/p8KnieIdxHs/hqdefault.jpg",
-              "views": 15,
-              "likes": 1
-            }
-          ],
-          "views": 6,
           "likes": 0
         }
       ]
@@ -3719,7 +3692,7 @@
       "pitch_zh": "固定歌手宇宙打造 90 年代港風粵語、絕美國風戲腔與古詩搖滾 4K 動態歌詞 MV，週末推出 1 小時無間斷金曲。",
       "cadence_en": "Mon–Fri 4 Daily MVs · Sat Cantonese 1-Hr · Sun Guofeng 1-Hr",
       "cadence_zh": "週一至五 4 支 4K MV · 週六粵語 1 小時 · 週日國風 1 小時",
-      "total_releases": 74,
+      "total_releases": 76,
       "channel_views": 8224,
       "subscribers": 5,
       "top_video": {
@@ -3738,7 +3711,7 @@
             "label": "Short",
             "url": "https://youtube.com/shorts/Pxiiby4aDQw",
             "thumb": "https://i.ytimg.com/vi/Pxiiby4aDQw/hqdefault.jpg",
-            "views": 99,
+            "views": 100,
             "likes": 0
           }
         ],
@@ -3800,7 +3773,7 @@
             "likes": 6
           }
         ],
-        "views": 104,
+        "views": 105,
         "likes": 2
       }
     },
@@ -4147,6 +4120,48 @@
   ],
   "featured_videos": [
     {
+      "id": "2F1lAphB5oo",
+      "title": "【國風戲腔×古詩搖滾 Vol.2 · 4K無損連播】戲腔一開頭皮發麻🔥 《定風波》《蘭舟夜》8首千古名篇超燃串燒｜開車讀書高燃BGM",
+      "kind": "mega",
+      "url": "https://youtu.be/2F1lAphB5oo",
+      "thumb": "https://i.ytimg.com/vi/2F1lAphB5oo/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/2F1lAphB5oo/hqdefault.jpg",
+      "date": "2026-12-02",
+      "duration": "8 Tracks",
+      "badge": "8-Track Album",
+      "shorts": [],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "star_isle_music",
+      "channel_handle": "@StarIsleMusic4K",
+      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
+      "channel_accent": "#f59e0b",
+      "universe": "music",
+      "language": "ZH"
+    },
+    {
+      "id": "tdWFGqtuWnU",
+      "title": "【深夜港風粵語歌單 Vol.2 · 4K無損連播】前奏一響夢回90年代香港雨夜🌧️ 《長夜相依》《霧鎖情深》8首獨唱×對唱｜讀書工作深夜陪伴BGM",
+      "kind": "mega",
+      "url": "https://youtu.be/tdWFGqtuWnU",
+      "thumb": "https://i.ytimg.com/vi/tdWFGqtuWnU/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/tdWFGqtuWnU/hqdefault.jpg",
+      "date": "2026-12-02",
+      "duration": "8 Tracks",
+      "badge": "8-Track Album",
+      "shorts": [],
+      "views": 1,
+      "likes": 0,
+      "channel_slug": "star_isle_music",
+      "channel_handle": "@StarIsleMusic4K",
+      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
+      "channel_accent": "#f59e0b",
+      "universe": "music",
+      "language": "ZH"
+    },
+    {
       "id": "ZMZgBwV5dCk",
       "title": "令人窒息的絕美國風心碎悲歌！【青鸞 Qingluan】《紅豆詞》『落花有意隨流水 流水無情戀落花』【4K動態歌詞MV】",
       "kind": "long",
@@ -4164,36 +4179,6 @@
           "thumb": "https://i.ytimg.com/vi/jjFj3mNbv_U/hqdefault.jpg",
           "views": 3,
           "likes": 0
-        }
-      ],
-      "views": 2,
-      "likes": 0,
-      "channel_slug": "star_isle_music",
-      "channel_handle": "@StarIsleMusic4K",
-      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
-      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
-      "channel_accent": "#f59e0b",
-      "universe": "music",
-      "language": "ZH"
-    },
-    {
-      "id": "4mqPJXtvOfk",
-      "title": "李白名作蒼涼震撼！【沈墨 Shen Mo】《行路難》『長風破浪會有時，直掛雲帆濟滄海』史詩古風搖滾【4K動態歌詞MV】",
-      "kind": "long",
-      "url": "https://youtu.be/4mqPJXtvOfk",
-      "thumb": "https://i.ytimg.com/vi/4mqPJXtvOfk/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/4mqPJXtvOfk/hqdefault.jpg",
-      "date": "2026-12-02",
-      "duration": "3:01",
-      "badge": "沈墨 Shen Mo",
-      "shorts": [
-        {
-          "id": "dawegnqZ8xk",
-          "label": "Chorus Short",
-          "url": "https://youtube.com/shorts/dawegnqZ8xk",
-          "thumb": "https://i.ytimg.com/vi/dawegnqZ8xk/hqdefault.jpg",
-          "views": 48,
-          "likes": 1
         }
       ],
       "views": 2,
@@ -4282,7 +4267,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/Smtqs_qCeMs",
           "thumb": "https://i.ytimg.com/vi/Smtqs_qCeMs/hqdefault.jpg",
-          "views": 37,
+          "views": 38,
           "likes": 0
         }
       ],
@@ -4312,7 +4297,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/2mh8TNbAQPA",
           "thumb": "https://i.ytimg.com/vi/2mh8TNbAQPA/hqdefault.jpg",
-          "views": 9,
+          "views": 10,
           "likes": 1
         }
       ],
@@ -4422,7 +4407,7 @@
           "likes": 0
         }
       ],
-      "views": 87,
+      "views": 93,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -4521,36 +4506,6 @@
       "channel_accent": "#10b981",
       "universe": "finance",
       "language": "EN"
-    },
-    {
-      "id": "e2cYx8Q0_bg",
-      "title": "90年代港風情歌天花板！失落銅鑼灣雨夜的破碎感【蘇晚 Su Wan】《痴心錯付》『幾多深情換來孤單背影，轉身之後眼淚濕透霓虹』【4K動態歌詞MV】",
-      "kind": "long",
-      "url": "https://youtu.be/e2cYx8Q0_bg",
-      "thumb": "https://i.ytimg.com/vi/e2cYx8Q0_bg/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/e2cYx8Q0_bg/hqdefault.jpg",
-      "date": "2026-11-30",
-      "duration": "3:03",
-      "badge": "蘇晚 Su Wan",
-      "shorts": [
-        {
-          "id": "LgV-CYSqnjQ",
-          "label": "Chorus Short",
-          "url": "https://youtube.com/shorts/LgV-CYSqnjQ",
-          "thumb": "https://i.ytimg.com/vi/LgV-CYSqnjQ/hqdefault.jpg",
-          "views": 53,
-          "likes": 1
-        }
-      ],
-      "views": 6,
-      "likes": 0,
-      "channel_slug": "star_isle_music",
-      "channel_handle": "@StarIsleMusic4K",
-      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
-      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
-      "channel_accent": "#f59e0b",
-      "universe": "music",
-      "language": "ZH"
     },
     {
       "id": "1L7Ix4sCGGQ",
@@ -4718,7 +4673,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/R206oS4WZfc",
           "thumb": "https://i.ytimg.com/vi/R206oS4WZfc/hqdefault.jpg",
-          "views": 62,
+          "views": 64,
           "likes": 1
         }
       ],
@@ -4981,7 +4936,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/Smtqs_qCeMs",
       "thumb": "https://i.ytimg.com/vi/Smtqs_qCeMs/hqdefault.jpg",
-      "views": 37,
+      "views": 38,
       "likes": 0,
       "parent_title": "Ollama vs vLLM vs LM Studio vs MLX: Real Speed Math",
       "date": "2026-12-01",
@@ -4997,7 +4952,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/2mh8TNbAQPA",
       "thumb": "https://i.ytimg.com/vi/2mh8TNbAQPA/hqdefault.jpg",
-      "views": 9,
+      "views": 10,
       "likes": 1,
       "parent_title": "造假22億退市竟反超星巴克？拆解瑞幸咖啡9.9元賣出62%毛利與493億供應鏈印鈔機！",
       "date": "2026-12-01",
