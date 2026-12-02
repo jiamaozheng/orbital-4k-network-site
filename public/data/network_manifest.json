@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T11:08:21Z",
+  "generated_at": "2026-12-02T14:14:59Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 12,
-    "long_videos": 153,
-    "shorts": 205,
+    "long_videos": 154,
+    "shorts": 206,
     "mega_movies_and_mixes": 11,
-    "total_public_releases": 358,
+    "total_public_releases": 360,
     "universes": 5,
     "languages": [
       "English",
@@ -133,11 +133,11 @@
             "label": "Short C",
             "url": "https://youtube.com/shorts/vJz6gF1U6k4",
             "thumb": "https://i.ytimg.com/vi/vJz6gF1U6k4/hqdefault.jpg",
-            "views": 46,
+            "views": 47,
             "likes": 0
           }
         ],
-        "views": 104,
+        "views": 119,
         "likes": 0
       },
       "videos": [
@@ -173,11 +173,11 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/vJz6gF1U6k4",
               "thumb": "https://i.ytimg.com/vi/vJz6gF1U6k4/hqdefault.jpg",
-              "views": 46,
+              "views": 47,
               "likes": 0
             }
           ],
-          "views": 104,
+          "views": 119,
           "likes": 0
         },
         {
@@ -204,7 +204,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/Dp-r1K9jOx4",
               "thumb": "https://i.ytimg.com/vi/Dp-r1K9jOx4/hqdefault.jpg",
-              "views": 111,
+              "views": 112,
               "likes": 5
             },
             {
@@ -317,7 +317,7 @@
             "label": "Mega Short",
             "url": "https://youtube.com/shorts/UEb6JCW-O40",
             "thumb": "https://i.ytimg.com/vi/UEb6JCW-O40/hqdefault.jpg",
-            "views": 34,
+            "views": 35,
             "likes": 1
           }
         ],
@@ -341,7 +341,7 @@
               "label": "Mega Short",
               "url": "https://youtube.com/shorts/UEb6JCW-O40",
               "thumb": "https://i.ytimg.com/vi/UEb6JCW-O40/hqdefault.jpg",
-              "views": 34,
+              "views": 35,
               "likes": 1
             }
           ],
@@ -387,7 +387,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/JrNibrQk2cg",
               "thumb": "https://i.ytimg.com/vi/JrNibrQk2cg/hqdefault.jpg",
-              "views": 19,
+              "views": 22,
               "likes": 2
             },
             {
@@ -395,15 +395,15 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/TJ_sBblFfj4",
               "thumb": "https://i.ytimg.com/vi/TJ_sBblFfj4/hqdefault.jpg",
-              "views": 125,
-              "likes": 1
+              "views": 148,
+              "likes": 2
             },
             {
               "id": "yGzdZLSeU0o",
               "label": "Short C",
               "url": "https://youtube.com/shorts/yGzdZLSeU0o",
               "thumb": "https://i.ytimg.com/vi/yGzdZLSeU0o/hqdefault.jpg",
-              "views": 49,
+              "views": 54,
               "likes": 0
             }
           ],
@@ -446,7 +446,7 @@
               "likes": 0
             }
           ],
-          "views": 7,
+          "views": 8,
           "likes": 0
         },
         {
@@ -504,7 +504,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/c_MjWZWcu-s",
               "thumb": "https://i.ytimg.com/vi/c_MjWZWcu-s/hqdefault.jpg",
-              "views": 24,
+              "views": 26,
               "likes": 2
             },
             {
@@ -551,7 +551,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/7kndNAPYlRo",
               "thumb": "https://i.ytimg.com/vi/7kndNAPYlRo/hqdefault.jpg",
-              "views": 74,
+              "views": 76,
               "likes": 3
             },
             {
@@ -563,7 +563,7 @@
               "likes": 5
             }
           ],
-          "views": 49,
+          "views": 50,
           "likes": 2
         },
         {
@@ -621,7 +621,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/prwhA-Wwy04",
               "thumb": "https://i.ytimg.com/vi/prwhA-Wwy04/hqdefault.jpg",
-              "views": 165,
+              "views": 166,
               "likes": 6
             },
             {
@@ -1550,7 +1550,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/Hpnst5mgWmI",
               "thumb": "https://i.ytimg.com/vi/Hpnst5mgWmI/hqdefault.jpg",
-              "views": 32,
+              "views": 33,
               "likes": 0
             }
           ],
@@ -1646,7 +1646,7 @@
               "likes": 0
             }
           ],
-          "views": 14,
+          "views": 15,
           "likes": 0
         },
         {
@@ -2056,11 +2056,11 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/Smtqs_qCeMs",
             "thumb": "https://i.ytimg.com/vi/Smtqs_qCeMs/hqdefault.jpg",
-            "views": 43,
+            "views": 46,
             "likes": 0
           }
         ],
-        "views": 27,
+        "views": 28,
         "likes": 0
       },
       "videos": [
@@ -2080,11 +2080,11 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/Smtqs_qCeMs",
               "thumb": "https://i.ytimg.com/vi/Smtqs_qCeMs/hqdefault.jpg",
-              "views": 43,
+              "views": 46,
               "likes": 0
             }
           ],
-          "views": 27,
+          "views": 28,
           "likes": 0
         },
         {
@@ -2153,7 +2153,7 @@
               "likes": 0
             }
           ],
-          "views": 78,
+          "views": 79,
           "likes": 0
         },
         {
@@ -2299,11 +2299,11 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/3WvGWEy7VOo",
               "thumb": "https://i.ytimg.com/vi/3WvGWEy7VOo/hqdefault.jpg",
-              "views": 38,
+              "views": 40,
               "likes": 1
             }
           ],
-          "views": 16,
+          "views": 17,
           "likes": 0
         },
         {
@@ -2322,7 +2322,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/kbvodaNYJrI",
               "thumb": "https://i.ytimg.com/vi/kbvodaNYJrI/hqdefault.jpg",
-              "views": 170,
+              "views": 172,
               "likes": 3
             }
           ],
@@ -2379,7 +2379,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/2mh8TNbAQPA",
             "thumb": "https://i.ytimg.com/vi/2mh8TNbAQPA/hqdefault.jpg",
-            "views": 13,
+            "views": 18,
             "likes": 1
           }
         ],
@@ -2403,7 +2403,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/2mh8TNbAQPA",
               "thumb": "https://i.ytimg.com/vi/2mh8TNbAQPA/hqdefault.jpg",
-              "views": 13,
+              "views": 18,
               "likes": 1
             }
           ],
@@ -2430,7 +2430,7 @@
               "likes": 0
             }
           ],
-          "views": 59,
+          "views": 60,
           "likes": 0
         },
         {
@@ -2599,7 +2599,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/R206oS4WZfc",
               "thumb": "https://i.ytimg.com/vi/R206oS4WZfc/hqdefault.jpg",
-              "views": 65,
+              "views": 66,
               "likes": 1
             }
           ],
@@ -2775,11 +2775,11 @@
             "label": "Short",
             "url": "https://youtube.com/shorts/emGDg4LaSOY",
             "thumb": "https://i.ytimg.com/vi/emGDg4LaSOY/hqdefault.jpg",
-            "views": 1,
-            "likes": 0
+            "views": 26,
+            "likes": 2
           }
         ],
-        "views": 0,
+        "views": 1,
         "likes": 0
       },
       "videos": [
@@ -2799,11 +2799,11 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/emGDg4LaSOY",
               "thumb": "https://i.ytimg.com/vi/emGDg4LaSOY/hqdefault.jpg",
-              "views": 1,
-              "likes": 0
+              "views": 26,
+              "likes": 2
             }
           ],
-          "views": 0,
+          "views": 1,
           "likes": 0
         },
         {
@@ -2826,7 +2826,7 @@
               "likes": 0
             }
           ],
-          "views": 2,
+          "views": 10,
           "likes": 0
         },
         {
@@ -2868,11 +2868,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/jjFj3mNbv_U",
               "thumb": "https://i.ytimg.com/vi/jjFj3mNbv_U/hqdefault.jpg",
-              "views": 44,
-              "likes": 1
+              "views": 90,
+              "likes": 3
             }
           ],
-          "views": 2,
+          "views": 3,
           "likes": 0
         },
         {
@@ -2891,11 +2891,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/dawegnqZ8xk",
               "thumb": "https://i.ytimg.com/vi/dawegnqZ8xk/hqdefault.jpg",
-              "views": 48,
-              "likes": 1
+              "views": 91,
+              "likes": 2
             }
           ],
-          "views": 2,
+          "views": 3,
           "likes": 0
         },
         {
@@ -2914,11 +2914,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/LgV-CYSqnjQ",
               "thumb": "https://i.ytimg.com/vi/LgV-CYSqnjQ/hqdefault.jpg",
-              "views": 67,
-              "likes": 1
+              "views": 92,
+              "likes": 3
             }
           ],
-          "views": 6,
+          "views": 14,
           "likes": 0
         },
         {
@@ -2937,7 +2937,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/EnEe6U9KUDE",
               "thumb": "https://i.ytimg.com/vi/EnEe6U9KUDE/hqdefault.jpg",
-              "views": 100,
+              "views": 126,
               "likes": 0
             }
           ],
@@ -2960,7 +2960,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/uj3jZplPYJ4",
               "thumb": "https://i.ytimg.com/vi/uj3jZplPYJ4/hqdefault.jpg",
-              "views": 271,
+              "views": 296,
               "likes": 6
             }
           ],
@@ -2983,11 +2983,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/8J_B0jCjjtY",
               "thumb": "https://i.ytimg.com/vi/8J_B0jCjjtY/hqdefault.jpg",
-              "views": 204,
+              "views": 223,
               "likes": 2
             }
           ],
-          "views": 11,
+          "views": 12,
           "likes": 0
         },
         {
@@ -3006,7 +3006,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/Pxiiby4aDQw",
               "thumb": "https://i.ytimg.com/vi/Pxiiby4aDQw/hqdefault.jpg",
-              "views": 100,
+              "views": 101,
               "likes": 0
             }
           ],
@@ -3385,7 +3385,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/5Nw7kCiQ4C4",
             "thumb": "https://i.ytimg.com/vi/5Nw7kCiQ4C4/hqdefault.jpg",
-            "views": 14,
+            "views": 20,
             "likes": 0
           }
         ],
@@ -3409,7 +3409,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/5Nw7kCiQ4C4",
               "thumb": "https://i.ytimg.com/vi/5Nw7kCiQ4C4/hqdefault.jpg",
-              "views": 14,
+              "views": 20,
               "likes": 0
             }
           ],
@@ -3536,36 +3536,59 @@
         "世紀懸案",
         "硬核調查"
       ],
-      "long_count": 4,
-      "shorts_count": 4,
+      "long_count": 5,
+      "shorts_count": 5,
       "mega_count": 0,
-      "total_releases": 8,
+      "total_releases": 10,
       "channel_views": 1333,
       "subscribers": 1,
       "hero_video": {
-        "id": "1L7Ix4sCGGQ",
-        "title": "兩架超音速戰機跟丟劫機犯！波音727萬呎暴風雨開尾門跳傘，55年後一條領帶微粒竟鎖定波音內鬼？D.B.庫珀懸案！",
+        "id": "fJnSHaYvNnY",
+        "title": "3.7秒刺耳無線電干擾吞掉救命警告！兩架波音747濃霧跑道世紀對撞，583人史上最慘特內里費空難黑匣還原！",
         "kind": "long",
-        "url": "https://youtu.be/1L7Ix4sCGGQ",
-        "thumb": "https://i.ytimg.com/vi/1L7Ix4sCGGQ/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/1L7Ix4sCGGQ/hqdefault.jpg",
-        "date": "2026-11-30",
-        "duration": "11:07",
+        "url": "https://youtu.be/fJnSHaYvNnY",
+        "thumb": "https://i.ytimg.com/vi/fJnSHaYvNnY/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/fJnSHaYvNnY/hqdefault.jpg",
+        "date": "2026-12-02",
+        "duration": "11:31",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "zcB7zzCjnU8",
+            "id": "WkOm3ZNb2u8",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/zcB7zzCjnU8",
-            "thumb": "https://i.ytimg.com/vi/zcB7zzCjnU8/hqdefault.jpg",
-            "views": 20,
+            "url": "https://youtube.com/shorts/WkOm3ZNb2u8",
+            "thumb": "https://i.ytimg.com/vi/WkOm3ZNb2u8/hqdefault.jpg",
+            "views": 0,
             "likes": 0
           }
         ],
-        "views": 1,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "fJnSHaYvNnY",
+          "title": "3.7秒刺耳無線電干擾吞掉救命警告！兩架波音747濃霧跑道世紀對撞，583人史上最慘特內里費空難黑匣還原！",
+          "kind": "long",
+          "url": "https://youtu.be/fJnSHaYvNnY",
+          "thumb": "https://i.ytimg.com/vi/fJnSHaYvNnY/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/fJnSHaYvNnY/hqdefault.jpg",
+          "date": "2026-12-02",
+          "duration": "11:31",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "WkOm3ZNb2u8",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/WkOm3ZNb2u8",
+              "thumb": "https://i.ytimg.com/vi/WkOm3ZNb2u8/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "1L7Ix4sCGGQ",
           "title": "兩架超音速戰機跟丟劫機犯！波音727萬呎暴風雨開尾門跳傘，55年後一條領帶微粒竟鎖定波音內鬼？D.B.庫珀懸案！",
@@ -3738,7 +3761,7 @@
             "label": "Short",
             "url": "https://youtube.com/shorts/Pxiiby4aDQw",
             "thumb": "https://i.ytimg.com/vi/Pxiiby4aDQw/hqdefault.jpg",
-            "views": 100,
+            "views": 101,
             "likes": 0
           }
         ],
@@ -4162,11 +4185,11 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/emGDg4LaSOY",
           "thumb": "https://i.ytimg.com/vi/emGDg4LaSOY/hqdefault.jpg",
-          "views": 1,
-          "likes": 0
+          "views": 26,
+          "likes": 2
         }
       ],
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -4196,7 +4219,7 @@
           "likes": 0
         }
       ],
-      "views": 2,
+      "views": 10,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -4234,6 +4257,36 @@
       "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
       "channel_accent": "#f59e0b",
       "universe": "music",
+      "language": "ZH"
+    },
+    {
+      "id": "fJnSHaYvNnY",
+      "title": "3.7秒刺耳無線電干擾吞掉救命警告！兩架波音747濃霧跑道世紀對撞，583人史上最慘特內里費空難黑匣還原！",
+      "kind": "long",
+      "url": "https://youtu.be/fJnSHaYvNnY",
+      "thumb": "https://i.ytimg.com/vi/fJnSHaYvNnY/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/fJnSHaYvNnY/hqdefault.jpg",
+      "date": "2026-12-02",
+      "duration": "11:31",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "WkOm3ZNb2u8",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/WkOm3ZNb2u8",
+          "thumb": "https://i.ytimg.com/vi/WkOm3ZNb2u8/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "blackbox_files",
+      "channel_handle": "@BlackBoxFiles4K",
+      "channel_name": "黑匣檔案 4K",
+      "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
+      "channel_accent": "#64748b",
+      "universe": "science",
       "language": "ZH"
     },
     {
@@ -4312,11 +4365,11 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/Smtqs_qCeMs",
           "thumb": "https://i.ytimg.com/vi/Smtqs_qCeMs/hqdefault.jpg",
-          "views": 43,
+          "views": 46,
           "likes": 0
         }
       ],
-      "views": 27,
+      "views": 28,
       "likes": 0,
       "channel_slug": "localstack_ai",
       "channel_handle": "@LocalStackAI",
@@ -4342,7 +4395,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/2mh8TNbAQPA",
           "thumb": "https://i.ytimg.com/vi/2mh8TNbAQPA/hqdefault.jpg",
-          "views": 13,
+          "views": 18,
           "likes": 1
         }
       ],
@@ -4402,7 +4455,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/5Nw7kCiQ4C4",
           "thumb": "https://i.ytimg.com/vi/5Nw7kCiQ4C4/hqdefault.jpg",
-          "views": 14,
+          "views": 20,
           "likes": 0
         }
       ],
@@ -4448,11 +4501,11 @@
           "label": "Short C",
           "url": "https://youtube.com/shorts/vJz6gF1U6k4",
           "thumb": "https://i.ytimg.com/vi/vJz6gF1U6k4/hqdefault.jpg",
-          "views": 46,
+          "views": 47,
           "likes": 0
         }
       ],
-      "views": 104,
+      "views": 119,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -4508,7 +4561,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/Hpnst5mgWmI",
           "thumb": "https://i.ytimg.com/vi/Hpnst5mgWmI/hqdefault.jpg",
-          "views": 32,
+          "views": 33,
           "likes": 0
         }
       ],
@@ -4692,7 +4745,7 @@
           "likes": 0
         }
       ],
-      "views": 59,
+      "views": 60,
       "likes": 0,
       "channel_slug": "biz_autopsy_zh",
       "channel_handle": "@BizAutopsy4K",
@@ -4718,7 +4771,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/R206oS4WZfc",
           "thumb": "https://i.ytimg.com/vi/R206oS4WZfc/hqdefault.jpg",
-          "views": 65,
+          "views": 66,
           "likes": 1
         }
       ],
@@ -4851,36 +4904,6 @@
       "channel_accent": "#64748b",
       "universe": "science",
       "language": "ZH"
-    },
-    {
-      "id": "A1ZfRumWVzo",
-      "title": "Why $1,000,000 Fails the 4% Rule (3-Bucket Test)",
-      "kind": "long",
-      "url": "https://youtu.be/A1ZfRumWVzo",
-      "thumb": "https://i.ytimg.com/vi/A1ZfRumWVzo/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/A1ZfRumWVzo/hqdefault.jpg",
-      "date": "2026-11-27",
-      "duration": "12:10",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "pgDJJuBrR_c",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/pgDJJuBrR_c",
-          "thumb": "https://i.ytimg.com/vi/pgDJJuBrR_c/hqdefault.jpg",
-          "views": 15,
-          "likes": 0
-        }
-      ],
-      "views": 3,
-      "likes": 0,
-      "channel_slug": "clearyield_math",
-      "channel_handle": "@ClearYieldMath",
-      "channel_name": "ClearYield Retirement",
-      "channel_url": "https://www.youtube.com/@ClearYieldMath",
-      "channel_accent": "#10b981",
-      "universe": "finance",
-      "language": "EN"
     }
   ],
   "featured_shorts": [
@@ -4889,8 +4912,8 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/emGDg4LaSOY",
       "thumb": "https://i.ytimg.com/vi/emGDg4LaSOY/hqdefault.jpg",
-      "views": 1,
-      "likes": 0,
+      "views": 26,
+      "likes": 2,
       "parent_title": "【國風戲腔×古詩搖滾 Vol.2 · 4K無損連播】戲腔一開頭皮發麻🔥 《定風波》《蘭舟夜》8首千古名篇超燃串燒｜開車讀書高燃BGM",
       "date": "2026-12-02",
       "channel_handle": "@StarIsleMusic4K",
@@ -4937,8 +4960,8 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/jjFj3mNbv_U",
       "thumb": "https://i.ytimg.com/vi/jjFj3mNbv_U/hqdefault.jpg",
-      "views": 44,
-      "likes": 1,
+      "views": 90,
+      "likes": 3,
       "parent_title": "令人窒息的絕美國風心碎悲歌！【青鸞 Qingluan】《紅豆詞》『落花有意隨流水 流水無情戀落花』【4K動態歌詞MV】",
       "date": "2026-12-02",
       "channel_handle": "@StarIsleMusic4K",
@@ -4946,6 +4969,22 @@
       "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
       "channel_accent": "#f59e0b",
       "universe": "music",
+      "language": "ZH"
+    },
+    {
+      "id": "WkOm3ZNb2u8",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/WkOm3ZNb2u8",
+      "thumb": "https://i.ytimg.com/vi/WkOm3ZNb2u8/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "3.7秒刺耳無線電干擾吞掉救命警告！兩架波音747濃霧跑道世紀對撞，583人史上最慘特內里費空難黑匣還原！",
+      "date": "2026-12-02",
+      "channel_handle": "@BlackBoxFiles4K",
+      "channel_name": "黑匣檔案 4K",
+      "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
+      "channel_accent": "#64748b",
+      "universe": "science",
       "language": "ZH"
     },
     {
@@ -5013,7 +5052,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/Smtqs_qCeMs",
       "thumb": "https://i.ytimg.com/vi/Smtqs_qCeMs/hqdefault.jpg",
-      "views": 43,
+      "views": 46,
       "likes": 0,
       "parent_title": "Ollama vs vLLM vs LM Studio vs MLX: Real Speed Math",
       "date": "2026-12-01",
@@ -5029,7 +5068,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/2mh8TNbAQPA",
       "thumb": "https://i.ytimg.com/vi/2mh8TNbAQPA/hqdefault.jpg",
-      "views": 13,
+      "views": 18,
       "likes": 1,
       "parent_title": "造假22億退市竟反超星巴克？拆解瑞幸咖啡9.9元賣出62%毛利與493億供應鏈印鈔機！",
       "date": "2026-12-01",
@@ -5061,7 +5100,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/5Nw7kCiQ4C4",
       "thumb": "https://i.ytimg.com/vi/5Nw7kCiQ4C4/hqdefault.jpg",
-      "views": 14,
+      "views": 20,
       "likes": 0,
       "parent_title": "2022諾貝爾獎證明「宇宙並不真實」？雙縫實驗與78億年前星光實測，揭開量子糾纏與模擬宇宙真相！",
       "date": "2026-12-01",
@@ -5109,7 +5148,7 @@
       "label": "Short C",
       "url": "https://youtube.com/shorts/vJz6gF1U6k4",
       "thumb": "https://i.ytimg.com/vi/vJz6gF1U6k4/hqdefault.jpg",
-      "views": 46,
+      "views": 47,
       "likes": 0,
       "parent_title": "3 Stealth Dreadnoughts Trap 1 Starship in Saturn's Rings | Saturn Ring Ambush (4K Sci-Fi Movie)",
       "date": "2026-11-30",
@@ -5140,22 +5179,6 @@
       "url": "https://youtube.com/shorts/y0ed86mRf7I",
       "thumb": "https://i.ytimg.com/vi/y0ed86mRf7I/hqdefault.jpg",
       "parent_title": "Why SpaceX Just Plugged Into a 500 kV Power Grid",
-      "date": "2026-11-30",
-      "channel_handle": "@CyberAndOrbit",
-      "channel_name": "Cyber & Orbit",
-      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
-      "channel_accent": "#38bdf8",
-      "universe": "tech",
-      "language": "EN"
-    },
-    {
-      "id": "GGAtaDVdm9o",
-      "label": "Short 1",
-      "url": "https://youtube.com/shorts/GGAtaDVdm9o",
-      "thumb": "https://i.ytimg.com/vi/GGAtaDVdm9o/hqdefault.jpg",
-      "views": 0,
-      "likes": 0,
-      "parent_title": "Why SpaceX Is Closing In on a $3.4T Tesla Buyout",
       "date": "2026-11-30",
       "channel_handle": "@CyberAndOrbit",
       "channel_name": "Cyber & Orbit",
