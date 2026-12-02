@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T14:14:59Z",
+  "generated_at": "2026-12-02T14:45:01Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 12,
-    "long_videos": 154,
-    "shorts": 206,
+    "long_videos": 156,
+    "shorts": 208,
     "mega_movies_and_mixes": 11,
-    "total_public_releases": 360,
+    "total_public_releases": 364,
     "universes": 5,
     "languages": [
       "English",
@@ -137,7 +137,7 @@
             "likes": 0
           }
         ],
-        "views": 119,
+        "views": 121,
         "likes": 0
       },
       "videos": [
@@ -177,7 +177,7 @@
               "likes": 0
             }
           ],
-          "views": 119,
+          "views": 121,
           "likes": 0
         },
         {
@@ -387,7 +387,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/JrNibrQk2cg",
               "thumb": "https://i.ytimg.com/vi/JrNibrQk2cg/hqdefault.jpg",
-              "views": 22,
+              "views": 23,
               "likes": 2
             },
             {
@@ -395,15 +395,15 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/TJ_sBblFfj4",
               "thumb": "https://i.ytimg.com/vi/TJ_sBblFfj4/hqdefault.jpg",
-              "views": 148,
-              "likes": 2
+              "views": 164,
+              "likes": 1
             },
             {
               "id": "yGzdZLSeU0o",
               "label": "Short C",
               "url": "https://youtube.com/shorts/yGzdZLSeU0o",
               "thumb": "https://i.ytimg.com/vi/yGzdZLSeU0o/hqdefault.jpg",
-              "views": 54,
+              "views": 52,
               "likes": 0
             }
           ],
@@ -465,7 +465,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/H5H48pgGfss",
               "thumb": "https://i.ytimg.com/vi/H5H48pgGfss/hqdefault.jpg",
-              "views": 83,
+              "views": 84,
               "likes": 2
             },
             {
@@ -481,7 +481,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/PmYNbQaT1Vo",
               "thumb": "https://i.ytimg.com/vi/PmYNbQaT1Vo/hqdefault.jpg",
-              "views": 93,
+              "views": 94,
               "likes": 1
             }
           ],
@@ -504,7 +504,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/c_MjWZWcu-s",
               "thumb": "https://i.ytimg.com/vi/c_MjWZWcu-s/hqdefault.jpg",
-              "views": 26,
+              "views": 27,
               "likes": 2
             },
             {
@@ -551,7 +551,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/7kndNAPYlRo",
               "thumb": "https://i.ytimg.com/vi/7kndNAPYlRo/hqdefault.jpg",
-              "views": 76,
+              "views": 75,
               "likes": 3
             },
             {
@@ -563,7 +563,7 @@
               "likes": 5
             }
           ],
-          "views": 50,
+          "views": 51,
           "likes": 2
         },
         {
@@ -738,7 +738,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/lnfZaifgLGs",
               "thumb": "https://i.ytimg.com/vi/lnfZaifgLGs/hqdefault.jpg",
-              "views": 22,
+              "views": 23,
               "likes": 3
             },
             {
@@ -816,7 +816,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/KOsW_gyD-uc",
               "thumb": "https://i.ytimg.com/vi/KOsW_gyD-uc/hqdefault.jpg",
-              "views": 49,
+              "views": 50,
               "likes": 3
             },
             {
@@ -836,7 +836,7 @@
               "likes": 6
             }
           ],
-          "views": 107,
+          "views": 111,
           "likes": 2
         }
       ]
@@ -1646,7 +1646,7 @@
               "likes": 0
             }
           ],
-          "views": 15,
+          "views": 14,
           "likes": 0
         },
         {
@@ -1861,29 +1861,29 @@
         "4% Rule",
         "Personal Finance"
       ],
-      "long_count": 5,
-      "shorts_count": 5,
+      "long_count": 6,
+      "shorts_count": 6,
       "mega_count": 0,
-      "total_releases": 10,
+      "total_releases": 12,
       "channel_views": 75,
       "subscribers": 2,
       "hero_video": {
-        "id": "0fP5eNePZvg",
-        "title": "Can You Retire on $750,000? ($300K-$1M Real Budgets)",
+        "id": "-rPI6nT2Bd4",
+        "title": "SCHD vs JEPI vs JEPQ vs SGOV: $1,000,000 After-Tax Math",
         "kind": "long",
-        "url": "https://youtu.be/0fP5eNePZvg",
-        "thumb": "https://i.ytimg.com/vi/0fP5eNePZvg/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/0fP5eNePZvg/hqdefault.jpg",
-        "date": "2026-11-30",
-        "duration": "11:44",
+        "url": "https://youtu.be/-rPI6nT2Bd4",
+        "thumb": "https://i.ytimg.com/vi/-rPI6nT2Bd4/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/-rPI6nT2Bd4/hqdefault.jpg",
+        "date": "2026-12-02",
+        "duration": "12:21",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "WIm8imy7Jhg",
+            "id": "NyWChUg23ds",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/WIm8imy7Jhg",
-            "thumb": "https://i.ytimg.com/vi/WIm8imy7Jhg/hqdefault.jpg",
-            "views": 2,
+            "url": "https://youtube.com/shorts/NyWChUg23ds",
+            "thumb": "https://i.ytimg.com/vi/NyWChUg23ds/hqdefault.jpg",
+            "views": 0,
             "likes": 0
           }
         ],
@@ -1891,6 +1891,29 @@
         "likes": 0
       },
       "videos": [
+        {
+          "id": "-rPI6nT2Bd4",
+          "title": "SCHD vs JEPI vs JEPQ vs SGOV: $1,000,000 After-Tax Math",
+          "kind": "long",
+          "url": "https://youtu.be/-rPI6nT2Bd4",
+          "thumb": "https://i.ytimg.com/vi/-rPI6nT2Bd4/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/-rPI6nT2Bd4/hqdefault.jpg",
+          "date": "2026-12-02",
+          "duration": "12:21",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "NyWChUg23ds",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/NyWChUg23ds",
+              "thumb": "https://i.ytimg.com/vi/NyWChUg23ds/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "0fP5eNePZvg",
           "title": "Can You Retire on $750,000? ($300K-$1M Real Budgets)",
@@ -2753,10 +2776,10 @@
         "古詩搖滾",
         "1小時歌單"
       ],
-      "long_count": 40,
-      "shorts_count": 40,
+      "long_count": 41,
+      "shorts_count": 41,
       "mega_count": 9,
-      "total_releases": 80,
+      "total_releases": 82,
       "channel_views": 8224,
       "subscribers": 5,
       "hero_video": {
@@ -2775,7 +2798,7 @@
             "label": "Short",
             "url": "https://youtube.com/shorts/emGDg4LaSOY",
             "thumb": "https://i.ytimg.com/vi/emGDg4LaSOY/hqdefault.jpg",
-            "views": 26,
+            "views": 37,
             "likes": 2
           }
         ],
@@ -2799,7 +2822,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/emGDg4LaSOY",
               "thumb": "https://i.ytimg.com/vi/emGDg4LaSOY/hqdefault.jpg",
-              "views": 26,
+              "views": 37,
               "likes": 2
             }
           ],
@@ -2826,7 +2849,30 @@
               "likes": 0
             }
           ],
-          "views": 10,
+          "views": 9,
+          "likes": 0
+        },
+        {
+          "id": "hr6kIIsP0Nw",
+          "title": "雨夜銅鑼灣街頭孤單倒影，觸動心弦的港樂金曲回憶【蘇晚 Su Wan】《錯過晚鐘》『誰在霧中等一個無歸人』【4K動態歌詞MV】",
+          "kind": "long",
+          "url": "https://youtu.be/hr6kIIsP0Nw",
+          "thumb": "https://i.ytimg.com/vi/hr6kIIsP0Nw/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/hr6kIIsP0Nw/hqdefault.jpg",
+          "date": "2026-12-02",
+          "duration": "3:02",
+          "badge": "蘇晚 Su Wan",
+          "shorts": [
+            {
+              "id": "LZ_e-cEcZH8",
+              "label": "Chorus Short",
+              "url": "https://youtube.com/shorts/LZ_e-cEcZH8",
+              "thumb": "https://i.ytimg.com/vi/LZ_e-cEcZH8/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
           "likes": 0
         },
         {
@@ -2845,7 +2891,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/OxNE1s9GcAE",
               "thumb": "https://i.ytimg.com/vi/OxNE1s9GcAE/hqdefault.jpg",
-              "views": 0,
+              "views": 116,
               "likes": 0
             }
           ],
@@ -2868,7 +2914,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/jjFj3mNbv_U",
               "thumb": "https://i.ytimg.com/vi/jjFj3mNbv_U/hqdefault.jpg",
-              "views": 90,
+              "views": 87,
               "likes": 3
             }
           ],
@@ -2914,11 +2960,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/LgV-CYSqnjQ",
               "thumb": "https://i.ytimg.com/vi/LgV-CYSqnjQ/hqdefault.jpg",
-              "views": 92,
+              "views": 91,
               "likes": 3
             }
           ],
-          "views": 14,
+          "views": 15,
           "likes": 0
         },
         {
@@ -2937,7 +2983,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/EnEe6U9KUDE",
               "thumb": "https://i.ytimg.com/vi/EnEe6U9KUDE/hqdefault.jpg",
-              "views": 126,
+              "views": 121,
               "likes": 0
             }
           ],
@@ -2960,7 +3006,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/uj3jZplPYJ4",
               "thumb": "https://i.ytimg.com/vi/uj3jZplPYJ4/hqdefault.jpg",
-              "views": 296,
+              "views": 284,
               "likes": 6
             }
           ],
@@ -3259,7 +3305,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/dbzmog8lUMM",
               "thumb": "https://i.ytimg.com/vi/dbzmog8lUMM/hqdefault.jpg",
-              "views": 288,
+              "views": 289,
               "likes": 2
             }
           ],
@@ -3310,29 +3356,6 @@
             }
           ],
           "views": 11,
-          "likes": 0
-        },
-        {
-          "id": "3ojJK3B2Qu8",
-          "title": "絕美國風戲腔心碎情歌【青鸞 Qingluan】《錦瑟微涼》『紅豆生南國春去秋來幾度涼』【4K動態歌詞MV】",
-          "kind": "long",
-          "url": "https://youtu.be/3ojJK3B2Qu8",
-          "thumb": "https://i.ytimg.com/vi/3ojJK3B2Qu8/maxresdefault.jpg",
-          "thumb_fallback": "https://i.ytimg.com/vi/3ojJK3B2Qu8/hqdefault.jpg",
-          "date": "2026-11-25",
-          "duration": "2:33",
-          "badge": "青鸞 Qingluan",
-          "shorts": [
-            {
-              "id": "b_76XoqYPks",
-              "label": "Chorus Short",
-              "url": "https://youtube.com/shorts/b_76XoqYPks",
-              "thumb": "https://i.ytimg.com/vi/b_76XoqYPks/hqdefault.jpg",
-              "views": 257,
-              "likes": 1
-            }
-          ],
-          "views": 2,
           "likes": 0
         }
       ]
@@ -3385,7 +3408,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/5Nw7kCiQ4C4",
             "thumb": "https://i.ytimg.com/vi/5Nw7kCiQ4C4/hqdefault.jpg",
-            "views": 20,
+            "views": 14,
             "likes": 0
           }
         ],
@@ -3409,7 +3432,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/5Nw7kCiQ4C4",
               "thumb": "https://i.ytimg.com/vi/5Nw7kCiQ4C4/hqdefault.jpg",
-              "views": 20,
+              "views": 14,
               "likes": 0
             }
           ],
@@ -3558,7 +3581,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/WkOm3ZNb2u8",
             "thumb": "https://i.ytimg.com/vi/WkOm3ZNb2u8/hqdefault.jpg",
-            "views": 0,
+            "views": 1,
             "likes": 0
           }
         ],
@@ -3582,7 +3605,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/WkOm3ZNb2u8",
               "thumb": "https://i.ytimg.com/vi/WkOm3ZNb2u8/hqdefault.jpg",
-              "views": 0,
+              "views": 1,
               "likes": 0
             }
           ],
@@ -3742,7 +3765,7 @@
       "pitch_zh": "固定歌手宇宙打造 90 年代港風粵語、絕美國風戲腔與古詩搖滾 4K 動態歌詞 MV，週末推出 1 小時無間斷金曲。",
       "cadence_en": "Mon–Fri 4 Daily MVs · Sat Cantonese 1-Hr · Sun Guofeng 1-Hr",
       "cadence_zh": "週一至五 4 支 4K MV · 週六粵語 1 小時 · 週日國風 1 小時",
-      "total_releases": 80,
+      "total_releases": 82,
       "channel_views": 8224,
       "subscribers": 5,
       "top_video": {
@@ -3803,7 +3826,7 @@
             "label": "Short A",
             "url": "https://youtube.com/shorts/KOsW_gyD-uc",
             "thumb": "https://i.ytimg.com/vi/KOsW_gyD-uc/hqdefault.jpg",
-            "views": 49,
+            "views": 50,
             "likes": 3
           },
           {
@@ -3823,7 +3846,7 @@
             "likes": 6
           }
         ],
-        "views": 107,
+        "views": 111,
         "likes": 2
       }
     },
@@ -4027,33 +4050,49 @@
       "rank": 5
     },
     {
-      "id": "kRCr7IkVqcc",
-      "title": "「晚安馬航370」後消失的7小時：3.6萬公里衛星七次詭異握手，硬核還原MH370幽靈大折返與深海終局！",
+      "id": "O-YQvmVYpFs",
+      "title": "《凡尘断剑录》【第1集】替未婚妻取回至尊剑骨却遭当众退婚贬入剑渊！殊不知凡骨离体反开混沌剑心，七宗会武引万剑归宗，一剑劈开南天仙门！4K中文原声修仙爽剧",
       "kind": "long",
-      "url": "https://youtu.be/kRCr7IkVqcc",
-      "thumb": "https://i.ytimg.com/vi/kRCr7IkVqcc/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/kRCr7IkVqcc/hqdefault.jpg",
-      "date": "2026-11-24",
-      "duration": "13:44",
-      "badge": "4K Deep Dive",
+      "url": "https://youtu.be/O-YQvmVYpFs",
+      "thumb": "https://i.ytimg.com/vi/O-YQvmVYpFs/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/O-YQvmVYpFs/hqdefault.jpg",
+      "date": "",
+      "duration": "5:53",
+      "badge": "第01集 · 4K 仙俠",
       "shorts": [
         {
-          "id": "aBw1B3M8T2E",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/aBw1B3M8T2E",
-          "thumb": "https://i.ytimg.com/vi/aBw1B3M8T2E/hqdefault.jpg",
-          "views": 57,
-          "likes": 0
+          "id": "KOsW_gyD-uc",
+          "label": "Short A",
+          "url": "https://youtube.com/shorts/KOsW_gyD-uc",
+          "thumb": "https://i.ytimg.com/vi/KOsW_gyD-uc/hqdefault.jpg",
+          "views": 50,
+          "likes": 3
+        },
+        {
+          "id": "MP1eefMyFF0",
+          "label": "Short B",
+          "url": "https://youtube.com/shorts/MP1eefMyFF0",
+          "thumb": "https://i.ytimg.com/vi/MP1eefMyFF0/hqdefault.jpg",
+          "views": 36,
+          "likes": 2
+        },
+        {
+          "id": "K7TLJhUSz_c",
+          "label": "Short C",
+          "url": "https://youtube.com/shorts/K7TLJhUSz_c",
+          "thumb": "https://i.ytimg.com/vi/K7TLJhUSz_c/hqdefault.jpg",
+          "views": 257,
+          "likes": 6
         }
       ],
-      "views": 137,
-      "likes": 0,
-      "channel_slug": "blackbox_files",
-      "channel_handle": "@BlackBoxFiles4K",
-      "channel_name": "黑匣檔案 4K",
-      "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
-      "channel_accent": "#64748b",
-      "universe": "science",
+      "views": 111,
+      "likes": 2,
+      "channel_slug": "immortal_cinema",
+      "channel_handle": "@ImmortalCinema4K",
+      "channel_name": "万剑仙侠剧场 · Immortal Cinema 4K",
+      "channel_url": "https://www.youtube.com/@ImmortalCinema4K",
+      "channel_accent": "#c084fc",
+      "universe": "cinema",
       "language": "ZH",
       "rank": 6
     }
@@ -4185,7 +4224,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/emGDg4LaSOY",
           "thumb": "https://i.ytimg.com/vi/emGDg4LaSOY/hqdefault.jpg",
-          "views": 26,
+          "views": 37,
           "likes": 2
         }
       ],
@@ -4219,7 +4258,7 @@
           "likes": 0
         }
       ],
-      "views": 10,
+      "views": 9,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -4230,21 +4269,51 @@
       "language": "ZH"
     },
     {
-      "id": "rur5qFZW3LM",
-      "title": "90年代黃金港風浪漫粵語男女深情對唱經典情歌！【蘇晚 × 陸辰】《舊夢重溫》『繁華夜裏兩心知，歲月無聲愛未移』【4K動態歌詞MV】",
+      "id": "-rPI6nT2Bd4",
+      "title": "SCHD vs JEPI vs JEPQ vs SGOV: $1,000,000 After-Tax Math",
       "kind": "long",
-      "url": "https://youtu.be/rur5qFZW3LM",
-      "thumb": "https://i.ytimg.com/vi/rur5qFZW3LM/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/rur5qFZW3LM/hqdefault.jpg",
+      "url": "https://youtu.be/-rPI6nT2Bd4",
+      "thumb": "https://i.ytimg.com/vi/-rPI6nT2Bd4/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/-rPI6nT2Bd4/hqdefault.jpg",
       "date": "2026-12-02",
-      "duration": "3:02",
-      "badge": "蘇晚 × 陸辰",
+      "duration": "12:21",
+      "badge": "4K Deep Dive",
       "shorts": [
         {
-          "id": "OxNE1s9GcAE",
+          "id": "NyWChUg23ds",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/NyWChUg23ds",
+          "thumb": "https://i.ytimg.com/vi/NyWChUg23ds/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "clearyield_math",
+      "channel_handle": "@ClearYieldMath",
+      "channel_name": "ClearYield Retirement",
+      "channel_url": "https://www.youtube.com/@ClearYieldMath",
+      "channel_accent": "#10b981",
+      "universe": "finance",
+      "language": "EN"
+    },
+    {
+      "id": "hr6kIIsP0Nw",
+      "title": "雨夜銅鑼灣街頭孤單倒影，觸動心弦的港樂金曲回憶【蘇晚 Su Wan】《錯過晚鐘》『誰在霧中等一個無歸人』【4K動態歌詞MV】",
+      "kind": "long",
+      "url": "https://youtu.be/hr6kIIsP0Nw",
+      "thumb": "https://i.ytimg.com/vi/hr6kIIsP0Nw/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/hr6kIIsP0Nw/hqdefault.jpg",
+      "date": "2026-12-02",
+      "duration": "3:02",
+      "badge": "蘇晚 Su Wan",
+      "shorts": [
+        {
+          "id": "LZ_e-cEcZH8",
           "label": "Chorus Short",
-          "url": "https://youtube.com/shorts/OxNE1s9GcAE",
-          "thumb": "https://i.ytimg.com/vi/OxNE1s9GcAE/hqdefault.jpg",
+          "url": "https://youtube.com/shorts/LZ_e-cEcZH8",
+          "thumb": "https://i.ytimg.com/vi/LZ_e-cEcZH8/hqdefault.jpg",
           "views": 0,
           "likes": 0
         }
@@ -4275,7 +4344,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/WkOm3ZNb2u8",
           "thumb": "https://i.ytimg.com/vi/WkOm3ZNb2u8/hqdefault.jpg",
-          "views": 0,
+          "views": 1,
           "likes": 0
         }
       ],
@@ -4455,7 +4524,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/5Nw7kCiQ4C4",
           "thumb": "https://i.ytimg.com/vi/5Nw7kCiQ4C4/hqdefault.jpg",
-          "views": 20,
+          "views": 14,
           "likes": 0
         }
       ],
@@ -4505,7 +4574,7 @@
           "likes": 0
         }
       ],
-      "views": 119,
+      "views": 121,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -4874,45 +4943,31 @@
       "channel_accent": "#f97316",
       "universe": "finance",
       "language": "ZH"
-    },
-    {
-      "id": "c_jTcuT7zgo",
-      "title": "F-16戰機升空攔截「幽靈航班」！機長離奇失蹤、全機121人沉睡，太陽神522號黑匣揭開空服員最後14分鐘！",
-      "kind": "long",
-      "url": "https://youtu.be/c_jTcuT7zgo",
-      "thumb": "https://i.ytimg.com/vi/c_jTcuT7zgo/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/c_jTcuT7zgo/hqdefault.jpg",
-      "date": "2026-11-28",
-      "duration": "11:14",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "iosJ6WHrkRI",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/iosJ6WHrkRI",
-          "thumb": "https://i.ytimg.com/vi/iosJ6WHrkRI/hqdefault.jpg",
-          "views": 916,
-          "likes": 11
-        }
-      ],
-      "views": 105,
-      "likes": 0,
-      "channel_slug": "blackbox_files",
-      "channel_handle": "@BlackBoxFiles4K",
-      "channel_name": "黑匣檔案 4K",
-      "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
-      "channel_accent": "#64748b",
-      "universe": "science",
-      "language": "ZH"
     }
   ],
   "featured_shorts": [
+    {
+      "id": "NyWChUg23ds",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/NyWChUg23ds",
+      "thumb": "https://i.ytimg.com/vi/NyWChUg23ds/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "SCHD vs JEPI vs JEPQ vs SGOV: $1,000,000 After-Tax Math",
+      "date": "2026-12-02",
+      "channel_handle": "@ClearYieldMath",
+      "channel_name": "ClearYield Retirement",
+      "channel_url": "https://www.youtube.com/@ClearYieldMath",
+      "channel_accent": "#10b981",
+      "universe": "finance",
+      "language": "EN"
+    },
     {
       "id": "emGDg4LaSOY",
       "label": "Short",
       "url": "https://youtube.com/shorts/emGDg4LaSOY",
       "thumb": "https://i.ytimg.com/vi/emGDg4LaSOY/hqdefault.jpg",
-      "views": 26,
+      "views": 37,
       "likes": 2,
       "parent_title": "【國風戲腔×古詩搖滾 Vol.2 · 4K無損連播】戲腔一開頭皮發麻🔥 《定風波》《蘭舟夜》8首千古名篇超燃串燒｜開車讀書高燃BGM",
       "date": "2026-12-02",
@@ -4940,13 +4995,13 @@
       "language": "ZH"
     },
     {
-      "id": "OxNE1s9GcAE",
+      "id": "LZ_e-cEcZH8",
       "label": "Chorus Short",
-      "url": "https://youtube.com/shorts/OxNE1s9GcAE",
-      "thumb": "https://i.ytimg.com/vi/OxNE1s9GcAE/hqdefault.jpg",
+      "url": "https://youtube.com/shorts/LZ_e-cEcZH8",
+      "thumb": "https://i.ytimg.com/vi/LZ_e-cEcZH8/hqdefault.jpg",
       "views": 0,
       "likes": 0,
-      "parent_title": "90年代黃金港風浪漫粵語男女深情對唱經典情歌！【蘇晚 × 陸辰】《舊夢重溫》『繁華夜裏兩心知，歲月無聲愛未移』【4K動態歌詞MV】",
+      "parent_title": "雨夜銅鑼灣街頭孤單倒影，觸動心弦的港樂金曲回憶【蘇晚 Su Wan】《錯過晚鐘》『誰在霧中等一個無歸人』【4K動態歌詞MV】",
       "date": "2026-12-02",
       "channel_handle": "@StarIsleMusic4K",
       "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
@@ -4956,13 +5011,13 @@
       "language": "ZH"
     },
     {
-      "id": "jjFj3mNbv_U",
+      "id": "OxNE1s9GcAE",
       "label": "Chorus Short",
-      "url": "https://youtube.com/shorts/jjFj3mNbv_U",
-      "thumb": "https://i.ytimg.com/vi/jjFj3mNbv_U/hqdefault.jpg",
-      "views": 90,
-      "likes": 3,
-      "parent_title": "令人窒息的絕美國風心碎悲歌！【青鸞 Qingluan】《紅豆詞》『落花有意隨流水 流水無情戀落花』【4K動態歌詞MV】",
+      "url": "https://youtube.com/shorts/OxNE1s9GcAE",
+      "thumb": "https://i.ytimg.com/vi/OxNE1s9GcAE/hqdefault.jpg",
+      "views": 116,
+      "likes": 0,
+      "parent_title": "90年代黃金港風浪漫粵語男女深情對唱經典情歌！【蘇晚 × 陸辰】《舊夢重溫》『繁華夜裏兩心知，歲月無聲愛未移』【4K動態歌詞MV】",
       "date": "2026-12-02",
       "channel_handle": "@StarIsleMusic4K",
       "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
@@ -4976,7 +5031,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/WkOm3ZNb2u8",
       "thumb": "https://i.ytimg.com/vi/WkOm3ZNb2u8/hqdefault.jpg",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "parent_title": "3.7秒刺耳無線電干擾吞掉救命警告！兩架波音747濃霧跑道世紀對撞，583人史上最慘特內里費空難黑匣還原！",
       "date": "2026-12-02",
@@ -5100,7 +5155,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/5Nw7kCiQ4C4",
       "thumb": "https://i.ytimg.com/vi/5Nw7kCiQ4C4/hqdefault.jpg",
-      "views": 20,
+      "views": 14,
       "likes": 0,
       "parent_title": "2022諾貝爾獎證明「宇宙並不真實」？雙縫實驗與78億年前星光實測，揭開量子糾纏與模擬宇宙真相！",
       "date": "2026-12-01",
@@ -5165,20 +5220,6 @@
       "url": "https://youtube.com/shorts/anRUQVxvZDc",
       "thumb": "https://i.ytimg.com/vi/anRUQVxvZDc/hqdefault.jpg",
       "parent_title": "Why Waymo Just Recalled 4,488 Robotaxis Nationwide",
-      "date": "2026-11-30",
-      "channel_handle": "@CyberAndOrbit",
-      "channel_name": "Cyber & Orbit",
-      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
-      "channel_accent": "#38bdf8",
-      "universe": "tech",
-      "language": "EN"
-    },
-    {
-      "id": "y0ed86mRf7I",
-      "label": "Why SpaceX Just Plugged Into a 500 kV Powe",
-      "url": "https://youtube.com/shorts/y0ed86mRf7I",
-      "thumb": "https://i.ytimg.com/vi/y0ed86mRf7I/hqdefault.jpg",
-      "parent_title": "Why SpaceX Just Plugged Into a 500 kV Power Grid",
       "date": "2026-11-30",
       "channel_handle": "@CyberAndOrbit",
       "channel_name": "Cyber & Orbit",
