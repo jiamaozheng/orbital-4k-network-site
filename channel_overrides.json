@@ -223,6 +223,20 @@
       "pitch_zh": "以真實遙測、雷達數據與物理證據還原全球未解科學異象與工程黑匣災難的英語 4K 調查紀錄片。",
       "tags": ["Investigative", "Black Box", "Science Anomalies", "Forensics"]
     },
+    "quiet_cosmos": {
+      "universe": "science",
+      "language": "EN",
+      "language_label_en": "English · 30–45m Sleep History & Deep Space",
+      "language_label_zh": "英語 · 靜心助眠歷史與深空紀錄片",
+      "accent": "#6366f1",
+      "cadence_en": "Tue / Thu / Sun · 07:55 CT · 30–45 Min Sleep Stories",
+      "cadence_zh": "每週二 / 四 / 日 · 07:55 CT · 30–45 分鐘助眠長篇",
+      "schedule_dows": [2, 4, 7],
+      "schedule_time_cst": "07:55 CT",
+      "pitch_en": "Serene 30–45 minute British-narrated journeys through ancient history and deep-space astronomy engineered for effortless sleep and calm focus.",
+      "pitch_zh": "溫潤英式男聲娓娓道來 30–45 分鐘遠古文明與深空宇宙助眠紀錄片，零突兀轉場、專為深度放鬆與入眠打造。",
+      "tags": ["Sleep Stories", "Calm History", "Deep Space", "Astronomy"]
+    },
     "star_isle_music": {
       "universe": "music",
       "language": "ZH",
