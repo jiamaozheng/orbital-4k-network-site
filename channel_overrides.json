@@ -209,6 +209,20 @@
       "pitch_zh": "調閱 NTSB 飛航黑匣子遙測與解密情報檔案，以物理證據硬核還原全球懸案與世紀謎團。",
       "tags": ["黑匣檔案", "空難解密", "世紀懸案", "硬核調查"]
     },
+    "signal_zero": {
+      "universe": "science",
+      "language": "EN",
+      "language_label_en": "English · Forensic Mysteries & Science",
+      "language_label_zh": "英語 · 科學奇點與黑匣調查",
+      "accent": "#f59e0b",
+      "cadence_en": "Mon / Wed / Sat · 08:15 CT",
+      "cadence_zh": "每週一 / 三 / 六 · 08:15 CT",
+      "schedule_dows": [1, 3, 6],
+      "schedule_time_cst": "08:15 CT",
+      "pitch_en": "Hard-evidence 4K investigations of unexplained science anomalies, declassified radar & sonar telemetry, and aviation & engineering black-box disasters.",
+      "pitch_zh": "以真實遙測、雷達數據與物理證據還原全球未解科學異象與工程黑匣災難的英語 4K 調查紀錄片。",
+      "tags": ["Investigative", "Black Box", "Science Anomalies", "Forensics"]
+    },
     "star_isle_music": {
       "universe": "music",
       "language": "ZH",
