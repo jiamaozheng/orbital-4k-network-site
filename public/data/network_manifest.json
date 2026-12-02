@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T08:03:06Z",
+  "generated_at": "2026-12-02T08:33:06Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -11,9 +11,9 @@
   "stats": {
     "active_channels": 12,
     "long_videos": 152,
-    "shorts": 202,
+    "shorts": 204,
     "mega_movies_and_mixes": 11,
-    "total_public_releases": 354,
+    "total_public_releases": 356,
     "universes": 5,
     "languages": [
       "English",
@@ -137,7 +137,7 @@
             "likes": 0
           }
         ],
-        "views": 93,
+        "views": 104,
         "likes": 0
       },
       "videos": [
@@ -177,7 +177,7 @@
               "likes": 0
             }
           ],
-          "views": 93,
+          "views": 104,
           "likes": 0
         },
         {
@@ -239,7 +239,7 @@
               "likes": 2
             }
           ],
-          "views": 160,
+          "views": 163,
           "likes": 3
         },
         {
@@ -299,7 +299,7 @@
       "shorts_count": 38,
       "mega_count": 2,
       "total_releases": 52,
-      "channel_views": 4551,
+      "channel_views": 4590,
       "subscribers": 6,
       "hero_video": {
         "id": "-TDFiNcAovQ",
@@ -403,7 +403,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/yGzdZLSeU0o",
               "thumb": "https://i.ytimg.com/vi/yGzdZLSeU0o/hqdefault.jpg",
-              "views": 34,
+              "views": 36,
               "likes": 0
             }
           ],
@@ -504,7 +504,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/c_MjWZWcu-s",
               "thumb": "https://i.ytimg.com/vi/c_MjWZWcu-s/hqdefault.jpg",
-              "views": 24,
+              "views": 23,
               "likes": 2
             },
             {
@@ -551,7 +551,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/7kndNAPYlRo",
               "thumb": "https://i.ytimg.com/vi/7kndNAPYlRo/hqdefault.jpg",
-              "views": 73,
+              "views": 74,
               "likes": 3
             },
             {
@@ -875,7 +875,7 @@
       "shorts_count": 70,
       "mega_count": 0,
       "total_releases": 116,
-      "channel_views": 23868,
+      "channel_views": 23897,
       "subscribers": 38,
       "hero_video": {
         "id": "wlundV-ybBg",
@@ -1865,7 +1865,7 @@
       "shorts_count": 5,
       "mega_count": 0,
       "total_releases": 10,
-      "channel_views": 69,
+      "channel_views": 75,
       "subscribers": 2,
       "hero_video": {
         "id": "0fP5eNePZvg",
@@ -2038,7 +2038,7 @@
       "shorts_count": 5,
       "mega_count": 0,
       "total_releases": 10,
-      "channel_views": 568,
+      "channel_views": 610,
       "subscribers": 2,
       "hero_video": {
         "id": "kUd20izsPZ4",
@@ -2126,7 +2126,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/TDnIlf6Js3Q",
               "thumb": "https://i.ytimg.com/vi/TDnIlf6Js3Q/hqdefault.jpg",
-              "views": 59,
+              "views": 60,
               "likes": 3
             }
           ],
@@ -2176,7 +2176,7 @@
               "likes": 0
             }
           ],
-          "views": 32,
+          "views": 33,
           "likes": 2
         }
       ]
@@ -2211,7 +2211,7 @@
       "shorts_count": 4,
       "mega_count": 0,
       "total_releases": 8,
-      "channel_views": 303,
+      "channel_views": 300,
       "subscribers": 2,
       "hero_video": {
         "id": "DU7iRGl3hX8",
@@ -2754,9 +2754,9 @@
         "1小時歌單"
       ],
       "long_count": 39,
-      "shorts_count": 37,
+      "shorts_count": 39,
       "mega_count": 9,
-      "total_releases": 76,
+      "total_releases": 78,
       "channel_views": 8224,
       "subscribers": 5,
       "hero_video": {
@@ -2769,7 +2769,16 @@
         "date": "2026-12-02",
         "duration": "8 Tracks",
         "badge": "8-Track Album",
-        "shorts": [],
+        "shorts": [
+          {
+            "id": "emGDg4LaSOY",
+            "label": "Short",
+            "url": "https://youtube.com/shorts/emGDg4LaSOY",
+            "thumb": "https://i.ytimg.com/vi/emGDg4LaSOY/hqdefault.jpg",
+            "views": 0,
+            "likes": 0
+          }
+        ],
         "views": 0,
         "likes": 0
       },
@@ -2784,7 +2793,16 @@
           "date": "2026-12-02",
           "duration": "8 Tracks",
           "badge": "8-Track Album",
-          "shorts": [],
+          "shorts": [
+            {
+              "id": "emGDg4LaSOY",
+              "label": "Short",
+              "url": "https://youtube.com/shorts/emGDg4LaSOY",
+              "thumb": "https://i.ytimg.com/vi/emGDg4LaSOY/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
           "views": 0,
           "likes": 0
         },
@@ -2798,7 +2816,16 @@
           "date": "2026-12-02",
           "duration": "8 Tracks",
           "badge": "8-Track Album",
-          "shorts": [],
+          "shorts": [
+            {
+              "id": "wKLPNJr4Obs",
+              "label": "Short",
+              "url": "https://youtube.com/shorts/wKLPNJr4Obs",
+              "thumb": "https://i.ytimg.com/vi/wKLPNJr4Obs/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
           "views": 1,
           "likes": 0
         },
@@ -2818,7 +2845,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/jjFj3mNbv_U",
               "thumb": "https://i.ytimg.com/vi/jjFj3mNbv_U/hqdefault.jpg",
-              "views": 3,
+              "views": 30,
               "likes": 0
             }
           ],
@@ -2887,7 +2914,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/EnEe6U9KUDE",
               "thumb": "https://i.ytimg.com/vi/EnEe6U9KUDE/hqdefault.jpg",
-              "views": 100,
+              "views": 102,
               "likes": 0
             }
           ],
@@ -2933,7 +2960,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/8J_B0jCjjtY",
               "thumb": "https://i.ytimg.com/vi/8J_B0jCjjtY/hqdefault.jpg",
-              "views": 204,
+              "views": 205,
               "likes": 2
             }
           ],
@@ -3071,7 +3098,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/XNnSC7OUwVA",
               "thumb": "https://i.ytimg.com/vi/XNnSC7OUwVA/hqdefault.jpg",
-              "views": 113,
+              "views": 114,
               "likes": 1
             }
           ],
@@ -3651,7 +3678,7 @@
       "cadence_en": "Daily 08:02 CT + Sat 09:50 CT $TSLA / $SPCX Deep Dive",
       "cadence_zh": "每日 08:02 CT 日更 + 週六 09:50 CT 美股深度研報",
       "total_releases": 116,
-      "channel_views": 23868,
+      "channel_views": 23897,
       "subscribers": 38,
       "top_video": {
         "id": "Brm-zfjSBBw",
@@ -3692,7 +3719,7 @@
       "pitch_zh": "固定歌手宇宙打造 90 年代港風粵語、絕美國風戲腔與古詩搖滾 4K 動態歌詞 MV，週末推出 1 小時無間斷金曲。",
       "cadence_en": "Mon–Fri 4 Daily MVs · Sat Cantonese 1-Hr · Sun Guofeng 1-Hr",
       "cadence_zh": "週一至五 4 支 4K MV · 週六粵語 1 小時 · 週日國風 1 小時",
-      "total_releases": 76,
+      "total_releases": 78,
       "channel_views": 8224,
       "subscribers": 5,
       "top_video": {
@@ -3735,7 +3762,7 @@
       "cadence_en": "Mon–Fri · 12:00 CT · Daily 4K Episode + 5-Ep Mega-Movies",
       "cadence_zh": "週一至週五 12:00 CT 日更 · 4K 仙俠正片 + 五集大電影",
       "total_releases": 52,
-      "channel_views": 4551,
+      "channel_views": 4590,
       "subscribers": 6,
       "top_video": {
         "id": "O-YQvmVYpFs",
@@ -3965,7 +3992,7 @@
           "likes": 2
         }
       ],
-      "views": 160,
+      "views": 163,
       "likes": 3,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -4129,7 +4156,16 @@
       "date": "2026-12-02",
       "duration": "8 Tracks",
       "badge": "8-Track Album",
-      "shorts": [],
+      "shorts": [
+        {
+          "id": "emGDg4LaSOY",
+          "label": "Short",
+          "url": "https://youtube.com/shorts/emGDg4LaSOY",
+          "thumb": "https://i.ytimg.com/vi/emGDg4LaSOY/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
       "views": 0,
       "likes": 0,
       "channel_slug": "star_isle_music",
@@ -4150,7 +4186,16 @@
       "date": "2026-12-02",
       "duration": "8 Tracks",
       "badge": "8-Track Album",
-      "shorts": [],
+      "shorts": [
+        {
+          "id": "wKLPNJr4Obs",
+          "label": "Short",
+          "url": "https://youtube.com/shorts/wKLPNJr4Obs",
+          "thumb": "https://i.ytimg.com/vi/wKLPNJr4Obs/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
       "views": 1,
       "likes": 0,
       "channel_slug": "star_isle_music",
@@ -4177,7 +4222,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/jjFj3mNbv_U",
           "thumb": "https://i.ytimg.com/vi/jjFj3mNbv_U/hqdefault.jpg",
-          "views": 3,
+          "views": 30,
           "likes": 0
         }
       ],
@@ -4407,7 +4452,7 @@
           "likes": 0
         }
       ],
-      "views": 93,
+      "views": 104,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -4840,11 +4885,43 @@
   ],
   "featured_shorts": [
     {
+      "id": "emGDg4LaSOY",
+      "label": "Short",
+      "url": "https://youtube.com/shorts/emGDg4LaSOY",
+      "thumb": "https://i.ytimg.com/vi/emGDg4LaSOY/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "【國風戲腔×古詩搖滾 Vol.2 · 4K無損連播】戲腔一開頭皮發麻🔥 《定風波》《蘭舟夜》8首千古名篇超燃串燒｜開車讀書高燃BGM",
+      "date": "2026-12-02",
+      "channel_handle": "@StarIsleMusic4K",
+      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
+      "channel_accent": "#f59e0b",
+      "universe": "music",
+      "language": "ZH"
+    },
+    {
+      "id": "wKLPNJr4Obs",
+      "label": "Short",
+      "url": "https://youtube.com/shorts/wKLPNJr4Obs",
+      "thumb": "https://i.ytimg.com/vi/wKLPNJr4Obs/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "【深夜港風粵語歌單 Vol.2 · 4K無損連播】前奏一響夢回90年代香港雨夜🌧️ 《長夜相依》《霧鎖情深》8首獨唱×對唱｜讀書工作深夜陪伴BGM",
+      "date": "2026-12-02",
+      "channel_handle": "@StarIsleMusic4K",
+      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
+      "channel_accent": "#f59e0b",
+      "universe": "music",
+      "language": "ZH"
+    },
+    {
       "id": "jjFj3mNbv_U",
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/jjFj3mNbv_U",
       "thumb": "https://i.ytimg.com/vi/jjFj3mNbv_U/hqdefault.jpg",
-      "views": 3,
+      "views": 30,
       "likes": 0,
       "parent_title": "令人窒息的絕美國風心碎悲歌！【青鸞 Qingluan】《紅豆詞》『落花有意隨流水 流水無情戀落花』【4K動態歌詞MV】",
       "date": "2026-12-02",
@@ -5085,38 +5162,6 @@
       "channel_url": "https://www.youtube.com/@CyberAndOrbit",
       "channel_accent": "#38bdf8",
       "universe": "tech",
-      "language": "EN"
-    },
-    {
-      "id": "Hpnst5mgWmI",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/Hpnst5mgWmI",
-      "thumb": "https://i.ytimg.com/vi/Hpnst5mgWmI/hqdefault.jpg",
-      "views": 29,
-      "likes": 0,
-      "parent_title": "How Visa & Mastercard Quietly Tax Every Swipe in America ($198B Duopoly Autopsy)",
-      "date": "2026-11-30",
-      "channel_handle": "@MarginAutopsy4K",
-      "channel_name": "Margin Autopsy",
-      "channel_url": "https://www.youtube.com/@MarginAutopsy4K",
-      "channel_accent": "#ef4444",
-      "universe": "finance",
-      "language": "EN"
-    },
-    {
-      "id": "WIm8imy7Jhg",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/WIm8imy7Jhg",
-      "thumb": "https://i.ytimg.com/vi/WIm8imy7Jhg/hqdefault.jpg",
-      "views": 2,
-      "likes": 0,
-      "parent_title": "Can You Retire on $750,000? ($300K-$1M Real Budgets)",
-      "date": "2026-11-30",
-      "channel_handle": "@ClearYieldMath",
-      "channel_name": "ClearYield Retirement",
-      "channel_url": "https://www.youtube.com/@ClearYieldMath",
-      "channel_accent": "#10b981",
-      "universe": "finance",
       "language": "EN"
     }
   ]
