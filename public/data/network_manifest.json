@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T23:45:11Z",
+  "generated_at": "2026-12-03T00:11:00Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -9,11 +9,11 @@
     "hero_featured_channel": "scifi_cinema"
   },
   "stats": {
-    "active_channels": 12,
-    "long_videos": 158,
-    "shorts": 211,
+    "active_channels": 13,
+    "long_videos": 159,
+    "shorts": 212,
     "mega_movies_and_mixes": 11,
-    "total_public_releases": 369,
+    "total_public_releases": 371,
     "universes": 5,
     "languages": [
       "English",
@@ -99,7 +99,7 @@
       "shorts_count": 8,
       "mega_count": 0,
       "total_releases": 12,
-      "channel_views": 701,
+      "channel_views": 769,
       "subscribers": 3,
       "hero_video": {
         "id": "sJY-tFJloLg",
@@ -137,7 +137,7 @@
             "likes": 0
           }
         ],
-        "views": 138,
+        "views": 152,
         "likes": 0
       },
       "videos": [
@@ -177,7 +177,7 @@
               "likes": 0
             }
           ],
-          "views": 138,
+          "views": 152,
           "likes": 0
         },
         {
@@ -387,7 +387,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/JrNibrQk2cg",
               "thumb": "https://i.ytimg.com/vi/JrNibrQk2cg/hqdefault.jpg",
-              "views": 26,
+              "views": 30,
               "likes": 2
             },
             {
@@ -836,7 +836,7 @@
               "likes": 6
             }
           ],
-          "views": 115,
+          "views": 114,
           "likes": 2
         }
       ]
@@ -1619,7 +1619,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/EGfIxlBCEY0",
               "thumb": "https://i.ytimg.com/vi/EGfIxlBCEY0/hqdefault.jpg",
-              "views": 30,
+              "views": 29,
               "likes": 0
             }
           ],
@@ -1906,7 +1906,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/NyWChUg23ds",
             "thumb": "https://i.ytimg.com/vi/NyWChUg23ds/hqdefault.jpg",
-            "views": 42,
+            "views": 39,
             "likes": 0
           }
         ],
@@ -1930,7 +1930,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/NyWChUg23ds",
               "thumb": "https://i.ytimg.com/vi/NyWChUg23ds/hqdefault.jpg",
-              "views": 42,
+              "views": 39,
               "likes": 0
             }
           ],
@@ -2102,12 +2102,12 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/Smtqs_qCeMs",
             "thumb": "https://i.ytimg.com/vi/Smtqs_qCeMs/hqdefault.jpg",
-            "views": 67,
+            "views": 69,
             "likes": 0
           }
         ],
-        "views": 41,
-        "likes": 0
+        "views": 43,
+        "likes": 1
       },
       "videos": [
         {
@@ -2126,12 +2126,12 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/Smtqs_qCeMs",
               "thumb": "https://i.ytimg.com/vi/Smtqs_qCeMs/hqdefault.jpg",
-              "views": 67,
+              "views": 69,
               "likes": 0
             }
           ],
-          "views": 41,
-          "likes": 0
+          "views": 43,
+          "likes": 1
         },
         {
           "id": "wztv8XOeGXQ",
@@ -2425,7 +2425,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/2mh8TNbAQPA",
             "thumb": "https://i.ytimg.com/vi/2mh8TNbAQPA/hqdefault.jpg",
-            "views": 20,
+            "views": 21,
             "likes": 1
           }
         ],
@@ -2449,7 +2449,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/2mh8TNbAQPA",
               "thumb": "https://i.ytimg.com/vi/2mh8TNbAQPA/hqdefault.jpg",
-              "views": 20,
+              "views": 21,
               "likes": 1
             }
           ],
@@ -2983,7 +2983,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/LgV-CYSqnjQ",
               "thumb": "https://i.ytimg.com/vi/LgV-CYSqnjQ/hqdefault.jpg",
-              "views": 111,
+              "views": 114,
               "likes": 3
             }
           ],
@@ -3213,7 +3213,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/MKhORskSro0",
               "thumb": "https://i.ytimg.com/vi/MKhORskSro0/hqdefault.jpg",
-              "views": 65,
+              "views": 66,
               "likes": 0
             }
           ],
@@ -3728,6 +3728,87 @@
           "likes": 0
         }
       ]
+    },
+    {
+      "slug": "signal_zero",
+      "handle": "@SignalZero4K",
+      "name": "Signal Zero 4K",
+      "youtube_url": "https://www.youtube.com/@SignalZero4K",
+      "universe": "science",
+      "language": "EN",
+      "language_label_en": "English · Forensic Mysteries & Science",
+      "language_label_zh": "英語 · 科學奇點與黑匣調查",
+      "accent": "#f59e0b",
+      "cadence_en": "Mon / Wed / Sat · 08:15 CT",
+      "cadence_zh": "每週一 / 三 / 六 · 08:15 CT",
+      "schedule_dows": [
+        1,
+        3,
+        6
+      ],
+      "schedule_time_cst": "08:15 CT",
+      "pitch_en": "Hard-evidence 4K investigations of unexplained science anomalies, declassified radar & sonar telemetry, and aviation & engineering black-box disasters.",
+      "pitch_zh": "以真實遙測、雷達數據與物理證據還原全球未解科學異象與工程黑匣災難的英語 4K 調查紀錄片。",
+      "tags": [
+        "Investigative",
+        "Black Box",
+        "Science Anomalies",
+        "Forensics"
+      ],
+      "long_count": 1,
+      "shorts_count": 1,
+      "mega_count": 0,
+      "total_releases": 2,
+      "channel_views": 0,
+      "subscribers": 0,
+      "hero_video": {
+        "id": "dVJrXwll9Pg",
+        "title": "The 50,000°F Wall Voyager 1 Found at the Edge of the Solar System (Real Telemetry)",
+        "kind": "long",
+        "url": "https://youtu.be/dVJrXwll9Pg",
+        "thumb": "https://i.ytimg.com/vi/dVJrXwll9Pg/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/dVJrXwll9Pg/hqdefault.jpg",
+        "date": "2026-12-03",
+        "duration": "13:15",
+        "badge": "4K Deep Dive",
+        "shorts": [
+          {
+            "id": "wTD0_2sF2ts",
+            "label": "4K Short",
+            "url": "https://youtube.com/shorts/wTD0_2sF2ts",
+            "thumb": "https://i.ytimg.com/vi/wTD0_2sF2ts/hqdefault.jpg",
+            "views": 0,
+            "likes": 0
+          }
+        ],
+        "views": 0,
+        "likes": 0
+      },
+      "videos": [
+        {
+          "id": "dVJrXwll9Pg",
+          "title": "The 50,000°F Wall Voyager 1 Found at the Edge of the Solar System (Real Telemetry)",
+          "kind": "long",
+          "url": "https://youtu.be/dVJrXwll9Pg",
+          "thumb": "https://i.ytimg.com/vi/dVJrXwll9Pg/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/dVJrXwll9Pg/hqdefault.jpg",
+          "date": "2026-12-03",
+          "duration": "13:15",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "wTD0_2sF2ts",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/wTD0_2sF2ts",
+              "thumb": "https://i.ytimg.com/vi/wTD0_2sF2ts/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        }
+      ]
     }
   ],
   "popular_channels": [
@@ -3869,7 +3950,7 @@
             "likes": 6
           }
         ],
-        "views": 115,
+        "views": 114,
         "likes": 2
       }
     },
@@ -4073,50 +4154,50 @@
       "rank": 5
     },
     {
-      "id": "O-YQvmVYpFs",
-      "title": "《凡尘断剑录》【第1集】替未婚妻取回至尊剑骨却遭当众退婚贬入剑渊！殊不知凡骨离体反开混沌剑心，七宗会武引万剑归宗，一剑劈开南天仙门！4K中文原声修仙爽剧",
+      "id": "sJY-tFJloLg",
+      "title": "3 Stealth Dreadnoughts Trap 1 Starship in Saturn's Rings | Saturn Ring Ambush (4K Sci-Fi Movie)",
       "kind": "long",
-      "url": "https://youtu.be/O-YQvmVYpFs",
-      "thumb": "https://i.ytimg.com/vi/O-YQvmVYpFs/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/O-YQvmVYpFs/hqdefault.jpg",
-      "date": "",
-      "duration": "5:53",
-      "badge": "第01集 · 4K 仙俠",
+      "url": "https://youtu.be/sJY-tFJloLg",
+      "thumb": "https://i.ytimg.com/vi/sJY-tFJloLg/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/sJY-tFJloLg/hqdefault.jpg",
+      "date": "2026-11-30",
+      "duration": "16:19",
+      "badge": "Ep 04 · 4K Feature",
       "shorts": [
         {
-          "id": "KOsW_gyD-uc",
+          "id": "4jT2WJluG-k",
           "label": "Short A",
-          "url": "https://youtube.com/shorts/KOsW_gyD-uc",
-          "thumb": "https://i.ytimg.com/vi/KOsW_gyD-uc/hqdefault.jpg",
-          "views": 50,
-          "likes": 3
+          "url": "https://youtube.com/shorts/4jT2WJluG-k",
+          "thumb": "https://i.ytimg.com/vi/4jT2WJluG-k/hqdefault.jpg",
+          "views": 38,
+          "likes": 1
         },
         {
-          "id": "MP1eefMyFF0",
+          "id": "YW5kzBiCtWY",
           "label": "Short B",
-          "url": "https://youtube.com/shorts/MP1eefMyFF0",
-          "thumb": "https://i.ytimg.com/vi/MP1eefMyFF0/hqdefault.jpg",
-          "views": 37,
-          "likes": 2
+          "url": "https://youtube.com/shorts/YW5kzBiCtWY",
+          "thumb": "https://i.ytimg.com/vi/YW5kzBiCtWY/hqdefault.jpg",
+          "views": 61,
+          "likes": 1
         },
         {
-          "id": "K7TLJhUSz_c",
+          "id": "vJz6gF1U6k4",
           "label": "Short C",
-          "url": "https://youtube.com/shorts/K7TLJhUSz_c",
-          "thumb": "https://i.ytimg.com/vi/K7TLJhUSz_c/hqdefault.jpg",
-          "views": 257,
-          "likes": 6
+          "url": "https://youtube.com/shorts/vJz6gF1U6k4",
+          "thumb": "https://i.ytimg.com/vi/vJz6gF1U6k4/hqdefault.jpg",
+          "views": 47,
+          "likes": 0
         }
       ],
-      "views": 115,
-      "likes": 2,
-      "channel_slug": "immortal_cinema",
-      "channel_handle": "@ImmortalCinema4K",
-      "channel_name": "万剑仙侠剧场 · Immortal Cinema 4K",
-      "channel_url": "https://www.youtube.com/@ImmortalCinema4K",
-      "channel_accent": "#c084fc",
+      "views": 152,
+      "likes": 0,
+      "channel_slug": "scifi_cinema",
+      "channel_handle": "@CyberOrbitCinema",
+      "channel_name": "Cyber & Orbit Cinema",
+      "channel_url": "https://www.youtube.com/@CyberOrbitCinema",
+      "channel_accent": "#a855f7",
       "universe": "cinema",
-      "language": "ZH",
+      "language": "EN",
       "rank": 6
     }
   ],
@@ -4231,6 +4312,36 @@
     }
   ],
   "featured_videos": [
+    {
+      "id": "dVJrXwll9Pg",
+      "title": "The 50,000°F Wall Voyager 1 Found at the Edge of the Solar System (Real Telemetry)",
+      "kind": "long",
+      "url": "https://youtu.be/dVJrXwll9Pg",
+      "thumb": "https://i.ytimg.com/vi/dVJrXwll9Pg/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/dVJrXwll9Pg/hqdefault.jpg",
+      "date": "2026-12-03",
+      "duration": "13:15",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "wTD0_2sF2ts",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/wTD0_2sF2ts",
+          "thumb": "https://i.ytimg.com/vi/wTD0_2sF2ts/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "signal_zero",
+      "channel_handle": "@SignalZero4K",
+      "channel_name": "Signal Zero 4K",
+      "channel_url": "https://www.youtube.com/@SignalZero4K",
+      "channel_accent": "#f59e0b",
+      "universe": "science",
+      "language": "EN"
+    },
     {
       "id": "2F1lAphB5oo",
       "title": "【國風戲腔×古詩搖滾 Vol.2 · 4K無損連播】戲腔一開頭皮發麻🔥 《定風波》《蘭舟夜》8首千古名篇超燃串燒｜開車讀書高燃BGM",
@@ -4367,7 +4478,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/NyWChUg23ds",
           "thumb": "https://i.ytimg.com/vi/NyWChUg23ds/hqdefault.jpg",
-          "views": 42,
+          "views": 39,
           "likes": 0
         }
       ],
@@ -4517,12 +4628,12 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/Smtqs_qCeMs",
           "thumb": "https://i.ytimg.com/vi/Smtqs_qCeMs/hqdefault.jpg",
-          "views": 67,
+          "views": 69,
           "likes": 0
         }
       ],
-      "views": 41,
-      "likes": 0,
+      "views": 43,
+      "likes": 1,
       "channel_slug": "localstack_ai",
       "channel_handle": "@LocalStackAI",
       "channel_name": "LocalStack AI",
@@ -4547,7 +4658,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/2mh8TNbAQPA",
           "thumb": "https://i.ytimg.com/vi/2mh8TNbAQPA/hqdefault.jpg",
-          "views": 20,
+          "views": 21,
           "likes": 1
         }
       ],
@@ -4657,7 +4768,7 @@
           "likes": 0
         }
       ],
-      "views": 138,
+      "views": 152,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -4936,39 +5047,25 @@
       "channel_accent": "#6366f1",
       "universe": "tech",
       "language": "EN"
-    },
-    {
-      "id": "Ote5QDExX0k",
-      "title": "為什麼手握百萬現金也買不到愛馬仕？拆解 Hermès 配貨經濟學與 41% 營業利潤率印鈔機！",
-      "kind": "long",
-      "url": "https://youtu.be/Ote5QDExX0k",
-      "thumb": "https://i.ytimg.com/vi/Ote5QDExX0k/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/Ote5QDExX0k/hqdefault.jpg",
-      "date": "2026-11-28",
-      "duration": "12:17",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "s_q4C24E9no",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/s_q4C24E9no",
-          "thumb": "https://i.ytimg.com/vi/s_q4C24E9no/hqdefault.jpg",
-          "views": 52,
-          "likes": 1
-        }
-      ],
-      "views": 66,
-      "likes": 0,
-      "channel_slug": "biz_autopsy_zh",
-      "channel_handle": "@BizAutopsy4K",
-      "channel_name": "商業解剖室 BizAutopsy 4K",
-      "channel_url": "https://www.youtube.com/@BizAutopsy4K",
-      "channel_accent": "#f97316",
-      "universe": "finance",
-      "language": "ZH"
     }
   ],
   "featured_shorts": [
+    {
+      "id": "wTD0_2sF2ts",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/wTD0_2sF2ts",
+      "thumb": "https://i.ytimg.com/vi/wTD0_2sF2ts/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "The 50,000°F Wall Voyager 1 Found at the Edge of the Solar System (Real Telemetry)",
+      "date": "2026-12-03",
+      "channel_handle": "@SignalZero4K",
+      "channel_name": "Signal Zero 4K",
+      "channel_url": "https://www.youtube.com/@SignalZero4K",
+      "channel_accent": "#f59e0b",
+      "universe": "science",
+      "language": "EN"
+    },
     {
       "id": "T2jYlXlxfKY",
       "label": "Why SpaceX Won 1M AI Satellites as Rivals ",
@@ -5034,7 +5131,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/NyWChUg23ds",
       "thumb": "https://i.ytimg.com/vi/NyWChUg23ds/hqdefault.jpg",
-      "views": 42,
+      "views": 39,
       "likes": 0,
       "parent_title": "SCHD vs JEPI vs JEPQ vs SGOV: $1,000,000 After-Tax Math",
       "date": "2026-12-02",
@@ -5190,7 +5287,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/Smtqs_qCeMs",
       "thumb": "https://i.ytimg.com/vi/Smtqs_qCeMs/hqdefault.jpg",
-      "views": 67,
+      "views": 69,
       "likes": 0,
       "parent_title": "Ollama vs vLLM vs LM Studio vs MLX: Real Speed Math",
       "date": "2026-12-01",
@@ -5206,7 +5303,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/2mh8TNbAQPA",
       "thumb": "https://i.ytimg.com/vi/2mh8TNbAQPA/hqdefault.jpg",
-      "views": 20,
+      "views": 21,
       "likes": 1,
       "parent_title": "造假22億退市竟反超星巴克？拆解瑞幸咖啡9.9元賣出62%毛利與493億供應鏈印鈔機！",
       "date": "2026-12-01",
@@ -5232,22 +5329,6 @@
       "channel_accent": "#14b8a6",
       "universe": "science",
       "language": "EN"
-    },
-    {
-      "id": "5Nw7kCiQ4C4",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/5Nw7kCiQ4C4",
-      "thumb": "https://i.ytimg.com/vi/5Nw7kCiQ4C4/hqdefault.jpg",
-      "views": 71,
-      "likes": 1,
-      "parent_title": "2022諾貝爾獎證明「宇宙並不真實」？雙縫實驗與78億年前星光實測，揭開量子糾纏與模擬宇宙真相！",
-      "date": "2026-12-01",
-      "channel_handle": "@SingularityFiles4K",
-      "channel_name": "奇點檔案 4K",
-      "channel_url": "https://www.youtube.com/@SingularityFiles4K",
-      "channel_accent": "#06b6d4",
-      "universe": "science",
-      "language": "ZH"
     }
   ]
 }
