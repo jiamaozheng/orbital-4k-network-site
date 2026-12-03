@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T14:49:47Z",
+  "generated_at": "2026-12-03T15:19:49Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 13,
-    "long_videos": 166,
-    "shorts": 216,
+    "long_videos": 167,
+    "shorts": 217,
     "mega_movies_and_mixes": 11,
-    "total_public_releases": 382,
+    "total_public_releases": 384,
     "universes": 5,
     "languages": [
       "English",
@@ -239,7 +239,7 @@
               "likes": 2
             }
           ],
-          "views": 169,
+          "views": 167,
           "likes": 3
         },
         {
@@ -364,7 +364,7 @@
               "label": "Mega Short",
               "url": "https://youtube.com/shorts/sNhkmK3D9fs",
               "thumb": "https://i.ytimg.com/vi/sNhkmK3D9fs/hqdefault.jpg",
-              "views": 22,
+              "views": 23,
               "likes": 2
             }
           ],
@@ -395,7 +395,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/TJ_sBblFfj4",
               "thumb": "https://i.ytimg.com/vi/TJ_sBblFfj4/hqdefault.jpg",
-              "views": 193,
+              "views": 194,
               "likes": 1
             },
             {
@@ -434,7 +434,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/kH3e1GTWXpM",
               "thumb": "https://i.ytimg.com/vi/kH3e1GTWXpM/hqdefault.jpg",
-              "views": 180,
+              "views": 182,
               "likes": 1
             },
             {
@@ -551,7 +551,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/7kndNAPYlRo",
               "thumb": "https://i.ytimg.com/vi/7kndNAPYlRo/hqdefault.jpg",
-              "views": 77,
+              "views": 76,
               "likes": 3
             },
             {
@@ -559,7 +559,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/zJGYkBncP9s",
               "thumb": "https://i.ytimg.com/vi/zJGYkBncP9s/hqdefault.jpg",
-              "views": 118,
+              "views": 119,
               "likes": 5
             }
           ],
@@ -621,7 +621,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/prwhA-Wwy04",
               "thumb": "https://i.ytimg.com/vi/prwhA-Wwy04/hqdefault.jpg",
-              "views": 166,
+              "views": 167,
               "likes": 6
             },
             {
@@ -715,7 +715,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/N9p1H4Wg470",
               "thumb": "https://i.ytimg.com/vi/N9p1H4Wg470/hqdefault.jpg",
-              "views": 163,
+              "views": 164,
               "likes": 5
             }
           ],
@@ -1711,7 +1711,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/kb9gC8BXhAc",
               "thumb": "https://i.ytimg.com/vi/kb9gC8BXhAc/hqdefault.jpg",
-              "views": 21,
+              "views": 20,
               "likes": 0
             }
           ],
@@ -1906,7 +1906,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/NyWChUg23ds",
             "thumb": "https://i.ytimg.com/vi/NyWChUg23ds/hqdefault.jpg",
-            "views": 50,
+            "views": 53,
             "likes": 0
           }
         ],
@@ -1930,7 +1930,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/NyWChUg23ds",
               "thumb": "https://i.ytimg.com/vi/NyWChUg23ds/hqdefault.jpg",
-              "views": 50,
+              "views": 53,
               "likes": 0
             }
           ],
@@ -2372,7 +2372,7 @@
               "likes": 1
             }
           ],
-          "views": 17,
+          "views": 18,
           "likes": 0
         },
         {
@@ -2914,11 +2914,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/Kamqy-yYUlQ",
               "thumb": "https://i.ytimg.com/vi/Kamqy-yYUlQ/hqdefault.jpg",
-              "views": 28,
+              "views": 25,
               "likes": 0
             }
           ],
-          "views": 0,
+          "views": 1,
           "likes": 0
         },
         {
@@ -2937,7 +2937,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/CF0EMEU-Sw0",
               "thumb": "https://i.ytimg.com/vi/CF0EMEU-Sw0/hqdefault.jpg",
-              "views": 59,
+              "views": 62,
               "likes": 1
             }
           ],
@@ -2960,7 +2960,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/o99I555tf1o",
               "thumb": "https://i.ytimg.com/vi/o99I555tf1o/hqdefault.jpg",
-              "views": 24,
+              "views": 23,
               "likes": 1
             }
           ],
@@ -2987,7 +2987,7 @@
               "likes": 2
             }
           ],
-          "views": 4,
+          "views": 6,
           "likes": 0
         },
         {
@@ -3029,7 +3029,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/LZ_e-cEcZH8",
               "thumb": "https://i.ytimg.com/vi/LZ_e-cEcZH8/hqdefault.jpg",
-              "views": 103,
+              "views": 108,
               "likes": 1
             }
           ],
@@ -3052,7 +3052,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/OxNE1s9GcAE",
               "thumb": "https://i.ytimg.com/vi/OxNE1s9GcAE/hqdefault.jpg",
-              "views": 330,
+              "views": 340,
               "likes": 0
             }
           ],
@@ -3098,7 +3098,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/f6UfXM3jYEY",
               "thumb": "https://i.ytimg.com/vi/f6UfXM3jYEY/hqdefault.jpg",
-              "views": 20,
+              "views": 17,
               "likes": 0
             }
           ],
@@ -3121,7 +3121,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/LgV-CYSqnjQ",
               "thumb": "https://i.ytimg.com/vi/LgV-CYSqnjQ/hqdefault.jpg",
-              "views": 124,
+              "views": 126,
               "likes": 3
             }
           ],
@@ -3332,7 +3332,7 @@
               "likes": 1
             }
           ],
-          "views": 12,
+          "views": 13,
           "likes": 0
         },
         {
@@ -3455,36 +3455,59 @@
         "遠古黑科技",
         "科學說書"
       ],
-      "long_count": 5,
-      "shorts_count": 5,
+      "long_count": 6,
+      "shorts_count": 6,
       "mega_count": 0,
-      "total_releases": 10,
+      "total_releases": 12,
       "channel_views": 4098,
       "subscribers": 5,
       "hero_video": {
-        "id": "aok1wHhk8lE",
-        "title": "2022諾貝爾獎證明「宇宙並不真實」？雙縫實驗與78億年前星光實測，揭開量子糾纏與模擬宇宙真相！",
+        "id": "I-CCM-IcW7I",
+        "title": "11,600年前驚現「史前巨石神殿」？比金字塔早7000年、95%仍埋地底，揭開哥貝克力石陣與失落文明真相！",
         "kind": "long",
-        "url": "https://youtu.be/aok1wHhk8lE",
-        "thumb": "https://i.ytimg.com/vi/aok1wHhk8lE/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/aok1wHhk8lE/hqdefault.jpg",
-        "date": "2026-12-01",
-        "duration": "11:44",
+        "url": "https://youtu.be/I-CCM-IcW7I",
+        "thumb": "https://i.ytimg.com/vi/I-CCM-IcW7I/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/I-CCM-IcW7I/hqdefault.jpg",
+        "date": "2026-12-03",
+        "duration": "11:29",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "5Nw7kCiQ4C4",
+            "id": "w95BitWo5As",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/5Nw7kCiQ4C4",
-            "thumb": "https://i.ytimg.com/vi/5Nw7kCiQ4C4/hqdefault.jpg",
-            "views": 156,
-            "likes": 4
+            "url": "https://youtube.com/shorts/w95BitWo5As",
+            "thumb": "https://i.ytimg.com/vi/w95BitWo5As/hqdefault.jpg",
+            "views": 0,
+            "likes": 0
           }
         ],
-        "views": 1,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "I-CCM-IcW7I",
+          "title": "11,600年前驚現「史前巨石神殿」？比金字塔早7000年、95%仍埋地底，揭開哥貝克力石陣與失落文明真相！",
+          "kind": "long",
+          "url": "https://youtu.be/I-CCM-IcW7I",
+          "thumb": "https://i.ytimg.com/vi/I-CCM-IcW7I/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/I-CCM-IcW7I/hqdefault.jpg",
+          "date": "2026-12-03",
+          "duration": "11:29",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "w95BitWo5As",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/w95BitWo5As",
+              "thumb": "https://i.ytimg.com/vi/w95BitWo5As/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "aok1wHhk8lE",
           "title": "2022諾貝爾獎證明「宇宙並不真實」？雙縫實驗與78億年前星光實測，揭開量子糾纏與模擬宇宙真相！",
@@ -3501,8 +3524,8 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/5Nw7kCiQ4C4",
               "thumb": "https://i.ytimg.com/vi/5Nw7kCiQ4C4/hqdefault.jpg",
-              "views": 156,
-              "likes": 4
+              "views": 168,
+              "likes": 6
             }
           ],
           "views": 1,
@@ -4015,7 +4038,7 @@
       "pitch_zh": "結合 NASA 與頂刊考古解密，沉浸式拆解宇宙奇點、地外文明線索與遠古失落黑科技。",
       "cadence_en": "Tue / Thu / Sun · 08:40 CT",
       "cadence_zh": "每週二 / 四 / 日 · 08:40 CT",
-      "total_releases": 10,
+      "total_releases": 12,
       "channel_views": 4098,
       "subscribers": 5,
       "top_video": {
@@ -4188,7 +4211,7 @@
           "likes": 2
         }
       ],
-      "views": 169,
+      "views": 167,
       "likes": 3,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -4494,11 +4517,11 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/Kamqy-yYUlQ",
           "thumb": "https://i.ytimg.com/vi/Kamqy-yYUlQ/hqdefault.jpg",
-          "views": 28,
+          "views": 25,
           "likes": 0
         }
       ],
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -4524,7 +4547,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/CF0EMEU-Sw0",
           "thumb": "https://i.ytimg.com/vi/CF0EMEU-Sw0/hqdefault.jpg",
-          "views": 59,
+          "views": 62,
           "likes": 1
         }
       ],
@@ -4536,6 +4559,36 @@
       "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
       "channel_accent": "#f59e0b",
       "universe": "music",
+      "language": "ZH"
+    },
+    {
+      "id": "I-CCM-IcW7I",
+      "title": "11,600年前驚現「史前巨石神殿」？比金字塔早7000年、95%仍埋地底，揭開哥貝克力石陣與失落文明真相！",
+      "kind": "long",
+      "url": "https://youtu.be/I-CCM-IcW7I",
+      "thumb": "https://i.ytimg.com/vi/I-CCM-IcW7I/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/I-CCM-IcW7I/hqdefault.jpg",
+      "date": "2026-12-03",
+      "duration": "11:29",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "w95BitWo5As",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/w95BitWo5As",
+          "thumb": "https://i.ytimg.com/vi/w95BitWo5As/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "mystery_files",
+      "channel_handle": "@SingularityFiles4K",
+      "channel_name": "奇點檔案 4K",
+      "channel_url": "https://www.youtube.com/@SingularityFiles4K",
+      "channel_accent": "#06b6d4",
+      "universe": "science",
       "language": "ZH"
     },
     {
@@ -4644,7 +4697,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/NyWChUg23ds",
           "thumb": "https://i.ytimg.com/vi/NyWChUg23ds/hqdefault.jpg",
-          "views": 50,
+          "views": 53,
           "likes": 0
         }
       ],
@@ -4854,8 +4907,8 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/5Nw7kCiQ4C4",
           "thumb": "https://i.ytimg.com/vi/5Nw7kCiQ4C4/hqdefault.jpg",
-          "views": 156,
-          "likes": 4
+          "views": 168,
+          "likes": 6
         }
       ],
       "views": 1,
@@ -5063,36 +5116,6 @@
       "channel_accent": "#f97316",
       "universe": "finance",
       "language": "ZH"
-    },
-    {
-      "id": "cQRx8RcA1vs",
-      "title": "Why 'Normal' Creatinine Misses Kidney Aging After 45 (Cystatin C, eGFR & uACR Math)",
-      "kind": "long",
-      "url": "https://youtu.be/cQRx8RcA1vs",
-      "thumb": "https://i.ytimg.com/vi/cQRx8RcA1vs/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/cQRx8RcA1vs/hqdefault.jpg",
-      "date": "2026-11-29",
-      "duration": "13:07",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "R206oS4WZfc",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/R206oS4WZfc",
-          "thumb": "https://i.ytimg.com/vi/R206oS4WZfc/hqdefault.jpg",
-          "views": 67,
-          "likes": 1
-        }
-      ],
-      "views": 3,
-      "likes": 0,
-      "channel_slug": "clearspan_longevity",
-      "channel_handle": "@ClearSpanLongevity",
-      "channel_name": "ClearSpan Longevity",
-      "channel_url": "https://www.youtube.com/@ClearSpanLongevity",
-      "channel_accent": "#14b8a6",
-      "universe": "science",
-      "language": "EN"
     }
   ],
   "featured_shorts": [
@@ -5165,7 +5188,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/Kamqy-yYUlQ",
       "thumb": "https://i.ytimg.com/vi/Kamqy-yYUlQ/hqdefault.jpg",
-      "views": 28,
+      "views": 25,
       "likes": 0,
       "parent_title": "前奏一響瞬間破防！90年代黃金港風浪漫對唱【蘇晚 × 陸辰】《維港初雪》『維港燈火倒影深宵暖意，共你相依度過浪漫長夜』【4K動態歌詞MV】",
       "date": "2026-12-03",
@@ -5181,7 +5204,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/CF0EMEU-Sw0",
       "thumb": "https://i.ytimg.com/vi/CF0EMEU-Sw0/hqdefault.jpg",
-      "views": 59,
+      "views": 62,
       "likes": 1,
       "parent_title": "最痛徹心扉的宿命國風戀曲 💔【青鸞 Qingluan】《錦江春》『紅豆殘紅落滿階，琵琶聲斷入雲際』【4K動態歌詞MV】",
       "date": "2026-12-03",
@@ -5197,7 +5220,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/o99I555tf1o",
       "thumb": "https://i.ytimg.com/vi/o99I555tf1o/hqdefault.jpg",
-      "views": 24,
+      "views": 23,
       "likes": 1,
       "parent_title": "滄桑煙嗓唱盡一代英雄氣概！【沈墨 Shen Mo】《短歌行》『對酒當歌，人生幾何，山不厭高，海不厭深』【4K動態歌詞MV】",
       "date": "2026-12-03",
@@ -5206,6 +5229,22 @@
       "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
       "channel_accent": "#f59e0b",
       "universe": "music",
+      "language": "ZH"
+    },
+    {
+      "id": "w95BitWo5As",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/w95BitWo5As",
+      "thumb": "https://i.ytimg.com/vi/w95BitWo5As/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "11,600年前驚現「史前巨石神殿」？比金字塔早7000年、95%仍埋地底，揭開哥貝克力石陣與失落文明真相！",
+      "date": "2026-12-03",
+      "channel_handle": "@SingularityFiles4K",
+      "channel_name": "奇點檔案 4K",
+      "channel_url": "https://www.youtube.com/@SingularityFiles4K",
+      "channel_accent": "#06b6d4",
+      "universe": "science",
       "language": "ZH"
     },
     {
@@ -5289,7 +5328,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/NyWChUg23ds",
       "thumb": "https://i.ytimg.com/vi/NyWChUg23ds/hqdefault.jpg",
-      "views": 50,
+      "views": 53,
       "likes": 0,
       "parent_title": "SCHD vs JEPI vs JEPQ vs SGOV: $1,000,000 After-Tax Math",
       "date": "2026-12-02",
@@ -5358,22 +5397,6 @@
       "channel_url": "https://www.youtube.com/@CyberAndOrbit",
       "channel_accent": "#38bdf8",
       "universe": "tech",
-      "language": "EN"
-    },
-    {
-      "id": "I7OsmZLDpM8",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/I7OsmZLDpM8",
-      "thumb": "https://i.ytimg.com/vi/I7OsmZLDpM8/hqdefault.jpg",
-      "views": 11,
-      "likes": 0,
-      "parent_title": "Why American Hospital Bills Cost 10x More (The $75.6B HCA & Chargemaster Autopsy)",
-      "date": "2026-12-01",
-      "channel_handle": "@MarginAutopsy4K",
-      "channel_name": "Margin Autopsy",
-      "channel_url": "https://www.youtube.com/@MarginAutopsy4K",
-      "channel_accent": "#ef4444",
-      "universe": "finance",
       "language": "EN"
     }
   ]
