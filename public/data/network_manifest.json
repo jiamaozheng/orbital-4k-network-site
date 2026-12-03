@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T16:04:52Z",
+  "generated_at": "2026-12-03T16:49:50Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -11,9 +11,9 @@
   "stats": {
     "active_channels": 13,
     "long_videos": 168,
-    "shorts": 218,
+    "shorts": 219,
     "mega_movies_and_mixes": 11,
-    "total_public_releases": 386,
+    "total_public_releases": 387,
     "universes": 5,
     "languages": [
       "English",
@@ -204,7 +204,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/Dp-r1K9jOx4",
               "thumb": "https://i.ytimg.com/vi/Dp-r1K9jOx4/hqdefault.jpg",
-              "views": 115,
+              "views": 113,
               "likes": 5
             },
             {
@@ -317,7 +317,7 @@
             "label": "Mega Short",
             "url": "https://youtube.com/shorts/UEb6JCW-O40",
             "thumb": "https://i.ytimg.com/vi/UEb6JCW-O40/hqdefault.jpg",
-            "views": 39,
+            "views": 38,
             "likes": 1
           }
         ],
@@ -341,7 +341,7 @@
               "label": "Mega Short",
               "url": "https://youtube.com/shorts/UEb6JCW-O40",
               "thumb": "https://i.ytimg.com/vi/UEb6JCW-O40/hqdefault.jpg",
-              "views": 39,
+              "views": 38,
               "likes": 1
             }
           ],
@@ -442,11 +442,11 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/5YbbxccX-4E",
               "thumb": "https://i.ytimg.com/vi/5YbbxccX-4E/hqdefault.jpg",
-              "views": 137,
+              "views": 138,
               "likes": 0
             }
           ],
-          "views": 11,
+          "views": 13,
           "likes": 0
         },
         {
@@ -872,9 +872,9 @@
         "Daily News"
       ],
       "long_count": 48,
-      "shorts_count": 70,
+      "shorts_count": 71,
       "mega_count": 0,
-      "total_releases": 118,
+      "total_releases": 119,
       "channel_views": 23910,
       "subscribers": 38,
       "hero_video": {
@@ -2102,7 +2102,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/f86oFr7f8e0",
             "thumb": "https://i.ytimg.com/vi/f86oFr7f8e0/hqdefault.jpg",
-            "views": 0,
+            "views": 10,
             "likes": 0
           }
         ],
@@ -2126,7 +2126,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/f86oFr7f8e0",
               "thumb": "https://i.ytimg.com/vi/f86oFr7f8e0/hqdefault.jpg",
-              "views": 0,
+              "views": 10,
               "likes": 0
             }
           ],
@@ -2153,7 +2153,7 @@
               "likes": 0
             }
           ],
-          "views": 81,
+          "views": 79,
           "likes": 1
         },
         {
@@ -2391,11 +2391,11 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/3WvGWEy7VOo",
               "thumb": "https://i.ytimg.com/vi/3WvGWEy7VOo/hqdefault.jpg",
-              "views": 42,
+              "views": 43,
               "likes": 1
             }
           ],
-          "views": 17,
+          "views": 18,
           "likes": 0
         },
         {
@@ -2475,7 +2475,7 @@
             "likes": 1
           }
         ],
-        "views": 1,
+        "views": 2,
         "likes": 0
       },
       "videos": [
@@ -2499,7 +2499,7 @@
               "likes": 1
             }
           ],
-          "views": 1,
+          "views": 2,
           "likes": 0
         },
         {
@@ -2960,11 +2960,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/CF0EMEU-Sw0",
               "thumb": "https://i.ytimg.com/vi/CF0EMEU-Sw0/hqdefault.jpg",
-              "views": 59,
+              "views": 66,
               "likes": 1
             }
           ],
-          "views": 3,
+          "views": 4,
           "likes": 0
         },
         {
@@ -3006,7 +3006,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/emGDg4LaSOY",
               "thumb": "https://i.ytimg.com/vi/emGDg4LaSOY/hqdefault.jpg",
-              "views": 78,
+              "views": 80,
               "likes": 2
             }
           ],
@@ -3148,7 +3148,7 @@
               "likes": 3
             }
           ],
-          "views": 21,
+          "views": 23,
           "likes": 0
         },
         {
@@ -3213,11 +3213,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/8J_B0jCjjtY",
               "thumb": "https://i.ytimg.com/vi/8J_B0jCjjtY/hqdefault.jpg",
-              "views": 237,
+              "views": 238,
               "likes": 2
             }
           ],
-          "views": 15,
+          "views": 14,
           "likes": 1
         },
         {
@@ -3260,7 +3260,7 @@
               "url": "https://youtube.com/shorts/Smenfps5kUw",
               "thumb": "https://i.ytimg.com/vi/Smenfps5kUw/hqdefault.jpg",
               "views": 180,
-              "likes": 0
+              "likes": 1
             }
           ],
           "views": 13,
@@ -3551,7 +3551,7 @@
               "likes": 6
             }
           ],
-          "views": 1,
+          "views": 2,
           "likes": 0
         },
         {
@@ -3919,7 +3919,7 @@
       "pitch_zh": "機構級 Tesla / SpaceX 每日工程與監管檔案追蹤，搭配每週六美股深度量化解析。",
       "cadence_en": "Daily 08:02 CT + Sat 09:50 CT $TSLA / $SPCX Deep Dive",
       "cadence_zh": "每日 08:02 CT 日更 + 週六 09:50 CT 美股深度研報",
-      "total_releases": 118,
+      "total_releases": 119,
       "channel_views": 23910,
       "subscribers": 38,
       "top_video": {
@@ -4450,7 +4450,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/f86oFr7f8e0",
           "thumb": "https://i.ytimg.com/vi/f86oFr7f8e0/hqdefault.jpg",
-          "views": 0,
+          "views": 10,
           "likes": 0
         }
       ],
@@ -4600,11 +4600,11 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/CF0EMEU-Sw0",
           "thumb": "https://i.ytimg.com/vi/CF0EMEU-Sw0/hqdefault.jpg",
-          "views": 59,
+          "views": 66,
           "likes": 1
         }
       ],
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -4874,7 +4874,7 @@
           "likes": 0
         }
       ],
-      "views": 81,
+      "views": 79,
       "likes": 1,
       "channel_slug": "localstack_ai",
       "channel_handle": "@LocalStackAI",
@@ -4904,7 +4904,7 @@
           "likes": 1
         }
       ],
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "channel_slug": "biz_autopsy_zh",
       "channel_handle": "@BizAutopsy4K",
@@ -4964,7 +4964,7 @@
           "likes": 6
         }
       ],
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "channel_slug": "mystery_files",
       "channel_handle": "@SingularityFiles4K",
@@ -5143,6 +5143,20 @@
   ],
   "featured_shorts": [
     {
+      "id": "iFfxFla8Pao",
+      "label": "Why ISS Opposed Tesla's Chair Before a $3.",
+      "url": "https://youtube.com/shorts/iFfxFla8Pao",
+      "thumb": "https://i.ytimg.com/vi/iFfxFla8Pao/hqdefault.jpg",
+      "parent_title": "Why ISS Opposed Tesla's Chair Before a $3.5T Merger",
+      "date": "2026-12-03",
+      "channel_handle": "@CyberAndOrbit",
+      "channel_name": "Cyber & Orbit",
+      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
+      "channel_accent": "#38bdf8",
+      "universe": "tech",
+      "language": "EN"
+    },
+    {
       "id": "AEHy9-11WIo",
       "label": "Short 1",
       "url": "https://youtube.com/shorts/AEHy9-11WIo",
@@ -5163,7 +5177,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/f86oFr7f8e0",
       "thumb": "https://i.ytimg.com/vi/f86oFr7f8e0/hqdefault.jpg",
-      "views": 0,
+      "views": 10,
       "likes": 0,
       "parent_title": "Claude Code vs Cursor vs Local Qwen3: Real Cost Math",
       "date": "2026-12-03",
@@ -5243,7 +5257,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/CF0EMEU-Sw0",
       "thumb": "https://i.ytimg.com/vi/CF0EMEU-Sw0/hqdefault.jpg",
-      "views": 59,
+      "views": 66,
       "likes": 1,
       "parent_title": "最痛徹心扉的宿命國風戀曲 💔【青鸞 Qingluan】《錦江春》『紅豆殘紅落滿階，琵琶聲斷入雲際』【4K動態歌詞MV】",
       "date": "2026-12-03",
@@ -5400,20 +5414,6 @@
       "url": "https://youtube.com/shorts/TxPnJP8pkk0",
       "thumb": "https://i.ytimg.com/vi/TxPnJP8pkk0/hqdefault.jpg",
       "parent_title": "Why 1,000+ Texas Cybercabs Face a Federal Audit",
-      "date": "2026-12-01",
-      "channel_handle": "@CyberAndOrbit",
-      "channel_name": "Cyber & Orbit",
-      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
-      "channel_accent": "#38bdf8",
-      "universe": "tech",
-      "language": "EN"
-    },
-    {
-      "id": "hExTxNV973k",
-      "label": "Why Kimbal Musk Just Backed a $3.5T Tesla ",
-      "url": "https://youtube.com/shorts/hExTxNV973k",
-      "thumb": "https://i.ytimg.com/vi/hExTxNV973k/hqdefault.jpg",
-      "parent_title": "Why Kimbal Musk Just Backed a $3.5T Tesla Merger",
       "date": "2026-12-01",
       "channel_handle": "@CyberAndOrbit",
       "channel_name": "Cyber & Orbit",
