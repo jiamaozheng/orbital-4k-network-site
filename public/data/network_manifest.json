@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T15:19:49Z",
+  "generated_at": "2026-12-03T16:04:52Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 13,
-    "long_videos": 167,
-    "shorts": 217,
+    "long_videos": 168,
+    "shorts": 218,
     "mega_movies_and_mixes": 11,
-    "total_public_releases": 384,
+    "total_public_releases": 386,
     "universes": 5,
     "languages": [
       "English",
@@ -204,7 +204,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/Dp-r1K9jOx4",
               "thumb": "https://i.ytimg.com/vi/Dp-r1K9jOx4/hqdefault.jpg",
-              "views": 113,
+              "views": 115,
               "likes": 5
             },
             {
@@ -239,7 +239,7 @@
               "likes": 2
             }
           ],
-          "views": 167,
+          "views": 174,
           "likes": 3
         },
         {
@@ -403,7 +403,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/yGzdZLSeU0o",
               "thumb": "https://i.ytimg.com/vi/yGzdZLSeU0o/hqdefault.jpg",
-              "views": 66,
+              "views": 72,
               "likes": 0
             }
           ],
@@ -426,7 +426,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/-1o84kpC8rI",
               "thumb": "https://i.ytimg.com/vi/-1o84kpC8rI/hqdefault.jpg",
-              "views": 70,
+              "views": 71,
               "likes": 1
             },
             {
@@ -551,7 +551,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/7kndNAPYlRo",
               "thumb": "https://i.ytimg.com/vi/7kndNAPYlRo/hqdefault.jpg",
-              "views": 76,
+              "views": 77,
               "likes": 3
             },
             {
@@ -777,7 +777,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/6FwGnLBcioE",
               "thumb": "https://i.ytimg.com/vi/6FwGnLBcioE/hqdefault.jpg",
-              "views": 211,
+              "views": 212,
               "likes": 5
             },
             {
@@ -1711,7 +1711,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/kb9gC8BXhAc",
               "thumb": "https://i.ytimg.com/vi/kb9gC8BXhAc/hqdefault.jpg",
-              "views": 20,
+              "views": 21,
               "likes": 0
             }
           ],
@@ -1906,7 +1906,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/NyWChUg23ds",
             "thumb": "https://i.ytimg.com/vi/NyWChUg23ds/hqdefault.jpg",
-            "views": 53,
+            "views": 52,
             "likes": 0
           }
         ],
@@ -1930,7 +1930,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/NyWChUg23ds",
               "thumb": "https://i.ytimg.com/vi/NyWChUg23ds/hqdefault.jpg",
-              "views": 53,
+              "views": 52,
               "likes": 0
             }
           ],
@@ -2080,36 +2080,59 @@
         "LLMs",
         "Self-Hosting"
       ],
-      "long_count": 5,
-      "shorts_count": 5,
+      "long_count": 6,
+      "shorts_count": 6,
       "mega_count": 0,
-      "total_releases": 10,
+      "total_releases": 12,
       "channel_views": 693,
       "subscribers": 2,
       "hero_video": {
-        "id": "kUd20izsPZ4",
-        "title": "Ollama vs vLLM vs LM Studio vs MLX: Real Speed Math",
+        "id": "Mp8kozKVoi0",
+        "title": "Claude Code vs Cursor vs Local Qwen3: Real Cost Math",
         "kind": "long",
-        "url": "https://youtu.be/kUd20izsPZ4",
-        "thumb": "https://i.ytimg.com/vi/kUd20izsPZ4/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/kUd20izsPZ4/hqdefault.jpg",
-        "date": "2026-12-01",
-        "duration": "13:04",
+        "url": "https://youtu.be/Mp8kozKVoi0",
+        "thumb": "https://i.ytimg.com/vi/Mp8kozKVoi0/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/Mp8kozKVoi0/hqdefault.jpg",
+        "date": "2026-12-03",
+        "duration": "12:30",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "Smtqs_qCeMs",
+            "id": "f86oFr7f8e0",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/Smtqs_qCeMs",
-            "thumb": "https://i.ytimg.com/vi/Smtqs_qCeMs/hqdefault.jpg",
-            "views": 73,
+            "url": "https://youtube.com/shorts/f86oFr7f8e0",
+            "thumb": "https://i.ytimg.com/vi/f86oFr7f8e0/hqdefault.jpg",
+            "views": 0,
             "likes": 0
           }
         ],
-        "views": 79,
-        "likes": 1
+        "views": 0,
+        "likes": 0
       },
       "videos": [
+        {
+          "id": "Mp8kozKVoi0",
+          "title": "Claude Code vs Cursor vs Local Qwen3: Real Cost Math",
+          "kind": "long",
+          "url": "https://youtu.be/Mp8kozKVoi0",
+          "thumb": "https://i.ytimg.com/vi/Mp8kozKVoi0/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/Mp8kozKVoi0/hqdefault.jpg",
+          "date": "2026-12-03",
+          "duration": "12:30",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "f86oFr7f8e0",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/f86oFr7f8e0",
+              "thumb": "https://i.ytimg.com/vi/f86oFr7f8e0/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "kUd20izsPZ4",
           "title": "Ollama vs vLLM vs LM Studio vs MLX: Real Speed Math",
@@ -2130,7 +2153,7 @@
               "likes": 0
             }
           ],
-          "views": 79,
+          "views": 81,
           "likes": 1
         },
         {
@@ -2372,7 +2395,7 @@
               "likes": 1
             }
           ],
-          "views": 18,
+          "views": 17,
           "likes": 0
         },
         {
@@ -2850,7 +2873,7 @@
       "mega_count": 9,
       "total_releases": 90,
       "channel_views": 9422,
-      "subscribers": 6,
+      "subscribers": 7,
       "hero_video": {
         "id": "dad0IsDaq14",
         "title": "90年代港風情歌天花板！銅鑼灣雨夜重逢的破碎感【蘇晚 Su Wan】《雨夜重逢》『傘下人影散落街燈轉眼無蹤，轉角咖啡座裡心事悄悄洶湧』【4K動態歌詞MV】",
@@ -2867,8 +2890,8 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/NdVr-u5RudM",
             "thumb": "https://i.ytimg.com/vi/NdVr-u5RudM/hqdefault.jpg",
-            "views": 1,
-            "likes": 0
+            "views": 210,
+            "likes": 1
           }
         ],
         "views": 0,
@@ -2891,8 +2914,8 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/NdVr-u5RudM",
               "thumb": "https://i.ytimg.com/vi/NdVr-u5RudM/hqdefault.jpg",
-              "views": 1,
-              "likes": 0
+              "views": 210,
+              "likes": 1
             }
           ],
           "views": 0,
@@ -2937,7 +2960,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/CF0EMEU-Sw0",
               "thumb": "https://i.ytimg.com/vi/CF0EMEU-Sw0/hqdefault.jpg",
-              "views": 62,
+              "views": 59,
               "likes": 1
             }
           ],
@@ -2960,11 +2983,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/o99I555tf1o",
               "thumb": "https://i.ytimg.com/vi/o99I555tf1o/hqdefault.jpg",
-              "views": 23,
+              "views": 25,
               "likes": 1
             }
           ],
-          "views": 6,
+          "views": 7,
           "likes": 0
         },
         {
@@ -3052,7 +3075,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/OxNE1s9GcAE",
               "thumb": "https://i.ytimg.com/vi/OxNE1s9GcAE/hqdefault.jpg",
-              "views": 340,
+              "views": 336,
               "likes": 0
             }
           ],
@@ -3098,7 +3121,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/f6UfXM3jYEY",
               "thumb": "https://i.ytimg.com/vi/f6UfXM3jYEY/hqdefault.jpg",
-              "views": 17,
+              "views": 22,
               "likes": 0
             }
           ],
@@ -3190,11 +3213,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/8J_B0jCjjtY",
               "thumb": "https://i.ytimg.com/vi/8J_B0jCjjtY/hqdefault.jpg",
-              "views": 236,
+              "views": 237,
               "likes": 2
             }
           ],
-          "views": 14,
+          "views": 15,
           "likes": 1
         },
         {
@@ -3217,7 +3240,7 @@
               "likes": 0
             }
           ],
-          "views": 75,
+          "views": 76,
           "likes": 0
         },
         {
@@ -3397,7 +3420,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/8aBNEe6Vtn4",
               "thumb": "https://i.ytimg.com/vi/8aBNEe6Vtn4/hqdefault.jpg",
-              "views": 16,
+              "views": 17,
               "likes": 0
             }
           ],
@@ -3940,7 +3963,7 @@
       "cadence_zh": "週一至五 4 支 4K MV · 週六粵語 1 小時 · 週日國風 1 小時",
       "total_releases": 90,
       "channel_views": 9422,
-      "subscribers": 6,
+      "subscribers": 7,
       "top_video": {
         "id": "ML_U-ga8L1I",
         "title": "【國風戲腔×古詩搖滾 · 1小時無損歌單】戲腔一開頭皮發麻🔥 千古名篇《滿江紅》《青玉案》不間斷循環｜讀書工作開車超燃BGM【4K動態MV】",
@@ -3961,7 +3984,7 @@
             "likes": 0
           }
         ],
-        "views": 75,
+        "views": 76,
         "likes": 0
       }
     },
@@ -4211,7 +4234,7 @@
           "likes": 2
         }
       ],
-      "views": 167,
+      "views": 174,
       "likes": 3,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -4412,6 +4435,36 @@
       "language": "EN"
     },
     {
+      "id": "Mp8kozKVoi0",
+      "title": "Claude Code vs Cursor vs Local Qwen3: Real Cost Math",
+      "kind": "long",
+      "url": "https://youtu.be/Mp8kozKVoi0",
+      "thumb": "https://i.ytimg.com/vi/Mp8kozKVoi0/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/Mp8kozKVoi0/hqdefault.jpg",
+      "date": "2026-12-03",
+      "duration": "12:30",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "f86oFr7f8e0",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/f86oFr7f8e0",
+          "thumb": "https://i.ytimg.com/vi/f86oFr7f8e0/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "localstack_ai",
+      "channel_handle": "@LocalStackAI",
+      "channel_name": "LocalStack AI",
+      "channel_url": "https://www.youtube.com/@LocalStackAI",
+      "channel_accent": "#6366f1",
+      "universe": "tech",
+      "language": "EN"
+    },
+    {
       "id": "phTcKcM7wNg",
       "title": "微軟 MSFT 對決亞馬遜 AMZN 誰該買？拆解 1.25 兆雲端積壓訂單、負現金流警訊與 JEPQ / QQQI 稅務算帳！",
       "kind": "long",
@@ -4487,8 +4540,8 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/NdVr-u5RudM",
           "thumb": "https://i.ytimg.com/vi/NdVr-u5RudM/hqdefault.jpg",
-          "views": 1,
-          "likes": 0
+          "views": 210,
+          "likes": 1
         }
       ],
       "views": 0,
@@ -4547,7 +4600,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/CF0EMEU-Sw0",
           "thumb": "https://i.ytimg.com/vi/CF0EMEU-Sw0/hqdefault.jpg",
-          "views": 62,
+          "views": 59,
           "likes": 1
         }
       ],
@@ -4697,7 +4750,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/NyWChUg23ds",
           "thumb": "https://i.ytimg.com/vi/NyWChUg23ds/hqdefault.jpg",
-          "views": 53,
+          "views": 52,
           "likes": 0
         }
       ],
@@ -4821,7 +4874,7 @@
           "likes": 0
         }
       ],
-      "views": 79,
+      "views": 81,
       "likes": 1,
       "channel_slug": "localstack_ai",
       "channel_handle": "@LocalStackAI",
@@ -5086,36 +5139,6 @@
       "channel_accent": "#22c55e",
       "universe": "finance",
       "language": "ZH"
-    },
-    {
-      "id": "Tlke1fsn3qM",
-      "title": "成本15元盲盒毛利竟超台積電與愛馬仕？拆解泡泡瑪特72%暴利與Labubu371億印鈔機！",
-      "kind": "long",
-      "url": "https://youtu.be/Tlke1fsn3qM",
-      "thumb": "https://i.ytimg.com/vi/Tlke1fsn3qM/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/Tlke1fsn3qM/hqdefault.jpg",
-      "date": "2026-11-29",
-      "duration": "12:25",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "Gky-cHjm6tI",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/Gky-cHjm6tI",
-          "thumb": "https://i.ytimg.com/vi/Gky-cHjm6tI/hqdefault.jpg",
-          "views": 25,
-          "likes": 0
-        }
-      ],
-      "views": 62,
-      "likes": 0,
-      "channel_slug": "biz_autopsy_zh",
-      "channel_handle": "@BizAutopsy4K",
-      "channel_name": "商業解剖室 BizAutopsy 4K",
-      "channel_url": "https://www.youtube.com/@BizAutopsy4K",
-      "channel_accent": "#f97316",
-      "universe": "finance",
-      "language": "ZH"
     }
   ],
   "featured_shorts": [
@@ -5132,6 +5155,22 @@
       "channel_name": "Cyber & Orbit",
       "channel_url": "https://www.youtube.com/@CyberAndOrbit",
       "channel_accent": "#38bdf8",
+      "universe": "tech",
+      "language": "EN"
+    },
+    {
+      "id": "f86oFr7f8e0",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/f86oFr7f8e0",
+      "thumb": "https://i.ytimg.com/vi/f86oFr7f8e0/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "Claude Code vs Cursor vs Local Qwen3: Real Cost Math",
+      "date": "2026-12-03",
+      "channel_handle": "@LocalStackAI",
+      "channel_name": "LocalStack AI",
+      "channel_url": "https://www.youtube.com/@LocalStackAI",
+      "channel_accent": "#6366f1",
       "universe": "tech",
       "language": "EN"
     },
@@ -5172,8 +5211,8 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/NdVr-u5RudM",
       "thumb": "https://i.ytimg.com/vi/NdVr-u5RudM/hqdefault.jpg",
-      "views": 1,
-      "likes": 0,
+      "views": 210,
+      "likes": 1,
       "parent_title": "90年代港風情歌天花板！銅鑼灣雨夜重逢的破碎感【蘇晚 Su Wan】《雨夜重逢》『傘下人影散落街燈轉眼無蹤，轉角咖啡座裡心事悄悄洶湧』【4K動態歌詞MV】",
       "date": "2026-12-03",
       "channel_handle": "@StarIsleMusic4K",
@@ -5204,7 +5243,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/CF0EMEU-Sw0",
       "thumb": "https://i.ytimg.com/vi/CF0EMEU-Sw0/hqdefault.jpg",
-      "views": 62,
+      "views": 59,
       "likes": 1,
       "parent_title": "最痛徹心扉的宿命國風戀曲 💔【青鸞 Qingluan】《錦江春》『紅豆殘紅落滿階，琵琶聲斷入雲際』【4K動態歌詞MV】",
       "date": "2026-12-03",
@@ -5220,7 +5259,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/o99I555tf1o",
       "thumb": "https://i.ytimg.com/vi/o99I555tf1o/hqdefault.jpg",
-      "views": 23,
+      "views": 25,
       "likes": 1,
       "parent_title": "滄桑煙嗓唱盡一代英雄氣概！【沈墨 Shen Mo】《短歌行》『對酒當歌，人生幾何，山不厭高，海不厭深』【4K動態歌詞MV】",
       "date": "2026-12-03",
@@ -5328,7 +5367,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/NyWChUg23ds",
       "thumb": "https://i.ytimg.com/vi/NyWChUg23ds/hqdefault.jpg",
-      "views": 53,
+      "views": 52,
       "likes": 0,
       "parent_title": "SCHD vs JEPI vs JEPQ vs SGOV: $1,000,000 After-Tax Math",
       "date": "2026-12-02",
@@ -5375,22 +5414,6 @@
       "url": "https://youtube.com/shorts/hExTxNV973k",
       "thumb": "https://i.ytimg.com/vi/hExTxNV973k/hqdefault.jpg",
       "parent_title": "Why Kimbal Musk Just Backed a $3.5T Tesla Merger",
-      "date": "2026-12-01",
-      "channel_handle": "@CyberAndOrbit",
-      "channel_name": "Cyber & Orbit",
-      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
-      "channel_accent": "#38bdf8",
-      "universe": "tech",
-      "language": "EN"
-    },
-    {
-      "id": "-20UvXDVLUc",
-      "label": "Short 1",
-      "url": "https://youtube.com/shorts/-20UvXDVLUc",
-      "thumb": "https://i.ytimg.com/vi/-20UvXDVLUc/hqdefault.jpg",
-      "views": 0,
-      "likes": 0,
-      "parent_title": "Why SpaceX & Nvidia Just Put AI Data Centers in Space",
       "date": "2026-12-01",
       "channel_handle": "@CyberAndOrbit",
       "channel_name": "Cyber & Orbit",
