@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T12:40:33Z",
+  "generated_at": "2026-12-03T14:04:48Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 13,
-    "long_videos": 163,
-    "shorts": 216,
+    "long_videos": 164,
+    "shorts": 217,
     "mega_movies_and_mixes": 11,
-    "total_public_releases": 379,
+    "total_public_releases": 381,
     "universes": 5,
     "languages": [
       "English",
@@ -125,7 +125,7 @@
             "label": "Short B",
             "url": "https://youtube.com/shorts/YW5kzBiCtWY",
             "thumb": "https://i.ytimg.com/vi/YW5kzBiCtWY/hqdefault.jpg",
-            "views": 61,
+            "views": 62,
             "likes": 1
           },
           {
@@ -165,7 +165,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/YW5kzBiCtWY",
               "thumb": "https://i.ytimg.com/vi/YW5kzBiCtWY/hqdefault.jpg",
-              "views": 61,
+              "views": 62,
               "likes": 1
             },
             {
@@ -204,7 +204,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/Dp-r1K9jOx4",
               "thumb": "https://i.ytimg.com/vi/Dp-r1K9jOx4/hqdefault.jpg",
-              "views": 113,
+              "views": 115,
               "likes": 5
             },
             {
@@ -239,7 +239,7 @@
               "likes": 2
             }
           ],
-          "views": 163,
+          "views": 169,
           "likes": 3
         },
         {
@@ -364,7 +364,7 @@
               "label": "Mega Short",
               "url": "https://youtube.com/shorts/sNhkmK3D9fs",
               "thumb": "https://i.ytimg.com/vi/sNhkmK3D9fs/hqdefault.jpg",
-              "views": 22,
+              "views": 23,
               "likes": 2
             }
           ],
@@ -446,7 +446,7 @@
               "likes": 0
             }
           ],
-          "views": 11,
+          "views": 10,
           "likes": 0
         },
         {
@@ -473,7 +473,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/S1ZyWKgI-jM",
               "thumb": "https://i.ytimg.com/vi/S1ZyWKgI-jM/hqdefault.jpg",
-              "views": 34,
+              "views": 35,
               "likes": 0
             },
             {
@@ -551,7 +551,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/7kndNAPYlRo",
               "thumb": "https://i.ytimg.com/vi/7kndNAPYlRo/hqdefault.jpg",
-              "views": 76,
+              "views": 77,
               "likes": 3
             },
             {
@@ -559,7 +559,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/zJGYkBncP9s",
               "thumb": "https://i.ytimg.com/vi/zJGYkBncP9s/hqdefault.jpg",
-              "views": 118,
+              "views": 119,
               "likes": 5
             }
           ],
@@ -621,7 +621,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/prwhA-Wwy04",
               "thumb": "https://i.ytimg.com/vi/prwhA-Wwy04/hqdefault.jpg",
-              "views": 166,
+              "views": 167,
               "likes": 6
             },
             {
@@ -1151,7 +1151,7 @@
               "likes": 0
             }
           ],
-          "views": 246,
+          "views": 251,
           "likes": 0
         },
         {
@@ -1711,7 +1711,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/kb9gC8BXhAc",
               "thumb": "https://i.ytimg.com/vi/kb9gC8BXhAc/hqdefault.jpg",
-              "views": 20,
+              "views": 21,
               "likes": 0
             }
           ],
@@ -2106,7 +2106,7 @@
             "likes": 0
           }
         ],
-        "views": 76,
+        "views": 79,
         "likes": 1
       },
       "videos": [
@@ -2130,7 +2130,7 @@
               "likes": 0
             }
           ],
-          "views": 76,
+          "views": 79,
           "likes": 1
         },
         {
@@ -2176,7 +2176,7 @@
               "likes": 3
             }
           ],
-          "views": 25,
+          "views": 26,
           "likes": 0
         },
         {
@@ -2518,7 +2518,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/s_q4C24E9no",
               "thumb": "https://i.ytimg.com/vi/s_q4C24E9no/hqdefault.jpg",
-              "views": 52,
+              "views": 53,
               "likes": 1
             }
           ],
@@ -2599,36 +2599,59 @@
         "Clinical Science",
         "Healthspan"
       ],
-      "long_count": 7,
-      "shorts_count": 7,
+      "long_count": 8,
+      "shorts_count": 8,
       "mega_count": 0,
-      "total_releases": 14,
+      "total_releases": 16,
       "channel_views": 323,
       "subscribers": 2,
       "hero_video": {
-        "id": "xRqVIysb6io",
-        "title": "Why Losing Deep Sleep After 45 Predicts Dementia Faster Than Sleep Hours (Glymphatic Math)",
+        "id": "sqw7gCLwHiQ",
+        "title": "Why Silent Inflammation Predicts Mortality Faster Than LDL After 45 (Omega-3 Index & hs-CRP Math)",
         "kind": "long",
-        "url": "https://youtu.be/xRqVIysb6io",
-        "thumb": "https://i.ytimg.com/vi/xRqVIysb6io/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/xRqVIysb6io/hqdefault.jpg",
-        "date": "2026-12-01",
-        "duration": "12:15",
+        "url": "https://youtu.be/sqw7gCLwHiQ",
+        "thumb": "https://i.ytimg.com/vi/sqw7gCLwHiQ/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/sqw7gCLwHiQ/hqdefault.jpg",
+        "date": "2026-12-03",
+        "duration": "12:54",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "PR5RpW4pFx8",
+            "id": "6n-CbjOwKjw",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/PR5RpW4pFx8",
-            "thumb": "https://i.ytimg.com/vi/PR5RpW4pFx8/hqdefault.jpg",
-            "views": 4,
+            "url": "https://youtube.com/shorts/6n-CbjOwKjw",
+            "thumb": "https://i.ytimg.com/vi/6n-CbjOwKjw/hqdefault.jpg",
+            "views": 0,
             "likes": 0
           }
         ],
-        "views": 1,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "sqw7gCLwHiQ",
+          "title": "Why Silent Inflammation Predicts Mortality Faster Than LDL After 45 (Omega-3 Index & hs-CRP Math)",
+          "kind": "long",
+          "url": "https://youtu.be/sqw7gCLwHiQ",
+          "thumb": "https://i.ytimg.com/vi/sqw7gCLwHiQ/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/sqw7gCLwHiQ/hqdefault.jpg",
+          "date": "2026-12-03",
+          "duration": "12:54",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "6n-CbjOwKjw",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/6n-CbjOwKjw",
+              "thumb": "https://i.ytimg.com/vi/6n-CbjOwKjw/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "xRqVIysb6io",
           "title": "Why Losing Deep Sleep After 45 Predicts Dementia Faster Than Sleep Hours (Glymphatic Math)",
@@ -2844,7 +2867,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/Kamqy-yYUlQ",
             "thumb": "https://i.ytimg.com/vi/Kamqy-yYUlQ/hqdefault.jpg",
-            "views": 0,
+            "views": 28,
             "likes": 0
           }
         ],
@@ -2868,7 +2891,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/Kamqy-yYUlQ",
               "thumb": "https://i.ytimg.com/vi/Kamqy-yYUlQ/hqdefault.jpg",
-              "views": 0,
+              "views": 28,
               "likes": 0
             }
           ],
@@ -2891,7 +2914,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/CF0EMEU-Sw0",
               "thumb": "https://i.ytimg.com/vi/CF0EMEU-Sw0/hqdefault.jpg",
-              "views": 60,
+              "views": 59,
               "likes": 1
             }
           ],
@@ -2914,7 +2937,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/o99I555tf1o",
               "thumb": "https://i.ytimg.com/vi/o99I555tf1o/hqdefault.jpg",
-              "views": 21,
+              "views": 22,
               "likes": 1
             }
           ],
@@ -2937,7 +2960,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/emGDg4LaSOY",
               "thumb": "https://i.ytimg.com/vi/emGDg4LaSOY/hqdefault.jpg",
-              "views": 75,
+              "views": 78,
               "likes": 2
             }
           ],
@@ -2960,7 +2983,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/wKLPNJr4Obs",
               "thumb": "https://i.ytimg.com/vi/wKLPNJr4Obs/hqdefault.jpg",
-              "views": 2,
+              "views": 3,
               "likes": 0
             }
           ],
@@ -2983,11 +3006,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/LZ_e-cEcZH8",
               "thumb": "https://i.ytimg.com/vi/LZ_e-cEcZH8/hqdefault.jpg",
-              "views": 100,
+              "views": 103,
               "likes": 1
             }
           ],
-          "views": 3,
+          "views": 4,
           "likes": 0
         },
         {
@@ -3029,7 +3052,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/jjFj3mNbv_U",
               "thumb": "https://i.ytimg.com/vi/jjFj3mNbv_U/hqdefault.jpg",
-              "views": 135,
+              "views": 134,
               "likes": 3
             }
           ],
@@ -3052,7 +3075,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/f6UfXM3jYEY",
               "thumb": "https://i.ytimg.com/vi/f6UfXM3jYEY/hqdefault.jpg",
-              "views": 16,
+              "views": 17,
               "likes": 0
             }
           ],
@@ -3075,11 +3098,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/LgV-CYSqnjQ",
               "thumb": "https://i.ytimg.com/vi/LgV-CYSqnjQ/hqdefault.jpg",
-              "views": 122,
+              "views": 124,
               "likes": 3
             }
           ],
-          "views": 20,
+          "views": 21,
           "likes": 0
         },
         {
@@ -3102,7 +3125,7 @@
               "likes": 0
             }
           ],
-          "views": 0,
+          "views": 1,
           "likes": 0
         },
         {
@@ -3121,7 +3144,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/uj3jZplPYJ4",
               "thumb": "https://i.ytimg.com/vi/uj3jZplPYJ4/hqdefault.jpg",
-              "views": 351,
+              "views": 353,
               "likes": 7
             }
           ],
@@ -3149,7 +3172,7 @@
             }
           ],
           "views": 14,
-          "likes": 0
+          "likes": 1
         },
         {
           "id": "ML_U-ga8L1I",
@@ -3190,7 +3213,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/Smenfps5kUw",
               "thumb": "https://i.ytimg.com/vi/Smenfps5kUw/hqdefault.jpg",
-              "views": 179,
+              "views": 180,
               "likes": 0
             }
           ],
@@ -3213,7 +3236,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/wN0TM90HAi0",
               "thumb": "https://i.ytimg.com/vi/wN0TM90HAi0/hqdefault.jpg",
-              "views": 112,
+              "views": 113,
               "likes": 1
             }
           ],
@@ -3286,7 +3309,7 @@
               "likes": 1
             }
           ],
-          "views": 13,
+          "views": 12,
           "likes": 0
         },
         {
@@ -4165,7 +4188,7 @@
           "likes": 2
         }
       ],
-      "views": 163,
+      "views": 169,
       "likes": 3,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -4200,7 +4223,7 @@
           "label": "Short B",
           "url": "https://youtube.com/shorts/YW5kzBiCtWY",
           "thumb": "https://i.ytimg.com/vi/YW5kzBiCtWY/hqdefault.jpg",
-          "views": 61,
+          "views": 62,
           "likes": 1
         },
         {
@@ -4366,6 +4389,36 @@
       "language": "ZH"
     },
     {
+      "id": "sqw7gCLwHiQ",
+      "title": "Why Silent Inflammation Predicts Mortality Faster Than LDL After 45 (Omega-3 Index & hs-CRP Math)",
+      "kind": "long",
+      "url": "https://youtu.be/sqw7gCLwHiQ",
+      "thumb": "https://i.ytimg.com/vi/sqw7gCLwHiQ/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/sqw7gCLwHiQ/hqdefault.jpg",
+      "date": "2026-12-03",
+      "duration": "12:54",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "6n-CbjOwKjw",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/6n-CbjOwKjw",
+          "thumb": "https://i.ytimg.com/vi/6n-CbjOwKjw/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "clearspan_longevity",
+      "channel_handle": "@ClearSpanLongevity",
+      "channel_name": "ClearSpan Longevity",
+      "channel_url": "https://www.youtube.com/@ClearSpanLongevity",
+      "channel_accent": "#14b8a6",
+      "universe": "science",
+      "language": "EN"
+    },
+    {
       "id": "PuOrU4DnfWE",
       "title": "前奏一響瞬間破防！90年代黃金港風浪漫對唱【蘇晚 × 陸辰】《維港初雪》『維港燈火倒影深宵暖意，共你相依度過浪漫長夜』【4K動態歌詞MV】",
       "kind": "long",
@@ -4381,7 +4434,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/Kamqy-yYUlQ",
           "thumb": "https://i.ytimg.com/vi/Kamqy-yYUlQ/hqdefault.jpg",
-          "views": 0,
+          "views": 28,
           "likes": 0
         }
       ],
@@ -4411,7 +4464,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/CF0EMEU-Sw0",
           "thumb": "https://i.ytimg.com/vi/CF0EMEU-Sw0/hqdefault.jpg",
-          "views": 60,
+          "views": 59,
           "likes": 1
         }
       ],
@@ -4441,7 +4494,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/o99I555tf1o",
           "thumb": "https://i.ytimg.com/vi/o99I555tf1o/hqdefault.jpg",
-          "views": 21,
+          "views": 22,
           "likes": 1
         }
       ],
@@ -4685,7 +4738,7 @@
           "likes": 0
         }
       ],
-      "views": 76,
+      "views": 79,
       "likes": 1,
       "channel_slug": "localstack_ai",
       "channel_handle": "@LocalStackAI",
@@ -4809,7 +4862,7 @@
           "label": "Short B",
           "url": "https://youtube.com/shorts/YW5kzBiCtWY",
           "thumb": "https://i.ytimg.com/vi/YW5kzBiCtWY/hqdefault.jpg",
-          "views": 61,
+          "views": 62,
           "likes": 1
         },
         {
@@ -5040,36 +5093,6 @@
       "channel_accent": "#14b8a6",
       "universe": "science",
       "language": "EN"
-    },
-    {
-      "id": "NjPbyoSn5Wo",
-      "title": "月球被撞竟「像巨鐘狂響1小時」？阿波羅地震數據與《Nature》重磅揭秘：地球深處竟藏著另一顆行星殘骸！",
-      "kind": "long",
-      "url": "https://youtu.be/NjPbyoSn5Wo",
-      "thumb": "https://i.ytimg.com/vi/NjPbyoSn5Wo/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/NjPbyoSn5Wo/hqdefault.jpg",
-      "date": "2026-11-29",
-      "duration": "11:00",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "g1WXLOfPSY8",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/g1WXLOfPSY8",
-          "thumb": "https://i.ytimg.com/vi/g1WXLOfPSY8/hqdefault.jpg",
-          "views": 5,
-          "likes": 0
-        }
-      ],
-      "views": 31,
-      "likes": 0,
-      "channel_slug": "mystery_files",
-      "channel_handle": "@SingularityFiles4K",
-      "channel_name": "奇點檔案 4K",
-      "channel_url": "https://www.youtube.com/@SingularityFiles4K",
-      "channel_accent": "#06b6d4",
-      "universe": "science",
-      "language": "ZH"
     }
   ],
   "featured_shorts": [
@@ -5090,11 +5113,27 @@
       "language": "ZH"
     },
     {
+      "id": "6n-CbjOwKjw",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/6n-CbjOwKjw",
+      "thumb": "https://i.ytimg.com/vi/6n-CbjOwKjw/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "Why Silent Inflammation Predicts Mortality Faster Than LDL After 45 (Omega-3 Index & hs-CRP Math)",
+      "date": "2026-12-03",
+      "channel_handle": "@ClearSpanLongevity",
+      "channel_name": "ClearSpan Longevity",
+      "channel_url": "https://www.youtube.com/@ClearSpanLongevity",
+      "channel_accent": "#14b8a6",
+      "universe": "science",
+      "language": "EN"
+    },
+    {
       "id": "Kamqy-yYUlQ",
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/Kamqy-yYUlQ",
       "thumb": "https://i.ytimg.com/vi/Kamqy-yYUlQ/hqdefault.jpg",
-      "views": 0,
+      "views": 28,
       "likes": 0,
       "parent_title": "前奏一響瞬間破防！90年代黃金港風浪漫對唱【蘇晚 × 陸辰】《維港初雪》『維港燈火倒影深宵暖意，共你相依度過浪漫長夜』【4K動態歌詞MV】",
       "date": "2026-12-03",
@@ -5110,7 +5149,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/CF0EMEU-Sw0",
       "thumb": "https://i.ytimg.com/vi/CF0EMEU-Sw0/hqdefault.jpg",
-      "views": 60,
+      "views": 59,
       "likes": 1,
       "parent_title": "最痛徹心扉的宿命國風戀曲 💔【青鸞 Qingluan】《錦江春》『紅豆殘紅落滿階，琵琶聲斷入雲際』【4K動態歌詞MV】",
       "date": "2026-12-03",
@@ -5126,7 +5165,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/o99I555tf1o",
       "thumb": "https://i.ytimg.com/vi/o99I555tf1o/hqdefault.jpg",
-      "views": 21,
+      "views": 22,
       "likes": 1,
       "parent_title": "滄桑煙嗓唱盡一代英雄氣概！【沈墨 Shen Mo】《短歌行》『對酒當歌，人生幾何，山不厭高，海不厭深』【4K動態歌詞MV】",
       "date": "2026-12-03",
@@ -5234,7 +5273,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/emGDg4LaSOY",
       "thumb": "https://i.ytimg.com/vi/emGDg4LaSOY/hqdefault.jpg",
-      "views": 75,
+      "views": 78,
       "likes": 2,
       "parent_title": "【國風戲腔×古詩搖滾 Vol.2 · 4K無損連播】戲腔一開頭皮發麻🔥 《定風波》《蘭舟夜》8首千古名篇超燃串燒｜開車讀書高燃BGM",
       "date": "2026-12-02",
@@ -5336,22 +5375,6 @@
       "channel_accent": "#6366f1",
       "universe": "tech",
       "language": "EN"
-    },
-    {
-      "id": "2mh8TNbAQPA",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/2mh8TNbAQPA",
-      "thumb": "https://i.ytimg.com/vi/2mh8TNbAQPA/hqdefault.jpg",
-      "views": 24,
-      "likes": 1,
-      "parent_title": "造假22億退市竟反超星巴克？拆解瑞幸咖啡9.9元賣出62%毛利與493億供應鏈印鈔機！",
-      "date": "2026-12-01",
-      "channel_handle": "@BizAutopsy4K",
-      "channel_name": "商業解剖室 BizAutopsy 4K",
-      "channel_url": "https://www.youtube.com/@BizAutopsy4K",
-      "channel_accent": "#f97316",
-      "universe": "finance",
-      "language": "ZH"
     }
   ]
 }
