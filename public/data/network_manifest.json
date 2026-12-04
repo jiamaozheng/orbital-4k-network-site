@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T03:22:54Z",
+  "generated_at": "2026-12-04T03:52:51Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 13,
-    "long_videos": 171,
+    "long_videos": 170,
     "shorts": 222,
     "mega_movies_and_mixes": 11,
-    "total_public_releases": 393,
+    "total_public_releases": 392,
     "universes": 5,
     "languages": [
       "English",
@@ -125,7 +125,7 @@
             "label": "Short B",
             "url": "https://youtube.com/shorts/YW5kzBiCtWY",
             "thumb": "https://i.ytimg.com/vi/YW5kzBiCtWY/hqdefault.jpg",
-            "views": 65,
+            "views": 66,
             "likes": 1
           },
           {
@@ -165,7 +165,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/YW5kzBiCtWY",
               "thumb": "https://i.ytimg.com/vi/YW5kzBiCtWY/hqdefault.jpg",
-              "views": 65,
+              "views": 66,
               "likes": 1
             },
             {
@@ -262,7 +262,7 @@
               "likes": 2
             }
           ],
-          "views": 63,
+          "views": 64,
           "likes": 0
         }
       ]
@@ -387,8 +387,8 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/bgcaMtrhuJU",
               "thumb": "https://i.ytimg.com/vi/bgcaMtrhuJU/hqdefault.jpg",
-              "views": 4,
-              "likes": 0
+              "views": 9,
+              "likes": 1
             }
           ],
           "views": 1,
@@ -449,7 +449,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/-1o84kpC8rI",
               "thumb": "https://i.ytimg.com/vi/-1o84kpC8rI/hqdefault.jpg",
-              "views": 73,
+              "views": 74,
               "likes": 1
             },
             {
@@ -586,7 +586,7 @@
               "likes": 5
             }
           ],
-          "views": 52,
+          "views": 53,
           "likes": 2
         },
         {
@@ -1082,7 +1082,7 @@
               "likes": 0
             }
           ],
-          "views": 12,
+          "views": 11,
           "likes": 0
         },
         {
@@ -1508,7 +1508,7 @@
       "shorts_count": 15,
       "mega_count": 0,
       "total_releases": 30,
-      "channel_views": 393,
+      "channel_views": 390,
       "subscribers": 0,
       "hero_video": {
         "id": "lzb_4R3QXO0",
@@ -1526,7 +1526,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/O7itq6HYAks",
             "thumb": "https://i.ytimg.com/vi/O7itq6HYAks/hqdefault.jpg",
-            "views": 1,
+            "views": 4,
             "likes": 0
           }
         ],
@@ -1550,7 +1550,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/O7itq6HYAks",
               "thumb": "https://i.ytimg.com/vi/O7itq6HYAks/hqdefault.jpg",
-              "views": 1,
+              "views": 4,
               "likes": 0
             }
           ],
@@ -2003,7 +2003,7 @@
               "likes": 0
             }
           ],
-          "views": 4,
+          "views": 3,
           "likes": 0
         },
         {
@@ -2125,7 +2125,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/f86oFr7f8e0",
             "thumb": "https://i.ytimg.com/vi/f86oFr7f8e0/hqdefault.jpg",
-            "views": 42,
+            "views": 44,
             "likes": 0
           }
         ],
@@ -2149,7 +2149,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/f86oFr7f8e0",
               "thumb": "https://i.ytimg.com/vi/f86oFr7f8e0/hqdefault.jpg",
-              "views": 42,
+              "views": 44,
               "likes": 0
             }
           ],
@@ -2172,7 +2172,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/Smtqs_qCeMs",
               "thumb": "https://i.ytimg.com/vi/Smtqs_qCeMs/hqdefault.jpg",
-              "views": 72,
+              "views": 73,
               "likes": 0
             }
           ],
@@ -2891,10 +2891,10 @@
         "古詩搖滾",
         "1小時歌單"
       ],
-      "long_count": 47,
+      "long_count": 46,
       "shorts_count": 46,
       "mega_count": 9,
-      "total_releases": 93,
+      "total_releases": 92,
       "channel_views": 10488,
       "subscribers": 8,
       "hero_video": {
@@ -2917,7 +2917,7 @@
             "likes": 1
           }
         ],
-        "views": 8,
+        "views": 9,
         "likes": 0
       },
       "videos": [
@@ -2941,7 +2941,7 @@
               "likes": 1
             }
           ],
-          "views": 8,
+          "views": 9,
           "likes": 0
         },
         {
@@ -2951,57 +2951,43 @@
           "url": "https://youtu.be/_xXREqOpaNo",
           "thumb": "https://i.ytimg.com/vi/_xXREqOpaNo/maxresdefault.jpg",
           "thumb_fallback": "https://i.ytimg.com/vi/_xXREqOpaNo/hqdefault.jpg",
-          "date": "2026-12-04",
-          "duration": "2:50",
-          "badge": "4K Release",
-          "shorts": [],
-          "views": 0,
-          "likes": 0
-        },
-        {
-          "id": "dad0IsDaq14",
-          "title": "90年代港風情歌天花板！銅鑼灣雨夜重逢的破碎感【蘇晚 Su Wan】《雨夜重逢》『傘下人影散落街燈轉眼無蹤，轉角咖啡座裡心事悄悄洶湧』【4K動態歌詞MV】",
-          "kind": "long",
-          "url": "https://youtu.be/dad0IsDaq14",
-          "thumb": "https://i.ytimg.com/vi/dad0IsDaq14/maxresdefault.jpg",
-          "thumb_fallback": "https://i.ytimg.com/vi/dad0IsDaq14/hqdefault.jpg",
           "date": "2026-12-03",
           "duration": "2:50",
           "badge": "蘇晚 Su Wan",
           "shorts": [
             {
-              "id": "NdVr-u5RudM",
+              "id": "-jhVQ3BN7vI",
               "label": "Chorus Short",
-              "url": "https://youtube.com/shorts/NdVr-u5RudM",
-              "thumb": "https://i.ytimg.com/vi/NdVr-u5RudM/hqdefault.jpg",
-              "views": 624,
-              "likes": 2
+              "url": "https://youtube.com/shorts/-jhVQ3BN7vI",
+              "thumb": "https://i.ytimg.com/vi/-jhVQ3BN7vI/hqdefault.jpg",
+              "views": 2,
+              "likes": 0
             }
           ],
-          "views": 4,
+          "views": 2,
           "likes": 0
         },
         {
-          "id": "PuOrU4DnfWE",
+          "id": "8jogcA6oD00",
           "title": "前奏一響瞬間破防！90年代黃金港風浪漫對唱【蘇晚 × 陸辰】《維港初雪》『維港燈火倒影深宵暖意，共你相依度過浪漫長夜』【4K動態歌詞MV】",
           "kind": "long",
-          "url": "https://youtu.be/PuOrU4DnfWE",
-          "thumb": "https://i.ytimg.com/vi/PuOrU4DnfWE/maxresdefault.jpg",
-          "thumb_fallback": "https://i.ytimg.com/vi/PuOrU4DnfWE/hqdefault.jpg",
+          "url": "https://youtu.be/8jogcA6oD00",
+          "thumb": "https://i.ytimg.com/vi/8jogcA6oD00/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/8jogcA6oD00/hqdefault.jpg",
           "date": "2026-12-03",
           "duration": "2:47",
           "badge": "蘇晚 × 陸辰",
           "shorts": [
             {
-              "id": "Kamqy-yYUlQ",
+              "id": "w1brqrmakyE",
               "label": "Chorus Short",
-              "url": "https://youtube.com/shorts/Kamqy-yYUlQ",
-              "thumb": "https://i.ytimg.com/vi/Kamqy-yYUlQ/hqdefault.jpg",
-              "views": 69,
+              "url": "https://youtube.com/shorts/w1brqrmakyE",
+              "thumb": "https://i.ytimg.com/vi/w1brqrmakyE/hqdefault.jpg",
+              "views": 0,
               "likes": 0
             }
           ],
-          "views": 2,
+          "views": 0,
           "likes": 0
         },
         {
@@ -3020,11 +3006,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/CF0EMEU-Sw0",
               "thumb": "https://i.ytimg.com/vi/CF0EMEU-Sw0/hqdefault.jpg",
-              "views": 105,
+              "views": 106,
               "likes": 1
             }
           ],
-          "views": 4,
+          "views": 5,
           "likes": 0
         },
         {
@@ -3089,7 +3075,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/wKLPNJr4Obs",
               "thumb": "https://i.ytimg.com/vi/wKLPNJr4Obs/hqdefault.jpg",
-              "views": 4,
+              "views": 8,
               "likes": 0
             }
           ],
@@ -3112,7 +3098,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/LZ_e-cEcZH8",
               "thumb": "https://i.ytimg.com/vi/LZ_e-cEcZH8/hqdefault.jpg",
-              "views": 148,
+              "views": 156,
               "likes": 1
             }
           ],
@@ -3120,26 +3106,26 @@
           "likes": 0
         },
         {
-          "id": "rur5qFZW3LM",
+          "id": "LqCjIb7tdnM",
           "title": "90年代黃金港風浪漫粵語男女深情對唱經典情歌！【蘇晚 × 陸辰】《舊夢重溫》『繁華夜裏兩心知，歲月無聲愛未移』【4K動態歌詞MV】",
           "kind": "long",
-          "url": "https://youtu.be/rur5qFZW3LM",
-          "thumb": "https://i.ytimg.com/vi/rur5qFZW3LM/maxresdefault.jpg",
-          "thumb_fallback": "https://i.ytimg.com/vi/rur5qFZW3LM/hqdefault.jpg",
+          "url": "https://youtu.be/LqCjIb7tdnM",
+          "thumb": "https://i.ytimg.com/vi/LqCjIb7tdnM/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/LqCjIb7tdnM/hqdefault.jpg",
           "date": "2026-12-02",
           "duration": "3:02",
           "badge": "蘇晚 × 陸辰",
           "shorts": [
             {
-              "id": "OxNE1s9GcAE",
+              "id": "wUzscRXwv8I",
               "label": "Chorus Short",
-              "url": "https://youtube.com/shorts/OxNE1s9GcAE",
-              "thumb": "https://i.ytimg.com/vi/OxNE1s9GcAE/hqdefault.jpg",
-              "views": 404,
+              "url": "https://youtube.com/shorts/wUzscRXwv8I",
+              "thumb": "https://i.ytimg.com/vi/wUzscRXwv8I/hqdefault.jpg",
+              "views": 0,
               "likes": 0
             }
           ],
-          "views": 4,
+          "views": 0,
           "likes": 0
         },
         {
@@ -3181,7 +3167,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/f6UfXM3jYEY",
               "thumb": "https://i.ytimg.com/vi/f6UfXM3jYEY/hqdefault.jpg",
-              "views": 28,
+              "views": 29,
               "likes": 0
             }
           ],
@@ -3231,7 +3217,7 @@
               "likes": 0
             }
           ],
-          "views": 1,
+          "views": 2,
           "likes": 0
         },
         {
@@ -3463,6 +3449,29 @@
           ],
           "views": 6,
           "likes": 0
+        },
+        {
+          "id": "OS51FBKkN0E",
+          "title": "90年代復古港風粵語深情對唱！夜色燈火下的浪漫戀曲【蘇晚 × 陸辰】《長夜相依》『情深似海難捨你 今生有你伴同行』【4K動態歌詞MV】",
+          "kind": "long",
+          "url": "https://youtu.be/OS51FBKkN0E",
+          "thumb": "https://i.ytimg.com/vi/OS51FBKkN0E/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/OS51FBKkN0E/hqdefault.jpg",
+          "date": "2026-11-26",
+          "duration": "2:37",
+          "badge": "蘇晚 × 陸辰",
+          "shorts": [
+            {
+              "id": "8aBNEe6Vtn4",
+              "label": "Chorus Short",
+              "url": "https://youtube.com/shorts/8aBNEe6Vtn4",
+              "thumb": "https://i.ytimg.com/vi/8aBNEe6Vtn4/hqdefault.jpg",
+              "views": 17,
+              "likes": 0
+            }
+          ],
+          "views": 6,
+          "likes": 0
         }
       ]
     },
@@ -3561,7 +3570,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/5Nw7kCiQ4C4",
               "thumb": "https://i.ytimg.com/vi/5Nw7kCiQ4C4/hqdefault.jpg",
-              "views": 211,
+              "views": 213,
               "likes": 6
             }
           ],
@@ -3975,7 +3984,7 @@
       "pitch_zh": "固定歌手宇宙打造 90 年代港風粵語、絕美國風戲腔與古詩搖滾 4K 動態歌詞 MV，週末推出 1 小時無間斷金曲。",
       "cadence_en": "Mon–Fri 4 Daily MVs · Sat Cantonese 1-Hr · Sun Guofeng 1-Hr",
       "cadence_zh": "週一至五 4 支 4K MV · 週六粵語 1 小時 · 週日國風 1 小時",
-      "total_releases": 93,
+      "total_releases": 92,
       "channel_views": 10488,
       "subscribers": 8,
       "top_video": {
@@ -4283,7 +4292,7 @@
           "label": "Short B",
           "url": "https://youtube.com/shorts/YW5kzBiCtWY",
           "thumb": "https://i.ytimg.com/vi/YW5kzBiCtWY/hqdefault.jpg",
-          "views": 65,
+          "views": 66,
           "likes": 1
         },
         {
@@ -4438,28 +4447,7 @@
           "likes": 1
         }
       ],
-      "views": 8,
-      "likes": 0,
-      "channel_slug": "star_isle_music",
-      "channel_handle": "@StarIsleMusic4K",
-      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
-      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
-      "channel_accent": "#f59e0b",
-      "universe": "music",
-      "language": "ZH"
-    },
-    {
-      "id": "_xXREqOpaNo",
-      "title": "90年代港風情歌天花板！銅鑼灣雨夜重逢的破碎感【蘇晚 Su Wan】《雨夜重逢》『傘下人影散落街燈轉眼無蹤，轉角咖啡座裡心事悄悄洶湧』【4K動態歌詞MV】",
-      "kind": "long",
-      "url": "https://youtu.be/_xXREqOpaNo",
-      "thumb": "https://i.ytimg.com/vi/_xXREqOpaNo/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/_xXREqOpaNo/hqdefault.jpg",
-      "date": "2026-12-04",
-      "duration": "2:50",
-      "badge": "4K Release",
-      "shorts": [],
-      "views": 0,
+      "views": 9,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -4515,7 +4503,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/f86oFr7f8e0",
           "thumb": "https://i.ytimg.com/vi/f86oFr7f8e0/hqdefault.jpg",
-          "views": 42,
+          "views": 44,
           "likes": 0
         }
       ],
@@ -4590,26 +4578,56 @@
       "language": "EN"
     },
     {
-      "id": "dad0IsDaq14",
+      "id": "_xXREqOpaNo",
       "title": "90年代港風情歌天花板！銅鑼灣雨夜重逢的破碎感【蘇晚 Su Wan】《雨夜重逢》『傘下人影散落街燈轉眼無蹤，轉角咖啡座裡心事悄悄洶湧』【4K動態歌詞MV】",
       "kind": "long",
-      "url": "https://youtu.be/dad0IsDaq14",
-      "thumb": "https://i.ytimg.com/vi/dad0IsDaq14/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/dad0IsDaq14/hqdefault.jpg",
+      "url": "https://youtu.be/_xXREqOpaNo",
+      "thumb": "https://i.ytimg.com/vi/_xXREqOpaNo/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/_xXREqOpaNo/hqdefault.jpg",
       "date": "2026-12-03",
       "duration": "2:50",
       "badge": "蘇晚 Su Wan",
       "shorts": [
         {
-          "id": "NdVr-u5RudM",
+          "id": "-jhVQ3BN7vI",
           "label": "Chorus Short",
-          "url": "https://youtube.com/shorts/NdVr-u5RudM",
-          "thumb": "https://i.ytimg.com/vi/NdVr-u5RudM/hqdefault.jpg",
-          "views": 624,
-          "likes": 2
+          "url": "https://youtube.com/shorts/-jhVQ3BN7vI",
+          "thumb": "https://i.ytimg.com/vi/-jhVQ3BN7vI/hqdefault.jpg",
+          "views": 2,
+          "likes": 0
         }
       ],
-      "views": 4,
+      "views": 2,
+      "likes": 0,
+      "channel_slug": "star_isle_music",
+      "channel_handle": "@StarIsleMusic4K",
+      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
+      "channel_accent": "#f59e0b",
+      "universe": "music",
+      "language": "ZH"
+    },
+    {
+      "id": "8jogcA6oD00",
+      "title": "前奏一響瞬間破防！90年代黃金港風浪漫對唱【蘇晚 × 陸辰】《維港初雪》『維港燈火倒影深宵暖意，共你相依度過浪漫長夜』【4K動態歌詞MV】",
+      "kind": "long",
+      "url": "https://youtu.be/8jogcA6oD00",
+      "thumb": "https://i.ytimg.com/vi/8jogcA6oD00/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/8jogcA6oD00/hqdefault.jpg",
+      "date": "2026-12-03",
+      "duration": "2:47",
+      "badge": "蘇晚 × 陸辰",
+      "shorts": [
+        {
+          "id": "w1brqrmakyE",
+          "label": "Chorus Short",
+          "url": "https://youtube.com/shorts/w1brqrmakyE",
+          "thumb": "https://i.ytimg.com/vi/w1brqrmakyE/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -4725,7 +4743,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/O7itq6HYAks",
           "thumb": "https://i.ytimg.com/vi/O7itq6HYAks/hqdefault.jpg",
-          "views": 1,
+          "views": 4,
           "likes": 0
         }
       ],
@@ -4875,7 +4893,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/Smtqs_qCeMs",
           "thumb": "https://i.ytimg.com/vi/Smtqs_qCeMs/hqdefault.jpg",
-          "views": 72,
+          "views": 73,
           "likes": 0
         }
       ],
@@ -4965,7 +4983,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/5Nw7kCiQ4C4",
           "thumb": "https://i.ytimg.com/vi/5Nw7kCiQ4C4/hqdefault.jpg",
-          "views": 211,
+          "views": 213,
           "likes": 6
         }
       ],
@@ -5003,7 +5021,7 @@
           "label": "Short B",
           "url": "https://youtube.com/shorts/YW5kzBiCtWY",
           "thumb": "https://i.ytimg.com/vi/YW5kzBiCtWY/hqdefault.jpg",
-          "views": 65,
+          "views": 66,
           "likes": 1
         },
         {
@@ -5212,7 +5230,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/f86oFr7f8e0",
       "thumb": "https://i.ytimg.com/vi/f86oFr7f8e0/hqdefault.jpg",
-      "views": 42,
+      "views": 44,
       "likes": 0,
       "parent_title": "Claude Code vs Cursor vs Local Qwen3: Real Cost Math",
       "date": "2026-12-03",
@@ -5256,12 +5274,12 @@
       "language": "EN"
     },
     {
-      "id": "NdVr-u5RudM",
+      "id": "-jhVQ3BN7vI",
       "label": "Chorus Short",
-      "url": "https://youtube.com/shorts/NdVr-u5RudM",
-      "thumb": "https://i.ytimg.com/vi/NdVr-u5RudM/hqdefault.jpg",
-      "views": 624,
-      "likes": 2,
+      "url": "https://youtube.com/shorts/-jhVQ3BN7vI",
+      "thumb": "https://i.ytimg.com/vi/-jhVQ3BN7vI/hqdefault.jpg",
+      "views": 2,
+      "likes": 0,
       "parent_title": "90年代港風情歌天花板！銅鑼灣雨夜重逢的破碎感【蘇晚 Su Wan】《雨夜重逢》『傘下人影散落街燈轉眼無蹤，轉角咖啡座裡心事悄悄洶湧』【4K動態歌詞MV】",
       "date": "2026-12-03",
       "channel_handle": "@StarIsleMusic4K",
@@ -5272,13 +5290,29 @@
       "language": "ZH"
     },
     {
-      "id": "Kamqy-yYUlQ",
+      "id": "w1brqrmakyE",
       "label": "Chorus Short",
-      "url": "https://youtube.com/shorts/Kamqy-yYUlQ",
-      "thumb": "https://i.ytimg.com/vi/Kamqy-yYUlQ/hqdefault.jpg",
-      "views": 69,
+      "url": "https://youtube.com/shorts/w1brqrmakyE",
+      "thumb": "https://i.ytimg.com/vi/w1brqrmakyE/hqdefault.jpg",
+      "views": 0,
       "likes": 0,
       "parent_title": "前奏一響瞬間破防！90年代黃金港風浪漫對唱【蘇晚 × 陸辰】《維港初雪》『維港燈火倒影深宵暖意，共你相依度過浪漫長夜』【4K動態歌詞MV】",
+      "date": "2026-12-03",
+      "channel_handle": "@StarIsleMusic4K",
+      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
+      "channel_accent": "#f59e0b",
+      "universe": "music",
+      "language": "ZH"
+    },
+    {
+      "id": "CF0EMEU-Sw0",
+      "label": "Chorus Short",
+      "url": "https://youtube.com/shorts/CF0EMEU-Sw0",
+      "thumb": "https://i.ytimg.com/vi/CF0EMEU-Sw0/hqdefault.jpg",
+      "views": 106,
+      "likes": 1,
+      "parent_title": "最痛徹心扉的宿命國風戀曲 💔【青鸞 Qingluan】《錦江春》『紅豆殘紅落滿階，琵琶聲斷入雲際』【4K動態歌詞MV】",
       "date": "2026-12-03",
       "channel_handle": "@StarIsleMusic4K",
       "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
@@ -5368,7 +5402,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/O7itq6HYAks",
       "thumb": "https://i.ytimg.com/vi/O7itq6HYAks/hqdefault.jpg",
-      "views": 1,
+      "views": 4,
       "likes": 0,
       "parent_title": "How Two Secret Giants Own Every Travel Site (The $41.7B Booking & Expedia Autopsy)",
       "date": "2026-12-02",
@@ -5410,22 +5444,6 @@
       "channel_accent": "#64748b",
       "universe": "science",
       "language": "ZH"
-    },
-    {
-      "id": "-20UvXDVLUc",
-      "label": "Short 1",
-      "url": "https://youtube.com/shorts/-20UvXDVLUc",
-      "thumb": "https://i.ytimg.com/vi/-20UvXDVLUc/hqdefault.jpg",
-      "views": 0,
-      "likes": 0,
-      "parent_title": "Why SpaceX & Nvidia Just Put AI Data Centers in Space",
-      "date": "2026-12-01",
-      "channel_handle": "@CyberAndOrbit",
-      "channel_name": "Cyber & Orbit",
-      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
-      "channel_accent": "#38bdf8",
-      "universe": "tech",
-      "language": "EN"
     }
   ]
 }
