@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T04:52:51Z",
+  "generated_at": "2026-12-04T05:07:51Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -9,11 +9,11 @@
     "hero_featured_channel": "scifi_cinema"
   },
   "stats": {
-    "active_channels": 13,
-    "long_videos": 171,
-    "shorts": 223,
+    "active_channels": 14,
+    "long_videos": 172,
+    "shorts": 224,
     "mega_movies_and_mixes": 11,
-    "total_public_releases": 394,
+    "total_public_releases": 396,
     "universes": 5,
     "languages": [
       "English",
@@ -262,7 +262,7 @@
               "likes": 2
             }
           ],
-          "views": 64,
+          "views": 63,
           "likes": 0
         }
       ]
@@ -644,7 +644,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/prwhA-Wwy04",
               "thumb": "https://i.ytimg.com/vi/prwhA-Wwy04/hqdefault.jpg",
-              "views": 166,
+              "views": 167,
               "likes": 6
             },
             {
@@ -1761,7 +1761,7 @@
               "likes": 0
             }
           ],
-          "views": 7,
+          "views": 6,
           "likes": 0
         },
         {
@@ -1976,7 +1976,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/WIm8imy7Jhg",
               "thumb": "https://i.ytimg.com/vi/WIm8imy7Jhg/hqdefault.jpg",
-              "views": 3,
+              "views": 2,
               "likes": 0
             }
           ],
@@ -2913,11 +2913,11 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/AXqoEQGV2H4",
             "thumb": "https://i.ytimg.com/vi/AXqoEQGV2H4/hqdefault.jpg",
-            "views": 4,
+            "views": 5,
             "likes": 0
           }
         ],
-        "views": 3,
+        "views": 4,
         "likes": 0
       },
       "videos": [
@@ -2937,11 +2937,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/AXqoEQGV2H4",
               "thumb": "https://i.ytimg.com/vi/AXqoEQGV2H4/hqdefault.jpg",
-              "views": 4,
+              "views": 5,
               "likes": 0
             }
           ],
-          "views": 3,
+          "views": 4,
           "likes": 0
         },
         {
@@ -3029,7 +3029,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/CF0EMEU-Sw0",
               "thumb": "https://i.ytimg.com/vi/CF0EMEU-Sw0/hqdefault.jpg",
-              "views": 106,
+              "views": 105,
               "likes": 1
             }
           ],
@@ -3167,7 +3167,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/jjFj3mNbv_U",
               "thumb": "https://i.ytimg.com/vi/jjFj3mNbv_U/hqdefault.jpg",
-              "views": 155,
+              "views": 162,
               "likes": 3
             }
           ],
@@ -3213,7 +3213,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/vR8ErynkUH4",
               "thumb": "https://i.ytimg.com/vi/vR8ErynkUH4/hqdefault.jpg",
-              "views": 0,
+              "views": 1,
               "likes": 0
             }
           ],
@@ -3282,7 +3282,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/8J_B0jCjjtY",
               "thumb": "https://i.ytimg.com/vi/8J_B0jCjjtY/hqdefault.jpg",
-              "views": 239,
+              "views": 238,
               "likes": 2
             }
           ],
@@ -3505,7 +3505,7 @@
       "shorts_count": 6,
       "mega_count": 0,
       "total_releases": 12,
-      "channel_views": 4167,
+      "channel_views": 4227,
       "subscribers": 5,
       "hero_video": {
         "id": "I-CCM-IcW7I",
@@ -3662,7 +3662,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/WQ41RKVXdNc",
               "thumb": "https://i.ytimg.com/vi/WQ41RKVXdNc/hqdefault.jpg",
-              "views": 1239,
+              "views": 1240,
               "likes": 17
             }
           ],
@@ -3874,7 +3874,7 @@
       "shorts_count": 1,
       "mega_count": 0,
       "total_releases": 2,
-      "channel_views": 222,
+      "channel_views": 223,
       "subscribers": 1,
       "hero_video": {
         "id": "dVJrXwll9Pg",
@@ -3921,6 +3921,87 @@
             }
           ],
           "views": 4,
+          "likes": 0
+        }
+      ]
+    },
+    {
+      "slug": "quiet_cosmos",
+      "handle": "@QuietCosmos4K",
+      "name": "Quiet Cosmos 4K",
+      "youtube_url": "https://www.youtube.com/@QuietCosmos4K",
+      "universe": "science",
+      "language": "EN",
+      "language_label_en": "English · 30–45m Sleep History & Deep Space",
+      "language_label_zh": "英語 · 靜心助眠歷史與深空紀錄片",
+      "accent": "#6366f1",
+      "cadence_en": "Tue / Thu / Sun · 07:55 CT",
+      "cadence_zh": "每週二 / 四 / 日 · 07:55 CT",
+      "schedule_dows": [
+        2,
+        4,
+        7
+      ],
+      "schedule_time_cst": "07:55 CT",
+      "pitch_en": "Serene 30–45 minute British-narrated journeys through ancient history and deep-space astronomy engineered for effortless sleep and calm focus.",
+      "pitch_zh": "溫潤英式男聲娓娓道來 30–45 分鐘遠古文明與深空宇宙助眠紀錄片，零突兀轉場、專為深度放鬆與入眠打造。",
+      "tags": [
+        "Sleep Stories",
+        "Calm History",
+        "Deep Space",
+        "Astronomy"
+      ],
+      "long_count": 1,
+      "shorts_count": 1,
+      "mega_count": 0,
+      "total_releases": 2,
+      "channel_views": 1,
+      "subscribers": 0,
+      "hero_video": {
+        "id": "36u9JNMizoY",
+        "title": "A Quiet Night Inside the Great Library of Alexandria — Calm History for Sleep (4K)",
+        "kind": "long",
+        "url": "https://youtu.be/36u9JNMizoY",
+        "thumb": "https://i.ytimg.com/vi/36u9JNMizoY/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/36u9JNMizoY/hqdefault.jpg",
+        "date": "2026-12-04",
+        "duration": "12:19",
+        "badge": "4K Deep Dive",
+        "shorts": [
+          {
+            "id": "aT1N5JTDZ5s",
+            "label": "4K Short",
+            "url": "https://youtube.com/shorts/aT1N5JTDZ5s",
+            "thumb": "https://i.ytimg.com/vi/aT1N5JTDZ5s/hqdefault.jpg",
+            "views": 1,
+            "likes": 0
+          }
+        ],
+        "views": 0,
+        "likes": 0
+      },
+      "videos": [
+        {
+          "id": "36u9JNMizoY",
+          "title": "A Quiet Night Inside the Great Library of Alexandria — Calm History for Sleep (4K)",
+          "kind": "long",
+          "url": "https://youtu.be/36u9JNMizoY",
+          "thumb": "https://i.ytimg.com/vi/36u9JNMizoY/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/36u9JNMizoY/hqdefault.jpg",
+          "date": "2026-12-04",
+          "duration": "12:19",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "aT1N5JTDZ5s",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/aT1N5JTDZ5s",
+              "thumb": "https://i.ytimg.com/vi/aT1N5JTDZ5s/hqdefault.jpg",
+              "views": 1,
+              "likes": 0
+            }
+          ],
+          "views": 0,
           "likes": 0
         }
       ]
@@ -4085,7 +4166,7 @@
       "cadence_en": "Tue / Thu / Sun · 08:40 CT",
       "cadence_zh": "每週二 / 四 / 日 · 08:40 CT",
       "total_releases": 12,
-      "channel_views": 4167,
+      "channel_views": 4227,
       "subscribers": 5,
       "top_video": {
         "id": "NTryfNxmB6A",
@@ -4103,7 +4184,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/WQ41RKVXdNc",
             "thumb": "https://i.ytimg.com/vi/WQ41RKVXdNc/hqdefault.jpg",
-            "views": 1239,
+            "views": 1240,
             "likes": 17
           }
         ],
@@ -4191,7 +4272,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/WQ41RKVXdNc",
           "thumb": "https://i.ytimg.com/vi/WQ41RKVXdNc/hqdefault.jpg",
-          "views": 1239,
+          "views": 1240,
           "likes": 17
         }
       ],
@@ -4322,7 +4403,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/WQ41RKVXdNc",
       "thumb": "https://i.ytimg.com/vi/WQ41RKVXdNc/hqdefault.jpg",
-      "views": 1239,
+      "views": 1240,
       "likes": 17,
       "parent_title": "太陽系邊緣驚現「五萬度火牆」？航海家號飛出245億公里傳回詭異數據，揭開費米悖論與地球被保護真相！",
       "date": "2026-11-23",
@@ -4443,11 +4524,11 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/AXqoEQGV2H4",
           "thumb": "https://i.ytimg.com/vi/AXqoEQGV2H4/hqdefault.jpg",
-          "views": 4,
+          "views": 5,
           "likes": 0
         }
       ],
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -4486,6 +4567,36 @@
       "channel_accent": "#f59e0b",
       "universe": "music",
       "language": "ZH"
+    },
+    {
+      "id": "36u9JNMizoY",
+      "title": "A Quiet Night Inside the Great Library of Alexandria — Calm History for Sleep (4K)",
+      "kind": "long",
+      "url": "https://youtu.be/36u9JNMizoY",
+      "thumb": "https://i.ytimg.com/vi/36u9JNMizoY/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/36u9JNMizoY/hqdefault.jpg",
+      "date": "2026-12-04",
+      "duration": "12:19",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "aT1N5JTDZ5s",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/aT1N5JTDZ5s",
+          "thumb": "https://i.ytimg.com/vi/aT1N5JTDZ5s/hqdefault.jpg",
+          "views": 1,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "quiet_cosmos",
+      "channel_handle": "@QuietCosmos4K",
+      "channel_name": "Quiet Cosmos 4K",
+      "channel_url": "https://www.youtube.com/@QuietCosmos4K",
+      "channel_accent": "#6366f1",
+      "universe": "science",
+      "language": "EN"
     },
     {
       "id": "GU54jhkaqBw",
@@ -5089,7 +5200,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/WIm8imy7Jhg",
           "thumb": "https://i.ytimg.com/vi/WIm8imy7Jhg/hqdefault.jpg",
-          "views": 3,
+          "views": 2,
           "likes": 0
         }
       ],
@@ -5132,36 +5243,6 @@
       "channel_accent": "#64748b",
       "universe": "science",
       "language": "ZH"
-    },
-    {
-      "id": "DU7iRGl3hX8",
-      "title": "特斯拉 TSLA 1.47 兆估值貴爆了嗎？拆解 Q3 財報、33% 儲能毛利、Cybercab 與 TSLY 陷阱算帳！",
-      "kind": "long",
-      "url": "https://youtu.be/DU7iRGl3hX8",
-      "thumb": "https://i.ytimg.com/vi/DU7iRGl3hX8/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/DU7iRGl3hX8/hqdefault.jpg",
-      "date": "2026-11-29",
-      "duration": "11:11",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "w4iwRxdxulM",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/w4iwRxdxulM",
-          "thumb": "https://i.ytimg.com/vi/w4iwRxdxulM/hqdefault.jpg",
-          "views": 51,
-          "likes": 1
-        }
-      ],
-      "views": 6,
-      "likes": 0,
-      "channel_slug": "silicon_alpha_zh",
-      "channel_handle": "@SiliconAlpha4K",
-      "channel_name": "矽谷美股算帳 SiliconAlpha 4K",
-      "channel_url": "https://www.youtube.com/@SiliconAlpha4K",
-      "channel_accent": "#22c55e",
-      "universe": "finance",
-      "language": "ZH"
     }
   ],
   "featured_shorts": [
@@ -5170,7 +5251,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/AXqoEQGV2H4",
       "thumb": "https://i.ytimg.com/vi/AXqoEQGV2H4/hqdefault.jpg",
-      "views": 4,
+      "views": 5,
       "likes": 0,
       "parent_title": "孤舟夜雨江心琵琶訴盡千年相思【青鸞 Qingluan】《琵琶行》『同是天涯淪落人』【4K動態歌詞MV】",
       "date": "2026-12-04",
@@ -5196,6 +5277,22 @@
       "channel_accent": "#f59e0b",
       "universe": "music",
       "language": "ZH"
+    },
+    {
+      "id": "aT1N5JTDZ5s",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/aT1N5JTDZ5s",
+      "thumb": "https://i.ytimg.com/vi/aT1N5JTDZ5s/hqdefault.jpg",
+      "views": 1,
+      "likes": 0,
+      "parent_title": "A Quiet Night Inside the Great Library of Alexandria — Calm History for Sleep (4K)",
+      "date": "2026-12-04",
+      "channel_handle": "@QuietCosmos4K",
+      "channel_name": "Quiet Cosmos 4K",
+      "channel_url": "https://www.youtube.com/@QuietCosmos4K",
+      "channel_accent": "#6366f1",
+      "universe": "science",
+      "language": "EN"
     },
     {
       "id": "u0qFCiPKm2E",
@@ -5428,22 +5525,6 @@
       "channel_accent": "#10b981",
       "universe": "finance",
       "language": "EN"
-    },
-    {
-      "id": "WkOm3ZNb2u8",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/WkOm3ZNb2u8",
-      "thumb": "https://i.ytimg.com/vi/WkOm3ZNb2u8/hqdefault.jpg",
-      "views": 12,
-      "likes": 0,
-      "parent_title": "3.7秒刺耳無線電干擾吞掉救命警告！兩架波音747濃霧跑道世紀對撞，583人史上最慘特內里費空難黑匣還原！",
-      "date": "2026-12-02",
-      "channel_handle": "@BlackBoxFiles4K",
-      "channel_name": "黑匣檔案 4K",
-      "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
-      "channel_accent": "#64748b",
-      "universe": "science",
-      "language": "ZH"
     }
   ]
 }
