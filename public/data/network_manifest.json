@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T13:00:53Z",
+  "generated_at": "2026-12-04T13:15:49Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -396,6 +396,14 @@
               "url": "https://youtube.com/shorts/2PoEB6IJy_U",
               "thumb": "https://i.ytimg.com/vi/2PoEB6IJy_U/hqdefault.jpg",
               "views": 41,
+              "likes": 0
+            },
+            {
+              "id": "aPSqZ_XUYY0",
+              "label": "Short C",
+              "url": "https://youtube.com/shorts/aPSqZ_XUYY0",
+              "thumb": "https://i.ytimg.com/vi/aPSqZ_XUYY0/hqdefault.jpg",
+              "views": 0,
               "likes": 0
             }
           ],
@@ -5255,20 +5263,6 @@
   ],
   "featured_shorts": [
     {
-      "id": "aPSqZ_XUYY0",
-      "label": "《凡尘断剑录》【第13集】青莲剑尊祭出百里万象青莲轮？林玄三帝合璧汇万界剑光，一剑破",
-      "url": "https://youtube.com/shorts/aPSqZ_XUYY0",
-      "thumb": "https://i.ytimg.com/vi/aPSqZ_XUYY0/hqdefault.jpg",
-      "parent_title": "《凡尘断剑录》【第13集】青莲剑尊祭出百里万象青莲轮？林玄三帝合璧汇万界剑光，一剑破莲收古印！⚡点下方【相关视频】看4K完整版 #shorts #万剑归宗",
-      "date": "2026-12-04",
-      "channel_handle": "@ImmortalCinema4K",
-      "channel_name": "万剑仙侠剧场 · Immortal Cinema 4K",
-      "channel_url": "https://www.youtube.com/@ImmortalCinema4K",
-      "channel_accent": "#c084fc",
-      "universe": "cinema",
-      "language": "ZH"
-    },
-    {
       "id": "cOcEZEOilhk",
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/cOcEZEOilhk",
@@ -5529,6 +5523,22 @@
       "channel_name": "Margin Autopsy",
       "channel_url": "https://www.youtube.com/@MarginAutopsy4K",
       "channel_accent": "#ef4444",
+      "universe": "finance",
+      "language": "EN"
+    },
+    {
+      "id": "NyWChUg23ds",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/NyWChUg23ds",
+      "thumb": "https://i.ytimg.com/vi/NyWChUg23ds/hqdefault.jpg",
+      "views": 59,
+      "likes": 0,
+      "parent_title": "SCHD vs JEPI vs JEPQ vs SGOV: $1,000,000 After-Tax Math",
+      "date": "2026-12-02",
+      "channel_handle": "@ClearYieldMath",
+      "channel_name": "ClearYield Retirement",
+      "channel_url": "https://www.youtube.com/@ClearYieldMath",
+      "channel_accent": "#10b981",
       "universe": "finance",
       "language": "EN"
     }
