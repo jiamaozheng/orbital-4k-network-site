@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T09:12:04Z",
+  "generated_at": "2026-12-04T11:00:13Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 172,
-    "shorts": 225,
+    "long_videos": 173,
+    "shorts": 226,
     "mega_movies_and_mixes": 11,
-    "total_public_releases": 397,
+    "total_public_releases": 399,
     "universes": 5,
     "languages": [
       "English",
@@ -300,7 +300,7 @@
       "mega_count": 2,
       "total_releases": 55,
       "channel_views": 5000,
-      "subscribers": 6,
+      "subscribers": 7,
       "hero_video": {
         "id": "-TDFiNcAovQ",
         "title": "《凡尘断剑录》【Vol.2 第6-10集超长合集·无缝纯享版】一口气看完！从横扫鸿蒙起源界到一剑定万界永恒！40分钟4K中文原声修仙爽剧大电影",
@@ -317,7 +317,7 @@
             "label": "Mega Short",
             "url": "https://youtube.com/shorts/UEb6JCW-O40",
             "thumb": "https://i.ytimg.com/vi/UEb6JCW-O40/hqdefault.jpg",
-            "views": 39,
+            "views": 40,
             "likes": 1
           }
         ],
@@ -341,7 +341,7 @@
               "label": "Mega Short",
               "url": "https://youtube.com/shorts/UEb6JCW-O40",
               "thumb": "https://i.ytimg.com/vi/UEb6JCW-O40/hqdefault.jpg",
-              "views": 39,
+              "views": 40,
               "likes": 1
             }
           ],
@@ -387,7 +387,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/g1vetc_ax6E",
               "thumb": "https://i.ytimg.com/vi/g1vetc_ax6E/hqdefault.jpg",
-              "views": 14,
+              "views": 20,
               "likes": 1
             },
             {
@@ -395,7 +395,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/2PoEB6IJy_U",
               "thumb": "https://i.ytimg.com/vi/2PoEB6IJy_U/hqdefault.jpg",
-              "views": 0,
+              "views": 41,
               "likes": 0
             }
           ],
@@ -426,7 +426,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/TJ_sBblFfj4",
               "thumb": "https://i.ytimg.com/vi/TJ_sBblFfj4/hqdefault.jpg",
-              "views": 198,
+              "views": 199,
               "likes": 1
             },
             {
@@ -594,7 +594,7 @@
               "likes": 5
             }
           ],
-          "views": 53,
+          "views": 54,
           "likes": 2
         },
         {
@@ -828,7 +828,7 @@
               "likes": 7
             }
           ],
-          "views": 67,
+          "views": 68,
           "likes": 2
         },
         {
@@ -928,7 +928,7 @@
             "likes": 0
           }
         ],
-        "views": 0,
+        "views": 1,
         "likes": 0
       },
       "videos": [
@@ -952,7 +952,7 @@
               "likes": 0
             }
           ],
-          "views": 0,
+          "views": 1,
           "likes": 0
         },
         {
@@ -975,7 +975,7 @@
               "likes": 0
             }
           ],
-          "views": 4,
+          "views": 5,
           "likes": 0
         },
         {
@@ -2376,7 +2376,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/w4iwRxdxulM",
               "thumb": "https://i.ytimg.com/vi/w4iwRxdxulM/hqdefault.jpg",
-              "views": 51,
+              "views": 53,
               "likes": 1
             }
           ],
@@ -2426,7 +2426,7 @@
               "likes": 1
             }
           ],
-          "views": 18,
+          "views": 19,
           "likes": 0
         },
         {
@@ -2899,36 +2899,59 @@
         "古詩搖滾",
         "1小時歌單"
       ],
-      "long_count": 47,
-      "shorts_count": 47,
+      "long_count": 48,
+      "shorts_count": 48,
       "mega_count": 9,
-      "total_releases": 94,
+      "total_releases": 96,
       "channel_views": 10488,
       "subscribers": 8,
       "hero_video": {
-        "id": "pFWKOJHDLNM",
-        "title": "孤舟夜雨江心琵琶訴盡千年相思【青鸞 Qingluan】《琵琶行》『同是天涯淪落人』【4K動態歌詞MV】",
+        "id": "-r_pb897xI8",
+        "title": "90年代黃金港風經典情歌【蘇晚 × 陸辰】《月色同行》『夜色相隨到白頭，細語互訴舊時情』【4K動態歌詞MV】",
         "kind": "long",
-        "url": "https://youtu.be/pFWKOJHDLNM",
-        "thumb": "https://i.ytimg.com/vi/pFWKOJHDLNM/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/pFWKOJHDLNM/hqdefault.jpg",
+        "url": "https://youtu.be/-r_pb897xI8",
+        "thumb": "https://i.ytimg.com/vi/-r_pb897xI8/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/-r_pb897xI8/hqdefault.jpg",
         "date": "2026-12-04",
-        "duration": "2:45",
-        "badge": "青鸞 Qingluan",
+        "duration": "2:39",
+        "badge": "蘇晚 × 陸辰",
         "shorts": [
           {
-            "id": "AXqoEQGV2H4",
+            "id": "cOcEZEOilhk",
             "label": "Chorus Short",
-            "url": "https://youtube.com/shorts/AXqoEQGV2H4",
-            "thumb": "https://i.ytimg.com/vi/AXqoEQGV2H4/hqdefault.jpg",
-            "views": 33,
+            "url": "https://youtube.com/shorts/cOcEZEOilhk",
+            "thumb": "https://i.ytimg.com/vi/cOcEZEOilhk/hqdefault.jpg",
+            "views": 0,
             "likes": 0
           }
         ],
-        "views": 10,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "-r_pb897xI8",
+          "title": "90年代黃金港風經典情歌【蘇晚 × 陸辰】《月色同行》『夜色相隨到白頭，細語互訴舊時情』【4K動態歌詞MV】",
+          "kind": "long",
+          "url": "https://youtu.be/-r_pb897xI8",
+          "thumb": "https://i.ytimg.com/vi/-r_pb897xI8/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/-r_pb897xI8/hqdefault.jpg",
+          "date": "2026-12-04",
+          "duration": "2:39",
+          "badge": "蘇晚 × 陸辰",
+          "shorts": [
+            {
+              "id": "cOcEZEOilhk",
+              "label": "Chorus Short",
+              "url": "https://youtube.com/shorts/cOcEZEOilhk",
+              "thumb": "https://i.ytimg.com/vi/cOcEZEOilhk/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "pFWKOJHDLNM",
           "title": "孤舟夜雨江心琵琶訴盡千年相思【青鸞 Qingluan】《琵琶行》『同是天涯淪落人』【4K動態歌詞MV】",
@@ -2968,11 +2991,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/SuZs5fAVTww",
               "thumb": "https://i.ytimg.com/vi/SuZs5fAVTww/hqdefault.jpg",
-              "views": 36,
+              "views": 47,
               "likes": 1
             }
           ],
-          "views": 10,
+          "views": 15,
           "likes": 0
         },
         {
@@ -2991,7 +3014,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/-jhVQ3BN7vI",
               "thumb": "https://i.ytimg.com/vi/-jhVQ3BN7vI/hqdefault.jpg",
-              "views": 6,
+              "views": 9,
               "likes": 0
             }
           ],
@@ -3041,7 +3064,7 @@
               "likes": 1
             }
           ],
-          "views": 6,
+          "views": 16,
           "likes": 0
         },
         {
@@ -3060,7 +3083,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/o99I555tf1o",
               "thumb": "https://i.ytimg.com/vi/o99I555tf1o/hqdefault.jpg",
-              "views": 36,
+              "views": 39,
               "likes": 3
             }
           ],
@@ -3087,7 +3110,7 @@
               "likes": 2
             }
           ],
-          "views": 36,
+          "views": 40,
           "likes": 0
         },
         {
@@ -3152,7 +3175,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/wUzscRXwv8I",
               "thumb": "https://i.ytimg.com/vi/wUzscRXwv8I/hqdefault.jpg",
-              "views": 0,
+              "views": 2,
               "likes": 0
             }
           ],
@@ -3175,11 +3198,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/jjFj3mNbv_U",
               "thumb": "https://i.ytimg.com/vi/jjFj3mNbv_U/hqdefault.jpg",
-              "views": 165,
+              "views": 167,
               "likes": 3
             }
           ],
-          "views": 5,
+          "views": 6,
           "likes": 0
         },
         {
@@ -3202,7 +3225,7 @@
               "likes": 0
             }
           ],
-          "views": 13,
+          "views": 14,
           "likes": 0
         },
         {
@@ -3244,11 +3267,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/0lGxsevUozw",
               "thumb": "https://i.ytimg.com/vi/0lGxsevUozw/hqdefault.jpg",
-              "views": 7,
+              "views": 8,
               "likes": 0
             }
           ],
-          "views": 15,
+          "views": 17,
           "likes": 0
         },
         {
@@ -3451,34 +3474,11 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/MKhORskSro0",
               "thumb": "https://i.ytimg.com/vi/MKhORskSro0/hqdefault.jpg",
-              "views": 73,
+              "views": 74,
               "likes": 0
             }
           ],
           "views": 60,
-          "likes": 0
-        },
-        {
-          "id": "QjjIodK7dLU",
-          "title": "銅鑼灣雨夜哭濕我眼眶！【蘇晚 Su Wan】《霧鎖情深》『夜雨街頭霓虹倒影』【4K動態歌詞MV】Star Isle Music",
-          "kind": "long",
-          "url": "https://youtu.be/QjjIodK7dLU",
-          "thumb": "https://i.ytimg.com/vi/QjjIodK7dLU/maxresdefault.jpg",
-          "thumb_fallback": "https://i.ytimg.com/vi/QjjIodK7dLU/hqdefault.jpg",
-          "date": "2026-11-26",
-          "duration": "3:01",
-          "badge": "蘇晚 Su Wan",
-          "shorts": [
-            {
-              "id": "t-NZRyjJHzw",
-              "label": "Chorus Short",
-              "url": "https://youtube.com/shorts/t-NZRyjJHzw",
-              "thumb": "https://i.ytimg.com/vi/t-NZRyjJHzw/hqdefault.jpg",
-              "views": 128,
-              "likes": 3
-            }
-          ],
-          "views": 6,
           "likes": 0
         }
       ]
@@ -3824,7 +3824,7 @@
               "likes": 5
             }
           ],
-          "views": 16,
+          "views": 17,
           "likes": 0
         },
         {
@@ -3900,7 +3900,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/wTD0_2sF2ts",
             "thumb": "https://i.ytimg.com/vi/wTD0_2sF2ts/hqdefault.jpg",
-            "views": 223,
+            "views": 224,
             "likes": 7
           }
         ],
@@ -3924,7 +3924,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/wTD0_2sF2ts",
               "thumb": "https://i.ytimg.com/vi/wTD0_2sF2ts/hqdefault.jpg",
-              "views": 223,
+              "views": 224,
               "likes": 7
             }
           ],
@@ -3963,7 +3963,7 @@
       "shorts_count": 1,
       "mega_count": 0,
       "total_releases": 2,
-      "channel_views": 2,
+      "channel_views": 5,
       "subscribers": 0,
       "hero_video": {
         "id": "36u9JNMizoY",
@@ -3981,11 +3981,11 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/aT1N5JTDZ5s",
             "thumb": "https://i.ytimg.com/vi/aT1N5JTDZ5s/hqdefault.jpg",
-            "views": 2,
+            "views": 4,
             "likes": 0
           }
         ],
-        "views": 0,
+        "views": 1,
         "likes": 0
       },
       "videos": [
@@ -4005,11 +4005,11 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/aT1N5JTDZ5s",
               "thumb": "https://i.ytimg.com/vi/aT1N5JTDZ5s/hqdefault.jpg",
-              "views": 2,
+              "views": 4,
               "likes": 0
             }
           ],
-          "views": 0,
+          "views": 1,
           "likes": 0
         }
       ]
@@ -4073,7 +4073,7 @@
       "pitch_zh": "固定歌手宇宙打造 90 年代港風粵語、絕美國風戲腔與古詩搖滾 4K 動態歌詞 MV，週末推出 1 小時無間斷金曲。",
       "cadence_en": "Mon–Fri 4 Daily MVs · Sat Cantonese 1-Hr · Sun Guofeng 1-Hr",
       "cadence_zh": "週一至五 4 支 4K MV · 週六粵語 1 小時 · 週日國風 1 小時",
-      "total_releases": 94,
+      "total_releases": 96,
       "channel_views": 10488,
       "subscribers": 8,
       "top_video": {
@@ -4117,7 +4117,7 @@
       "cadence_zh": "週一至週五 11:00 CT 日更 · 4K 仙俠正片 + 五集大電影",
       "total_releases": 55,
       "channel_views": 5000,
-      "subscribers": 6,
+      "subscribers": 7,
       "top_video": {
         "id": "O-YQvmVYpFs",
         "title": "《凡尘断剑录》【第1集】替未婚妻取回至尊剑骨却遭当众退婚贬入剑渊！殊不知凡骨离体反开混沌剑心，七宗会武引万剑归宗，一剑劈开南天仙门！4K中文原声修仙爽剧",
@@ -4517,6 +4517,36 @@
   ],
   "featured_videos": [
     {
+      "id": "-r_pb897xI8",
+      "title": "90年代黃金港風經典情歌【蘇晚 × 陸辰】《月色同行》『夜色相隨到白頭，細語互訴舊時情』【4K動態歌詞MV】",
+      "kind": "long",
+      "url": "https://youtu.be/-r_pb897xI8",
+      "thumb": "https://i.ytimg.com/vi/-r_pb897xI8/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/-r_pb897xI8/hqdefault.jpg",
+      "date": "2026-12-04",
+      "duration": "2:39",
+      "badge": "蘇晚 × 陸辰",
+      "shorts": [
+        {
+          "id": "cOcEZEOilhk",
+          "label": "Chorus Short",
+          "url": "https://youtube.com/shorts/cOcEZEOilhk",
+          "thumb": "https://i.ytimg.com/vi/cOcEZEOilhk/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "star_isle_music",
+      "channel_handle": "@StarIsleMusic4K",
+      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
+      "channel_accent": "#f59e0b",
+      "universe": "music",
+      "language": "ZH"
+    },
+    {
       "id": "pFWKOJHDLNM",
       "title": "孤舟夜雨江心琵琶訴盡千年相思【青鸞 Qingluan】《琵琶行》『同是天涯淪落人』【4K動態歌詞MV】",
       "kind": "long",
@@ -4562,11 +4592,11 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/SuZs5fAVTww",
           "thumb": "https://i.ytimg.com/vi/SuZs5fAVTww/hqdefault.jpg",
-          "views": 36,
+          "views": 47,
           "likes": 1
         }
       ],
-      "views": 10,
+      "views": 15,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -4592,11 +4622,11 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/aT1N5JTDZ5s",
           "thumb": "https://i.ytimg.com/vi/aT1N5JTDZ5s/hqdefault.jpg",
-          "views": 2,
+          "views": 4,
           "likes": 0
         }
       ],
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "channel_slug": "quiet_cosmos",
       "channel_handle": "@QuietCosmos4K",
@@ -4626,7 +4656,7 @@
           "likes": 0
         }
       ],
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "channel_slug": "cyber_orbit",
       "channel_handle": "@CyberAndOrbit",
@@ -4727,36 +4757,6 @@
       "language": "EN"
     },
     {
-      "id": "_xXREqOpaNo",
-      "title": "90年代港風情歌天花板！銅鑼灣雨夜重逢的破碎感【蘇晚 Su Wan】《雨夜重逢》『傘下人影散落街燈轉眼無蹤，轉角咖啡座裡心事悄悄洶湧』【4K動態歌詞MV】",
-      "kind": "long",
-      "url": "https://youtu.be/_xXREqOpaNo",
-      "thumb": "https://i.ytimg.com/vi/_xXREqOpaNo/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/_xXREqOpaNo/hqdefault.jpg",
-      "date": "2026-12-03",
-      "duration": "2:50",
-      "badge": "蘇晚 Su Wan",
-      "shorts": [
-        {
-          "id": "-jhVQ3BN7vI",
-          "label": "Chorus Short",
-          "url": "https://youtube.com/shorts/-jhVQ3BN7vI",
-          "thumb": "https://i.ytimg.com/vi/-jhVQ3BN7vI/hqdefault.jpg",
-          "views": 6,
-          "likes": 0
-        }
-      ],
-      "views": 2,
-      "likes": 0,
-      "channel_slug": "star_isle_music",
-      "channel_handle": "@StarIsleMusic4K",
-      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
-      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
-      "channel_accent": "#f59e0b",
-      "universe": "music",
-      "language": "ZH"
-    },
-    {
       "id": "I-CCM-IcW7I",
       "title": "11,600年前驚現「史前巨石神殿」？比金字塔早7000年、95%仍埋地底，揭開哥貝克力石陣與失落文明真相！",
       "kind": "long",
@@ -4802,7 +4802,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/wTD0_2sF2ts",
           "thumb": "https://i.ytimg.com/vi/wTD0_2sF2ts/hqdefault.jpg",
-          "views": 223,
+          "views": 224,
           "likes": 7
         }
       ],
@@ -4836,7 +4836,7 @@
           "likes": 0
         }
       ],
-      "views": 4,
+      "views": 5,
       "likes": 0,
       "channel_slug": "cyber_orbit",
       "channel_handle": "@CyberAndOrbit",
@@ -5255,6 +5255,22 @@
   ],
   "featured_shorts": [
     {
+      "id": "cOcEZEOilhk",
+      "label": "Chorus Short",
+      "url": "https://youtube.com/shorts/cOcEZEOilhk",
+      "thumb": "https://i.ytimg.com/vi/cOcEZEOilhk/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "90年代黃金港風經典情歌【蘇晚 × 陸辰】《月色同行》『夜色相隨到白頭，細語互訴舊時情』【4K動態歌詞MV】",
+      "date": "2026-12-04",
+      "channel_handle": "@StarIsleMusic4K",
+      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
+      "channel_accent": "#f59e0b",
+      "universe": "music",
+      "language": "ZH"
+    },
+    {
       "id": "AXqoEQGV2H4",
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/AXqoEQGV2H4",
@@ -5275,7 +5291,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/SuZs5fAVTww",
       "thumb": "https://i.ytimg.com/vi/SuZs5fAVTww/hqdefault.jpg",
-      "views": 36,
+      "views": 47,
       "likes": 1,
       "parent_title": "萬里山河鐵甲寒 震撼滄桑煙嗓搖滾！【沈墨 Shen Mo】《出塞》『秦時明月漢時關』【4K動態歌詞MV】",
       "date": "2026-12-04",
@@ -5291,7 +5307,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/aT1N5JTDZ5s",
       "thumb": "https://i.ytimg.com/vi/aT1N5JTDZ5s/hqdefault.jpg",
-      "views": 2,
+      "views": 4,
       "likes": 0,
       "parent_title": "A Quiet Night Inside the Great Library of Alexandria — Calm History for Sleep (4K)",
       "date": "2026-12-04",
@@ -5399,25 +5415,9 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/-jhVQ3BN7vI",
       "thumb": "https://i.ytimg.com/vi/-jhVQ3BN7vI/hqdefault.jpg",
-      "views": 6,
+      "views": 9,
       "likes": 0,
       "parent_title": "90年代港風情歌天花板！銅鑼灣雨夜重逢的破碎感【蘇晚 Su Wan】《雨夜重逢》『傘下人影散落街燈轉眼無蹤，轉角咖啡座裡心事悄悄洶湧』【4K動態歌詞MV】",
-      "date": "2026-12-03",
-      "channel_handle": "@StarIsleMusic4K",
-      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
-      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
-      "channel_accent": "#f59e0b",
-      "universe": "music",
-      "language": "ZH"
-    },
-    {
-      "id": "w1brqrmakyE",
-      "label": "Chorus Short",
-      "url": "https://youtube.com/shorts/w1brqrmakyE",
-      "thumb": "https://i.ytimg.com/vi/w1brqrmakyE/hqdefault.jpg",
-      "views": 6,
-      "likes": 0,
-      "parent_title": "前奏一響瞬間破防！90年代黃金港風浪漫對唱【蘇晚 × 陸辰】《維港初雪》『維港燈火倒影深宵暖意，共你相依度過浪漫長夜』【4K動態歌詞MV】",
       "date": "2026-12-03",
       "channel_handle": "@StarIsleMusic4K",
       "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
@@ -5447,7 +5447,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/wTD0_2sF2ts",
       "thumb": "https://i.ytimg.com/vi/wTD0_2sF2ts/hqdefault.jpg",
-      "views": 223,
+      "views": 224,
       "likes": 7,
       "parent_title": "The 50,000°F Wall Voyager 1 Found at the Edge of the Solar System (Real Telemetry)",
       "date": "2026-12-03",
