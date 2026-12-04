@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:45:54Z",
+  "generated_at": "2026-12-04T15:15:55Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 177,
-    "shorts": 231,
+    "long_videos": 178,
+    "shorts": 232,
     "mega_movies_and_mixes": 11,
-    "total_public_releases": 408,
+    "total_public_releases": 410,
     "universes": 5,
     "languages": [
       "English",
@@ -239,7 +239,7 @@
               "likes": 2
             }
           ],
-          "views": 191,
+          "views": 207,
           "likes": 3
         },
         {
@@ -262,7 +262,7 @@
               "likes": 2
             }
           ],
-          "views": 64,
+          "views": 100,
           "likes": 0
         }
       ]
@@ -395,7 +395,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/2PoEB6IJy_U",
               "thumb": "https://i.ytimg.com/vi/2PoEB6IJy_U/hqdefault.jpg",
-              "views": 103,
+              "views": 107,
               "likes": 0
             },
             {
@@ -407,7 +407,7 @@
               "likes": 0
             }
           ],
-          "views": 3,
+          "views": 4,
           "likes": 0
         },
         {
@@ -481,7 +481,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/5YbbxccX-4E",
               "thumb": "https://i.ytimg.com/vi/5YbbxccX-4E/hqdefault.jpg",
-              "views": 138,
+              "views": 139,
               "likes": 0
             }
           ],
@@ -551,7 +551,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/K3TiIgI0GfA",
               "thumb": "https://i.ytimg.com/vi/K3TiIgI0GfA/hqdefault.jpg",
-              "views": 18,
+              "views": 20,
               "likes": 2
             },
             {
@@ -1520,36 +1520,59 @@
         "Private Equity",
         "Economics"
       ],
-      "long_count": 15,
-      "shorts_count": 15,
+      "long_count": 16,
+      "shorts_count": 16,
       "mega_count": 0,
-      "total_releases": 30,
+      "total_releases": 32,
       "channel_views": 393,
       "subscribers": 0,
       "hero_video": {
-        "id": "lzb_4R3QXO0",
-        "title": "How Two Secret Giants Own Every Travel Site (The $41.7B Booking & Expedia Autopsy)",
+        "id": "Q3D_T_FP-JQ",
+        "title": "Why America Makes You Pay to File Taxes (The $21.4B Intuit & TurboTax Monopoly)",
         "kind": "long",
-        "url": "https://youtu.be/lzb_4R3QXO0",
-        "thumb": "https://i.ytimg.com/vi/lzb_4R3QXO0/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/lzb_4R3QXO0/hqdefault.jpg",
-        "date": "2026-12-02",
-        "duration": "13:00",
+        "url": "https://youtu.be/Q3D_T_FP-JQ",
+        "thumb": "https://i.ytimg.com/vi/Q3D_T_FP-JQ/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/Q3D_T_FP-JQ/hqdefault.jpg",
+        "date": "2026-12-04",
+        "duration": "13:34",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "O7itq6HYAks",
+            "id": "g5mJ0DHfiMc",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/O7itq6HYAks",
-            "thumb": "https://i.ytimg.com/vi/O7itq6HYAks/hqdefault.jpg",
-            "views": 5,
+            "url": "https://youtube.com/shorts/g5mJ0DHfiMc",
+            "thumb": "https://i.ytimg.com/vi/g5mJ0DHfiMc/hqdefault.jpg",
+            "views": 0,
             "likes": 0
           }
         ],
-        "views": 4,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "Q3D_T_FP-JQ",
+          "title": "Why America Makes You Pay to File Taxes (The $21.4B Intuit & TurboTax Monopoly)",
+          "kind": "long",
+          "url": "https://youtu.be/Q3D_T_FP-JQ",
+          "thumb": "https://i.ytimg.com/vi/Q3D_T_FP-JQ/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/Q3D_T_FP-JQ/hqdefault.jpg",
+          "date": "2026-12-04",
+          "duration": "13:34",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "g5mJ0DHfiMc",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/g5mJ0DHfiMc",
+              "thumb": "https://i.ytimg.com/vi/g5mJ0DHfiMc/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "lzb_4R3QXO0",
           "title": "How Two Secret Giants Own Every Travel Site (The $41.7B Booking & Expedia Autopsy)",
@@ -1566,7 +1589,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/O7itq6HYAks",
               "thumb": "https://i.ytimg.com/vi/O7itq6HYAks/hqdefault.jpg",
-              "views": 5,
+              "views": 6,
               "likes": 0
             }
           ],
@@ -2533,7 +2556,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/OwJa5IJBkhg",
             "thumb": "https://i.ytimg.com/vi/OwJa5IJBkhg/hqdefault.jpg",
-            "views": 3,
+            "views": 0,
             "likes": 0
           }
         ],
@@ -2557,7 +2580,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/OwJa5IJBkhg",
               "thumb": "https://i.ytimg.com/vi/OwJa5IJBkhg/hqdefault.jpg",
-              "views": 3,
+              "views": 0,
               "likes": 0
             }
           ],
@@ -2729,7 +2752,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/6n-CbjOwKjw",
             "thumb": "https://i.ytimg.com/vi/6n-CbjOwKjw/hqdefault.jpg",
-            "views": 0,
+            "views": 1,
             "likes": 0
           }
         ],
@@ -2753,7 +2776,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/6n-CbjOwKjw",
               "thumb": "https://i.ytimg.com/vi/6n-CbjOwKjw/hqdefault.jpg",
-              "views": 0,
+              "views": 1,
               "likes": 0
             }
           ],
@@ -2975,7 +2998,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/A_jMvN0dg9U",
             "thumb": "https://i.ytimg.com/vi/A_jMvN0dg9U/hqdefault.jpg",
-            "views": 0,
+            "views": 1,
             "likes": 0
           }
         ],
@@ -2999,7 +3022,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/A_jMvN0dg9U",
               "thumb": "https://i.ytimg.com/vi/A_jMvN0dg9U/hqdefault.jpg",
-              "views": 0,
+              "views": 1,
               "likes": 0
             }
           ],
@@ -3022,7 +3045,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/cOcEZEOilhk",
               "thumb": "https://i.ytimg.com/vi/cOcEZEOilhk/hqdefault.jpg",
-              "views": 60,
+              "views": 62,
               "likes": 1
             }
           ],
@@ -3068,11 +3091,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/SuZs5fAVTww",
               "thumb": "https://i.ytimg.com/vi/SuZs5fAVTww/hqdefault.jpg",
-              "views": 49,
+              "views": 48,
               "likes": 1
             }
           ],
-          "views": 16,
+          "views": 19,
           "likes": 0
         },
         {
@@ -3114,7 +3137,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/w1brqrmakyE",
               "thumb": "https://i.ytimg.com/vi/w1brqrmakyE/hqdefault.jpg",
-              "views": 11,
+              "views": 17,
               "likes": 0
             }
           ],
@@ -3137,11 +3160,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/CF0EMEU-Sw0",
               "thumb": "https://i.ytimg.com/vi/CF0EMEU-Sw0/hqdefault.jpg",
-              "views": 110,
+              "views": 112,
               "likes": 1
             }
           ],
-          "views": 20,
+          "views": 22,
           "likes": 0
         },
         {
@@ -3160,11 +3183,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/o99I555tf1o",
               "thumb": "https://i.ytimg.com/vi/o99I555tf1o/hqdefault.jpg",
-              "views": 42,
+              "views": 44,
               "likes": 3
             }
           ],
-          "views": 20,
+          "views": 21,
           "likes": 0
         },
         {
@@ -3187,7 +3210,7 @@
               "likes": 2
             }
           ],
-          "views": 51,
+          "views": 53,
           "likes": 0
         },
         {
@@ -3229,7 +3252,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/kTbbW_w4QTQ",
               "thumb": "https://i.ytimg.com/vi/kTbbW_w4QTQ/hqdefault.jpg",
-              "views": 16,
+              "views": 18,
               "likes": 0
             }
           ],
@@ -3252,7 +3275,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/wUzscRXwv8I",
               "thumb": "https://i.ytimg.com/vi/wUzscRXwv8I/hqdefault.jpg",
-              "views": 4,
+              "views": 5,
               "likes": 0
             }
           ],
@@ -3298,11 +3321,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/f6UfXM3jYEY",
               "thumb": "https://i.ytimg.com/vi/f6UfXM3jYEY/hqdefault.jpg",
-              "views": 31,
+              "views": 32,
               "likes": 0
             }
           ],
-          "views": 14,
+          "views": 17,
           "likes": 0
         },
         {
@@ -3321,8 +3344,8 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/vR8ErynkUH4",
               "thumb": "https://i.ytimg.com/vi/vR8ErynkUH4/hqdefault.jpg",
-              "views": 17,
-              "likes": 0
+              "views": 27,
+              "likes": 1
             }
           ],
           "views": 0,
@@ -3459,7 +3482,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/wN0TM90HAi0",
               "thumb": "https://i.ytimg.com/vi/wN0TM90HAi0/hqdefault.jpg",
-              "views": 114,
+              "views": 115,
               "likes": 1
             }
           ],
@@ -3901,7 +3924,7 @@
               "likes": 0
             }
           ],
-          "views": 137,
+          "views": 138,
           "likes": 0
         }
       ]
@@ -4400,7 +4423,7 @@
           "likes": 2
         }
       ],
-      "views": 191,
+      "views": 207,
       "likes": 3,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -4601,6 +4624,36 @@
       "language": "EN"
     },
     {
+      "id": "Q3D_T_FP-JQ",
+      "title": "Why America Makes You Pay to File Taxes (The $21.4B Intuit & TurboTax Monopoly)",
+      "kind": "long",
+      "url": "https://youtu.be/Q3D_T_FP-JQ",
+      "thumb": "https://i.ytimg.com/vi/Q3D_T_FP-JQ/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/Q3D_T_FP-JQ/hqdefault.jpg",
+      "date": "2026-12-04",
+      "duration": "13:34",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "g5mJ0DHfiMc",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/g5mJ0DHfiMc",
+          "thumb": "https://i.ytimg.com/vi/g5mJ0DHfiMc/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "margin_autopsy",
+      "channel_handle": "@MarginAutopsy4K",
+      "channel_name": "Margin Autopsy",
+      "channel_url": "https://www.youtube.com/@MarginAutopsy4K",
+      "channel_accent": "#ef4444",
+      "universe": "finance",
+      "language": "EN"
+    },
+    {
       "id": "6tB1pKSyQwg",
       "title": "Married Social Security: 62/70 Split vs Both 62 vs 70",
       "kind": "long",
@@ -4646,7 +4699,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/OwJa5IJBkhg",
           "thumb": "https://i.ytimg.com/vi/OwJa5IJBkhg/hqdefault.jpg",
-          "views": 3,
+          "views": 0,
           "likes": 0
         }
       ],
@@ -4676,7 +4729,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/A_jMvN0dg9U",
           "thumb": "https://i.ytimg.com/vi/A_jMvN0dg9U/hqdefault.jpg",
-          "views": 0,
+          "views": 1,
           "likes": 0
         }
       ],
@@ -4706,7 +4759,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/cOcEZEOilhk",
           "thumb": "https://i.ytimg.com/vi/cOcEZEOilhk/hqdefault.jpg",
-          "views": 60,
+          "views": 62,
           "likes": 1
         }
       ],
@@ -4886,7 +4939,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/6n-CbjOwKjw",
           "thumb": "https://i.ytimg.com/vi/6n-CbjOwKjw/hqdefault.jpg",
-          "views": 0,
+          "views": 1,
           "likes": 0
         }
       ],
@@ -5006,7 +5059,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/O7itq6HYAks",
           "thumb": "https://i.ytimg.com/vi/O7itq6HYAks/hqdefault.jpg",
-          "views": 5,
+          "views": 6,
           "likes": 0
         }
       ],
@@ -5275,36 +5328,6 @@
       "channel_accent": "#a855f7",
       "universe": "cinema",
       "language": "EN"
-    },
-    {
-      "id": "gwNSeG0dJtw",
-      "title": "How Visa & Mastercard Quietly Tax Every Swipe in America ($198B Duopoly Autopsy)",
-      "kind": "long",
-      "url": "https://youtu.be/gwNSeG0dJtw",
-      "thumb": "https://i.ytimg.com/vi/gwNSeG0dJtw/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/gwNSeG0dJtw/hqdefault.jpg",
-      "date": "2026-11-30",
-      "duration": "13:10",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "Hpnst5mgWmI",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/Hpnst5mgWmI",
-          "thumb": "https://i.ytimg.com/vi/Hpnst5mgWmI/hqdefault.jpg",
-          "views": 36,
-          "likes": 0
-        }
-      ],
-      "views": 4,
-      "likes": 0,
-      "channel_slug": "margin_autopsy",
-      "channel_handle": "@MarginAutopsy4K",
-      "channel_name": "Margin Autopsy",
-      "channel_url": "https://www.youtube.com/@MarginAutopsy4K",
-      "channel_accent": "#ef4444",
-      "universe": "finance",
-      "language": "EN"
     }
   ],
   "featured_shorts": [
@@ -5322,6 +5345,22 @@
       "channel_url": "https://www.youtube.com/@CyberAndOrbit",
       "channel_accent": "#38bdf8",
       "universe": "tech",
+      "language": "EN"
+    },
+    {
+      "id": "g5mJ0DHfiMc",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/g5mJ0DHfiMc",
+      "thumb": "https://i.ytimg.com/vi/g5mJ0DHfiMc/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "Why America Makes You Pay to File Taxes (The $21.4B Intuit & TurboTax Monopoly)",
+      "date": "2026-12-04",
+      "channel_handle": "@MarginAutopsy4K",
+      "channel_name": "Margin Autopsy",
+      "channel_url": "https://www.youtube.com/@MarginAutopsy4K",
+      "channel_accent": "#ef4444",
+      "universe": "finance",
       "language": "EN"
     },
     {
@@ -5345,7 +5384,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/OwJa5IJBkhg",
       "thumb": "https://i.ytimg.com/vi/OwJa5IJBkhg/hqdefault.jpg",
-      "views": 3,
+      "views": 0,
       "likes": 0,
       "parent_title": "手握百萬現金也買不到勞力士？拆解「非營利基金會」年收110億瑞郎與33%市佔缺貨印鈔機！",
       "date": "2026-12-04",
@@ -5361,7 +5400,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/A_jMvN0dg9U",
       "thumb": "https://i.ytimg.com/vi/A_jMvN0dg9U/hqdefault.jpg",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "parent_title": "雨夜彌敦道街角霓虹閃爍 90年代港風黑膠慢歌催淚極致【蘇晚 Su Wan】《彌敦道雨》『街燈倒影灑滿傷感眼淚』【4K動態歌詞MV】",
       "date": "2026-12-04",
@@ -5377,7 +5416,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/cOcEZEOilhk",
       "thumb": "https://i.ytimg.com/vi/cOcEZEOilhk/hqdefault.jpg",
-      "views": 60,
+      "views": 62,
       "likes": 1,
       "parent_title": "90年代黃金港風經典情歌【蘇晚 × 陸辰】《月色同行》『夜色相隨到白頭，細語互訴舊時情』【4K動態歌詞MV】",
       "date": "2026-12-04",
@@ -5409,7 +5448,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/SuZs5fAVTww",
       "thumb": "https://i.ytimg.com/vi/SuZs5fAVTww/hqdefault.jpg",
-      "views": 49,
+      "views": 48,
       "likes": 1,
       "parent_title": "萬里山河鐵甲寒 震撼滄桑煙嗓搖滾！【沈墨 Shen Mo】《出塞》『秦時明月漢時關』【4K動態歌詞MV】",
       "date": "2026-12-04",
@@ -5517,7 +5556,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/6n-CbjOwKjw",
       "thumb": "https://i.ytimg.com/vi/6n-CbjOwKjw/hqdefault.jpg",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "parent_title": "Why Silent Inflammation Predicts Mortality Faster Than LDL After 45 (Omega-3 Index & hs-CRP Math)",
       "date": "2026-12-03",
@@ -5566,20 +5605,6 @@
       "url": "https://youtube.com/shorts/T2jYlXlxfKY",
       "thumb": "https://i.ytimg.com/vi/T2jYlXlxfKY/hqdefault.jpg",
       "parent_title": "Why SpaceX Won 1M AI Satellites as Rivals Stall",
-      "date": "2026-12-02",
-      "channel_handle": "@CyberAndOrbit",
-      "channel_name": "Cyber & Orbit",
-      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
-      "channel_accent": "#38bdf8",
-      "universe": "tech",
-      "language": "EN"
-    },
-    {
-      "id": "6eo_-FznDmk",
-      "label": "Why TSLA Hit $424 While SpaceX Stock Slipp",
-      "url": "https://youtube.com/shorts/6eo_-FznDmk",
-      "thumb": "https://i.ytimg.com/vi/6eo_-FznDmk/hqdefault.jpg",
-      "parent_title": "Why TSLA Hit $424 While SpaceX Stock Slipped",
       "date": "2026-12-02",
       "channel_handle": "@CyberAndOrbit",
       "channel_name": "Cyber & Orbit",
