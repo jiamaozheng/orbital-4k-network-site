@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T13:15:49Z",
+  "generated_at": "2026-12-04T13:30:53Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 173,
-    "shorts": 227,
+    "long_videos": 174,
+    "shorts": 228,
     "mega_movies_and_mixes": 11,
-    "total_public_releases": 400,
+    "total_public_releases": 402,
     "universes": 5,
     "languages": [
       "English",
@@ -1213,7 +1213,7 @@
               "likes": 0
             }
           ],
-          "views": 250,
+          "views": 251,
           "likes": 0
         },
         {
@@ -1589,7 +1589,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/I7OsmZLDpM8",
               "thumb": "https://i.ytimg.com/vi/I7OsmZLDpM8/hqdefault.jpg",
-              "views": 11,
+              "views": 12,
               "likes": 0
             }
           ],
@@ -2488,36 +2488,59 @@
         "暴利真相",
         "深度紀錄片"
       ],
-      "long_count": 5,
-      "shorts_count": 5,
+      "long_count": 6,
+      "shorts_count": 6,
       "mega_count": 0,
-      "total_releases": 10,
+      "total_releases": 12,
       "channel_views": 794,
       "subscribers": 1,
       "hero_video": {
-        "id": "ghucir8tfqg",
-        "title": "造假22億退市竟反超星巴克？拆解瑞幸咖啡9.9元賣出62%毛利與493億供應鏈印鈔機！",
+        "id": "4VZtbze4IQk",
+        "title": "手握百萬現金也買不到勞力士？拆解「非營利基金會」年收110億瑞郎與33%市佔缺貨印鈔機！",
         "kind": "long",
-        "url": "https://youtu.be/ghucir8tfqg",
-        "thumb": "https://i.ytimg.com/vi/ghucir8tfqg/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/ghucir8tfqg/hqdefault.jpg",
-        "date": "2026-12-01",
-        "duration": "12:24",
+        "url": "https://youtu.be/4VZtbze4IQk",
+        "thumb": "https://i.ytimg.com/vi/4VZtbze4IQk/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/4VZtbze4IQk/hqdefault.jpg",
+        "date": "2026-12-04",
+        "duration": "11:32",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "2mh8TNbAQPA",
+            "id": "OwJa5IJBkhg",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/2mh8TNbAQPA",
-            "thumb": "https://i.ytimg.com/vi/2mh8TNbAQPA/hqdefault.jpg",
-            "views": 24,
-            "likes": 1
+            "url": "https://youtube.com/shorts/OwJa5IJBkhg",
+            "thumb": "https://i.ytimg.com/vi/OwJa5IJBkhg/hqdefault.jpg",
+            "views": 0,
+            "likes": 0
           }
         ],
-        "views": 2,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "4VZtbze4IQk",
+          "title": "手握百萬現金也買不到勞力士？拆解「非營利基金會」年收110億瑞郎與33%市佔缺貨印鈔機！",
+          "kind": "long",
+          "url": "https://youtu.be/4VZtbze4IQk",
+          "thumb": "https://i.ytimg.com/vi/4VZtbze4IQk/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/4VZtbze4IQk/hqdefault.jpg",
+          "date": "2026-12-04",
+          "duration": "11:32",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "OwJa5IJBkhg",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/OwJa5IJBkhg",
+              "thumb": "https://i.ytimg.com/vi/OwJa5IJBkhg/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "ghucir8tfqg",
           "title": "造假22億退市竟反超星巴克？拆解瑞幸咖啡9.9元賣出62%毛利與493億供應鏈印鈔機！",
@@ -2999,7 +3022,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/SuZs5fAVTww",
               "thumb": "https://i.ytimg.com/vi/SuZs5fAVTww/hqdefault.jpg",
-              "views": 45,
+              "views": 48,
               "likes": 1
             }
           ],
@@ -3022,7 +3045,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/-jhVQ3BN7vI",
               "thumb": "https://i.ytimg.com/vi/-jhVQ3BN7vI/hqdefault.jpg",
-              "views": 9,
+              "views": 12,
               "likes": 0
             }
           ],
@@ -3045,7 +3068,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/w1brqrmakyE",
               "thumb": "https://i.ytimg.com/vi/w1brqrmakyE/hqdefault.jpg",
-              "views": 6,
+              "views": 13,
               "likes": 0
             }
           ],
@@ -3068,7 +3091,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/CF0EMEU-Sw0",
               "thumb": "https://i.ytimg.com/vi/CF0EMEU-Sw0/hqdefault.jpg",
-              "views": 109,
+              "views": 110,
               "likes": 1
             }
           ],
@@ -3118,7 +3141,7 @@
               "likes": 2
             }
           ],
-          "views": 45,
+          "views": 51,
           "likes": 0
         },
         {
@@ -3187,7 +3210,7 @@
               "likes": 0
             }
           ],
-          "views": 13,
+          "views": 14,
           "likes": 0
         },
         {
@@ -3233,7 +3256,7 @@
               "likes": 0
             }
           ],
-          "views": 13,
+          "views": 14,
           "likes": 0
         },
         {
@@ -3252,7 +3275,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/vR8ErynkUH4",
               "thumb": "https://i.ytimg.com/vi/vR8ErynkUH4/hqdefault.jpg",
-              "views": 16,
+              "views": 22,
               "likes": 0
             }
           ],
@@ -3459,7 +3482,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/XNnSC7OUwVA",
               "thumb": "https://i.ytimg.com/vi/XNnSC7OUwVA/hqdefault.jpg",
-              "views": 118,
+              "views": 117,
               "likes": 1
             }
           ],
@@ -3482,7 +3505,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/MKhORskSro0",
               "thumb": "https://i.ytimg.com/vi/MKhORskSro0/hqdefault.jpg",
-              "views": 73,
+              "views": 74,
               "likes": 0
             }
           ],
@@ -3735,7 +3758,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/WkOm3ZNb2u8",
             "thumb": "https://i.ytimg.com/vi/WkOm3ZNb2u8/hqdefault.jpg",
-            "views": 13,
+            "views": 12,
             "likes": 0
           }
         ],
@@ -3759,7 +3782,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/WkOm3ZNb2u8",
               "thumb": "https://i.ytimg.com/vi/WkOm3ZNb2u8/hqdefault.jpg",
-              "views": 13,
+              "views": 12,
               "likes": 0
             }
           ],
@@ -4525,6 +4548,36 @@
   ],
   "featured_videos": [
     {
+      "id": "4VZtbze4IQk",
+      "title": "手握百萬現金也買不到勞力士？拆解「非營利基金會」年收110億瑞郎與33%市佔缺貨印鈔機！",
+      "kind": "long",
+      "url": "https://youtu.be/4VZtbze4IQk",
+      "thumb": "https://i.ytimg.com/vi/4VZtbze4IQk/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/4VZtbze4IQk/hqdefault.jpg",
+      "date": "2026-12-04",
+      "duration": "11:32",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "OwJa5IJBkhg",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/OwJa5IJBkhg",
+          "thumb": "https://i.ytimg.com/vi/OwJa5IJBkhg/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "biz_autopsy_zh",
+      "channel_handle": "@BizAutopsy4K",
+      "channel_name": "商業解剖室 BizAutopsy 4K",
+      "channel_url": "https://www.youtube.com/@BizAutopsy4K",
+      "channel_accent": "#f97316",
+      "universe": "finance",
+      "language": "ZH"
+    },
+    {
       "id": "-r_pb897xI8",
       "title": "90年代黃金港風經典情歌【蘇晚 × 陸辰】《月色同行》『夜色相隨到白頭，細語互訴舊時情』【4K動態歌詞MV】",
       "kind": "long",
@@ -4600,7 +4653,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/SuZs5fAVTww",
           "thumb": "https://i.ytimg.com/vi/SuZs5fAVTww/hqdefault.jpg",
-          "views": 45,
+          "views": 48,
           "likes": 1
         }
       ],
@@ -4930,7 +4983,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/WkOm3ZNb2u8",
           "thumb": "https://i.ytimg.com/vi/WkOm3ZNb2u8/hqdefault.jpg",
-          "views": 13,
+          "views": 12,
           "likes": 0
         }
       ],
@@ -4990,7 +5043,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/I7OsmZLDpM8",
           "thumb": "https://i.ytimg.com/vi/I7OsmZLDpM8/hqdefault.jpg",
-          "views": 11,
+          "views": 12,
           "likes": 0
         }
       ],
@@ -5229,39 +5282,25 @@
       "channel_accent": "#10b981",
       "universe": "finance",
       "language": "EN"
-    },
-    {
-      "id": "1L7Ix4sCGGQ",
-      "title": "兩架超音速戰機跟丟劫機犯！波音727萬呎暴風雨開尾門跳傘，55年後一條領帶微粒竟鎖定波音內鬼？D.B.庫珀懸案！",
-      "kind": "long",
-      "url": "https://youtu.be/1L7Ix4sCGGQ",
-      "thumb": "https://i.ytimg.com/vi/1L7Ix4sCGGQ/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/1L7Ix4sCGGQ/hqdefault.jpg",
-      "date": "2026-11-30",
-      "duration": "11:07",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "zcB7zzCjnU8",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/zcB7zzCjnU8",
-          "thumb": "https://i.ytimg.com/vi/zcB7zzCjnU8/hqdefault.jpg",
-          "views": 20,
-          "likes": 0
-        }
-      ],
-      "views": 1,
-      "likes": 0,
-      "channel_slug": "blackbox_files",
-      "channel_handle": "@BlackBoxFiles4K",
-      "channel_name": "黑匣檔案 4K",
-      "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
-      "channel_accent": "#64748b",
-      "universe": "science",
-      "language": "ZH"
     }
   ],
   "featured_shorts": [
+    {
+      "id": "OwJa5IJBkhg",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/OwJa5IJBkhg",
+      "thumb": "https://i.ytimg.com/vi/OwJa5IJBkhg/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "手握百萬現金也買不到勞力士？拆解「非營利基金會」年收110億瑞郎與33%市佔缺貨印鈔機！",
+      "date": "2026-12-04",
+      "channel_handle": "@BizAutopsy4K",
+      "channel_name": "商業解剖室 BizAutopsy 4K",
+      "channel_url": "https://www.youtube.com/@BizAutopsy4K",
+      "channel_accent": "#f97316",
+      "universe": "finance",
+      "language": "ZH"
+    },
     {
       "id": "cOcEZEOilhk",
       "label": "Chorus Short",
@@ -5299,7 +5338,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/SuZs5fAVTww",
       "thumb": "https://i.ytimg.com/vi/SuZs5fAVTww/hqdefault.jpg",
-      "views": 45,
+      "views": 48,
       "likes": 1,
       "parent_title": "萬里山河鐵甲寒 震撼滄桑煙嗓搖滾！【沈墨 Shen Mo】《出塞》『秦時明月漢時關』【4K動態歌詞MV】",
       "date": "2026-12-04",
@@ -5423,7 +5462,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/-jhVQ3BN7vI",
       "thumb": "https://i.ytimg.com/vi/-jhVQ3BN7vI/hqdefault.jpg",
-      "views": 9,
+      "views": 12,
       "likes": 0,
       "parent_title": "90年代港風情歌天花板！銅鑼灣雨夜重逢的破碎感【蘇晚 Su Wan】《雨夜重逢》『傘下人影散落街燈轉眼無蹤，轉角咖啡座裡心事悄悄洶湧』【4K動態歌詞MV】",
       "date": "2026-12-03",
@@ -5523,22 +5562,6 @@
       "channel_name": "Margin Autopsy",
       "channel_url": "https://www.youtube.com/@MarginAutopsy4K",
       "channel_accent": "#ef4444",
-      "universe": "finance",
-      "language": "EN"
-    },
-    {
-      "id": "NyWChUg23ds",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/NyWChUg23ds",
-      "thumb": "https://i.ytimg.com/vi/NyWChUg23ds/hqdefault.jpg",
-      "views": 59,
-      "likes": 0,
-      "parent_title": "SCHD vs JEPI vs JEPQ vs SGOV: $1,000,000 After-Tax Math",
-      "date": "2026-12-02",
-      "channel_handle": "@ClearYieldMath",
-      "channel_name": "ClearYield Retirement",
-      "channel_url": "https://www.youtube.com/@ClearYieldMath",
-      "channel_accent": "#10b981",
       "universe": "finance",
       "language": "EN"
     }
