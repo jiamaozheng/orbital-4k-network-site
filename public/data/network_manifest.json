@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T00:37:48Z",
+  "generated_at": "2026-12-04T01:52:44Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -99,7 +99,7 @@
       "shorts_count": 8,
       "mega_count": 0,
       "total_releases": 12,
-      "channel_views": 806,
+      "channel_views": 824,
       "subscribers": 3,
       "hero_video": {
         "id": "sJY-tFJloLg",
@@ -277,8 +277,8 @@
       "language_label_en": "Mandarin + EN Subs · 4K Xianxia",
       "language_label_zh": "中文原聲 · 4K 修仙長劇",
       "accent": "#c084fc",
-      "cadence_en": "Mon–Fri · 12:00 CT · Daily 4K Episode + 5-Ep Mega-Movies",
-      "cadence_zh": "週一至週五 12:00 CT 日更 · 4K 仙俠正片 + 五集大電影",
+      "cadence_en": "Mon–Fri · 11:00 CT · Daily 4K Episode + 5-Ep Mega-Movies",
+      "cadence_zh": "週一至週五 11:00 CT 日更 · 4K 仙俠正片 + 五集大電影",
       "schedule_dows": [
         1,
         2,
@@ -286,7 +286,7 @@
         4,
         5
       ],
-      "schedule_time_cst": "12:00 CT (Mon–Fri)",
+      "schedule_time_cst": "11:00 CT (Mon–Fri)",
       "pitch_en": "Serialized Eastern Xianxia cultivation saga (*Chronicle of the Mortal Broken Sword*) with 40-minute 4K Mega-Cuts.",
       "pitch_zh": "連載原創 4K 東方修仙史詩《凡塵斷劍錄》，每五集推出 40+ 分鐘無縫大電影合輯。",
       "tags": [
@@ -299,7 +299,7 @@
       "shorts_count": 38,
       "mega_count": 2,
       "total_releases": 52,
-      "channel_views": 4929,
+      "channel_views": 4963,
       "subscribers": 6,
       "hero_video": {
         "id": "-TDFiNcAovQ",
@@ -1243,7 +1243,7 @@
               "likes": 3
             }
           ],
-          "views": 476,
+          "views": 477,
           "likes": 7
         },
         {
@@ -1262,7 +1262,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/-CIaeohtw-4",
               "thumb": "https://i.ytimg.com/vi/-CIaeohtw-4/hqdefault.jpg",
-              "views": 77,
+              "views": 78,
               "likes": 2
             }
           ],
@@ -1554,7 +1554,7 @@
               "likes": 0
             }
           ],
-          "views": 2,
+          "views": 3,
           "likes": 0
         },
         {
@@ -1734,11 +1734,11 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/5sVMeLp3QTI",
               "thumb": "https://i.ytimg.com/vi/5sVMeLp3QTI/hqdefault.jpg",
-              "views": 24,
+              "views": 26,
               "likes": 0
             }
           ],
-          "views": 5,
+          "views": 6,
           "likes": 0
         },
         {
@@ -1807,7 +1807,7 @@
               "likes": 0
             }
           ],
-          "views": 14,
+          "views": 15,
           "likes": 0
         },
         {
@@ -1906,7 +1906,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/NyWChUg23ds",
             "thumb": "https://i.ytimg.com/vi/NyWChUg23ds/hqdefault.jpg",
-            "views": 57,
+            "views": 59,
             "likes": 0
           }
         ],
@@ -1930,7 +1930,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/NyWChUg23ds",
               "thumb": "https://i.ytimg.com/vi/NyWChUg23ds/hqdefault.jpg",
-              "views": 57,
+              "views": 59,
               "likes": 0
             }
           ],
@@ -1957,7 +1957,7 @@
               "likes": 0
             }
           ],
-          "views": 1,
+          "views": 2,
           "likes": 0
         },
         {
@@ -1980,7 +1980,7 @@
               "likes": 0
             }
           ],
-          "views": 3,
+          "views": 4,
           "likes": 0
         },
         {
@@ -2102,7 +2102,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/f86oFr7f8e0",
             "thumb": "https://i.ytimg.com/vi/f86oFr7f8e0/hqdefault.jpg",
-            "views": 40,
+            "views": 38,
             "likes": 0
           }
         ],
@@ -2126,7 +2126,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/f86oFr7f8e0",
               "thumb": "https://i.ytimg.com/vi/f86oFr7f8e0/hqdefault.jpg",
-              "views": 40,
+              "views": 38,
               "likes": 0
             }
           ],
@@ -2149,7 +2149,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/Smtqs_qCeMs",
               "thumb": "https://i.ytimg.com/vi/Smtqs_qCeMs/hqdefault.jpg",
-              "views": 72,
+              "views": 73,
               "likes": 0
             }
           ],
@@ -2890,11 +2890,11 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/SuZs5fAVTww",
             "thumb": "https://i.ytimg.com/vi/SuZs5fAVTww/hqdefault.jpg",
-            "views": 0,
+            "views": 1,
             "likes": 0
           }
         ],
-        "views": 0,
+        "views": 4,
         "likes": 0
       },
       "videos": [
@@ -2914,11 +2914,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/SuZs5fAVTww",
               "thumb": "https://i.ytimg.com/vi/SuZs5fAVTww/hqdefault.jpg",
-              "views": 0,
+              "views": 1,
               "likes": 0
             }
           ],
-          "views": 0,
+          "views": 4,
           "likes": 0
         },
         {
@@ -2937,7 +2937,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/NdVr-u5RudM",
               "thumb": "https://i.ytimg.com/vi/NdVr-u5RudM/hqdefault.jpg",
-              "views": 483,
+              "views": 553,
               "likes": 2
             }
           ],
@@ -2960,7 +2960,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/Kamqy-yYUlQ",
               "thumb": "https://i.ytimg.com/vi/Kamqy-yYUlQ/hqdefault.jpg",
-              "views": 63,
+              "views": 65,
               "likes": 0
             }
           ],
@@ -3075,7 +3075,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/LZ_e-cEcZH8",
               "thumb": "https://i.ytimg.com/vi/LZ_e-cEcZH8/hqdefault.jpg",
-              "views": 145,
+              "views": 148,
               "likes": 1
             }
           ],
@@ -3098,7 +3098,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/OxNE1s9GcAE",
               "thumb": "https://i.ytimg.com/vi/OxNE1s9GcAE/hqdefault.jpg",
-              "views": 390,
+              "views": 400,
               "likes": 0
             }
           ],
@@ -3121,7 +3121,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/jjFj3mNbv_U",
               "thumb": "https://i.ytimg.com/vi/jjFj3mNbv_U/hqdefault.jpg",
-              "views": 154,
+              "views": 148,
               "likes": 3
             }
           ],
@@ -3144,7 +3144,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/f6UfXM3jYEY",
               "thumb": "https://i.ytimg.com/vi/f6UfXM3jYEY/hqdefault.jpg",
-              "views": 25,
+              "views": 28,
               "likes": 0
             }
           ],
@@ -3236,7 +3236,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/8J_B0jCjjtY",
               "thumb": "https://i.ytimg.com/vi/8J_B0jCjjtY/hqdefault.jpg",
-              "views": 239,
+              "views": 238,
               "likes": 2
             }
           ],
@@ -3482,7 +3482,7 @@
       "shorts_count": 6,
       "mega_count": 0,
       "total_releases": 12,
-      "channel_views": 4098,
+      "channel_views": 4167,
       "subscribers": 5,
       "hero_video": {
         "id": "I-CCM-IcW7I",
@@ -3547,7 +3547,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/5Nw7kCiQ4C4",
               "thumb": "https://i.ytimg.com/vi/5Nw7kCiQ4C4/hqdefault.jpg",
-              "views": 211,
+              "views": 213,
               "likes": 6
             }
           ],
@@ -3617,7 +3617,7 @@
               "url": "https://youtube.com/shorts/nNRZCgJu3cc",
               "thumb": "https://i.ytimg.com/vi/nNRZCgJu3cc/hqdefault.jpg",
               "views": 1140,
-              "likes": 13
+              "likes": 14
             }
           ],
           "views": 230,
@@ -3869,7 +3869,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/wTD0_2sF2ts",
             "thumb": "https://i.ytimg.com/vi/wTD0_2sF2ts/hqdefault.jpg",
-            "views": 217,
+            "views": 220,
             "likes": 7
           }
         ],
@@ -3893,7 +3893,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/wTD0_2sF2ts",
               "thumb": "https://i.ytimg.com/vi/wTD0_2sF2ts/hqdefault.jpg",
-              "views": 217,
+              "views": 220,
               "likes": 7
             }
           ],
@@ -4001,10 +4001,10 @@
       "language_label_zh": "中文原聲 · 4K 修仙長劇",
       "pitch_en": "Serialized Eastern Xianxia cultivation saga (*Chronicle of the Mortal Broken Sword*) with 40-minute 4K Mega-Cuts.",
       "pitch_zh": "連載原創 4K 東方修仙史詩《凡塵斷劍錄》，每五集推出 40+ 分鐘無縫大電影合輯。",
-      "cadence_en": "Mon–Fri · 12:00 CT · Daily 4K Episode + 5-Ep Mega-Movies",
-      "cadence_zh": "週一至週五 12:00 CT 日更 · 4K 仙俠正片 + 五集大電影",
+      "cadence_en": "Mon–Fri · 11:00 CT · Daily 4K Episode + 5-Ep Mega-Movies",
+      "cadence_zh": "週一至週五 11:00 CT 日更 · 4K 仙俠正片 + 五集大電影",
       "total_releases": 52,
-      "channel_views": 4929,
+      "channel_views": 4963,
       "subscribers": 6,
       "top_video": {
         "id": "O-YQvmVYpFs",
@@ -4062,7 +4062,7 @@
       "cadence_en": "Tue / Thu / Sun · 08:40 CT",
       "cadence_zh": "每週二 / 四 / 日 · 08:40 CT",
       "total_releases": 12,
-      "channel_views": 4098,
+      "channel_views": 4167,
       "subscribers": 5,
       "top_video": {
         "id": "NTryfNxmB6A",
@@ -4200,7 +4200,7 @@
           "url": "https://youtube.com/shorts/nNRZCgJu3cc",
           "thumb": "https://i.ytimg.com/vi/nNRZCgJu3cc/hqdefault.jpg",
           "views": 1140,
-          "likes": 13
+          "likes": 14
         }
       ],
       "views": 230,
@@ -4318,7 +4318,7 @@
       "url": "https://youtube.com/shorts/nNRZCgJu3cc",
       "thumb": "https://i.ytimg.com/vi/nNRZCgJu3cc/hqdefault.jpg",
       "views": 1140,
-      "likes": 13,
+      "likes": 14,
       "parent_title": "人類曾差點滅絕只剩1280人？DNA驚現「未知幽靈人種」與第2號染色體神秘焊接，揭開人類大腦暴漲3倍真相！",
       "date": "2026-11-25",
       "channel_slug": "mystery_files",
@@ -4420,11 +4420,11 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/SuZs5fAVTww",
           "thumb": "https://i.ytimg.com/vi/SuZs5fAVTww/hqdefault.jpg",
-          "views": 0,
+          "views": 1,
           "likes": 0
         }
       ],
-      "views": 0,
+      "views": 4,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -4480,7 +4480,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/f86oFr7f8e0",
           "thumb": "https://i.ytimg.com/vi/f86oFr7f8e0/hqdefault.jpg",
-          "views": 40,
+          "views": 38,
           "likes": 0
         }
       ],
@@ -4570,7 +4570,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/NdVr-u5RudM",
           "thumb": "https://i.ytimg.com/vi/NdVr-u5RudM/hqdefault.jpg",
-          "views": 483,
+          "views": 553,
           "likes": 2
         }
       ],
@@ -4600,7 +4600,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/Kamqy-yYUlQ",
           "thumb": "https://i.ytimg.com/vi/Kamqy-yYUlQ/hqdefault.jpg",
-          "views": 63,
+          "views": 65,
           "likes": 0
         }
       ],
@@ -4660,7 +4660,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/wTD0_2sF2ts",
           "thumb": "https://i.ytimg.com/vi/wTD0_2sF2ts/hqdefault.jpg",
-          "views": 217,
+          "views": 220,
           "likes": 7
         }
       ],
@@ -4750,7 +4750,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/NyWChUg23ds",
           "thumb": "https://i.ytimg.com/vi/NyWChUg23ds/hqdefault.jpg",
-          "views": 57,
+          "views": 59,
           "likes": 0
         }
       ],
@@ -4844,7 +4844,7 @@
           "likes": 0
         }
       ],
-      "views": 2,
+      "views": 3,
       "likes": 0,
       "channel_slug": "margin_autopsy",
       "channel_handle": "@MarginAutopsy4K",
@@ -4870,7 +4870,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/Smtqs_qCeMs",
           "thumb": "https://i.ytimg.com/vi/Smtqs_qCeMs/hqdefault.jpg",
-          "views": 72,
+          "views": 73,
           "likes": 0
         }
       ],
@@ -4960,7 +4960,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/5Nw7kCiQ4C4",
           "thumb": "https://i.ytimg.com/vi/5Nw7kCiQ4C4/hqdefault.jpg",
-          "views": 211,
+          "views": 213,
           "likes": 6
         }
       ],
@@ -5070,7 +5070,7 @@
           "likes": 0
         }
       ],
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "channel_slug": "clearyield_math",
       "channel_handle": "@ClearYieldMath",
@@ -5147,7 +5147,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/SuZs5fAVTww",
       "thumb": "https://i.ytimg.com/vi/SuZs5fAVTww/hqdefault.jpg",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "parent_title": "萬里山河鐵甲寒 震撼滄桑煙嗓搖滾！【沈墨 Shen Mo】《出塞》『秦時明月漢時關』【4K動態歌詞MV】",
       "date": "2026-12-04",
@@ -5207,7 +5207,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/f86oFr7f8e0",
       "thumb": "https://i.ytimg.com/vi/f86oFr7f8e0/hqdefault.jpg",
-      "views": 40,
+      "views": 38,
       "likes": 0,
       "parent_title": "Claude Code vs Cursor vs Local Qwen3: Real Cost Math",
       "date": "2026-12-03",
@@ -5255,7 +5255,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/NdVr-u5RudM",
       "thumb": "https://i.ytimg.com/vi/NdVr-u5RudM/hqdefault.jpg",
-      "views": 483,
+      "views": 553,
       "likes": 2,
       "parent_title": "90年代港風情歌天花板！銅鑼灣雨夜重逢的破碎感【蘇晚 Su Wan】《雨夜重逢》『傘下人影散落街燈轉眼無蹤，轉角咖啡座裡心事悄悄洶湧』【4K動態歌詞MV】",
       "date": "2026-12-03",
@@ -5271,7 +5271,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/Kamqy-yYUlQ",
       "thumb": "https://i.ytimg.com/vi/Kamqy-yYUlQ/hqdefault.jpg",
-      "views": 63,
+      "views": 65,
       "likes": 0,
       "parent_title": "前奏一響瞬間破防！90年代黃金港風浪漫對唱【蘇晚 × 陸辰】《維港初雪》『維港燈火倒影深宵暖意，共你相依度過浪漫長夜』【4K動態歌詞MV】",
       "date": "2026-12-03",
@@ -5319,7 +5319,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/wTD0_2sF2ts",
       "thumb": "https://i.ytimg.com/vi/wTD0_2sF2ts/hqdefault.jpg",
-      "views": 217,
+      "views": 220,
       "likes": 7,
       "parent_title": "The 50,000°F Wall Voyager 1 Found at the Edge of the Solar System (Real Telemetry)",
       "date": "2026-12-03",
@@ -5395,7 +5395,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/NyWChUg23ds",
       "thumb": "https://i.ytimg.com/vi/NyWChUg23ds/hqdefault.jpg",
-      "views": 57,
+      "views": 59,
       "likes": 0,
       "parent_title": "SCHD vs JEPI vs JEPQ vs SGOV: $1,000,000 After-Tax Math",
       "date": "2026-12-02",
