@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T18:29:28Z",
+  "generated_at": "2026-12-05T18:59:27Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -11,9 +11,9 @@
   "stats": {
     "active_channels": 14,
     "long_videos": 183,
-    "shorts": 237,
+    "shorts": 238,
     "mega_movies_and_mixes": 12,
-    "total_public_releases": 420,
+    "total_public_releases": 421,
     "universes": 5,
     "languages": [
       "English",
@@ -395,7 +395,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/2PoEB6IJy_U",
               "thumb": "https://i.ytimg.com/vi/2PoEB6IJy_U/hqdefault.jpg",
-              "views": 219,
+              "views": 220,
               "likes": 0
             },
             {
@@ -403,7 +403,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/aPSqZ_XUYY0",
               "thumb": "https://i.ytimg.com/vi/aPSqZ_XUYY0/hqdefault.jpg",
-              "views": 31,
+              "views": 30,
               "likes": 0
             }
           ],
@@ -442,7 +442,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/yGzdZLSeU0o",
               "thumb": "https://i.ytimg.com/vi/yGzdZLSeU0o/hqdefault.jpg",
-              "views": 76,
+              "views": 77,
               "likes": 0
             }
           ],
@@ -485,7 +485,7 @@
               "likes": 0
             }
           ],
-          "views": 18,
+          "views": 17,
           "likes": 0
         },
         {
@@ -832,7 +832,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/MDWpygScYr4",
               "thumb": "https://i.ytimg.com/vi/MDWpygScYr4/hqdefault.jpg",
-              "views": 252,
+              "views": 254,
               "likes": 7
             }
           ],
@@ -911,11 +911,11 @@
         "Daily News"
       ],
       "long_count": 51,
-      "shorts_count": 75,
+      "shorts_count": 76,
       "mega_count": 0,
-      "total_releases": 126,
+      "total_releases": 127,
       "channel_views": 23951,
-      "subscribers": 38,
+      "subscribers": 39,
       "hero_video": {
         "id": "3vOuXBgawlU",
         "title": "Why $3.5T Merger Talks Split TSLA $410 vs SPCX $132",
@@ -2234,7 +2234,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/f86oFr7f8e0",
               "thumb": "https://i.ytimg.com/vi/f86oFr7f8e0/hqdefault.jpg",
-              "views": 52,
+              "views": 51,
               "likes": 0
             }
           ],
@@ -2257,7 +2257,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/Smtqs_qCeMs",
               "thumb": "https://i.ytimg.com/vi/Smtqs_qCeMs/hqdefault.jpg",
-              "views": 76,
+              "views": 77,
               "likes": 0
             }
           ],
@@ -2583,7 +2583,7 @@
             "likes": 1
           }
         ],
-        "views": 3,
+        "views": 4,
         "likes": 0
       },
       "videos": [
@@ -2607,7 +2607,7 @@
               "likes": 1
             }
           ],
-          "views": 3,
+          "views": 4,
           "likes": 0
         },
         {
@@ -3025,7 +3025,7 @@
             "likes": 0
           }
         ],
-        "views": 0,
+        "views": 3,
         "likes": 0
       },
       "videos": [
@@ -3049,7 +3049,7 @@
               "likes": 0
             }
           ],
-          "views": 0,
+          "views": 3,
           "likes": 0
         },
         {
@@ -3068,7 +3068,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/A_jMvN0dg9U",
               "thumb": "https://i.ytimg.com/vi/A_jMvN0dg9U/hqdefault.jpg",
-              "views": 28,
+              "views": 38,
               "likes": 0
             }
           ],
@@ -3114,7 +3114,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/AXqoEQGV2H4",
               "thumb": "https://i.ytimg.com/vi/AXqoEQGV2H4/hqdefault.jpg",
-              "views": 87,
+              "views": 86,
               "likes": 1
             }
           ],
@@ -3141,7 +3141,7 @@
               "likes": 2
             }
           ],
-          "views": 62,
+          "views": 61,
           "likes": 0
         },
         {
@@ -3210,7 +3210,7 @@
               "likes": 1
             }
           ],
-          "views": 29,
+          "views": 28,
           "likes": 0
         },
         {
@@ -3229,11 +3229,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/o99I555tf1o",
               "thumb": "https://i.ytimg.com/vi/o99I555tf1o/hqdefault.jpg",
-              "views": 58,
+              "views": 59,
               "likes": 3
             }
           ],
-          "views": 25,
+          "views": 28,
           "likes": 0
         },
         {
@@ -3256,7 +3256,7 @@
               "likes": 2
             }
           ],
-          "views": 95,
+          "views": 93,
           "likes": 0
         },
         {
@@ -3371,8 +3371,8 @@
               "likes": 0
             }
           ],
-          "views": 32,
-          "likes": 0
+          "views": 34,
+          "likes": 1
         },
         {
           "id": "N009wRdkJHQ",
@@ -3747,7 +3747,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/nNRZCgJu3cc",
               "thumb": "https://i.ytimg.com/vi/nNRZCgJu3cc/hqdefault.jpg",
-              "views": 1140,
+              "views": 1141,
               "likes": 14
             }
           ],
@@ -3827,8 +3827,8 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/oiaabOa3eqw",
             "thumb": "https://i.ytimg.com/vi/oiaabOa3eqw/hqdefault.jpg",
-            "views": 1,
-            "likes": 0
+            "views": 24,
+            "likes": 1
           }
         ],
         "views": 4,
@@ -3851,8 +3851,8 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/oiaabOa3eqw",
               "thumb": "https://i.ytimg.com/vi/oiaabOa3eqw/hqdefault.jpg",
-              "views": 1,
-              "likes": 0
+              "views": 24,
+              "likes": 1
             }
           ],
           "views": 4,
@@ -4154,9 +4154,9 @@
       "pitch_zh": "機構級 Tesla / SpaceX 每日工程與監管檔案追蹤，搭配每週六美股深度量化解析。",
       "cadence_en": "Daily 08:02 CT + Sat 09:50 CT $TSLA / $SPCX Deep Dive",
       "cadence_zh": "每日 08:02 CT 日更 + 週六 09:50 CT 美股深度研報",
-      "total_releases": 126,
+      "total_releases": 127,
       "channel_views": 23951,
-      "subscribers": 38,
+      "subscribers": 39,
       "top_video": {
         "id": "Brm-zfjSBBw",
         "title": "Tesla + SpaceX $10.7T Merger Math (2027–2030)",
@@ -4219,7 +4219,7 @@
             "likes": 2
           }
         ],
-        "views": 95,
+        "views": 93,
         "likes": 0
       }
     },
@@ -4465,7 +4465,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/nNRZCgJu3cc",
           "thumb": "https://i.ytimg.com/vi/nNRZCgJu3cc/hqdefault.jpg",
-          "views": 1140,
+          "views": 1141,
           "likes": 14
         }
       ],
@@ -4552,7 +4552,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/nNRZCgJu3cc",
       "thumb": "https://i.ytimg.com/vi/nNRZCgJu3cc/hqdefault.jpg",
-      "views": 1140,
+      "views": 1141,
       "likes": 14,
       "parent_title": "人類曾差點滅絕只剩1280人？DNA驚現「未知幽靈人種」與第2號染色體神秘焊接，揭開人類大腦暴漲3倍真相！",
       "date": "2026-11-25",
@@ -4659,7 +4659,7 @@
           "likes": 0
         }
       ],
-      "views": 0,
+      "views": 3,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -4775,8 +4775,8 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/oiaabOa3eqw",
           "thumb": "https://i.ytimg.com/vi/oiaabOa3eqw/hqdefault.jpg",
-          "views": 1,
-          "likes": 0
+          "views": 24,
+          "likes": 1
         }
       ],
       "views": 4,
@@ -4899,7 +4899,7 @@
           "likes": 1
         }
       ],
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "channel_slug": "biz_autopsy_zh",
       "channel_handle": "@BizAutopsy4K",
@@ -4925,7 +4925,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/A_jMvN0dg9U",
           "thumb": "https://i.ytimg.com/vi/A_jMvN0dg9U/hqdefault.jpg",
-          "views": 28,
+          "views": 38,
           "likes": 0
         }
       ],
@@ -5015,7 +5015,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/f86oFr7f8e0",
           "thumb": "https://i.ytimg.com/vi/f86oFr7f8e0/hqdefault.jpg",
-          "views": 52,
+          "views": 51,
           "likes": 0
         }
       ],
@@ -5285,7 +5285,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/Smtqs_qCeMs",
           "thumb": "https://i.ytimg.com/vi/Smtqs_qCeMs/hqdefault.jpg",
-          "views": 76,
+          "views": 77,
           "likes": 0
         }
       ],
@@ -5361,6 +5361,20 @@
     }
   ],
   "featured_shorts": [
+    {
+      "id": "LMAQknVjk-w",
+      "label": "Why AST SpaceMobile Needs a $1.3B Rocket v",
+      "url": "https://youtube.com/shorts/LMAQknVjk-w",
+      "thumb": "https://i.ytimg.com/vi/LMAQknVjk-w/hqdefault.jpg",
+      "parent_title": "Why AST SpaceMobile Needs a $1.3B Rocket vs. SpaceX",
+      "date": "2026-12-05",
+      "channel_handle": "@CyberAndOrbit",
+      "channel_name": "Cyber & Orbit",
+      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
+      "channel_accent": "#38bdf8",
+      "universe": "tech",
+      "language": "EN"
+    },
     {
       "id": "HT8_UvaVg20",
       "label": "Why Morgan Stanley Lifted TSLA to $440 Aft",
@@ -5458,8 +5472,8 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/oiaabOa3eqw",
       "thumb": "https://i.ytimg.com/vi/oiaabOa3eqw/hqdefault.jpg",
-      "views": 1,
-      "likes": 0,
+      "views": 24,
+      "likes": 1,
       "parent_title": "垂直尾翼高空炸飛、4套液壓全歸零！日航123號無舵死撐32分鐘黑匣錄音，7年前波音單排鉚釘奪走520條命！",
       "date": "2026-12-05",
       "channel_handle": "@BlackBoxFiles4K",
@@ -5475,20 +5489,6 @@
       "url": "https://youtube.com/shorts/6G5Fo6jrtzw",
       "thumb": "https://i.ytimg.com/vi/6G5Fo6jrtzw/hqdefault.jpg",
       "parent_title": "Why AT&T Is Fighting SpaceX's $8B Starlink Mobile",
-      "date": "2026-12-04",
-      "channel_handle": "@CyberAndOrbit",
-      "channel_name": "Cyber & Orbit",
-      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
-      "channel_accent": "#38bdf8",
-      "universe": "tech",
-      "language": "EN"
-    },
-    {
-      "id": "Gj59Y7tLSjU",
-      "label": "Waymo's $140B AMD Bet vs. Tesla's $30K Cyb",
-      "url": "https://youtube.com/shorts/Gj59Y7tLSjU",
-      "thumb": "https://i.ytimg.com/vi/Gj59Y7tLSjU/hqdefault.jpg",
-      "parent_title": "Waymo's $140B AMD Bet vs. Tesla's $30K Cybercab",
       "date": "2026-12-04",
       "channel_handle": "@CyberAndOrbit",
       "channel_name": "Cyber & Orbit",
@@ -5566,7 +5566,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/A_jMvN0dg9U",
       "thumb": "https://i.ytimg.com/vi/A_jMvN0dg9U/hqdefault.jpg",
-      "views": 28,
+      "views": 38,
       "likes": 0,
       "parent_title": "雨夜彌敦道街角霓虹閃爍 90年代港風黑膠慢歌催淚極致【蘇晚 Su Wan】《彌敦道雨》『街燈倒影灑滿傷感眼淚』【4K動態歌詞MV】",
       "date": "2026-12-04",
@@ -5598,7 +5598,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/AXqoEQGV2H4",
       "thumb": "https://i.ytimg.com/vi/AXqoEQGV2H4/hqdefault.jpg",
-      "views": 87,
+      "views": 86,
       "likes": 1,
       "parent_title": "孤舟夜雨江心琵琶訴盡千年相思【青鸞 Qingluan】《琵琶行》『同是天涯淪落人』【4K動態歌詞MV】",
       "date": "2026-12-04",
