@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:44:26Z",
+  "generated_at": "2026-12-05T16:15:07Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 181,
-    "shorts": 235,
+    "long_videos": 182,
+    "shorts": 236,
     "mega_movies_and_mixes": 12,
-    "total_public_releases": 416,
+    "total_public_releases": 418,
     "universes": 5,
     "languages": [
       "English",
@@ -117,7 +117,7 @@
             "label": "Short A",
             "url": "https://youtube.com/shorts/4jT2WJluG-k",
             "thumb": "https://i.ytimg.com/vi/4jT2WJluG-k/hqdefault.jpg",
-            "views": 39,
+            "views": 41,
             "likes": 1
           },
           {
@@ -137,7 +137,7 @@
             "likes": 0
           }
         ],
-        "views": 180,
+        "views": 181,
         "likes": 0
       },
       "videos": [
@@ -157,7 +157,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/4jT2WJluG-k",
               "thumb": "https://i.ytimg.com/vi/4jT2WJluG-k/hqdefault.jpg",
-              "views": 39,
+              "views": 41,
               "likes": 1
             },
             {
@@ -177,7 +177,7 @@
               "likes": 0
             }
           ],
-          "views": 180,
+          "views": 181,
           "likes": 0
         },
         {
@@ -387,7 +387,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/g1vetc_ax6E",
               "thumb": "https://i.ytimg.com/vi/g1vetc_ax6E/hqdefault.jpg",
-              "views": 56,
+              "views": 61,
               "likes": 1
             },
             {
@@ -395,7 +395,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/2PoEB6IJy_U",
               "thumb": "https://i.ytimg.com/vi/2PoEB6IJy_U/hqdefault.jpg",
-              "views": 213,
+              "views": 220,
               "likes": 0
             },
             {
@@ -407,7 +407,7 @@
               "likes": 0
             }
           ],
-          "views": 17,
+          "views": 18,
           "likes": 0
         },
         {
@@ -446,7 +446,7 @@
               "likes": 0
             }
           ],
-          "views": 6,
+          "views": 8,
           "likes": 0
         },
         {
@@ -797,7 +797,7 @@
               "likes": 4
             }
           ],
-          "views": 23,
+          "views": 24,
           "likes": 1
         },
         {
@@ -2165,36 +2165,59 @@
         "LLMs",
         "Self-Hosting"
       ],
-      "long_count": 6,
-      "shorts_count": 6,
+      "long_count": 7,
+      "shorts_count": 7,
       "mega_count": 0,
-      "total_releases": 12,
-      "channel_views": 826,
+      "total_releases": 14,
+      "channel_views": 842,
       "subscribers": 2,
       "hero_video": {
-        "id": "Mp8kozKVoi0",
-        "title": "Claude Code vs Cursor vs Local Qwen3: Real Cost Math",
+        "id": "op_EgwyFnq8",
+        "title": "Self-Hosted n8n + Local OCR Agent: Replace $500/Mo SaaS",
         "kind": "long",
-        "url": "https://youtu.be/Mp8kozKVoi0",
-        "thumb": "https://i.ytimg.com/vi/Mp8kozKVoi0/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/Mp8kozKVoi0/hqdefault.jpg",
-        "date": "2026-12-03",
-        "duration": "12:30",
+        "url": "https://youtu.be/op_EgwyFnq8",
+        "thumb": "https://i.ytimg.com/vi/op_EgwyFnq8/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/op_EgwyFnq8/hqdefault.jpg",
+        "date": "2026-12-05",
+        "duration": "13:06",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "f86oFr7f8e0",
+            "id": "m9s0HdiyibU",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/f86oFr7f8e0",
-            "thumb": "https://i.ytimg.com/vi/f86oFr7f8e0/hqdefault.jpg",
-            "views": 51,
+            "url": "https://youtube.com/shorts/m9s0HdiyibU",
+            "thumb": "https://i.ytimg.com/vi/m9s0HdiyibU/hqdefault.jpg",
+            "views": 0,
             "likes": 0
           }
         ],
-        "views": 4,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "op_EgwyFnq8",
+          "title": "Self-Hosted n8n + Local OCR Agent: Replace $500/Mo SaaS",
+          "kind": "long",
+          "url": "https://youtu.be/op_EgwyFnq8",
+          "thumb": "https://i.ytimg.com/vi/op_EgwyFnq8/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/op_EgwyFnq8/hqdefault.jpg",
+          "date": "2026-12-05",
+          "duration": "13:06",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "m9s0HdiyibU",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/m9s0HdiyibU",
+              "thumb": "https://i.ytimg.com/vi/m9s0HdiyibU/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "Mp8kozKVoi0",
           "title": "Claude Code vs Cursor vs Local Qwen3: Real Cost Math",
@@ -2234,7 +2257,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/Smtqs_qCeMs",
               "thumb": "https://i.ytimg.com/vi/Smtqs_qCeMs/hqdefault.jpg",
-              "views": 76,
+              "views": 77,
               "likes": 0
             }
           ],
@@ -2330,7 +2353,7 @@
               "likes": 0
             }
           ],
-          "views": 35,
+          "views": 37,
           "likes": 2
         }
       ]
@@ -2560,7 +2583,7 @@
             "likes": 1
           }
         ],
-        "views": 0,
+        "views": 3,
         "likes": 0
       },
       "videos": [
@@ -2584,7 +2607,7 @@
               "likes": 1
             }
           ],
-          "views": 0,
+          "views": 3,
           "likes": 0
         },
         {
@@ -3045,7 +3068,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/A_jMvN0dg9U",
               "thumb": "https://i.ytimg.com/vi/A_jMvN0dg9U/hqdefault.jpg",
-              "views": 25,
+              "views": 27,
               "likes": 0
             }
           ],
@@ -3068,7 +3091,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/cOcEZEOilhk",
               "thumb": "https://i.ytimg.com/vi/cOcEZEOilhk/hqdefault.jpg",
-              "views": 123,
+              "views": 124,
               "likes": 1
             }
           ],
@@ -3114,11 +3137,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/SuZs5fAVTww",
               "thumb": "https://i.ytimg.com/vi/SuZs5fAVTww/hqdefault.jpg",
-              "views": 75,
+              "views": 76,
               "likes": 2
             }
           ],
-          "views": 57,
+          "views": 62,
           "likes": 0
         },
         {
@@ -3137,7 +3160,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/-jhVQ3BN7vI",
               "thumb": "https://i.ytimg.com/vi/-jhVQ3BN7vI/hqdefault.jpg",
-              "views": 56,
+              "views": 54,
               "likes": 0
             }
           ],
@@ -3210,7 +3233,7 @@
               "likes": 3
             }
           ],
-          "views": 22,
+          "views": 26,
           "likes": 0
         },
         {
@@ -3233,7 +3256,7 @@
               "likes": 2
             }
           ],
-          "views": 93,
+          "views": 94,
           "likes": 0
         },
         {
@@ -3275,7 +3298,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/kTbbW_w4QTQ",
               "thumb": "https://i.ytimg.com/vi/kTbbW_w4QTQ/hqdefault.jpg",
-              "views": 42,
+              "views": 43,
               "likes": 0
             }
           ],
@@ -3298,7 +3321,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/wUzscRXwv8I",
               "thumb": "https://i.ytimg.com/vi/wUzscRXwv8I/hqdefault.jpg",
-              "views": 17,
+              "views": 20,
               "likes": 0
             }
           ],
@@ -3348,7 +3371,7 @@
               "likes": 0
             }
           ],
-          "views": 32,
+          "views": 33,
           "likes": 0
         },
         {
@@ -3367,7 +3390,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/vR8ErynkUH4",
               "thumb": "https://i.ytimg.com/vi/vR8ErynkUH4/hqdefault.jpg",
-              "views": 72,
+              "views": 74,
               "likes": 1
             }
           ],
@@ -3390,7 +3413,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/0lGxsevUozw",
               "thumb": "https://i.ytimg.com/vi/0lGxsevUozw/hqdefault.jpg",
-              "views": 19,
+              "views": 22,
               "likes": 0
             }
           ],
@@ -3590,7 +3613,7 @@
       "shorts_count": 6,
       "mega_count": 0,
       "total_releases": 12,
-      "channel_views": 4225,
+      "channel_views": 4227,
       "subscribers": 5,
       "hero_video": {
         "id": "I-CCM-IcW7I",
@@ -3804,8 +3827,8 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/oiaabOa3eqw",
             "thumb": "https://i.ytimg.com/vi/oiaabOa3eqw/hqdefault.jpg",
-            "views": 8,
-            "likes": 0
+            "views": 18,
+            "likes": 1
           }
         ],
         "views": 0,
@@ -3828,8 +3851,8 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/oiaabOa3eqw",
               "thumb": "https://i.ytimg.com/vi/oiaabOa3eqw/hqdefault.jpg",
-              "views": 8,
-              "likes": 0
+              "views": 18,
+              "likes": 1
             }
           ],
           "views": 0,
@@ -4196,7 +4219,7 @@
             "likes": 2
           }
         ],
-        "views": 93,
+        "views": 94,
         "likes": 0
       }
     },
@@ -4274,7 +4297,7 @@
       "cadence_en": "Tue / Thu / Sun · 08:40 CT",
       "cadence_zh": "每週二 / 四 / 日 · 08:40 CT",
       "total_releases": 12,
-      "channel_views": 4225,
+      "channel_views": 4227,
       "subscribers": 5,
       "top_video": {
         "id": "NTryfNxmB6A",
@@ -4473,7 +4496,7 @@
           "label": "Short A",
           "url": "https://youtube.com/shorts/4jT2WJluG-k",
           "thumb": "https://i.ytimg.com/vi/4jT2WJluG-k/hqdefault.jpg",
-          "views": 39,
+          "views": 41,
           "likes": 1
         },
         {
@@ -4493,7 +4516,7 @@
           "likes": 0
         }
       ],
-      "views": 180,
+      "views": 181,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -4677,6 +4700,36 @@
       "language": "EN"
     },
     {
+      "id": "op_EgwyFnq8",
+      "title": "Self-Hosted n8n + Local OCR Agent: Replace $500/Mo SaaS",
+      "kind": "long",
+      "url": "https://youtu.be/op_EgwyFnq8",
+      "thumb": "https://i.ytimg.com/vi/op_EgwyFnq8/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/op_EgwyFnq8/hqdefault.jpg",
+      "date": "2026-12-05",
+      "duration": "13:06",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "m9s0HdiyibU",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/m9s0HdiyibU",
+          "thumb": "https://i.ytimg.com/vi/m9s0HdiyibU/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "localstack_ai",
+      "channel_handle": "@LocalStackAI",
+      "channel_name": "LocalStack AI",
+      "channel_url": "https://www.youtube.com/@LocalStackAI",
+      "channel_accent": "#6366f1",
+      "universe": "tech",
+      "language": "EN"
+    },
+    {
       "id": "2ua5GZW7KIQ",
       "title": "垂直尾翼高空炸飛、4套液壓全歸零！日航123號無舵死撐32分鐘黑匣錄音，7年前波音單排鉚釘奪走520條命！",
       "kind": "long",
@@ -4692,8 +4745,8 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/oiaabOa3eqw",
           "thumb": "https://i.ytimg.com/vi/oiaabOa3eqw/hqdefault.jpg",
-          "views": 8,
-          "likes": 0
+          "views": 18,
+          "likes": 1
         }
       ],
       "views": 0,
@@ -4816,7 +4869,7 @@
           "likes": 1
         }
       ],
-      "views": 0,
+      "views": 3,
       "likes": 0,
       "channel_slug": "biz_autopsy_zh",
       "channel_handle": "@BizAutopsy4K",
@@ -4842,7 +4895,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/A_jMvN0dg9U",
           "thumb": "https://i.ytimg.com/vi/A_jMvN0dg9U/hqdefault.jpg",
-          "views": 25,
+          "views": 27,
           "likes": 0
         }
       ],
@@ -4872,7 +4925,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/cOcEZEOilhk",
           "thumb": "https://i.ytimg.com/vi/cOcEZEOilhk/hqdefault.jpg",
-          "views": 123,
+          "views": 124,
           "likes": 1
         }
       ],
@@ -5232,7 +5285,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/Smtqs_qCeMs",
           "thumb": "https://i.ytimg.com/vi/Smtqs_qCeMs/hqdefault.jpg",
-          "views": 76,
+          "views": 77,
           "likes": 0
         }
       ],
@@ -5305,36 +5358,6 @@
       "channel_accent": "#14b8a6",
       "universe": "science",
       "language": "EN"
-    },
-    {
-      "id": "aok1wHhk8lE",
-      "title": "2022諾貝爾獎證明「宇宙並不真實」？雙縫實驗與78億年前星光實測，揭開量子糾纏與模擬宇宙真相！",
-      "kind": "long",
-      "url": "https://youtu.be/aok1wHhk8lE",
-      "thumb": "https://i.ytimg.com/vi/aok1wHhk8lE/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/aok1wHhk8lE/hqdefault.jpg",
-      "date": "2026-12-01",
-      "duration": "11:44",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "5Nw7kCiQ4C4",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/5Nw7kCiQ4C4",
-          "thumb": "https://i.ytimg.com/vi/5Nw7kCiQ4C4/hqdefault.jpg",
-          "views": 210,
-          "likes": 6
-        }
-      ],
-      "views": 4,
-      "likes": 0,
-      "channel_slug": "mystery_files",
-      "channel_handle": "@SingularityFiles4K",
-      "channel_name": "奇點檔案 4K",
-      "channel_url": "https://www.youtube.com/@SingularityFiles4K",
-      "channel_accent": "#06b6d4",
-      "universe": "science",
-      "language": "ZH"
     }
   ],
   "featured_shorts": [
@@ -5351,6 +5374,22 @@
       "channel_name": "Cyber & Orbit",
       "channel_url": "https://www.youtube.com/@CyberAndOrbit",
       "channel_accent": "#38bdf8",
+      "universe": "tech",
+      "language": "EN"
+    },
+    {
+      "id": "m9s0HdiyibU",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/m9s0HdiyibU",
+      "thumb": "https://i.ytimg.com/vi/m9s0HdiyibU/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "Self-Hosted n8n + Local OCR Agent: Replace $500/Mo SaaS",
+      "date": "2026-12-05",
+      "channel_handle": "@LocalStackAI",
+      "channel_name": "LocalStack AI",
+      "channel_url": "https://www.youtube.com/@LocalStackAI",
+      "channel_accent": "#6366f1",
       "universe": "tech",
       "language": "EN"
     },
@@ -5375,8 +5414,8 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/oiaabOa3eqw",
       "thumb": "https://i.ytimg.com/vi/oiaabOa3eqw/hqdefault.jpg",
-      "views": 8,
-      "likes": 0,
+      "views": 18,
+      "likes": 1,
       "parent_title": "垂直尾翼高空炸飛、4套液壓全歸零！日航123號無舵死撐32分鐘黑匣錄音，7年前波音單排鉚釘奪走520條命！",
       "date": "2026-12-05",
       "channel_handle": "@BlackBoxFiles4K",
@@ -5483,7 +5522,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/A_jMvN0dg9U",
       "thumb": "https://i.ytimg.com/vi/A_jMvN0dg9U/hqdefault.jpg",
-      "views": 25,
+      "views": 27,
       "likes": 0,
       "parent_title": "雨夜彌敦道街角霓虹閃爍 90年代港風黑膠慢歌催淚極致【蘇晚 Su Wan】《彌敦道雨》『街燈倒影灑滿傷感眼淚』【4K動態歌詞MV】",
       "date": "2026-12-04",
@@ -5499,7 +5538,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/cOcEZEOilhk",
       "thumb": "https://i.ytimg.com/vi/cOcEZEOilhk/hqdefault.jpg",
-      "views": 123,
+      "views": 124,
       "likes": 1,
       "parent_title": "90年代黃金港風經典情歌【蘇晚 × 陸辰】《月色同行》『夜色相隨到白頭，細語互訴舊時情』【4K動態歌詞MV】",
       "date": "2026-12-04",
@@ -5601,22 +5640,6 @@
       "channel_accent": "#6366f1",
       "universe": "tech",
       "language": "EN"
-    },
-    {
-      "id": "Z-qqAKSafGM",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/Z-qqAKSafGM",
-      "thumb": "https://i.ytimg.com/vi/Z-qqAKSafGM/hqdefault.jpg",
-      "views": 0,
-      "likes": 0,
-      "parent_title": "微軟 MSFT 對決亞馬遜 AMZN 誰該買？拆解 1.25 兆雲端積壓訂單、負現金流警訊與 JEPQ / QQQI 稅務算帳！",
-      "date": "2026-12-03",
-      "channel_handle": "@SiliconAlpha4K",
-      "channel_name": "矽谷美股算帳 SiliconAlpha 4K",
-      "channel_url": "https://www.youtube.com/@SiliconAlpha4K",
-      "channel_accent": "#22c55e",
-      "universe": "finance",
-      "language": "ZH"
     }
   ]
 }
