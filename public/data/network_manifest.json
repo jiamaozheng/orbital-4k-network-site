@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T16:29:26Z",
+  "generated_at": "2026-12-05T16:59:26Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -11,9 +11,9 @@
   "stats": {
     "active_channels": 14,
     "long_videos": 183,
-    "shorts": 235,
+    "shorts": 236,
     "mega_movies_and_mixes": 12,
-    "total_public_releases": 418,
+    "total_public_releases": 419,
     "universes": 5,
     "languages": [
       "English",
@@ -239,7 +239,7 @@
               "likes": 2
             }
           ],
-          "views": 259,
+          "views": 260,
           "likes": 3
         },
         {
@@ -387,7 +387,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/g1vetc_ax6E",
               "thumb": "https://i.ytimg.com/vi/g1vetc_ax6E/hqdefault.jpg",
-              "views": 56,
+              "views": 60,
               "likes": 1
             },
             {
@@ -395,7 +395,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/2PoEB6IJy_U",
               "thumb": "https://i.ytimg.com/vi/2PoEB6IJy_U/hqdefault.jpg",
-              "views": 213,
+              "views": 220,
               "likes": 0
             },
             {
@@ -403,7 +403,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/aPSqZ_XUYY0",
               "thumb": "https://i.ytimg.com/vi/aPSqZ_XUYY0/hqdefault.jpg",
-              "views": 29,
+              "views": 30,
               "likes": 0
             }
           ],
@@ -434,7 +434,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/TJ_sBblFfj4",
               "thumb": "https://i.ytimg.com/vi/TJ_sBblFfj4/hqdefault.jpg",
-              "views": 200,
+              "views": 201,
               "likes": 1
             },
             {
@@ -602,7 +602,7 @@
               "likes": 5
             }
           ],
-          "views": 57,
+          "views": 59,
           "likes": 2
         },
         {
@@ -911,9 +911,9 @@
         "Daily News"
       ],
       "long_count": 51,
-      "shorts_count": 73,
+      "shorts_count": 74,
       "mega_count": 0,
-      "total_releases": 124,
+      "total_releases": 125,
       "channel_views": 23951,
       "subscribers": 38,
       "hero_video": {
@@ -936,7 +936,7 @@
             "likes": 0
           }
         ],
-        "views": 0,
+        "views": 1,
         "likes": 0
       },
       "videos": [
@@ -960,7 +960,7 @@
               "likes": 0
             }
           ],
-          "views": 0,
+          "views": 1,
           "likes": 0
         },
         {
@@ -983,7 +983,7 @@
               "likes": 0
             }
           ],
-          "views": 0,
+          "views": 1,
           "likes": 0
         },
         {
@@ -1950,7 +1950,7 @@
       "shorts_count": 7,
       "mega_count": 0,
       "total_releases": 14,
-      "channel_views": 152,
+      "channel_views": 148,
       "subscribers": 3,
       "hero_video": {
         "id": "6tB1pKSyQwg",
@@ -2583,7 +2583,7 @@
             "likes": 1
           }
         ],
-        "views": 0,
+        "views": 3,
         "likes": 0
       },
       "videos": [
@@ -2607,7 +2607,7 @@
               "likes": 1
             }
           ],
-          "views": 0,
+          "views": 3,
           "likes": 0
         },
         {
@@ -3003,7 +3003,7 @@
       "shorts_count": 50,
       "mega_count": 10,
       "total_releases": 100,
-      "channel_views": 9646,
+      "channel_views": 9862,
       "subscribers": 8,
       "hero_video": {
         "id": "YJ6_jPo8gK0",
@@ -3091,7 +3091,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/cOcEZEOilhk",
               "thumb": "https://i.ytimg.com/vi/cOcEZEOilhk/hqdefault.jpg",
-              "views": 121,
+              "views": 124,
               "likes": 1
             }
           ],
@@ -3137,7 +3137,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/SuZs5fAVTww",
               "thumb": "https://i.ytimg.com/vi/SuZs5fAVTww/hqdefault.jpg",
-              "views": 75,
+              "views": 70,
               "likes": 2
             }
           ],
@@ -3183,7 +3183,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/w1brqrmakyE",
               "thumb": "https://i.ytimg.com/vi/w1brqrmakyE/hqdefault.jpg",
-              "views": 41,
+              "views": 40,
               "likes": 1
             }
           ],
@@ -3298,7 +3298,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/kTbbW_w4QTQ",
               "thumb": "https://i.ytimg.com/vi/kTbbW_w4QTQ/hqdefault.jpg",
-              "views": 41,
+              "views": 42,
               "likes": 0
             }
           ],
@@ -3321,7 +3321,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/wUzscRXwv8I",
               "thumb": "https://i.ytimg.com/vi/wUzscRXwv8I/hqdefault.jpg",
-              "views": 15,
+              "views": 20,
               "likes": 0
             }
           ],
@@ -3367,12 +3367,12 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/f6UfXM3jYEY",
               "thumb": "https://i.ytimg.com/vi/f6UfXM3jYEY/hqdefault.jpg",
-              "views": 44,
+              "views": 45,
               "likes": 0
             }
           ],
-          "views": 34,
-          "likes": 1
+          "views": 32,
+          "likes": 0
         },
         {
           "id": "N009wRdkJHQ",
@@ -3413,7 +3413,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/0lGxsevUozw",
               "thumb": "https://i.ytimg.com/vi/0lGxsevUozw/hqdefault.jpg",
-              "views": 19,
+              "views": 22,
               "likes": 0
             }
           ],
@@ -3613,7 +3613,7 @@
       "shorts_count": 6,
       "mega_count": 0,
       "total_releases": 12,
-      "channel_views": 4227,
+      "channel_views": 4225,
       "subscribers": 5,
       "hero_video": {
         "id": "I-CCM-IcW7I",
@@ -3827,8 +3827,8 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/oiaabOa3eqw",
             "thumb": "https://i.ytimg.com/vi/oiaabOa3eqw/hqdefault.jpg",
-            "views": 18,
-            "likes": 1
+            "views": 1,
+            "likes": 0
           }
         ],
         "views": 0,
@@ -3851,8 +3851,8 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/oiaabOa3eqw",
               "thumb": "https://i.ytimg.com/vi/oiaabOa3eqw/hqdefault.jpg",
-              "views": 18,
-              "likes": 1
+              "views": 1,
+              "likes": 0
             }
           ],
           "views": 0,
@@ -4154,7 +4154,7 @@
       "pitch_zh": "機構級 Tesla / SpaceX 每日工程與監管檔案追蹤，搭配每週六美股深度量化解析。",
       "cadence_en": "Daily 08:02 CT + Sat 09:50 CT $TSLA / $SPCX Deep Dive",
       "cadence_zh": "每日 08:02 CT 日更 + 週六 09:50 CT 美股深度研報",
-      "total_releases": 124,
+      "total_releases": 125,
       "channel_views": 23951,
       "subscribers": 38,
       "top_video": {
@@ -4197,7 +4197,7 @@
       "cadence_en": "Mon–Fri 4 Daily MVs · Sat Cantonese 1-Hr · Sun Guofeng 1-Hr",
       "cadence_zh": "週一至五 4 支 4K MV · 週六粵語 1 小時 · 週日國風 1 小時",
       "total_releases": 100,
-      "channel_views": 9646,
+      "channel_views": 9862,
       "subscribers": 8,
       "top_video": {
         "id": "2F1lAphB5oo",
@@ -4297,7 +4297,7 @@
       "cadence_en": "Tue / Thu / Sun · 08:40 CT",
       "cadence_zh": "每週二 / 四 / 日 · 08:40 CT",
       "total_releases": 12,
-      "channel_views": 4227,
+      "channel_views": 4225,
       "subscribers": 5,
       "top_video": {
         "id": "NTryfNxmB6A",
@@ -4438,7 +4438,7 @@
           "likes": 2
         }
       ],
-      "views": 259,
+      "views": 260,
       "likes": 3,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -4689,7 +4689,7 @@
           "likes": 0
         }
       ],
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "channel_slug": "cyber_orbit",
       "channel_handle": "@CyberAndOrbit",
@@ -4719,7 +4719,7 @@
           "likes": 0
         }
       ],
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "channel_slug": "cyber_orbit",
       "channel_handle": "@CyberAndOrbit",
@@ -4775,8 +4775,8 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/oiaabOa3eqw",
           "thumb": "https://i.ytimg.com/vi/oiaabOa3eqw/hqdefault.jpg",
-          "views": 18,
-          "likes": 1
+          "views": 1,
+          "likes": 0
         }
       ],
       "views": 0,
@@ -4899,7 +4899,7 @@
           "likes": 1
         }
       ],
-      "views": 0,
+      "views": 3,
       "likes": 0,
       "channel_slug": "biz_autopsy_zh",
       "channel_handle": "@BizAutopsy4K",
@@ -4955,7 +4955,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/cOcEZEOilhk",
           "thumb": "https://i.ytimg.com/vi/cOcEZEOilhk/hqdefault.jpg",
-          "views": 121,
+          "views": 124,
           "likes": 1
         }
       ],
@@ -5362,6 +5362,20 @@
   ],
   "featured_shorts": [
     {
+      "id": "g66Intn2Esk",
+      "label": "How Tesla Built a 50 GWh Megapack Plant in",
+      "url": "https://youtube.com/shorts/g66Intn2Esk",
+      "thumb": "https://i.ytimg.com/vi/g66Intn2Esk/hqdefault.jpg",
+      "parent_title": "How Tesla Built a 50 GWh Megapack Plant in 16 Months",
+      "date": "2026-12-05",
+      "channel_handle": "@CyberAndOrbit",
+      "channel_name": "Cyber & Orbit",
+      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
+      "channel_accent": "#38bdf8",
+      "universe": "tech",
+      "language": "EN"
+    },
+    {
       "id": "PX2GvbiuqKk",
       "label": "Short 1",
       "url": "https://youtube.com/shorts/PX2GvbiuqKk",
@@ -5430,8 +5444,8 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/oiaabOa3eqw",
       "thumb": "https://i.ytimg.com/vi/oiaabOa3eqw/hqdefault.jpg",
-      "views": 18,
-      "likes": 1,
+      "views": 1,
+      "likes": 0,
       "parent_title": "垂直尾翼高空炸飛、4套液壓全歸零！日航123號無舵死撐32分鐘黑匣錄音，7年前波音單排鉚釘奪走520條命！",
       "date": "2026-12-05",
       "channel_handle": "@BlackBoxFiles4K",
@@ -5554,7 +5568,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/cOcEZEOilhk",
       "thumb": "https://i.ytimg.com/vi/cOcEZEOilhk/hqdefault.jpg",
-      "views": 121,
+      "views": 124,
       "likes": 1,
       "parent_title": "90年代黃金港風經典情歌【蘇晚 × 陸辰】《月色同行》『夜色相隨到白頭，細語互訴舊時情』【4K動態歌詞MV】",
       "date": "2026-12-04",
@@ -5603,20 +5617,6 @@
       "url": "https://youtube.com/shorts/u0qFCiPKm2E",
       "thumb": "https://i.ytimg.com/vi/u0qFCiPKm2E/hqdefault.jpg",
       "parent_title": "Why China's Robot Export Ban Hits Optimus & Unitree",
-      "date": "2026-12-03",
-      "channel_handle": "@CyberAndOrbit",
-      "channel_name": "Cyber & Orbit",
-      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
-      "channel_accent": "#38bdf8",
-      "universe": "tech",
-      "language": "EN"
-    },
-    {
-      "id": "iFfxFla8Pao",
-      "label": "Why ISS Opposed Tesla's Chair Before a $3.",
-      "url": "https://youtube.com/shorts/iFfxFla8Pao",
-      "thumb": "https://i.ytimg.com/vi/iFfxFla8Pao/hqdefault.jpg",
-      "parent_title": "Why ISS Opposed Tesla's Chair Before a $3.5T Merger",
       "date": "2026-12-03",
       "channel_handle": "@CyberAndOrbit",
       "channel_name": "Cyber & Orbit",
