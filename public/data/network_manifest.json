@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T13:29:25Z",
+  "generated_at": "2026-12-05T14:44:26Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,8 +10,8 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 180,
-    "shorts": 236,
+    "long_videos": 181,
+    "shorts": 235,
     "mega_movies_and_mixes": 12,
     "total_public_releases": 416,
     "universes": 5,
@@ -137,7 +137,7 @@
             "likes": 0
           }
         ],
-        "views": 181,
+        "views": 180,
         "likes": 0
       },
       "videos": [
@@ -177,7 +177,7 @@
               "likes": 0
             }
           ],
-          "views": 181,
+          "views": 180,
           "likes": 0
         },
         {
@@ -239,7 +239,7 @@
               "likes": 2
             }
           ],
-          "views": 258,
+          "views": 259,
           "likes": 3
         },
         {
@@ -910,36 +910,59 @@
         "Starship",
         "Daily News"
       ],
-      "long_count": 49,
-      "shorts_count": 75,
+      "long_count": 50,
+      "shorts_count": 74,
       "mega_count": 0,
       "total_releases": 124,
       "channel_views": 23948,
       "subscribers": 38,
       "hero_video": {
-        "id": "UFJkHkt2TeQ",
-        "title": "Why SpaceX's $110B Lock-Up Hits Tesla Merger Talks",
+        "id": "oBl-1GqMGKU",
+        "title": "Why a $3.5T Tesla Deal Could Dilute SpaceX by 50%",
         "kind": "long",
-        "url": "https://youtu.be/UFJkHkt2TeQ",
-        "thumb": "https://i.ytimg.com/vi/UFJkHkt2TeQ/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/UFJkHkt2TeQ/hqdefault.jpg",
-        "date": "2026-12-04",
-        "duration": "13:18",
+        "url": "https://youtu.be/oBl-1GqMGKU",
+        "thumb": "https://i.ytimg.com/vi/oBl-1GqMGKU/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/oBl-1GqMGKU/hqdefault.jpg",
+        "date": "2026-12-05",
+        "duration": "14:16",
         "badge": "Daily 4K Briefing",
         "shorts": [
           {
-            "id": "ah4fY5zntno",
+            "id": "JJE2v98KvVg",
             "label": "Short 1",
-            "url": "https://youtube.com/shorts/ah4fY5zntno",
-            "thumb": "https://i.ytimg.com/vi/ah4fY5zntno/hqdefault.jpg",
+            "url": "https://youtube.com/shorts/JJE2v98KvVg",
+            "thumb": "https://i.ytimg.com/vi/JJE2v98KvVg/hqdefault.jpg",
             "views": 0,
             "likes": 0
           }
         ],
-        "views": 1,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "oBl-1GqMGKU",
+          "title": "Why a $3.5T Tesla Deal Could Dilute SpaceX by 50%",
+          "kind": "long",
+          "url": "https://youtu.be/oBl-1GqMGKU",
+          "thumb": "https://i.ytimg.com/vi/oBl-1GqMGKU/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/oBl-1GqMGKU/hqdefault.jpg",
+          "date": "2026-12-05",
+          "duration": "14:16",
+          "badge": "Daily 4K Briefing",
+          "shorts": [
+            {
+              "id": "JJE2v98KvVg",
+              "label": "Short 1",
+              "url": "https://youtube.com/shorts/JJE2v98KvVg",
+              "thumb": "https://i.ytimg.com/vi/JJE2v98KvVg/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "UFJkHkt2TeQ",
           "title": "Why SpaceX's $110B Lock-Up Hits Tesla Merger Talks",
@@ -1468,29 +1491,6 @@
           ],
           "views": 25,
           "likes": 4
-        },
-        {
-          "id": "Z9E2DCL5-0M",
-          "title": "Why Morgan Stanley Just Tripled Its SpaceX Stake",
-          "kind": "long",
-          "url": "https://youtu.be/Z9E2DCL5-0M",
-          "thumb": "https://i.ytimg.com/vi/Z9E2DCL5-0M/maxresdefault.jpg",
-          "thumb_fallback": "https://i.ytimg.com/vi/Z9E2DCL5-0M/hqdefault.jpg",
-          "date": "2026-11-18",
-          "duration": "8:39",
-          "badge": "Daily 4K Briefing",
-          "shorts": [
-            {
-              "id": "P2Vv4i61IAM",
-              "label": "Short 1",
-              "url": "https://youtube.com/shorts/P2Vv4i61IAM",
-              "thumb": "https://i.ytimg.com/vi/P2Vv4i61IAM/hqdefault.jpg",
-              "views": 22,
-              "likes": 1
-            }
-          ],
-          "views": 53,
-          "likes": 2
         }
       ]
     },
@@ -1524,7 +1524,7 @@
       "shorts_count": 16,
       "mega_count": 0,
       "total_releases": 32,
-      "channel_views": 405,
+      "channel_views": 409,
       "subscribers": 0,
       "hero_video": {
         "id": "Q3D_T_FP-JQ",
@@ -2238,7 +2238,7 @@
               "likes": 0
             }
           ],
-          "views": 124,
+          "views": 125,
           "likes": 1
         },
         {
@@ -3045,7 +3045,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/A_jMvN0dg9U",
               "thumb": "https://i.ytimg.com/vi/A_jMvN0dg9U/hqdefault.jpg",
-              "views": 24,
+              "views": 25,
               "likes": 0
             }
           ],
@@ -3068,7 +3068,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/cOcEZEOilhk",
               "thumb": "https://i.ytimg.com/vi/cOcEZEOilhk/hqdefault.jpg",
-              "views": 118,
+              "views": 123,
               "likes": 1
             }
           ],
@@ -3114,7 +3114,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/SuZs5fAVTww",
               "thumb": "https://i.ytimg.com/vi/SuZs5fAVTww/hqdefault.jpg",
-              "views": 70,
+              "views": 75,
               "likes": 2
             }
           ],
@@ -3137,7 +3137,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/-jhVQ3BN7vI",
               "thumb": "https://i.ytimg.com/vi/-jhVQ3BN7vI/hqdefault.jpg",
-              "views": 51,
+              "views": 56,
               "likes": 0
             }
           ],
@@ -3160,7 +3160,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/w1brqrmakyE",
               "thumb": "https://i.ytimg.com/vi/w1brqrmakyE/hqdefault.jpg",
-              "views": 38,
+              "views": 41,
               "likes": 1
             }
           ],
@@ -3233,7 +3233,7 @@
               "likes": 2
             }
           ],
-          "views": 90,
+          "views": 93,
           "likes": 0
         },
         {
@@ -3275,7 +3275,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/kTbbW_w4QTQ",
               "thumb": "https://i.ytimg.com/vi/kTbbW_w4QTQ/hqdefault.jpg",
-              "views": 41,
+              "views": 42,
               "likes": 0
             }
           ],
@@ -3298,7 +3298,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/wUzscRXwv8I",
               "thumb": "https://i.ytimg.com/vi/wUzscRXwv8I/hqdefault.jpg",
-              "views": 14,
+              "views": 17,
               "likes": 0
             }
           ],
@@ -3344,7 +3344,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/f6UfXM3jYEY",
               "thumb": "https://i.ytimg.com/vi/f6UfXM3jYEY/hqdefault.jpg",
-              "views": 44,
+              "views": 45,
               "likes": 0
             }
           ],
@@ -3367,7 +3367,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/vR8ErynkUH4",
               "thumb": "https://i.ytimg.com/vi/vR8ErynkUH4/hqdefault.jpg",
-              "views": 70,
+              "views": 72,
               "likes": 1
             }
           ],
@@ -3440,7 +3440,7 @@
               "likes": 2
             }
           ],
-          "views": 17,
+          "views": 18,
           "likes": 1
         },
         {
@@ -3482,7 +3482,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/Smenfps5kUw",
               "thumb": "https://i.ytimg.com/vi/Smenfps5kUw/hqdefault.jpg",
-              "views": 184,
+              "views": 185,
               "likes": 1
             }
           ],
@@ -3804,7 +3804,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/oiaabOa3eqw",
             "thumb": "https://i.ytimg.com/vi/oiaabOa3eqw/hqdefault.jpg",
-            "views": 0,
+            "views": 8,
             "likes": 0
           }
         ],
@@ -3828,7 +3828,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/oiaabOa3eqw",
               "thumb": "https://i.ytimg.com/vi/oiaabOa3eqw/hqdefault.jpg",
-              "views": 0,
+              "views": 8,
               "likes": 0
             }
           ],
@@ -4196,7 +4196,7 @@
             "likes": 2
           }
         ],
-        "views": 90,
+        "views": 93,
         "likes": 0
       }
     },
@@ -4415,7 +4415,7 @@
           "likes": 2
         }
       ],
-      "views": 258,
+      "views": 259,
       "likes": 3,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -4493,7 +4493,7 @@
           "likes": 0
         }
       ],
-      "views": 181,
+      "views": 180,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -4647,6 +4647,36 @@
       "language": "ZH"
     },
     {
+      "id": "oBl-1GqMGKU",
+      "title": "Why a $3.5T Tesla Deal Could Dilute SpaceX by 50%",
+      "kind": "long",
+      "url": "https://youtu.be/oBl-1GqMGKU",
+      "thumb": "https://i.ytimg.com/vi/oBl-1GqMGKU/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/oBl-1GqMGKU/hqdefault.jpg",
+      "date": "2026-12-05",
+      "duration": "14:16",
+      "badge": "Daily 4K Briefing",
+      "shorts": [
+        {
+          "id": "JJE2v98KvVg",
+          "label": "Short 1",
+          "url": "https://youtube.com/shorts/JJE2v98KvVg",
+          "thumb": "https://i.ytimg.com/vi/JJE2v98KvVg/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "cyber_orbit",
+      "channel_handle": "@CyberAndOrbit",
+      "channel_name": "Cyber & Orbit",
+      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
+      "channel_accent": "#38bdf8",
+      "universe": "tech",
+      "language": "EN"
+    },
+    {
       "id": "2ua5GZW7KIQ",
       "title": "垂直尾翼高空炸飛、4套液壓全歸零！日航123號無舵死撐32分鐘黑匣錄音，7年前波音單排鉚釘奪走520條命！",
       "kind": "long",
@@ -4662,7 +4692,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/oiaabOa3eqw",
           "thumb": "https://i.ytimg.com/vi/oiaabOa3eqw/hqdefault.jpg",
-          "views": 0,
+          "views": 8,
           "likes": 0
         }
       ],
@@ -4812,7 +4842,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/A_jMvN0dg9U",
           "thumb": "https://i.ytimg.com/vi/A_jMvN0dg9U/hqdefault.jpg",
-          "views": 24,
+          "views": 25,
           "likes": 0
         }
       ],
@@ -4842,7 +4872,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/cOcEZEOilhk",
           "thumb": "https://i.ytimg.com/vi/cOcEZEOilhk/hqdefault.jpg",
-          "views": 118,
+          "views": 123,
           "likes": 1
         }
       ],
@@ -5067,36 +5097,6 @@
       "language": "EN"
     },
     {
-      "id": "Ji8WMG5u1tQ",
-      "title": "Why Tesla Surged to $424 While SpaceX Slipped?",
-      "kind": "long",
-      "url": "https://youtu.be/Ji8WMG5u1tQ",
-      "thumb": "https://i.ytimg.com/vi/Ji8WMG5u1tQ/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/Ji8WMG5u1tQ/hqdefault.jpg",
-      "date": "2026-12-02",
-      "duration": "12:29",
-      "badge": "Daily 4K Briefing",
-      "shorts": [
-        {
-          "id": "tTkjLPshU84",
-          "label": "Short 1",
-          "url": "https://youtube.com/shorts/tTkjLPshU84",
-          "thumb": "https://i.ytimg.com/vi/tTkjLPshU84/hqdefault.jpg",
-          "views": 0,
-          "likes": 0
-        }
-      ],
-      "views": 5,
-      "likes": 0,
-      "channel_slug": "cyber_orbit",
-      "channel_handle": "@CyberAndOrbit",
-      "channel_name": "Cyber & Orbit",
-      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
-      "channel_accent": "#38bdf8",
-      "universe": "tech",
-      "language": "EN"
-    },
-    {
       "id": "lzb_4R3QXO0",
       "title": "How Two Secret Giants Own Every Travel Site (The $41.7B Booking & Expedia Autopsy)",
       "kind": "long",
@@ -5236,7 +5236,7 @@
           "likes": 0
         }
       ],
-      "views": 124,
+      "views": 125,
       "likes": 1,
       "channel_slug": "localstack_ai",
       "channel_handle": "@LocalStackAI",
@@ -5339,6 +5339,22 @@
   ],
   "featured_shorts": [
     {
+      "id": "JJE2v98KvVg",
+      "label": "Short 1",
+      "url": "https://youtube.com/shorts/JJE2v98KvVg",
+      "thumb": "https://i.ytimg.com/vi/JJE2v98KvVg/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "Why a $3.5T Tesla Deal Could Dilute SpaceX by 50%",
+      "date": "2026-12-05",
+      "channel_handle": "@CyberAndOrbit",
+      "channel_name": "Cyber & Orbit",
+      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
+      "channel_accent": "#38bdf8",
+      "universe": "tech",
+      "language": "EN"
+    },
+    {
       "id": "EPfE4W6V4nE",
       "label": "Short",
       "url": "https://youtube.com/shorts/EPfE4W6V4nE",
@@ -5359,7 +5375,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/oiaabOa3eqw",
       "thumb": "https://i.ytimg.com/vi/oiaabOa3eqw/hqdefault.jpg",
-      "views": 0,
+      "views": 8,
       "likes": 0,
       "parent_title": "垂直尾翼高空炸飛、4套液壓全歸零！日航123號無舵死撐32分鐘黑匣錄音，7年前波音單排鉚釘奪走520條命！",
       "date": "2026-12-05",
@@ -5467,7 +5483,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/A_jMvN0dg9U",
       "thumb": "https://i.ytimg.com/vi/A_jMvN0dg9U/hqdefault.jpg",
-      "views": 24,
+      "views": 25,
       "likes": 0,
       "parent_title": "雨夜彌敦道街角霓虹閃爍 90年代港風黑膠慢歌催淚極致【蘇晚 Su Wan】《彌敦道雨》『街燈倒影灑滿傷感眼淚』【4K動態歌詞MV】",
       "date": "2026-12-04",
@@ -5483,7 +5499,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/cOcEZEOilhk",
       "thumb": "https://i.ytimg.com/vi/cOcEZEOilhk/hqdefault.jpg",
-      "views": 118,
+      "views": 123,
       "likes": 1,
       "parent_title": "90年代黃金港風經典情歌【蘇晚 × 陸辰】《月色同行》『夜色相隨到白頭，細語互訴舊時情』【4K動態歌詞MV】",
       "date": "2026-12-04",
@@ -5601,22 +5617,6 @@
       "channel_accent": "#22c55e",
       "universe": "finance",
       "language": "ZH"
-    },
-    {
-      "id": "6n-CbjOwKjw",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/6n-CbjOwKjw",
-      "thumb": "https://i.ytimg.com/vi/6n-CbjOwKjw/hqdefault.jpg",
-      "views": 2,
-      "likes": 0,
-      "parent_title": "Why Silent Inflammation Predicts Mortality Faster Than LDL After 45 (Omega-3 Index & hs-CRP Math)",
-      "date": "2026-12-03",
-      "channel_handle": "@ClearSpanLongevity",
-      "channel_name": "ClearSpan Longevity",
-      "channel_url": "https://www.youtube.com/@ClearSpanLongevity",
-      "channel_accent": "#14b8a6",
-      "universe": "science",
-      "language": "EN"
     }
   ]
 }
