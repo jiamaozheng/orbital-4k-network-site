@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:14:25Z",
+  "generated_at": "2026-12-05T13:14:26Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -11,9 +11,9 @@
   "stats": {
     "active_channels": 14,
     "long_videos": 179,
-    "shorts": 234,
+    "shorts": 235,
     "mega_movies_and_mixes": 12,
-    "total_public_releases": 413,
+    "total_public_releases": 414,
     "universes": 5,
     "languages": [
       "English",
@@ -137,7 +137,7 @@
             "likes": 0
           }
         ],
-        "views": 180,
+        "views": 181,
         "likes": 0
       },
       "videos": [
@@ -177,7 +177,7 @@
               "likes": 0
             }
           ],
-          "views": 180,
+          "views": 181,
           "likes": 0
         },
         {
@@ -239,7 +239,7 @@
               "likes": 2
             }
           ],
-          "views": 255,
+          "views": 258,
           "likes": 3
         },
         {
@@ -395,7 +395,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/2PoEB6IJy_U",
               "thumb": "https://i.ytimg.com/vi/2PoEB6IJy_U/hqdefault.jpg",
-              "views": 213,
+              "views": 212,
               "likes": 0
             },
             {
@@ -446,7 +446,7 @@
               "likes": 0
             }
           ],
-          "views": 6,
+          "views": 7,
           "likes": 0
         },
         {
@@ -602,7 +602,7 @@
               "likes": 5
             }
           ],
-          "views": 57,
+          "views": 56,
           "likes": 2
         },
         {
@@ -1777,7 +1777,7 @@
               "likes": 0
             }
           ],
-          "views": 8,
+          "views": 7,
           "likes": 0
         },
         {
@@ -2191,7 +2191,7 @@
             "likes": 0
           }
         ],
-        "views": 2,
+        "views": 4,
         "likes": 0
       },
       "videos": [
@@ -2215,7 +2215,7 @@
               "likes": 0
             }
           ],
-          "views": 2,
+          "views": 4,
           "likes": 0
         },
         {
@@ -2238,7 +2238,7 @@
               "likes": 0
             }
           ],
-          "views": 124,
+          "views": 125,
           "likes": 1
         },
         {
@@ -2556,7 +2556,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/OwJa5IJBkhg",
             "thumb": "https://i.ytimg.com/vi/OwJa5IJBkhg/hqdefault.jpg",
-            "views": 28,
+            "views": 30,
             "likes": 1
           }
         ],
@@ -2580,7 +2580,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/OwJa5IJBkhg",
               "thumb": "https://i.ytimg.com/vi/OwJa5IJBkhg/hqdefault.jpg",
-              "views": 28,
+              "views": 30,
               "likes": 1
             }
           ],
@@ -2977,9 +2977,9 @@
         "1小時歌單"
       ],
       "long_count": 50,
-      "shorts_count": 49,
+      "shorts_count": 50,
       "mega_count": 10,
-      "total_releases": 99,
+      "total_releases": 100,
       "channel_views": 9646,
       "subscribers": 8,
       "hero_video": {
@@ -2992,7 +2992,16 @@
         "date": "2026-12-05",
         "duration": "~60 min",
         "badge": "1-Hr Mix",
-        "shorts": [],
+        "shorts": [
+          {
+            "id": "EPfE4W6V4nE",
+            "label": "Short",
+            "url": "https://youtube.com/shorts/EPfE4W6V4nE",
+            "thumb": "https://i.ytimg.com/vi/EPfE4W6V4nE/hqdefault.jpg",
+            "views": 0,
+            "likes": 0
+          }
+        ],
         "views": 0,
         "likes": 0
       },
@@ -3007,7 +3016,16 @@
           "date": "2026-12-05",
           "duration": "~60 min",
           "badge": "1-Hr Mix",
-          "shorts": [],
+          "shorts": [
+            {
+              "id": "EPfE4W6V4nE",
+              "label": "Short",
+              "url": "https://youtube.com/shorts/EPfE4W6V4nE",
+              "thumb": "https://i.ytimg.com/vi/EPfE4W6V4nE/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
           "views": 0,
           "likes": 0
         },
@@ -3096,7 +3114,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/SuZs5fAVTww",
               "thumb": "https://i.ytimg.com/vi/SuZs5fAVTww/hqdefault.jpg",
-              "views": 69,
+              "views": 70,
               "likes": 2
             }
           ],
@@ -3119,7 +3137,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/-jhVQ3BN7vI",
               "thumb": "https://i.ytimg.com/vi/-jhVQ3BN7vI/hqdefault.jpg",
-              "views": 51,
+              "views": 48,
               "likes": 0
             }
           ],
@@ -3280,7 +3298,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/wUzscRXwv8I",
               "thumb": "https://i.ytimg.com/vi/wUzscRXwv8I/hqdefault.jpg",
-              "views": 14,
+              "views": 15,
               "likes": 0
             }
           ],
@@ -3349,7 +3367,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/vR8ErynkUH4",
               "thumb": "https://i.ytimg.com/vi/vR8ErynkUH4/hqdefault.jpg",
-              "views": 65,
+              "views": 69,
               "likes": 1
             }
           ],
@@ -3641,7 +3659,7 @@
               "likes": 6
             }
           ],
-          "views": 3,
+          "views": 4,
           "likes": 0
         },
         {
@@ -3786,7 +3804,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/WkOm3ZNb2u8",
             "thumb": "https://i.ytimg.com/vi/WkOm3ZNb2u8/hqdefault.jpg",
-            "views": 17,
+            "views": 16,
             "likes": 0
           }
         ],
@@ -3810,7 +3828,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/WkOm3ZNb2u8",
               "thumb": "https://i.ytimg.com/vi/WkOm3ZNb2u8/hqdefault.jpg",
-              "views": 17,
+              "views": 16,
               "likes": 0
             }
           ],
@@ -4132,7 +4150,7 @@
       "pitch_zh": "固定歌手宇宙打造 90 年代港風粵語、絕美國風戲腔與古詩搖滾 4K 動態歌詞 MV，週末推出 1 小時無間斷金曲。",
       "cadence_en": "Mon–Fri 4 Daily MVs · Sat Cantonese 1-Hr · Sun Guofeng 1-Hr",
       "cadence_zh": "週一至五 4 支 4K MV · 週六粵語 1 小時 · 週日國風 1 小時",
-      "total_releases": 99,
+      "total_releases": 100,
       "channel_views": 9646,
       "subscribers": 8,
       "top_video": {
@@ -4374,7 +4392,7 @@
           "likes": 2
         }
       ],
-      "views": 255,
+      "views": 258,
       "likes": 3,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -4452,7 +4470,7 @@
           "likes": 0
         }
       ],
-      "views": 180,
+      "views": 181,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -4585,7 +4603,16 @@
       "date": "2026-12-05",
       "duration": "~60 min",
       "badge": "1-Hr Mix",
-      "shorts": [],
+      "shorts": [
+        {
+          "id": "EPfE4W6V4nE",
+          "label": "Short",
+          "url": "https://youtube.com/shorts/EPfE4W6V4nE",
+          "thumb": "https://i.ytimg.com/vi/EPfE4W6V4nE/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
       "views": 0,
       "likes": 0,
       "channel_slug": "star_isle_music",
@@ -4702,7 +4729,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/OwJa5IJBkhg",
           "thumb": "https://i.ytimg.com/vi/OwJa5IJBkhg/hqdefault.jpg",
-          "views": 28,
+          "views": 30,
           "likes": 1
         }
       ],
@@ -4856,7 +4883,7 @@
           "likes": 0
         }
       ],
-      "views": 2,
+      "views": 4,
       "likes": 0,
       "channel_slug": "localstack_ai",
       "channel_handle": "@LocalStackAI",
@@ -5092,7 +5119,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/WkOm3ZNb2u8",
           "thumb": "https://i.ytimg.com/vi/WkOm3ZNb2u8/hqdefault.jpg",
-          "views": 17,
+          "views": 16,
           "likes": 0
         }
       ],
@@ -5156,7 +5183,7 @@
           "likes": 0
         }
       ],
-      "views": 124,
+      "views": 125,
       "likes": 1,
       "channel_slug": "localstack_ai",
       "channel_handle": "@LocalStackAI",
@@ -5246,7 +5273,7 @@
           "likes": 6
         }
       ],
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "channel_slug": "mystery_files",
       "channel_handle": "@SingularityFiles4K",
@@ -5292,7 +5319,7 @@
           "likes": 0
         }
       ],
-      "views": 180,
+      "views": 181,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -5304,6 +5331,22 @@
     }
   ],
   "featured_shorts": [
+    {
+      "id": "EPfE4W6V4nE",
+      "label": "Short",
+      "url": "https://youtube.com/shorts/EPfE4W6V4nE",
+      "thumb": "https://i.ytimg.com/vi/EPfE4W6V4nE/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "【深夜粵語歌單 · 1小時無損循環】前奏一響瞬間回到90年代香港雨夜🌧️ 當背景音樂聽到第一首直接淪陷｜《霧鎖情深》《海角情深》港風獨唱×對唱｜讀書工作開車BGM",
+      "date": "2026-12-05",
+      "channel_handle": "@StarIsleMusic4K",
+      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
+      "channel_accent": "#f59e0b",
+      "universe": "music",
+      "language": "ZH"
+    },
     {
       "id": "6G5Fo6jrtzw",
       "label": "Why AT&T Is Fighting SpaceX's $8B Starlink",
@@ -5385,7 +5428,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/OwJa5IJBkhg",
       "thumb": "https://i.ytimg.com/vi/OwJa5IJBkhg/hqdefault.jpg",
-      "views": 28,
+      "views": 30,
       "likes": 1,
       "parent_title": "手握百萬現金也買不到勞力士？拆解「非營利基金會」年收110億瑞郎與33%市佔缺貨印鈔機！",
       "date": "2026-12-04",
@@ -5567,22 +5610,6 @@
       "channel_accent": "#06b6d4",
       "universe": "science",
       "language": "ZH"
-    },
-    {
-      "id": "wTD0_2sF2ts",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/wTD0_2sF2ts",
-      "thumb": "https://i.ytimg.com/vi/wTD0_2sF2ts/hqdefault.jpg",
-      "views": 224,
-      "likes": 7,
-      "parent_title": "The 50,000°F Wall Voyager 1 Found at the Edge of the Solar System (Real Telemetry)",
-      "date": "2026-12-03",
-      "channel_handle": "@SignalZero4K",
-      "channel_name": "Signal Zero 4K",
-      "channel_url": "https://www.youtube.com/@SignalZero4K",
-      "channel_accent": "#f59e0b",
-      "universe": "science",
-      "language": "EN"
     }
   ]
 }
