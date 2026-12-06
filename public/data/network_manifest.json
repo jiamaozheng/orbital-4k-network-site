@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T14:44:34Z",
+  "generated_at": "2026-12-06T15:14:34Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 187,
-    "shorts": 241,
+    "long_videos": 188,
+    "shorts": 242,
     "mega_movies_and_mixes": 13,
-    "total_public_releases": 428,
+    "total_public_releases": 430,
     "universes": 5,
     "languages": [
       "English",
@@ -239,7 +239,7 @@
               "likes": 2
             }
           ],
-          "views": 266,
+          "views": 267,
           "likes": 3
         },
         {
@@ -2191,7 +2191,7 @@
             "likes": 0
           }
         ],
-        "views": 5,
+        "views": 4,
         "likes": 0
       },
       "videos": [
@@ -2215,7 +2215,7 @@
               "likes": 0
             }
           ],
-          "views": 5,
+          "views": 4,
           "likes": 0
         },
         {
@@ -2238,7 +2238,7 @@
               "likes": 0
             }
           ],
-          "views": 5,
+          "views": 8,
           "likes": 0
         },
         {
@@ -2261,7 +2261,7 @@
               "likes": 1
             }
           ],
-          "views": 130,
+          "views": 132,
           "likes": 1
         },
         {
@@ -2579,7 +2579,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/dBFC2UWMbMA",
             "thumb": "https://i.ytimg.com/vi/dBFC2UWMbMA/hqdefault.jpg",
-            "views": 12,
+            "views": 2,
             "likes": 1
           }
         ],
@@ -2603,7 +2603,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/dBFC2UWMbMA",
               "thumb": "https://i.ytimg.com/vi/dBFC2UWMbMA/hqdefault.jpg",
-              "views": 12,
+              "views": 2,
               "likes": 1
             }
           ],
@@ -3067,7 +3067,7 @@
             "label": "Short",
             "url": "https://youtube.com/shorts/uOspTN1Wi3M",
             "thumb": "https://i.ytimg.com/vi/uOspTN1Wi3M/hqdefault.jpg",
-            "views": 167,
+            "views": 197,
             "likes": 1
           }
         ],
@@ -3091,7 +3091,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/uOspTN1Wi3M",
               "thumb": "https://i.ytimg.com/vi/uOspTN1Wi3M/hqdefault.jpg",
-              "views": 167,
+              "views": 197,
               "likes": 1
             }
           ],
@@ -3229,7 +3229,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/-jhVQ3BN7vI",
               "thumb": "https://i.ytimg.com/vi/-jhVQ3BN7vI/hqdefault.jpg",
-              "views": 65,
+              "views": 64,
               "likes": 0
             }
           ],
@@ -3298,11 +3298,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/o99I555tf1o",
               "thumb": "https://i.ytimg.com/vi/o99I555tf1o/hqdefault.jpg",
-              "views": 60,
+              "views": 61,
               "likes": 3
             }
           ],
-          "views": 34,
+          "views": 33,
           "likes": 0
         },
         {
@@ -3436,7 +3436,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/f6UfXM3jYEY",
               "thumb": "https://i.ytimg.com/vi/f6UfXM3jYEY/hqdefault.jpg",
-              "views": 44,
+              "views": 45,
               "likes": 0
             }
           ],
@@ -3551,7 +3551,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/Pxiiby4aDQw",
               "thumb": "https://i.ytimg.com/vi/Pxiiby4aDQw/hqdefault.jpg",
-              "views": 99,
+              "views": 100,
               "likes": 0
             }
           ],
@@ -3655,29 +3655,29 @@
         "遠古黑科技",
         "科學說書"
       ],
-      "long_count": 6,
-      "shorts_count": 6,
+      "long_count": 7,
+      "shorts_count": 7,
       "mega_count": 0,
-      "total_releases": 12,
+      "total_releases": 14,
       "channel_views": 4230,
       "subscribers": 5,
       "hero_video": {
-        "id": "I-CCM-IcW7I",
-        "title": "11,600年前驚現「史前巨石神殿」？比金字塔早7000年、95%仍埋地底，揭開哥貝克力石陣與失落文明真相！",
+        "id": "XQf1ei04SyM",
+        "title": "南極4000米冰層下竟藏「1500萬年活湖」？鑽透3769米冰芯與血瀑布解密，揭開9000萬年前南極雨林真相",
         "kind": "long",
-        "url": "https://youtu.be/I-CCM-IcW7I",
-        "thumb": "https://i.ytimg.com/vi/I-CCM-IcW7I/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/I-CCM-IcW7I/hqdefault.jpg",
-        "date": "2026-12-03",
-        "duration": "11:29",
+        "url": "https://youtu.be/XQf1ei04SyM",
+        "thumb": "https://i.ytimg.com/vi/XQf1ei04SyM/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/XQf1ei04SyM/hqdefault.jpg",
+        "date": "2026-12-06",
+        "duration": "11:37",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "w95BitWo5As",
+            "id": "wPp3N9DaUgo",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/w95BitWo5As",
-            "thumb": "https://i.ytimg.com/vi/w95BitWo5As/hqdefault.jpg",
-            "views": 1,
+            "url": "https://youtube.com/shorts/wPp3N9DaUgo",
+            "thumb": "https://i.ytimg.com/vi/wPp3N9DaUgo/hqdefault.jpg",
+            "views": 0,
             "likes": 0
           }
         ],
@@ -3685,6 +3685,29 @@
         "likes": 0
       },
       "videos": [
+        {
+          "id": "XQf1ei04SyM",
+          "title": "南極4000米冰層下竟藏「1500萬年活湖」？鑽透3769米冰芯與血瀑布解密，揭開9000萬年前南極雨林真相",
+          "kind": "long",
+          "url": "https://youtu.be/XQf1ei04SyM",
+          "thumb": "https://i.ytimg.com/vi/XQf1ei04SyM/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/XQf1ei04SyM/hqdefault.jpg",
+          "date": "2026-12-06",
+          "duration": "11:37",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "wPp3N9DaUgo",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/wPp3N9DaUgo",
+              "thumb": "https://i.ytimg.com/vi/wPp3N9DaUgo/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "I-CCM-IcW7I",
           "title": "11,600年前驚現「史前巨石神殿」？比金字塔早7000年、95%仍埋地底，揭開哥貝克力石陣與失落文明真相！",
@@ -4342,7 +4365,7 @@
       "pitch_zh": "結合 NASA 與頂刊考古解密，沉浸式拆解宇宙奇點、地外文明線索與遠古失落黑科技。",
       "cadence_en": "Tue / Thu / Sun · 08:40 CT",
       "cadence_zh": "每週二 / 四 / 日 · 08:40 CT",
-      "total_releases": 12,
+      "total_releases": 14,
       "channel_views": 4230,
       "subscribers": 5,
       "top_video": {
@@ -4484,7 +4507,7 @@
           "likes": 2
         }
       ],
-      "views": 266,
+      "views": 267,
       "likes": 3,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -4701,7 +4724,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/uOspTN1Wi3M",
           "thumb": "https://i.ytimg.com/vi/uOspTN1Wi3M/hqdefault.jpg",
-          "views": 167,
+          "views": 197,
           "likes": 1
         }
       ],
@@ -4761,7 +4784,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/dBFC2UWMbMA",
           "thumb": "https://i.ytimg.com/vi/dBFC2UWMbMA/hqdefault.jpg",
-          "views": 12,
+          "views": 2,
           "likes": 1
         }
       ],
@@ -4804,6 +4827,36 @@
       "channel_accent": "#14b8a6",
       "universe": "science",
       "language": "EN"
+    },
+    {
+      "id": "XQf1ei04SyM",
+      "title": "南極4000米冰層下竟藏「1500萬年活湖」？鑽透3769米冰芯與血瀑布解密，揭開9000萬年前南極雨林真相",
+      "kind": "long",
+      "url": "https://youtu.be/XQf1ei04SyM",
+      "thumb": "https://i.ytimg.com/vi/XQf1ei04SyM/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/XQf1ei04SyM/hqdefault.jpg",
+      "date": "2026-12-06",
+      "duration": "11:37",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "wPp3N9DaUgo",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/wPp3N9DaUgo",
+          "thumb": "https://i.ytimg.com/vi/wPp3N9DaUgo/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "mystery_files",
+      "channel_handle": "@SingularityFiles4K",
+      "channel_name": "奇點檔案 4K",
+      "channel_url": "https://www.youtube.com/@SingularityFiles4K",
+      "channel_accent": "#06b6d4",
+      "universe": "science",
+      "language": "ZH"
     },
     {
       "id": "YJ6_jPo8gK0",
@@ -4915,7 +4968,7 @@
           "likes": 0
         }
       ],
-      "views": 5,
+      "views": 4,
       "likes": 0,
       "channel_slug": "localstack_ai",
       "channel_handle": "@LocalStackAI",
@@ -5125,7 +5178,7 @@
           "likes": 0
         }
       ],
-      "views": 5,
+      "views": 8,
       "likes": 0,
       "channel_slug": "localstack_ai",
       "channel_handle": "@LocalStackAI",
@@ -5374,36 +5427,6 @@
       "channel_accent": "#ef4444",
       "universe": "finance",
       "language": "EN"
-    },
-    {
-      "id": "kUd20izsPZ4",
-      "title": "Ollama vs vLLM vs LM Studio vs MLX: Real Speed Math",
-      "kind": "long",
-      "url": "https://youtu.be/kUd20izsPZ4",
-      "thumb": "https://i.ytimg.com/vi/kUd20izsPZ4/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/kUd20izsPZ4/hqdefault.jpg",
-      "date": "2026-12-01",
-      "duration": "13:04",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "Smtqs_qCeMs",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/Smtqs_qCeMs",
-          "thumb": "https://i.ytimg.com/vi/Smtqs_qCeMs/hqdefault.jpg",
-          "views": 82,
-          "likes": 1
-        }
-      ],
-      "views": 130,
-      "likes": 1,
-      "channel_slug": "localstack_ai",
-      "channel_handle": "@LocalStackAI",
-      "channel_name": "LocalStack AI",
-      "channel_url": "https://www.youtube.com/@LocalStackAI",
-      "channel_accent": "#6366f1",
-      "universe": "tech",
-      "language": "EN"
     }
   ],
   "featured_shorts": [
@@ -5428,7 +5451,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/dBFC2UWMbMA",
       "thumb": "https://i.ytimg.com/vi/dBFC2UWMbMA/hqdefault.jpg",
-      "views": 12,
+      "views": 2,
       "likes": 1,
       "parent_title": "同樣幫蘋果代工，毛利竟差10倍？拆解台積電59.9%、立訊與富士康6.1%的暴利帳本",
       "date": "2026-12-06",
@@ -5460,7 +5483,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/uOspTN1Wi3M",
       "thumb": "https://i.ytimg.com/vi/uOspTN1Wi3M/hqdefault.jpg",
-      "views": 167,
+      "views": 197,
       "likes": 1,
       "parent_title": "【國風戲腔×古詩搖滾 · 1小時無損歌單】戲腔一開頭皮發麻🔥 千古名篇《蘭舟夜》《俠客行》不間斷循環｜讀書工作開車超燃BGM【4K動態MV】",
       "date": "2026-12-06",
@@ -5469,6 +5492,22 @@
       "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
       "channel_accent": "#f59e0b",
       "universe": "music",
+      "language": "ZH"
+    },
+    {
+      "id": "wPp3N9DaUgo",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/wPp3N9DaUgo",
+      "thumb": "https://i.ytimg.com/vi/wPp3N9DaUgo/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "南極4000米冰層下竟藏「1500萬年活湖」？鑽透3769米冰芯與血瀑布解密，揭開9000萬年前南極雨林真相",
+      "date": "2026-12-06",
+      "channel_handle": "@SingularityFiles4K",
+      "channel_name": "奇點檔案 4K",
+      "channel_url": "https://www.youtube.com/@SingularityFiles4K",
+      "channel_accent": "#06b6d4",
+      "universe": "science",
       "language": "ZH"
     },
     {
@@ -5669,22 +5708,6 @@
       "channel_url": "https://www.youtube.com/@BizAutopsy4K",
       "channel_accent": "#f97316",
       "universe": "finance",
-      "language": "ZH"
-    },
-    {
-      "id": "A_jMvN0dg9U",
-      "label": "Chorus Short",
-      "url": "https://youtube.com/shorts/A_jMvN0dg9U",
-      "thumb": "https://i.ytimg.com/vi/A_jMvN0dg9U/hqdefault.jpg",
-      "views": 49,
-      "likes": 0,
-      "parent_title": "雨夜彌敦道街角霓虹閃爍 90年代港風黑膠慢歌催淚極致【蘇晚 Su Wan】《彌敦道雨》『街燈倒影灑滿傷感眼淚』【4K動態歌詞MV】",
-      "date": "2026-12-04",
-      "channel_handle": "@StarIsleMusic4K",
-      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
-      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
-      "channel_accent": "#f59e0b",
-      "universe": "music",
       "language": "ZH"
     }
   ]
