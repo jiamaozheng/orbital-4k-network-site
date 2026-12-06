@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T21:14:37Z",
+  "generated_at": "2026-12-06T22:44:39Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 190,
-    "shorts": 244,
+    "long_videos": 191,
+    "shorts": 245,
     "mega_movies_and_mixes": 13,
-    "total_public_releases": 434,
+    "total_public_releases": 436,
     "universes": 5,
     "languages": [
       "English",
@@ -95,52 +95,59 @@
         "Space Combat",
         "Action"
       ],
-      "long_count": 4,
-      "shorts_count": 8,
+      "long_count": 5,
+      "shorts_count": 9,
       "mega_count": 0,
-      "total_releases": 12,
+      "total_releases": 14,
       "channel_views": 1014,
       "subscribers": 3,
       "hero_video": {
-        "id": "sJY-tFJloLg",
-        "title": "3 Stealth Dreadnoughts Trap 1 Starship in Saturn's Rings | Saturn Ring Ambush (4K Sci-Fi Movie)",
+        "id": "uJGPRPH7pM8",
+        "title": "2 Ships Breach Enceladus's Ice Crust to Wake 10,000 Androids | Enceladus Ice Vault (4K Movie)",
         "kind": "long",
-        "url": "https://youtu.be/sJY-tFJloLg",
-        "thumb": "https://i.ytimg.com/vi/sJY-tFJloLg/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/sJY-tFJloLg/hqdefault.jpg",
-        "date": "2026-11-30",
-        "duration": "16:19",
-        "badge": "Ep 04 · 4K Feature",
+        "url": "https://youtu.be/uJGPRPH7pM8",
+        "thumb": "https://i.ytimg.com/vi/uJGPRPH7pM8/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/uJGPRPH7pM8/hqdefault.jpg",
+        "date": "2026-12-06",
+        "duration": "16:32",
+        "badge": "Ep 05 · 4K Feature",
         "shorts": [
           {
-            "id": "4jT2WJluG-k",
+            "id": "NSu6kGCiYao",
             "label": "Short A",
-            "url": "https://youtube.com/shorts/4jT2WJluG-k",
-            "thumb": "https://i.ytimg.com/vi/4jT2WJluG-k/hqdefault.jpg",
-            "views": 41,
-            "likes": 1
-          },
-          {
-            "id": "YW5kzBiCtWY",
-            "label": "Short B",
-            "url": "https://youtube.com/shorts/YW5kzBiCtWY",
-            "thumb": "https://i.ytimg.com/vi/YW5kzBiCtWY/hqdefault.jpg",
-            "views": 73,
-            "likes": 1
-          },
-          {
-            "id": "vJz6gF1U6k4",
-            "label": "Short C",
-            "url": "https://youtube.com/shorts/vJz6gF1U6k4",
-            "thumb": "https://i.ytimg.com/vi/vJz6gF1U6k4/hqdefault.jpg",
-            "views": 50,
+            "url": "https://youtube.com/shorts/NSu6kGCiYao",
+            "thumb": "https://i.ytimg.com/vi/NSu6kGCiYao/hqdefault.jpg",
+            "views": 0,
             "likes": 0
           }
         ],
-        "views": 187,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "uJGPRPH7pM8",
+          "title": "2 Ships Breach Enceladus's Ice Crust to Wake 10,000 Androids | Enceladus Ice Vault (4K Movie)",
+          "kind": "long",
+          "url": "https://youtu.be/uJGPRPH7pM8",
+          "thumb": "https://i.ytimg.com/vi/uJGPRPH7pM8/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/uJGPRPH7pM8/hqdefault.jpg",
+          "date": "2026-12-06",
+          "duration": "16:32",
+          "badge": "Ep 05 · 4K Feature",
+          "shorts": [
+            {
+              "id": "NSu6kGCiYao",
+              "label": "Short A",
+              "url": "https://youtube.com/shorts/NSu6kGCiYao",
+              "thumb": "https://i.ytimg.com/vi/NSu6kGCiYao/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "sJY-tFJloLg",
           "title": "3 Stealth Dreadnoughts Trap 1 Starship in Saturn's Rings | Saturn Ring Ambush (4K Sci-Fi Movie)",
@@ -239,7 +246,7 @@
               "likes": 2
             }
           ],
-          "views": 267,
+          "views": 275,
           "likes": 3
         },
         {
@@ -364,7 +371,7 @@
               "label": "Mega Short",
               "url": "https://youtube.com/shorts/sNhkmK3D9fs",
               "thumb": "https://i.ytimg.com/vi/sNhkmK3D9fs/hqdefault.jpg",
-              "views": 23,
+              "views": 24,
               "likes": 2
             }
           ],
@@ -442,7 +449,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/yGzdZLSeU0o",
               "thumb": "https://i.ytimg.com/vi/yGzdZLSeU0o/hqdefault.jpg",
-              "views": 79,
+              "views": 80,
               "likes": 0
             }
           ],
@@ -473,7 +480,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/kH3e1GTWXpM",
               "thumb": "https://i.ytimg.com/vi/kH3e1GTWXpM/hqdefault.jpg",
-              "views": 185,
+              "views": 186,
               "likes": 1
             },
             {
@@ -543,7 +550,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/c_MjWZWcu-s",
               "thumb": "https://i.ytimg.com/vi/c_MjWZWcu-s/hqdefault.jpg",
-              "views": 29,
+              "views": 30,
               "likes": 2
             },
             {
@@ -598,7 +605,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/zJGYkBncP9s",
               "thumb": "https://i.ytimg.com/vi/zJGYkBncP9s/hqdefault.jpg",
-              "views": 123,
+              "views": 124,
               "likes": 5
             }
           ],
@@ -738,7 +745,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/hxJg4gKS1cI",
               "thumb": "https://i.ytimg.com/vi/hxJg4gKS1cI/hqdefault.jpg",
-              "views": 174,
+              "views": 175,
               "likes": 4
             },
             {
@@ -746,7 +753,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/tCVC9hrB25o",
               "thumb": "https://i.ytimg.com/vi/tCVC9hrB25o/hqdefault.jpg",
-              "views": 572,
+              "views": 573,
               "likes": 10
             },
             {
@@ -1695,7 +1702,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/EGfIxlBCEY0",
               "thumb": "https://i.ytimg.com/vi/EGfIxlBCEY0/hqdefault.jpg",
-              "views": 31,
+              "views": 32,
               "likes": 0
             }
           ],
@@ -2052,7 +2059,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/WIm8imy7Jhg",
               "thumb": "https://i.ytimg.com/vi/WIm8imy7Jhg/hqdefault.jpg",
-              "views": 2,
+              "views": 4,
               "likes": 0
             }
           ],
@@ -2148,7 +2155,7 @@
               "likes": 1
             }
           ],
-          "views": 28,
+          "views": 29,
           "likes": 1
         }
       ]
@@ -2593,7 +2600,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/dBFC2UWMbMA",
             "thumb": "https://i.ytimg.com/vi/dBFC2UWMbMA/hqdefault.jpg",
-            "views": 41,
+            "views": 69,
             "likes": 1
           }
         ],
@@ -2617,7 +2624,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/dBFC2UWMbMA",
               "thumb": "https://i.ytimg.com/vi/dBFC2UWMbMA/hqdefault.jpg",
-              "views": 41,
+              "views": 69,
               "likes": 1
             }
           ],
@@ -3081,7 +3088,7 @@
             "label": "Short",
             "url": "https://youtube.com/shorts/uOspTN1Wi3M",
             "thumb": "https://i.ytimg.com/vi/uOspTN1Wi3M/hqdefault.jpg",
-            "views": 252,
+            "views": 257,
             "likes": 1
           }
         ],
@@ -3105,7 +3112,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/uOspTN1Wi3M",
               "thumb": "https://i.ytimg.com/vi/uOspTN1Wi3M/hqdefault.jpg",
-              "views": 252,
+              "views": 257,
               "likes": 1
             }
           ],
@@ -3151,7 +3158,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/A_jMvN0dg9U",
               "thumb": "https://i.ytimg.com/vi/A_jMvN0dg9U/hqdefault.jpg",
-              "views": 51,
+              "views": 53,
               "likes": 0
             }
           ],
@@ -3174,7 +3181,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/cOcEZEOilhk",
               "thumb": "https://i.ytimg.com/vi/cOcEZEOilhk/hqdefault.jpg",
-              "views": 131,
+              "views": 132,
               "likes": 1
             }
           ],
@@ -3220,7 +3227,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/SuZs5fAVTww",
               "thumb": "https://i.ytimg.com/vi/SuZs5fAVTww/hqdefault.jpg",
-              "views": 93,
+              "views": 94,
               "likes": 2
             }
           ],
@@ -4053,7 +4060,7 @@
               "likes": 0
             }
           ],
-          "views": 139,
+          "views": 140,
           "likes": 0
         }
       ]
@@ -4521,7 +4528,7 @@
           "likes": 2
         }
       ],
-      "views": 267,
+      "views": 275,
       "likes": 3,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -4707,7 +4714,7 @@
       "label": "Short B",
       "url": "https://youtube.com/shorts/tCVC9hrB25o",
       "thumb": "https://i.ytimg.com/vi/tCVC9hrB25o/hqdefault.jpg",
-      "views": 572,
+      "views": 573,
       "likes": 10,
       "parent_title": "《凡尘断剑录》【第4集】开启九狱剑塔第四层修成混沌剑帝真身！闯太古冰神殿助苏清寒晋升玄冰女帝，九尾天狐统御万妖仙域百万灵兽，一剑横扫九天八大仙帝！4K中文原声修仙爽剧",
       "date": "",
@@ -4738,7 +4745,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/uOspTN1Wi3M",
           "thumb": "https://i.ytimg.com/vi/uOspTN1Wi3M/hqdefault.jpg",
-          "views": 252,
+          "views": 257,
           "likes": 1
         }
       ],
@@ -4751,6 +4758,36 @@
       "channel_accent": "#f59e0b",
       "universe": "music",
       "language": "ZH"
+    },
+    {
+      "id": "uJGPRPH7pM8",
+      "title": "2 Ships Breach Enceladus's Ice Crust to Wake 10,000 Androids | Enceladus Ice Vault (4K Movie)",
+      "kind": "long",
+      "url": "https://youtu.be/uJGPRPH7pM8",
+      "thumb": "https://i.ytimg.com/vi/uJGPRPH7pM8/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/uJGPRPH7pM8/hqdefault.jpg",
+      "date": "2026-12-06",
+      "duration": "16:32",
+      "badge": "Ep 05 · 4K Feature",
+      "shorts": [
+        {
+          "id": "NSu6kGCiYao",
+          "label": "Short A",
+          "url": "https://youtube.com/shorts/NSu6kGCiYao",
+          "thumb": "https://i.ytimg.com/vi/NSu6kGCiYao/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "scifi_cinema",
+      "channel_handle": "@CyberOrbitCinema",
+      "channel_name": "Cyber & Orbit Cinema",
+      "channel_url": "https://www.youtube.com/@CyberOrbitCinema",
+      "channel_accent": "#a855f7",
+      "universe": "cinema",
+      "language": "EN"
     },
     {
       "id": "QMwSb30J7Rc",
@@ -4849,7 +4886,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/dBFC2UWMbMA",
           "thumb": "https://i.ytimg.com/vi/dBFC2UWMbMA/hqdefault.jpg",
-          "views": 41,
+          "views": 69,
           "likes": 1
         }
       ],
@@ -5149,7 +5186,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/A_jMvN0dg9U",
           "thumb": "https://i.ytimg.com/vi/A_jMvN0dg9U/hqdefault.jpg",
-          "views": 51,
+          "views": 53,
           "likes": 0
         }
       ],
@@ -5402,39 +5439,25 @@
       "channel_accent": "#10b981",
       "universe": "finance",
       "language": "EN"
-    },
-    {
-      "id": "fJnSHaYvNnY",
-      "title": "3.7秒刺耳無線電干擾吞掉救命警告！兩架波音747濃霧跑道世紀對撞，583人史上最慘特內里費空難黑匣還原！",
-      "kind": "long",
-      "url": "https://youtu.be/fJnSHaYvNnY",
-      "thumb": "https://i.ytimg.com/vi/fJnSHaYvNnY/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/fJnSHaYvNnY/hqdefault.jpg",
-      "date": "2026-12-02",
-      "duration": "11:31",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "WkOm3ZNb2u8",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/WkOm3ZNb2u8",
-          "thumb": "https://i.ytimg.com/vi/WkOm3ZNb2u8/hqdefault.jpg",
-          "views": 22,
-          "likes": 0
-        }
-      ],
-      "views": 1,
-      "likes": 0,
-      "channel_slug": "blackbox_files",
-      "channel_handle": "@BlackBoxFiles4K",
-      "channel_name": "黑匣檔案 4K",
-      "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
-      "channel_accent": "#64748b",
-      "universe": "science",
-      "language": "ZH"
     }
   ],
   "featured_shorts": [
+    {
+      "id": "NSu6kGCiYao",
+      "label": "Short A",
+      "url": "https://youtube.com/shorts/NSu6kGCiYao",
+      "thumb": "https://i.ytimg.com/vi/NSu6kGCiYao/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "2 Ships Breach Enceladus's Ice Crust to Wake 10,000 Androids | Enceladus Ice Vault (4K Movie)",
+      "date": "2026-12-06",
+      "channel_handle": "@CyberOrbitCinema",
+      "channel_name": "Cyber & Orbit Cinema",
+      "channel_url": "https://www.youtube.com/@CyberOrbitCinema",
+      "channel_accent": "#a855f7",
+      "universe": "cinema",
+      "language": "EN"
+    },
     {
       "id": "XOsTAoQpUrY",
       "label": "Tesla's 80% Bet: Can 1M Robots & 5s Cars S",
@@ -5486,7 +5509,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/dBFC2UWMbMA",
       "thumb": "https://i.ytimg.com/vi/dBFC2UWMbMA/hqdefault.jpg",
-      "views": 41,
+      "views": 69,
       "likes": 1,
       "parent_title": "同樣幫蘋果代工，毛利竟差10倍？拆解台積電59.9%、立訊與富士康6.1%的暴利帳本",
       "date": "2026-12-06",
@@ -5518,7 +5541,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/uOspTN1Wi3M",
       "thumb": "https://i.ytimg.com/vi/uOspTN1Wi3M/hqdefault.jpg",
-      "views": 252,
+      "views": 257,
       "likes": 1,
       "parent_title": "【國風戲腔×古詩搖滾 · 1小時無損歌單】戲腔一開頭皮發麻🔥 千古名篇《蘭舟夜》《俠客行》不間斷循環｜讀書工作開車超燃BGM【4K動態MV】",
       "date": "2026-12-06",
@@ -5698,22 +5721,6 @@
       "channel_accent": "#10b981",
       "universe": "finance",
       "language": "EN"
-    },
-    {
-      "id": "OwJa5IJBkhg",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/OwJa5IJBkhg",
-      "thumb": "https://i.ytimg.com/vi/OwJa5IJBkhg/hqdefault.jpg",
-      "views": 31,
-      "likes": 1,
-      "parent_title": "手握百萬現金也買不到勞力士？拆解「非營利基金會」年收110億瑞郎與33%市佔缺貨印鈔機！",
-      "date": "2026-12-04",
-      "channel_handle": "@BizAutopsy4K",
-      "channel_name": "商業解剖室 BizAutopsy 4K",
-      "channel_url": "https://www.youtube.com/@BizAutopsy4K",
-      "channel_accent": "#f97316",
-      "universe": "finance",
-      "language": "ZH"
     }
   ]
 }
