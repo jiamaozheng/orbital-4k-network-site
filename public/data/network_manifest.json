@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T22:44:39Z",
+  "generated_at": "2026-12-06T23:59:38Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -11,9 +11,9 @@
   "stats": {
     "active_channels": 14,
     "long_videos": 191,
-    "shorts": 245,
+    "shorts": 246,
     "mega_movies_and_mixes": 13,
-    "total_public_releases": 436,
+    "total_public_releases": 437,
     "universes": 5,
     "languages": [
       "English",
@@ -96,9 +96,9 @@
         "Action"
       ],
       "long_count": 5,
-      "shorts_count": 9,
+      "shorts_count": 10,
       "mega_count": 0,
-      "total_releases": 14,
+      "total_releases": 15,
       "channel_views": 1014,
       "subscribers": 3,
       "hero_video": {
@@ -117,11 +117,11 @@
             "label": "Short A",
             "url": "https://youtube.com/shorts/NSu6kGCiYao",
             "thumb": "https://i.ytimg.com/vi/NSu6kGCiYao/hqdefault.jpg",
-            "views": 0,
+            "views": 222,
             "likes": 0
           }
         ],
-        "views": 0,
+        "views": 4,
         "likes": 0
       },
       "videos": [
@@ -141,11 +141,11 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/NSu6kGCiYao",
               "thumb": "https://i.ytimg.com/vi/NSu6kGCiYao/hqdefault.jpg",
-              "views": 0,
+              "views": 222,
               "likes": 0
             }
           ],
-          "views": 0,
+          "views": 4,
           "likes": 0
         },
         {
@@ -246,7 +246,7 @@
               "likes": 2
             }
           ],
-          "views": 275,
+          "views": 270,
           "likes": 3
         },
         {
@@ -402,7 +402,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/2PoEB6IJy_U",
               "thumb": "https://i.ytimg.com/vi/2PoEB6IJy_U/hqdefault.jpg",
-              "views": 226,
+              "views": 227,
               "likes": 0
             },
             {
@@ -433,7 +433,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/JrNibrQk2cg",
               "thumb": "https://i.ytimg.com/vi/JrNibrQk2cg/hqdefault.jpg",
-              "views": 33,
+              "views": 34,
               "likes": 2
             },
             {
@@ -605,7 +605,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/zJGYkBncP9s",
               "thumb": "https://i.ytimg.com/vi/zJGYkBncP9s/hqdefault.jpg",
-              "views": 124,
+              "views": 123,
               "likes": 5
             }
           ],
@@ -2600,8 +2600,8 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/dBFC2UWMbMA",
             "thumb": "https://i.ytimg.com/vi/dBFC2UWMbMA/hqdefault.jpg",
-            "views": 69,
-            "likes": 1
+            "views": 77,
+            "likes": 2
           }
         ],
         "views": 4,
@@ -2624,8 +2624,8 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/dBFC2UWMbMA",
               "thumb": "https://i.ytimg.com/vi/dBFC2UWMbMA/hqdefault.jpg",
-              "views": 69,
-              "likes": 1
+              "views": 77,
+              "likes": 2
             }
           ],
           "views": 4,
@@ -2647,7 +2647,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/OwJa5IJBkhg",
               "thumb": "https://i.ytimg.com/vi/OwJa5IJBkhg/hqdefault.jpg",
-              "views": 31,
+              "views": 33,
               "likes": 1
             }
           ],
@@ -3088,7 +3088,7 @@
             "label": "Short",
             "url": "https://youtube.com/shorts/uOspTN1Wi3M",
             "thumb": "https://i.ytimg.com/vi/uOspTN1Wi3M/hqdefault.jpg",
-            "views": 257,
+            "views": 252,
             "likes": 1
           }
         ],
@@ -3112,7 +3112,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/uOspTN1Wi3M",
               "thumb": "https://i.ytimg.com/vi/uOspTN1Wi3M/hqdefault.jpg",
-              "views": 257,
+              "views": 252,
               "likes": 1
             }
           ],
@@ -3135,7 +3135,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/EPfE4W6V4nE",
               "thumb": "https://i.ytimg.com/vi/EPfE4W6V4nE/hqdefault.jpg",
-              "views": 2,
+              "views": 3,
               "likes": 0
             }
           ],
@@ -3158,7 +3158,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/A_jMvN0dg9U",
               "thumb": "https://i.ytimg.com/vi/A_jMvN0dg9U/hqdefault.jpg",
-              "views": 53,
+              "views": 51,
               "likes": 0
             }
           ],
@@ -4528,7 +4528,7 @@
           "likes": 2
         }
       ],
-      "views": 275,
+      "views": 270,
       "likes": 3,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -4745,7 +4745,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/uOspTN1Wi3M",
           "thumb": "https://i.ytimg.com/vi/uOspTN1Wi3M/hqdefault.jpg",
-          "views": 257,
+          "views": 252,
           "likes": 1
         }
       ],
@@ -4775,11 +4775,11 @@
           "label": "Short A",
           "url": "https://youtube.com/shorts/NSu6kGCiYao",
           "thumb": "https://i.ytimg.com/vi/NSu6kGCiYao/hqdefault.jpg",
-          "views": 0,
+          "views": 222,
           "likes": 0
         }
       ],
-      "views": 0,
+      "views": 4,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -4886,8 +4886,8 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/dBFC2UWMbMA",
           "thumb": "https://i.ytimg.com/vi/dBFC2UWMbMA/hqdefault.jpg",
-          "views": 69,
-          "likes": 1
+          "views": 77,
+          "likes": 2
         }
       ],
       "views": 4,
@@ -4976,7 +4976,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/EPfE4W6V4nE",
           "thumb": "https://i.ytimg.com/vi/EPfE4W6V4nE/hqdefault.jpg",
-          "views": 2,
+          "views": 3,
           "likes": 0
         }
       ],
@@ -5156,7 +5156,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/OwJa5IJBkhg",
           "thumb": "https://i.ytimg.com/vi/OwJa5IJBkhg/hqdefault.jpg",
-          "views": 31,
+          "views": 33,
           "likes": 1
         }
       ],
@@ -5186,7 +5186,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/A_jMvN0dg9U",
           "thumb": "https://i.ytimg.com/vi/A_jMvN0dg9U/hqdefault.jpg",
-          "views": 53,
+          "views": 51,
           "likes": 0
         }
       ],
@@ -5443,11 +5443,25 @@
   ],
   "featured_shorts": [
     {
+      "id": "OwP1crykDKI",
+      "label": "Full 121-Min 4K Space Sci-Fi Saga Highligh",
+      "url": "https://youtube.com/shorts/OwP1crykDKI",
+      "thumb": "https://i.ytimg.com/vi/OwP1crykDKI/hqdefault.jpg",
+      "parent_title": "Full 121-Min 4K Space Sci-Fi Saga Highlights (Vol.1) #shorts",
+      "date": "2026-12-06",
+      "channel_handle": "@CyberOrbitCinema",
+      "channel_name": "Cyber & Orbit Cinema",
+      "channel_url": "https://www.youtube.com/@CyberOrbitCinema",
+      "channel_accent": "#a855f7",
+      "universe": "cinema",
+      "language": "EN"
+    },
+    {
       "id": "NSu6kGCiYao",
       "label": "Short A",
       "url": "https://youtube.com/shorts/NSu6kGCiYao",
       "thumb": "https://i.ytimg.com/vi/NSu6kGCiYao/hqdefault.jpg",
-      "views": 0,
+      "views": 222,
       "likes": 0,
       "parent_title": "2 Ships Breach Enceladus's Ice Crust to Wake 10,000 Androids | Enceladus Ice Vault (4K Movie)",
       "date": "2026-12-06",
@@ -5509,8 +5523,8 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/dBFC2UWMbMA",
       "thumb": "https://i.ytimg.com/vi/dBFC2UWMbMA/hqdefault.jpg",
-      "views": 69,
-      "likes": 1,
+      "views": 77,
+      "likes": 2,
       "parent_title": "同樣幫蘋果代工，毛利竟差10倍？拆解台積電59.9%、立訊與富士康6.1%的暴利帳本",
       "date": "2026-12-06",
       "channel_handle": "@BizAutopsy4K",
@@ -5541,7 +5555,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/uOspTN1Wi3M",
       "thumb": "https://i.ytimg.com/vi/uOspTN1Wi3M/hqdefault.jpg",
-      "views": 257,
+      "views": 252,
       "likes": 1,
       "parent_title": "【國風戲腔×古詩搖滾 · 1小時無損歌單】戲腔一開頭皮發麻🔥 千古名篇《蘭舟夜》《俠客行》不間斷循環｜讀書工作開車超燃BGM【4K動態MV】",
       "date": "2026-12-06",
@@ -5663,7 +5677,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/EPfE4W6V4nE",
       "thumb": "https://i.ytimg.com/vi/EPfE4W6V4nE/hqdefault.jpg",
-      "views": 2,
+      "views": 3,
       "likes": 0,
       "parent_title": "【深夜粵語歌單 · 1小時無損循環】前奏一響瞬間回到90年代香港雨夜🌧️ 當背景音樂聽到第一首直接淪陷｜《霧鎖情深》《海角情深》港風獨唱×對唱｜讀書工作開車BGM",
       "date": "2026-12-05",
@@ -5703,22 +5717,6 @@
       "channel_name": "Margin Autopsy",
       "channel_url": "https://www.youtube.com/@MarginAutopsy4K",
       "channel_accent": "#ef4444",
-      "universe": "finance",
-      "language": "EN"
-    },
-    {
-      "id": "s8XdA-8WM8Y",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/s8XdA-8WM8Y",
-      "thumb": "https://i.ytimg.com/vi/s8XdA-8WM8Y/hqdefault.jpg",
-      "views": 8,
-      "likes": 1,
-      "parent_title": "Married Social Security: 62/70 Split vs Both 62 vs 70",
-      "date": "2026-12-04",
-      "channel_handle": "@ClearYieldMath",
-      "channel_name": "ClearYield Retirement",
-      "channel_url": "https://www.youtube.com/@ClearYieldMath",
-      "channel_accent": "#10b981",
       "universe": "finance",
       "language": "EN"
     }
