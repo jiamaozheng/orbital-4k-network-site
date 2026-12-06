@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T03:14:30Z",
+  "generated_at": "2026-12-06T03:44:30Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -11,9 +11,9 @@
   "stats": {
     "active_channels": 14,
     "long_videos": 183,
-    "shorts": 237,
+    "shorts": 239,
     "mega_movies_and_mixes": 12,
-    "total_public_releases": 420,
+    "total_public_releases": 422,
     "universes": 5,
     "languages": [
       "English",
@@ -137,7 +137,7 @@
             "likes": 0
           }
         ],
-        "views": 182,
+        "views": 183,
         "likes": 0
       },
       "videos": [
@@ -177,7 +177,7 @@
               "likes": 0
             }
           ],
-          "views": 182,
+          "views": 183,
           "likes": 0
         },
         {
@@ -481,7 +481,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/5YbbxccX-4E",
               "thumb": "https://i.ytimg.com/vi/5YbbxccX-4E/hqdefault.jpg",
-              "views": 139,
+              "views": 140,
               "likes": 0
             }
           ],
@@ -512,7 +512,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/S1ZyWKgI-jM",
               "thumb": "https://i.ytimg.com/vi/S1ZyWKgI-jM/hqdefault.jpg",
-              "views": 37,
+              "views": 39,
               "likes": 0
             },
             {
@@ -520,7 +520,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/PmYNbQaT1Vo",
               "thumb": "https://i.ytimg.com/vi/PmYNbQaT1Vo/hqdefault.jpg",
-              "views": 97,
+              "views": 98,
               "likes": 1
             }
           ],
@@ -785,7 +785,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/iUFNs378U9k",
               "thumb": "https://i.ytimg.com/vi/iUFNs378U9k/hqdefault.jpg",
-              "views": 49,
+              "views": 50,
               "likes": 3
             },
             {
@@ -911,9 +911,9 @@
         "Daily News"
       ],
       "long_count": 51,
-      "shorts_count": 75,
+      "shorts_count": 77,
       "mega_count": 0,
-      "total_releases": 126,
+      "total_releases": 128,
       "channel_views": 23951,
       "subscribers": 39,
       "hero_video": {
@@ -1524,7 +1524,7 @@
       "shorts_count": 16,
       "mega_count": 0,
       "total_releases": 32,
-      "channel_views": 409,
+      "channel_views": 408,
       "subscribers": 0,
       "hero_video": {
         "id": "Q3D_T_FP-JQ",
@@ -3003,7 +3003,7 @@
       "shorts_count": 50,
       "mega_count": 10,
       "total_releases": 100,
-      "channel_views": 9862,
+      "channel_views": 10079,
       "subscribers": 8,
       "hero_video": {
         "id": "YJ6_jPo8gK0",
@@ -3068,7 +3068,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/A_jMvN0dg9U",
               "thumb": "https://i.ytimg.com/vi/A_jMvN0dg9U/hqdefault.jpg",
-              "views": 44,
+              "views": 46,
               "likes": 0
             }
           ],
@@ -3091,7 +3091,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/cOcEZEOilhk",
               "thumb": "https://i.ytimg.com/vi/cOcEZEOilhk/hqdefault.jpg",
-              "views": 127,
+              "views": 130,
               "likes": 1
             }
           ],
@@ -3114,7 +3114,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/AXqoEQGV2H4",
               "thumb": "https://i.ytimg.com/vi/AXqoEQGV2H4/hqdefault.jpg",
-              "views": 95,
+              "views": 97,
               "likes": 1
             }
           ],
@@ -3137,7 +3137,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/SuZs5fAVTww",
               "thumb": "https://i.ytimg.com/vi/SuZs5fAVTww/hqdefault.jpg",
-              "views": 86,
+              "views": 93,
               "likes": 2
             }
           ],
@@ -3183,7 +3183,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/w1brqrmakyE",
               "thumb": "https://i.ytimg.com/vi/w1brqrmakyE/hqdefault.jpg",
-              "views": 51,
+              "views": 56,
               "likes": 1
             }
           ],
@@ -3229,7 +3229,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/o99I555tf1o",
               "thumb": "https://i.ytimg.com/vi/o99I555tf1o/hqdefault.jpg",
-              "views": 59,
+              "views": 60,
               "likes": 3
             }
           ],
@@ -3279,7 +3279,7 @@
               "likes": 0
             }
           ],
-          "views": 23,
+          "views": 24,
           "likes": 0
         },
         {
@@ -3321,7 +3321,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/wUzscRXwv8I",
               "thumb": "https://i.ytimg.com/vi/wUzscRXwv8I/hqdefault.jpg",
-              "views": 22,
+              "views": 25,
               "likes": 0
             }
           ],
@@ -3390,11 +3390,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/vR8ErynkUH4",
               "thumb": "https://i.ytimg.com/vi/vR8ErynkUH4/hqdefault.jpg",
-              "views": 85,
+              "views": 93,
               "likes": 1
             }
           ],
-          "views": 0,
+          "views": 1,
           "likes": 0
         },
         {
@@ -3613,7 +3613,7 @@
       "shorts_count": 6,
       "mega_count": 0,
       "total_releases": 12,
-      "channel_views": 4227,
+      "channel_views": 4230,
       "subscribers": 5,
       "hero_video": {
         "id": "I-CCM-IcW7I",
@@ -3809,7 +3809,7 @@
       "shorts_count": 6,
       "mega_count": 0,
       "total_releases": 12,
-      "channel_views": 1358,
+      "channel_views": 1392,
       "subscribers": 1,
       "hero_video": {
         "id": "2ua5GZW7KIQ",
@@ -3924,7 +3924,7 @@
               "likes": 11
             }
           ],
-          "views": 105,
+          "views": 112,
           "likes": 1
         },
         {
@@ -4154,7 +4154,7 @@
       "pitch_zh": "機構級 Tesla / SpaceX 每日工程與監管檔案追蹤，搭配每週六美股深度量化解析。",
       "cadence_en": "Daily 08:02 CT + Sat 09:50 CT $TSLA / $SPCX Deep Dive",
       "cadence_zh": "每日 08:02 CT 日更 + 週六 09:50 CT 美股深度研報",
-      "total_releases": 126,
+      "total_releases": 128,
       "channel_views": 23951,
       "subscribers": 39,
       "top_video": {
@@ -4197,7 +4197,7 @@
       "cadence_en": "Mon–Fri 4 Daily MVs · Sat Cantonese 1-Hr · Sun Guofeng 1-Hr",
       "cadence_zh": "週一至五 4 支 4K MV · 週六粵語 1 小時 · 週日國風 1 小時",
       "total_releases": 100,
-      "channel_views": 9862,
+      "channel_views": 10079,
       "subscribers": 8,
       "top_video": {
         "id": "2F1lAphB5oo",
@@ -4297,7 +4297,7 @@
       "cadence_en": "Tue / Thu / Sun · 08:40 CT",
       "cadence_zh": "每週二 / 四 / 日 · 08:40 CT",
       "total_releases": 12,
-      "channel_views": 4227,
+      "channel_views": 4230,
       "subscribers": 5,
       "top_video": {
         "id": "NTryfNxmB6A",
@@ -4516,7 +4516,7 @@
           "likes": 0
         }
       ],
-      "views": 182,
+      "views": 183,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -4925,7 +4925,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/A_jMvN0dg9U",
           "thumb": "https://i.ytimg.com/vi/A_jMvN0dg9U/hqdefault.jpg",
-          "views": 44,
+          "views": 46,
           "likes": 0
         }
       ],
@@ -4955,7 +4955,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/cOcEZEOilhk",
           "thumb": "https://i.ytimg.com/vi/cOcEZEOilhk/hqdefault.jpg",
-          "views": 127,
+          "views": 130,
           "likes": 1
         }
       ],
@@ -5566,7 +5566,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/A_jMvN0dg9U",
       "thumb": "https://i.ytimg.com/vi/A_jMvN0dg9U/hqdefault.jpg",
-      "views": 44,
+      "views": 46,
       "likes": 0,
       "parent_title": "雨夜彌敦道街角霓虹閃爍 90年代港風黑膠慢歌催淚極致【蘇晚 Su Wan】《彌敦道雨》『街燈倒影灑滿傷感眼淚』【4K動態歌詞MV】",
       "date": "2026-12-04",
@@ -5582,7 +5582,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/cOcEZEOilhk",
       "thumb": "https://i.ytimg.com/vi/cOcEZEOilhk/hqdefault.jpg",
-      "views": 127,
+      "views": 130,
       "likes": 1,
       "parent_title": "90年代黃金港風經典情歌【蘇晚 × 陸辰】《月色同行》『夜色相隨到白頭，細語互訴舊時情』【4K動態歌詞MV】",
       "date": "2026-12-04",
@@ -5598,7 +5598,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/AXqoEQGV2H4",
       "thumb": "https://i.ytimg.com/vi/AXqoEQGV2H4/hqdefault.jpg",
-      "views": 95,
+      "views": 97,
       "likes": 1,
       "parent_title": "孤舟夜雨江心琵琶訴盡千年相思【青鸞 Qingluan】《琵琶行》『同是天涯淪落人』【4K動態歌詞MV】",
       "date": "2026-12-04",
