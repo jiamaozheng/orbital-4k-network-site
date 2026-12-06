@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:14:34Z",
+  "generated_at": "2026-12-06T15:29:35Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 188,
-    "shorts": 242,
+    "long_videos": 189,
+    "shorts": 243,
     "mega_movies_and_mixes": 13,
-    "total_public_releases": 430,
+    "total_public_releases": 432,
     "universes": 5,
     "languages": [
       "English",
@@ -133,7 +133,7 @@
             "label": "Short C",
             "url": "https://youtube.com/shorts/vJz6gF1U6k4",
             "thumb": "https://i.ytimg.com/vi/vJz6gF1U6k4/hqdefault.jpg",
-            "views": 49,
+            "views": 50,
             "likes": 0
           }
         ],
@@ -173,7 +173,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/vJz6gF1U6k4",
               "thumb": "https://i.ytimg.com/vi/vJz6gF1U6k4/hqdefault.jpg",
-              "views": 49,
+              "views": 50,
               "likes": 0
             }
           ],
@@ -1520,36 +1520,59 @@
         "Private Equity",
         "Economics"
       ],
-      "long_count": 16,
-      "shorts_count": 16,
+      "long_count": 17,
+      "shorts_count": 17,
       "mega_count": 0,
-      "total_releases": 32,
-      "channel_views": 408,
+      "total_releases": 34,
+      "channel_views": 409,
       "subscribers": 0,
       "hero_video": {
-        "id": "Q3D_T_FP-JQ",
-        "title": "Why America Makes You Pay to File Taxes (The $21.4B Intuit & TurboTax Monopoly)",
+        "id": "woNU0DtRwsQ",
+        "title": "How the $100B Real Estate Cartel Survived the Lawsuit (NAR, Zillow & CoStar Autopsy)",
         "kind": "long",
-        "url": "https://youtu.be/Q3D_T_FP-JQ",
-        "thumb": "https://i.ytimg.com/vi/Q3D_T_FP-JQ/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/Q3D_T_FP-JQ/hqdefault.jpg",
-        "date": "2026-12-04",
-        "duration": "13:34",
+        "url": "https://youtu.be/woNU0DtRwsQ",
+        "thumb": "https://i.ytimg.com/vi/woNU0DtRwsQ/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/woNU0DtRwsQ/hqdefault.jpg",
+        "date": "2026-12-06",
+        "duration": "14:22",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "g5mJ0DHfiMc",
+            "id": "4LrUG_t1Yz4",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/g5mJ0DHfiMc",
-            "thumb": "https://i.ytimg.com/vi/g5mJ0DHfiMc/hqdefault.jpg",
+            "url": "https://youtube.com/shorts/4LrUG_t1Yz4",
+            "thumb": "https://i.ytimg.com/vi/4LrUG_t1Yz4/hqdefault.jpg",
             "views": 0,
             "likes": 0
           }
         ],
-        "views": 1,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "woNU0DtRwsQ",
+          "title": "How the $100B Real Estate Cartel Survived the Lawsuit (NAR, Zillow & CoStar Autopsy)",
+          "kind": "long",
+          "url": "https://youtu.be/woNU0DtRwsQ",
+          "thumb": "https://i.ytimg.com/vi/woNU0DtRwsQ/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/woNU0DtRwsQ/hqdefault.jpg",
+          "date": "2026-12-06",
+          "duration": "14:22",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "4LrUG_t1Yz4",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/4LrUG_t1Yz4",
+              "thumb": "https://i.ytimg.com/vi/4LrUG_t1Yz4/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "Q3D_T_FP-JQ",
           "title": "Why America Makes You Pay to File Taxes (The $21.4B Intuit & TurboTax Monopoly)",
@@ -2191,7 +2214,7 @@
             "likes": 0
           }
         ],
-        "views": 4,
+        "views": 5,
         "likes": 0
       },
       "videos": [
@@ -2215,7 +2238,7 @@
               "likes": 0
             }
           ],
-          "views": 4,
+          "views": 5,
           "likes": 0
         },
         {
@@ -2238,7 +2261,7 @@
               "likes": 0
             }
           ],
-          "views": 8,
+          "views": 5,
           "likes": 0
         },
         {
@@ -2353,7 +2376,7 @@
               "likes": 0
             }
           ],
-          "views": 37,
+          "views": 38,
           "likes": 2
         }
       ]
@@ -3067,7 +3090,7 @@
             "label": "Short",
             "url": "https://youtube.com/shorts/uOspTN1Wi3M",
             "thumb": "https://i.ytimg.com/vi/uOspTN1Wi3M/hqdefault.jpg",
-            "views": 197,
+            "views": 203,
             "likes": 1
           }
         ],
@@ -3091,7 +3114,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/uOspTN1Wi3M",
               "thumb": "https://i.ytimg.com/vi/uOspTN1Wi3M/hqdefault.jpg",
-              "views": 197,
+              "views": 203,
               "likes": 1
             }
           ],
@@ -3302,7 +3325,7 @@
               "likes": 3
             }
           ],
-          "views": 33,
+          "views": 34,
           "likes": 0
         },
         {
@@ -3321,7 +3344,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/emGDg4LaSOY",
               "thumb": "https://i.ytimg.com/vi/emGDg4LaSOY/hqdefault.jpg",
-              "views": 93,
+              "views": 94,
               "likes": 2
             }
           ],
@@ -3551,7 +3574,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/Pxiiby4aDQw",
               "thumb": "https://i.ytimg.com/vi/Pxiiby4aDQw/hqdefault.jpg",
-              "views": 100,
+              "views": 99,
               "likes": 0
             }
           ],
@@ -4155,7 +4178,7 @@
       "shorts_count": 1,
       "mega_count": 0,
       "total_releases": 2,
-      "channel_views": 8,
+      "channel_views": 9,
       "subscribers": 0,
       "hero_video": {
         "id": "36u9JNMizoY",
@@ -4284,7 +4307,7 @@
             "label": "Short",
             "url": "https://youtube.com/shorts/emGDg4LaSOY",
             "thumb": "https://i.ytimg.com/vi/emGDg4LaSOY/hqdefault.jpg",
-            "views": 93,
+            "views": 94,
             "likes": 2
           }
         ],
@@ -4581,7 +4604,7 @@
           "label": "Short C",
           "url": "https://youtube.com/shorts/vJz6gF1U6k4",
           "thumb": "https://i.ytimg.com/vi/vJz6gF1U6k4/hqdefault.jpg",
-          "views": 49,
+          "views": 50,
           "likes": 0
         }
       ],
@@ -4724,7 +4747,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/uOspTN1Wi3M",
           "thumb": "https://i.ytimg.com/vi/uOspTN1Wi3M/hqdefault.jpg",
-          "views": 197,
+          "views": 203,
           "likes": 1
         }
       ],
@@ -4766,6 +4789,36 @@
       "channel_url": "https://www.youtube.com/@CyberAndOrbit",
       "channel_accent": "#38bdf8",
       "universe": "tech",
+      "language": "EN"
+    },
+    {
+      "id": "woNU0DtRwsQ",
+      "title": "How the $100B Real Estate Cartel Survived the Lawsuit (NAR, Zillow & CoStar Autopsy)",
+      "kind": "long",
+      "url": "https://youtu.be/woNU0DtRwsQ",
+      "thumb": "https://i.ytimg.com/vi/woNU0DtRwsQ/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/woNU0DtRwsQ/hqdefault.jpg",
+      "date": "2026-12-06",
+      "duration": "14:22",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "4LrUG_t1Yz4",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/4LrUG_t1Yz4",
+          "thumb": "https://i.ytimg.com/vi/4LrUG_t1Yz4/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "margin_autopsy",
+      "channel_handle": "@MarginAutopsy4K",
+      "channel_name": "Margin Autopsy",
+      "channel_url": "https://www.youtube.com/@MarginAutopsy4K",
+      "channel_accent": "#ef4444",
+      "universe": "finance",
       "language": "EN"
     },
     {
@@ -4968,7 +5021,7 @@
           "likes": 0
         }
       ],
-      "views": 4,
+      "views": 5,
       "likes": 0,
       "channel_slug": "localstack_ai",
       "channel_handle": "@LocalStackAI",
@@ -5178,7 +5231,7 @@
           "likes": 0
         }
       ],
-      "views": 8,
+      "views": 5,
       "likes": 0,
       "channel_slug": "localstack_ai",
       "channel_handle": "@LocalStackAI",
@@ -5397,36 +5450,6 @@
       "channel_accent": "#64748b",
       "universe": "science",
       "language": "ZH"
-    },
-    {
-      "id": "S1JJJKWQ-LQ",
-      "title": "Why American Hospital Bills Cost 10x More (The $75.6B HCA & Chargemaster Autopsy)",
-      "kind": "long",
-      "url": "https://youtu.be/S1JJJKWQ-LQ",
-      "thumb": "https://i.ytimg.com/vi/S1JJJKWQ-LQ/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/S1JJJKWQ-LQ/hqdefault.jpg",
-      "date": "2026-12-01",
-      "duration": "13:41",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "I7OsmZLDpM8",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/I7OsmZLDpM8",
-          "thumb": "https://i.ytimg.com/vi/I7OsmZLDpM8/hqdefault.jpg",
-          "views": 12,
-          "likes": 0
-        }
-      ],
-      "views": 3,
-      "likes": 0,
-      "channel_slug": "margin_autopsy",
-      "channel_handle": "@MarginAutopsy4K",
-      "channel_name": "Margin Autopsy",
-      "channel_url": "https://www.youtube.com/@MarginAutopsy4K",
-      "channel_accent": "#ef4444",
-      "universe": "finance",
-      "language": "EN"
     }
   ],
   "featured_shorts": [
@@ -5444,6 +5467,22 @@
       "channel_url": "https://www.youtube.com/@CyberAndOrbit",
       "channel_accent": "#38bdf8",
       "universe": "tech",
+      "language": "EN"
+    },
+    {
+      "id": "4LrUG_t1Yz4",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/4LrUG_t1Yz4",
+      "thumb": "https://i.ytimg.com/vi/4LrUG_t1Yz4/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "How the $100B Real Estate Cartel Survived the Lawsuit (NAR, Zillow & CoStar Autopsy)",
+      "date": "2026-12-06",
+      "channel_handle": "@MarginAutopsy4K",
+      "channel_name": "Margin Autopsy",
+      "channel_url": "https://www.youtube.com/@MarginAutopsy4K",
+      "channel_accent": "#ef4444",
+      "universe": "finance",
       "language": "EN"
     },
     {
@@ -5483,7 +5522,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/uOspTN1Wi3M",
       "thumb": "https://i.ytimg.com/vi/uOspTN1Wi3M/hqdefault.jpg",
-      "views": 197,
+      "views": 203,
       "likes": 1,
       "parent_title": "【國風戲腔×古詩搖滾 · 1小時無損歌單】戲腔一開頭皮發麻🔥 千古名篇《蘭舟夜》《俠客行》不間斷循環｜讀書工作開車超燃BGM【4K動態MV】",
       "date": "2026-12-06",
@@ -5693,22 +5732,6 @@
       "channel_accent": "#10b981",
       "universe": "finance",
       "language": "EN"
-    },
-    {
-      "id": "OwJa5IJBkhg",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/OwJa5IJBkhg",
-      "thumb": "https://i.ytimg.com/vi/OwJa5IJBkhg/hqdefault.jpg",
-      "views": 31,
-      "likes": 1,
-      "parent_title": "手握百萬現金也買不到勞力士？拆解「非營利基金會」年收110億瑞郎與33%市佔缺貨印鈔機！",
-      "date": "2026-12-04",
-      "channel_handle": "@BizAutopsy4K",
-      "channel_name": "商業解剖室 BizAutopsy 4K",
-      "channel_url": "https://www.youtube.com/@BizAutopsy4K",
-      "channel_accent": "#f97316",
-      "universe": "finance",
-      "language": "ZH"
     }
   ]
 }
