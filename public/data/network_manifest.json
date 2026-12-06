@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T02:44:30Z",
+  "generated_at": "2026-12-06T03:14:30Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -11,9 +11,9 @@
   "stats": {
     "active_channels": 14,
     "long_videos": 183,
-    "shorts": 239,
+    "shorts": 237,
     "mega_movies_and_mixes": 12,
-    "total_public_releases": 422,
+    "total_public_releases": 420,
     "universes": 5,
     "languages": [
       "English",
@@ -911,9 +911,9 @@
         "Daily News"
       ],
       "long_count": 51,
-      "shorts_count": 77,
+      "shorts_count": 75,
       "mega_count": 0,
-      "total_releases": 128,
+      "total_releases": 126,
       "channel_views": 23951,
       "subscribers": 39,
       "hero_video": {
@@ -2191,7 +2191,7 @@
             "likes": 0
           }
         ],
-        "views": 1,
+        "views": 3,
         "likes": 0
       },
       "videos": [
@@ -2215,7 +2215,7 @@
               "likes": 0
             }
           ],
-          "views": 1,
+          "views": 3,
           "likes": 0
         },
         {
@@ -3021,7 +3021,7 @@
             "label": "Short",
             "url": "https://youtube.com/shorts/EPfE4W6V4nE",
             "thumb": "https://i.ytimg.com/vi/EPfE4W6V4nE/hqdefault.jpg",
-            "views": 1,
+            "views": 2,
             "likes": 0
           }
         ],
@@ -3045,7 +3045,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/EPfE4W6V4nE",
               "thumb": "https://i.ytimg.com/vi/EPfE4W6V4nE/hqdefault.jpg",
-              "views": 1,
+              "views": 2,
               "likes": 0
             }
           ],
@@ -3068,7 +3068,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/A_jMvN0dg9U",
               "thumb": "https://i.ytimg.com/vi/A_jMvN0dg9U/hqdefault.jpg",
-              "views": 42,
+              "views": 44,
               "likes": 0
             }
           ],
@@ -3091,7 +3091,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/cOcEZEOilhk",
               "thumb": "https://i.ytimg.com/vi/cOcEZEOilhk/hqdefault.jpg",
-              "views": 130,
+              "views": 127,
               "likes": 1
             }
           ],
@@ -3114,7 +3114,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/AXqoEQGV2H4",
               "thumb": "https://i.ytimg.com/vi/AXqoEQGV2H4/hqdefault.jpg",
-              "views": 94,
+              "views": 95,
               "likes": 1
             }
           ],
@@ -3137,7 +3137,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/SuZs5fAVTww",
               "thumb": "https://i.ytimg.com/vi/SuZs5fAVTww/hqdefault.jpg",
-              "views": 88,
+              "views": 86,
               "likes": 2
             }
           ],
@@ -4154,7 +4154,7 @@
       "pitch_zh": "機構級 Tesla / SpaceX 每日工程與監管檔案追蹤，搭配每週六美股深度量化解析。",
       "cadence_en": "Daily 08:02 CT + Sat 09:50 CT $TSLA / $SPCX Deep Dive",
       "cadence_zh": "每日 08:02 CT 日更 + 週六 09:50 CT 美股深度研報",
-      "total_releases": 128,
+      "total_releases": 126,
       "channel_views": 23951,
       "subscribers": 39,
       "top_video": {
@@ -4655,7 +4655,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/EPfE4W6V4nE",
           "thumb": "https://i.ytimg.com/vi/EPfE4W6V4nE/hqdefault.jpg",
-          "views": 1,
+          "views": 2,
           "likes": 0
         }
       ],
@@ -4749,7 +4749,7 @@
           "likes": 0
         }
       ],
-      "views": 1,
+      "views": 3,
       "likes": 0,
       "channel_slug": "localstack_ai",
       "channel_handle": "@LocalStackAI",
@@ -4925,7 +4925,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/A_jMvN0dg9U",
           "thumb": "https://i.ytimg.com/vi/A_jMvN0dg9U/hqdefault.jpg",
-          "views": 42,
+          "views": 44,
           "likes": 0
         }
       ],
@@ -4955,7 +4955,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/cOcEZEOilhk",
           "thumb": "https://i.ytimg.com/vi/cOcEZEOilhk/hqdefault.jpg",
-          "views": 130,
+          "views": 127,
           "likes": 1
         }
       ],
@@ -5470,7 +5470,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/EPfE4W6V4nE",
       "thumb": "https://i.ytimg.com/vi/EPfE4W6V4nE/hqdefault.jpg",
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "parent_title": "【深夜粵語歌單 · 1小時無損循環】前奏一響瞬間回到90年代香港雨夜🌧️ 當背景音樂聽到第一首直接淪陷｜《霧鎖情深》《海角情深》港風獨唱×對唱｜讀書工作開車BGM",
       "date": "2026-12-05",
@@ -5566,7 +5566,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/A_jMvN0dg9U",
       "thumb": "https://i.ytimg.com/vi/A_jMvN0dg9U/hqdefault.jpg",
-      "views": 42,
+      "views": 44,
       "likes": 0,
       "parent_title": "雨夜彌敦道街角霓虹閃爍 90年代港風黑膠慢歌催淚極致【蘇晚 Su Wan】《彌敦道雨》『街燈倒影灑滿傷感眼淚』【4K動態歌詞MV】",
       "date": "2026-12-04",
@@ -5582,7 +5582,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/cOcEZEOilhk",
       "thumb": "https://i.ytimg.com/vi/cOcEZEOilhk/hqdefault.jpg",
-      "views": 130,
+      "views": 127,
       "likes": 1,
       "parent_title": "90年代黃金港風經典情歌【蘇晚 × 陸辰】《月色同行》『夜色相隨到白頭，細語互訴舊時情』【4K動態歌詞MV】",
       "date": "2026-12-04",
@@ -5598,7 +5598,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/AXqoEQGV2H4",
       "thumb": "https://i.ytimg.com/vi/AXqoEQGV2H4/hqdefault.jpg",
-      "views": 94,
+      "views": 95,
       "likes": 1,
       "parent_title": "孤舟夜雨江心琵琶訴盡千年相思【青鸞 Qingluan】《琵琶行》『同是天涯淪落人』【4K動態歌詞MV】",
       "date": "2026-12-04",
