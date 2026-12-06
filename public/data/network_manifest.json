@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T14:14:34Z",
+  "generated_at": "2026-12-06T14:44:34Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 186,
-    "shorts": 238,
+    "long_videos": 187,
+    "shorts": 241,
     "mega_movies_and_mixes": 13,
-    "total_public_releases": 424,
+    "total_public_releases": 428,
     "universes": 5,
     "languages": [
       "English",
@@ -602,7 +602,7 @@
               "likes": 5
             }
           ],
-          "views": 59,
+          "views": 61,
           "likes": 2
         },
         {
@@ -910,36 +910,59 @@
         "Starship",
         "Daily News"
       ],
-      "long_count": 51,
-      "shorts_count": 73,
+      "long_count": 52,
+      "shorts_count": 76,
       "mega_count": 0,
-      "total_releases": 124,
+      "total_releases": 128,
       "channel_views": 23958,
       "subscribers": 39,
       "hero_video": {
-        "id": "3vOuXBgawlU",
-        "title": "Why $3.5T Merger Talks Split TSLA $410 vs SPCX $132",
+        "id": "QMwSb30J7Rc",
+        "title": "SpaceX's $105B Unlock Meets the China CFIUS Wall",
         "kind": "long",
-        "url": "https://youtu.be/3vOuXBgawlU",
-        "thumb": "https://i.ytimg.com/vi/3vOuXBgawlU/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/3vOuXBgawlU/hqdefault.jpg",
-        "date": "2026-12-05",
-        "duration": "14:02",
-        "badge": "Weekly Stock Deep Dive",
+        "url": "https://youtu.be/QMwSb30J7Rc",
+        "thumb": "https://i.ytimg.com/vi/QMwSb30J7Rc/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/QMwSb30J7Rc/hqdefault.jpg",
+        "date": "2026-12-06",
+        "duration": "16:09",
+        "badge": "Daily 4K Briefing",
         "shorts": [
           {
-            "id": "PX2GvbiuqKk",
+            "id": "YXhWWnfnJas",
             "label": "Short 1",
-            "url": "https://youtube.com/shorts/PX2GvbiuqKk",
-            "thumb": "https://i.ytimg.com/vi/PX2GvbiuqKk/hqdefault.jpg",
+            "url": "https://youtube.com/shorts/YXhWWnfnJas",
+            "thumb": "https://i.ytimg.com/vi/YXhWWnfnJas/hqdefault.jpg",
             "views": 0,
             "likes": 0
           }
         ],
-        "views": 1,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "QMwSb30J7Rc",
+          "title": "SpaceX's $105B Unlock Meets the China CFIUS Wall",
+          "kind": "long",
+          "url": "https://youtu.be/QMwSb30J7Rc",
+          "thumb": "https://i.ytimg.com/vi/QMwSb30J7Rc/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/QMwSb30J7Rc/hqdefault.jpg",
+          "date": "2026-12-06",
+          "duration": "16:09",
+          "badge": "Daily 4K Briefing",
+          "shorts": [
+            {
+              "id": "YXhWWnfnJas",
+              "label": "Short 1",
+              "url": "https://youtube.com/shorts/YXhWWnfnJas",
+              "thumb": "https://i.ytimg.com/vi/YXhWWnfnJas/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "3vOuXBgawlU",
           "title": "Why $3.5T Merger Talks Split TSLA $410 vs SPCX $132",
@@ -1468,29 +1491,6 @@
           ],
           "views": 498,
           "likes": 4
-        },
-        {
-          "id": "oNJWUdTfNRI",
-          "title": "Why Anthropic Wants 10 GW of SpaceX AI Compute",
-          "kind": "long",
-          "url": "https://youtu.be/oNJWUdTfNRI",
-          "thumb": "https://i.ytimg.com/vi/oNJWUdTfNRI/maxresdefault.jpg",
-          "thumb_fallback": "https://i.ytimg.com/vi/oNJWUdTfNRI/hqdefault.jpg",
-          "date": "2026-11-19",
-          "duration": "10:04",
-          "badge": "Daily 4K Briefing",
-          "shorts": [
-            {
-              "id": "8gJwWOoWfSA",
-              "label": "Short 1",
-              "url": "https://youtube.com/shorts/8gJwWOoWfSA",
-              "thumb": "https://i.ytimg.com/vi/8gJwWOoWfSA/hqdefault.jpg",
-              "views": 38,
-              "likes": 2
-            }
-          ],
-          "views": 103,
-          "likes": 1
         }
       ]
     },
@@ -2191,7 +2191,7 @@
             "likes": 0
           }
         ],
-        "views": 4,
+        "views": 5,
         "likes": 0
       },
       "videos": [
@@ -2215,7 +2215,7 @@
               "likes": 0
             }
           ],
-          "views": 4,
+          "views": 5,
           "likes": 0
         },
         {
@@ -2261,7 +2261,7 @@
               "likes": 1
             }
           ],
-          "views": 132,
+          "views": 130,
           "likes": 1
         },
         {
@@ -2562,7 +2562,7 @@
       "mega_count": 0,
       "total_releases": 14,
       "channel_views": 833,
-      "subscribers": 1,
+      "subscribers": 2,
       "hero_video": {
         "id": "3L3zueB7CIM",
         "title": "同樣幫蘋果代工，毛利竟差10倍？拆解台積電59.9%、立訊與富士康6.1%的暴利帳本",
@@ -2579,8 +2579,8 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/dBFC2UWMbMA",
             "thumb": "https://i.ytimg.com/vi/dBFC2UWMbMA/hqdefault.jpg",
-            "views": 2,
-            "likes": 0
+            "views": 12,
+            "likes": 1
           }
         ],
         "views": 0,
@@ -2603,8 +2603,8 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/dBFC2UWMbMA",
               "thumb": "https://i.ytimg.com/vi/dBFC2UWMbMA/hqdefault.jpg",
-              "views": 2,
-              "likes": 0
+              "views": 12,
+              "likes": 1
             }
           ],
           "views": 0,
@@ -3067,7 +3067,7 @@
             "label": "Short",
             "url": "https://youtube.com/shorts/uOspTN1Wi3M",
             "thumb": "https://i.ytimg.com/vi/uOspTN1Wi3M/hqdefault.jpg",
-            "views": 132,
+            "views": 167,
             "likes": 1
           }
         ],
@@ -3091,7 +3091,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/uOspTN1Wi3M",
               "thumb": "https://i.ytimg.com/vi/uOspTN1Wi3M/hqdefault.jpg",
-              "views": 132,
+              "views": 167,
               "likes": 1
             }
           ],
@@ -3137,7 +3137,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/A_jMvN0dg9U",
               "thumb": "https://i.ytimg.com/vi/A_jMvN0dg9U/hqdefault.jpg",
-              "views": 48,
+              "views": 49,
               "likes": 0
             }
           ],
@@ -3229,7 +3229,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/-jhVQ3BN7vI",
               "thumb": "https://i.ytimg.com/vi/-jhVQ3BN7vI/hqdefault.jpg",
-              "views": 64,
+              "views": 65,
               "likes": 0
             }
           ],
@@ -3298,11 +3298,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/o99I555tf1o",
               "thumb": "https://i.ytimg.com/vi/o99I555tf1o/hqdefault.jpg",
-              "views": 61,
+              "views": 60,
               "likes": 3
             }
           ],
-          "views": 33,
+          "views": 34,
           "likes": 0
         },
         {
@@ -3321,7 +3321,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/emGDg4LaSOY",
               "thumb": "https://i.ytimg.com/vi/emGDg4LaSOY/hqdefault.jpg",
-              "views": 94,
+              "views": 93,
               "likes": 2
             }
           ],
@@ -3436,7 +3436,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/f6UfXM3jYEY",
               "thumb": "https://i.ytimg.com/vi/f6UfXM3jYEY/hqdefault.jpg",
-              "views": 45,
+              "views": 44,
               "likes": 0
             }
           ],
@@ -3532,7 +3532,7 @@
               "likes": 2
             }
           ],
-          "views": 19,
+          "views": 18,
           "likes": 1
         },
         {
@@ -4200,7 +4200,7 @@
       "pitch_zh": "機構級 Tesla / SpaceX 每日工程與監管檔案追蹤，搭配每週六美股深度量化解析。",
       "cadence_en": "Daily 08:02 CT + Sat 09:50 CT $TSLA / $SPCX Deep Dive",
       "cadence_zh": "每日 08:02 CT 日更 + 週六 09:50 CT 美股深度研報",
-      "total_releases": 124,
+      "total_releases": 128,
       "channel_views": 23958,
       "subscribers": 39,
       "top_video": {
@@ -4261,7 +4261,7 @@
             "label": "Short",
             "url": "https://youtube.com/shorts/emGDg4LaSOY",
             "thumb": "https://i.ytimg.com/vi/emGDg4LaSOY/hqdefault.jpg",
-            "views": 94,
+            "views": 93,
             "likes": 2
           }
         ],
@@ -4701,7 +4701,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/uOspTN1Wi3M",
           "thumb": "https://i.ytimg.com/vi/uOspTN1Wi3M/hqdefault.jpg",
-          "views": 132,
+          "views": 167,
           "likes": 1
         }
       ],
@@ -4714,6 +4714,36 @@
       "channel_accent": "#f59e0b",
       "universe": "music",
       "language": "ZH"
+    },
+    {
+      "id": "QMwSb30J7Rc",
+      "title": "SpaceX's $105B Unlock Meets the China CFIUS Wall",
+      "kind": "long",
+      "url": "https://youtu.be/QMwSb30J7Rc",
+      "thumb": "https://i.ytimg.com/vi/QMwSb30J7Rc/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/QMwSb30J7Rc/hqdefault.jpg",
+      "date": "2026-12-06",
+      "duration": "16:09",
+      "badge": "Daily 4K Briefing",
+      "shorts": [
+        {
+          "id": "YXhWWnfnJas",
+          "label": "Short 1",
+          "url": "https://youtube.com/shorts/YXhWWnfnJas",
+          "thumb": "https://i.ytimg.com/vi/YXhWWnfnJas/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "cyber_orbit",
+      "channel_handle": "@CyberAndOrbit",
+      "channel_name": "Cyber & Orbit",
+      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
+      "channel_accent": "#38bdf8",
+      "universe": "tech",
+      "language": "EN"
     },
     {
       "id": "3L3zueB7CIM",
@@ -4731,8 +4761,8 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/dBFC2UWMbMA",
           "thumb": "https://i.ytimg.com/vi/dBFC2UWMbMA/hqdefault.jpg",
-          "views": 2,
-          "likes": 0
+          "views": 12,
+          "likes": 1
         }
       ],
       "views": 0,
@@ -4885,7 +4915,7 @@
           "likes": 0
         }
       ],
-      "views": 4,
+      "views": 5,
       "likes": 0,
       "channel_slug": "localstack_ai",
       "channel_handle": "@LocalStackAI",
@@ -4924,36 +4954,6 @@
       "channel_accent": "#64748b",
       "universe": "science",
       "language": "ZH"
-    },
-    {
-      "id": "UFJkHkt2TeQ",
-      "title": "Why SpaceX's $110B Lock-Up Hits Tesla Merger Talks",
-      "kind": "long",
-      "url": "https://youtu.be/UFJkHkt2TeQ",
-      "thumb": "https://i.ytimg.com/vi/UFJkHkt2TeQ/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/UFJkHkt2TeQ/hqdefault.jpg",
-      "date": "2026-12-04",
-      "duration": "13:18",
-      "badge": "Daily 4K Briefing",
-      "shorts": [
-        {
-          "id": "ah4fY5zntno",
-          "label": "Short 1",
-          "url": "https://youtube.com/shorts/ah4fY5zntno",
-          "thumb": "https://i.ytimg.com/vi/ah4fY5zntno/hqdefault.jpg",
-          "views": 0,
-          "likes": 0
-        }
-      ],
-      "views": 1,
-      "likes": 0,
-      "channel_slug": "cyber_orbit",
-      "channel_handle": "@CyberAndOrbit",
-      "channel_name": "Cyber & Orbit",
-      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
-      "channel_accent": "#38bdf8",
-      "universe": "tech",
-      "language": "EN"
     },
     {
       "id": "Q3D_T_FP-JQ",
@@ -5061,7 +5061,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/A_jMvN0dg9U",
           "thumb": "https://i.ytimg.com/vi/A_jMvN0dg9U/hqdefault.jpg",
-          "views": 48,
+          "views": 49,
           "likes": 0
         }
       ],
@@ -5395,7 +5395,7 @@
           "likes": 1
         }
       ],
-      "views": 132,
+      "views": 130,
       "likes": 1,
       "channel_slug": "localstack_ai",
       "channel_handle": "@LocalStackAI",
@@ -5408,12 +5408,28 @@
   ],
   "featured_shorts": [
     {
+      "id": "YXhWWnfnJas",
+      "label": "Short 1",
+      "url": "https://youtube.com/shorts/YXhWWnfnJas",
+      "thumb": "https://i.ytimg.com/vi/YXhWWnfnJas/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "SpaceX's $105B Unlock Meets the China CFIUS Wall",
+      "date": "2026-12-06",
+      "channel_handle": "@CyberAndOrbit",
+      "channel_name": "Cyber & Orbit",
+      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
+      "channel_accent": "#38bdf8",
+      "universe": "tech",
+      "language": "EN"
+    },
+    {
       "id": "dBFC2UWMbMA",
       "label": "4K Short",
       "url": "https://youtube.com/shorts/dBFC2UWMbMA",
       "thumb": "https://i.ytimg.com/vi/dBFC2UWMbMA/hqdefault.jpg",
-      "views": 2,
-      "likes": 0,
+      "views": 12,
+      "likes": 1,
       "parent_title": "同樣幫蘋果代工，毛利竟差10倍？拆解台積電59.9%、立訊與富士康6.1%的暴利帳本",
       "date": "2026-12-06",
       "channel_handle": "@BizAutopsy4K",
@@ -5444,7 +5460,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/uOspTN1Wi3M",
       "thumb": "https://i.ytimg.com/vi/uOspTN1Wi3M/hqdefault.jpg",
-      "views": 132,
+      "views": 167,
       "likes": 1,
       "parent_title": "【國風戲腔×古詩搖滾 · 1小時無損歌單】戲腔一開頭皮發麻🔥 千古名篇《蘭舟夜》《俠客行》不間斷循環｜讀書工作開車超燃BGM【4K動態MV】",
       "date": "2026-12-06",
@@ -5660,25 +5676,9 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/A_jMvN0dg9U",
       "thumb": "https://i.ytimg.com/vi/A_jMvN0dg9U/hqdefault.jpg",
-      "views": 48,
+      "views": 49,
       "likes": 0,
       "parent_title": "雨夜彌敦道街角霓虹閃爍 90年代港風黑膠慢歌催淚極致【蘇晚 Su Wan】《彌敦道雨》『街燈倒影灑滿傷感眼淚』【4K動態歌詞MV】",
-      "date": "2026-12-04",
-      "channel_handle": "@StarIsleMusic4K",
-      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
-      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
-      "channel_accent": "#f59e0b",
-      "universe": "music",
-      "language": "ZH"
-    },
-    {
-      "id": "cOcEZEOilhk",
-      "label": "Chorus Short",
-      "url": "https://youtube.com/shorts/cOcEZEOilhk",
-      "thumb": "https://i.ytimg.com/vi/cOcEZEOilhk/hqdefault.jpg",
-      "views": 130,
-      "likes": 1,
-      "parent_title": "90年代黃金港風經典情歌【蘇晚 × 陸辰】《月色同行》『夜色相隨到白頭，細語互訴舊時情』【4K動態歌詞MV】",
       "date": "2026-12-04",
       "channel_handle": "@StarIsleMusic4K",
       "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
