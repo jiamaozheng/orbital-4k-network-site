@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:29:35Z",
+  "generated_at": "2026-12-06T17:44:36Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -11,9 +11,9 @@
   "stats": {
     "active_channels": 14,
     "long_videos": 189,
-    "shorts": 243,
+    "shorts": 241,
     "mega_movies_and_mixes": 13,
-    "total_public_releases": 432,
+    "total_public_releases": 430,
     "universes": 5,
     "languages": [
       "English",
@@ -99,7 +99,7 @@
       "shorts_count": 8,
       "mega_count": 0,
       "total_releases": 12,
-      "channel_views": 1006,
+      "channel_views": 1014,
       "subscribers": 3,
       "hero_video": {
         "id": "sJY-tFJloLg",
@@ -137,7 +137,7 @@
             "likes": 0
           }
         ],
-        "views": 183,
+        "views": 187,
         "likes": 0
       },
       "videos": [
@@ -177,7 +177,7 @@
               "likes": 0
             }
           ],
-          "views": 183,
+          "views": 187,
           "likes": 0
         },
         {
@@ -746,7 +746,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/tCVC9hrB25o",
               "thumb": "https://i.ytimg.com/vi/tCVC9hrB25o/hqdefault.jpg",
-              "views": 572,
+              "views": 573,
               "likes": 10
             },
             {
@@ -911,10 +911,10 @@
         "Daily News"
       ],
       "long_count": 52,
-      "shorts_count": 76,
+      "shorts_count": 74,
       "mega_count": 0,
-      "total_releases": 128,
-      "channel_views": 23958,
+      "total_releases": 126,
+      "channel_views": 23965,
       "subscribers": 39,
       "hero_video": {
         "id": "QMwSb30J7Rc",
@@ -1819,7 +1819,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/5sVMeLp3QTI",
               "thumb": "https://i.ytimg.com/vi/5sVMeLp3QTI/hqdefault.jpg",
-              "views": 27,
+              "views": 29,
               "likes": 0
             }
           ],
@@ -2192,7 +2192,7 @@
       "shorts_count": 7,
       "mega_count": 0,
       "total_releases": 14,
-      "channel_views": 860,
+      "channel_views": 870,
       "subscribers": 2,
       "hero_video": {
         "id": "op_EgwyFnq8",
@@ -2210,7 +2210,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/m9s0HdiyibU",
             "thumb": "https://i.ytimg.com/vi/m9s0HdiyibU/hqdefault.jpg",
-            "views": 5,
+            "views": 7,
             "likes": 0
           }
         ],
@@ -2234,7 +2234,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/m9s0HdiyibU",
               "thumb": "https://i.ytimg.com/vi/m9s0HdiyibU/hqdefault.jpg",
-              "views": 5,
+              "views": 7,
               "likes": 0
             }
           ],
@@ -2261,7 +2261,7 @@
               "likes": 0
             }
           ],
-          "views": 5,
+          "views": 8,
           "likes": 0
         },
         {
@@ -2353,7 +2353,7 @@
               "likes": 0
             }
           ],
-          "views": 80,
+          "views": 81,
           "likes": 0
         },
         {
@@ -2606,7 +2606,7 @@
             "likes": 1
           }
         ],
-        "views": 0,
+        "views": 2,
         "likes": 0
       },
       "videos": [
@@ -2630,7 +2630,7 @@
               "likes": 1
             }
           ],
-          "views": 0,
+          "views": 2,
           "likes": 0
         },
         {
@@ -2803,7 +2803,7 @@
       "shorts_count": 9,
       "mega_count": 0,
       "total_releases": 18,
-      "channel_views": 330,
+      "channel_views": 331,
       "subscribers": 2,
       "hero_video": {
         "id": "TziVbSVg8vM",
@@ -3072,7 +3072,7 @@
       "shorts_count": 51,
       "mega_count": 11,
       "total_releases": 102,
-      "channel_views": 10079,
+      "channel_views": 10189,
       "subscribers": 8,
       "hero_video": {
         "id": "V7prfG_r1jU",
@@ -3160,7 +3160,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/A_jMvN0dg9U",
               "thumb": "https://i.ytimg.com/vi/A_jMvN0dg9U/hqdefault.jpg",
-              "views": 49,
+              "views": 50,
               "likes": 0
             }
           ],
@@ -3252,7 +3252,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/-jhVQ3BN7vI",
               "thumb": "https://i.ytimg.com/vi/-jhVQ3BN7vI/hqdefault.jpg",
-              "views": 64,
+              "views": 65,
               "likes": 0
             }
           ],
@@ -3555,7 +3555,7 @@
               "likes": 2
             }
           ],
-          "views": 18,
+          "views": 19,
           "likes": 1
         },
         {
@@ -3839,11 +3839,11 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/nNRZCgJu3cc",
               "thumb": "https://i.ytimg.com/vi/nNRZCgJu3cc/hqdefault.jpg",
-              "views": 1141,
+              "views": 1143,
               "likes": 14
             }
           ],
-          "views": 230,
+          "views": 231,
           "likes": 2
         },
         {
@@ -3901,7 +3901,7 @@
       "shorts_count": 6,
       "mega_count": 0,
       "total_releases": 12,
-      "channel_views": 1392,
+      "channel_views": 1406,
       "subscribers": 1,
       "hero_video": {
         "id": "2ua5GZW7KIQ",
@@ -4039,7 +4039,7 @@
               "likes": 5
             }
           ],
-          "views": 19,
+          "views": 20,
           "likes": 0
         },
         {
@@ -4246,8 +4246,8 @@
       "pitch_zh": "機構級 Tesla / SpaceX 每日工程與監管檔案追蹤，搭配每週六美股深度量化解析。",
       "cadence_en": "Daily 08:02 CT + Sat 09:50 CT $TSLA / $SPCX Deep Dive",
       "cadence_zh": "每日 08:02 CT 日更 + 週六 09:50 CT 美股深度研報",
-      "total_releases": 128,
-      "channel_views": 23958,
+      "total_releases": 126,
+      "channel_views": 23965,
       "subscribers": 39,
       "top_video": {
         "id": "Brm-zfjSBBw",
@@ -4289,7 +4289,7 @@
       "cadence_en": "Mon–Fri 4 Daily MVs · Sat Cantonese 1-Hr · Sun Guofeng 1-Hr",
       "cadence_zh": "週一至五 4 支 4K MV · 週六粵語 1 小時 · 週日國風 1 小時",
       "total_releases": 102,
-      "channel_views": 10079,
+      "channel_views": 10189,
       "subscribers": 8,
       "top_video": {
         "id": "2F1lAphB5oo",
@@ -4557,11 +4557,11 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/nNRZCgJu3cc",
           "thumb": "https://i.ytimg.com/vi/nNRZCgJu3cc/hqdefault.jpg",
-          "views": 1141,
+          "views": 1143,
           "likes": 14
         }
       ],
-      "views": 230,
+      "views": 231,
       "likes": 2,
       "channel_slug": "mystery_files",
       "channel_handle": "@SingularityFiles4K",
@@ -4608,7 +4608,7 @@
           "likes": 0
         }
       ],
-      "views": 183,
+      "views": 187,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -4644,7 +4644,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/nNRZCgJu3cc",
       "thumb": "https://i.ytimg.com/vi/nNRZCgJu3cc/hqdefault.jpg",
-      "views": 1141,
+      "views": 1143,
       "likes": 14,
       "parent_title": "人類曾差點滅絕只剩1280人？DNA驚現「未知幽靈人種」與第2號染色體神秘焊接，揭開人類大腦暴漲3倍真相！",
       "date": "2026-11-25",
@@ -4716,7 +4716,7 @@
       "label": "Short B",
       "url": "https://youtube.com/shorts/tCVC9hrB25o",
       "thumb": "https://i.ytimg.com/vi/tCVC9hrB25o/hqdefault.jpg",
-      "views": 572,
+      "views": 573,
       "likes": 10,
       "parent_title": "《凡尘断剑录》【第4集】开启九狱剑塔第四层修成混沌剑帝真身！闯太古冰神殿助苏清寒晋升玄冰女帝，九尾天狐统御万妖仙域百万灵兽，一剑横扫九天八大仙帝！4K中文原声修仙爽剧",
       "date": "",
@@ -4841,7 +4841,7 @@
           "likes": 1
         }
       ],
-      "views": 0,
+      "views": 2,
       "likes": 0,
       "channel_slug": "biz_autopsy_zh",
       "channel_handle": "@BizAutopsy4K",
@@ -5017,7 +5017,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/m9s0HdiyibU",
           "thumb": "https://i.ytimg.com/vi/m9s0HdiyibU/hqdefault.jpg",
-          "views": 5,
+          "views": 7,
           "likes": 0
         }
       ],
@@ -5167,7 +5167,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/A_jMvN0dg9U",
           "thumb": "https://i.ytimg.com/vi/A_jMvN0dg9U/hqdefault.jpg",
-          "views": 49,
+          "views": 50,
           "likes": 0
         }
       ],
@@ -5231,7 +5231,7 @@
           "likes": 0
         }
       ],
-      "views": 5,
+      "views": 8,
       "likes": 0,
       "channel_slug": "localstack_ai",
       "channel_handle": "@LocalStackAI",
@@ -5642,7 +5642,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/m9s0HdiyibU",
       "thumb": "https://i.ytimg.com/vi/m9s0HdiyibU/hqdefault.jpg",
-      "views": 5,
+      "views": 7,
       "likes": 0,
       "parent_title": "Self-Hosted n8n + Local OCR Agent: Replace $500/Mo SaaS",
       "date": "2026-12-05",
