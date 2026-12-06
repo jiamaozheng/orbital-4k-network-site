@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:14:34Z",
+  "generated_at": "2026-12-06T14:14:34Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 185,
-    "shorts": 237,
+    "long_videos": 186,
+    "shorts": 238,
     "mega_movies_and_mixes": 13,
-    "total_public_releases": 422,
+    "total_public_releases": 424,
     "universes": 5,
     "languages": [
       "English",
@@ -403,7 +403,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/aPSqZ_XUYY0",
               "thumb": "https://i.ytimg.com/vi/aPSqZ_XUYY0/hqdefault.jpg",
-              "views": 42,
+              "views": 43,
               "likes": 0
             }
           ],
@@ -426,7 +426,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/JrNibrQk2cg",
               "thumb": "https://i.ytimg.com/vi/JrNibrQk2cg/hqdefault.jpg",
-              "views": 32,
+              "views": 33,
               "likes": 2
             },
             {
@@ -2261,7 +2261,7 @@
               "likes": 1
             }
           ],
-          "views": 130,
+          "views": 132,
           "likes": 1
         },
         {
@@ -2579,7 +2579,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/dBFC2UWMbMA",
             "thumb": "https://i.ytimg.com/vi/dBFC2UWMbMA/hqdefault.jpg",
-            "views": 0,
+            "views": 2,
             "likes": 0
           }
         ],
@@ -2603,7 +2603,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/dBFC2UWMbMA",
               "thumb": "https://i.ytimg.com/vi/dBFC2UWMbMA/hqdefault.jpg",
-              "views": 0,
+              "views": 2,
               "likes": 0
             }
           ],
@@ -2776,36 +2776,59 @@
         "Clinical Science",
         "Healthspan"
       ],
-      "long_count": 8,
-      "shorts_count": 8,
+      "long_count": 9,
+      "shorts_count": 9,
       "mega_count": 0,
-      "total_releases": 16,
+      "total_releases": 18,
       "channel_views": 330,
       "subscribers": 2,
       "hero_video": {
-        "id": "sqw7gCLwHiQ",
-        "title": "Why Silent Inflammation Predicts Mortality Faster Than LDL After 45 (Omega-3 Index & hs-CRP Math)",
+        "id": "TziVbSVg8vM",
+        "title": "Your \"Normal\" ALT Misses Silent Fatty Liver After 45 (GGT, FIB-4 & Reversal Math)",
         "kind": "long",
-        "url": "https://youtu.be/sqw7gCLwHiQ",
-        "thumb": "https://i.ytimg.com/vi/sqw7gCLwHiQ/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/sqw7gCLwHiQ/hqdefault.jpg",
-        "date": "2026-12-03",
-        "duration": "12:54",
+        "url": "https://youtu.be/TziVbSVg8vM",
+        "thumb": "https://i.ytimg.com/vi/TziVbSVg8vM/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/TziVbSVg8vM/hqdefault.jpg",
+        "date": "2026-12-06",
+        "duration": "11:37",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "6n-CbjOwKjw",
+            "id": "cA2ySr0RcUU",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/6n-CbjOwKjw",
-            "thumb": "https://i.ytimg.com/vi/6n-CbjOwKjw/hqdefault.jpg",
-            "views": 2,
+            "url": "https://youtube.com/shorts/cA2ySr0RcUU",
+            "thumb": "https://i.ytimg.com/vi/cA2ySr0RcUU/hqdefault.jpg",
+            "views": 0,
             "likes": 0
           }
         ],
-        "views": 2,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "TziVbSVg8vM",
+          "title": "Your \"Normal\" ALT Misses Silent Fatty Liver After 45 (GGT, FIB-4 & Reversal Math)",
+          "kind": "long",
+          "url": "https://youtu.be/TziVbSVg8vM",
+          "thumb": "https://i.ytimg.com/vi/TziVbSVg8vM/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/TziVbSVg8vM/hqdefault.jpg",
+          "date": "2026-12-06",
+          "duration": "11:37",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "cA2ySr0RcUU",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/cA2ySr0RcUU",
+              "thumb": "https://i.ytimg.com/vi/cA2ySr0RcUU/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "sqw7gCLwHiQ",
           "title": "Why Silent Inflammation Predicts Mortality Faster Than LDL After 45 (Omega-3 Index & hs-CRP Math)",
@@ -3044,8 +3067,8 @@
             "label": "Short",
             "url": "https://youtube.com/shorts/uOspTN1Wi3M",
             "thumb": "https://i.ytimg.com/vi/uOspTN1Wi3M/hqdefault.jpg",
-            "views": 0,
-            "likes": 0
+            "views": 132,
+            "likes": 1
           }
         ],
         "views": 0,
@@ -3068,8 +3091,8 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/uOspTN1Wi3M",
               "thumb": "https://i.ytimg.com/vi/uOspTN1Wi3M/hqdefault.jpg",
-              "views": 0,
-              "likes": 0
+              "views": 132,
+              "likes": 1
             }
           ],
           "views": 0,
@@ -3229,7 +3252,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/w1brqrmakyE",
               "thumb": "https://i.ytimg.com/vi/w1brqrmakyE/hqdefault.jpg",
-              "views": 62,
+              "views": 63,
               "likes": 1
             }
           ],
@@ -3275,11 +3298,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/o99I555tf1o",
               "thumb": "https://i.ytimg.com/vi/o99I555tf1o/hqdefault.jpg",
-              "views": 60,
+              "views": 61,
               "likes": 3
             }
           ],
-          "views": 34,
+          "views": 33,
           "likes": 0
         },
         {
@@ -3298,7 +3321,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/emGDg4LaSOY",
               "thumb": "https://i.ytimg.com/vi/emGDg4LaSOY/hqdefault.jpg",
-              "views": 93,
+              "views": 94,
               "likes": 2
             }
           ],
@@ -3509,7 +3532,7 @@
               "likes": 2
             }
           ],
-          "views": 18,
+          "views": 19,
           "likes": 1
         },
         {
@@ -3551,7 +3574,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/Smenfps5kUw",
               "thumb": "https://i.ytimg.com/vi/Smenfps5kUw/hqdefault.jpg",
-              "views": 186,
+              "views": 187,
               "likes": 1
             }
           ],
@@ -4238,7 +4261,7 @@
             "label": "Short",
             "url": "https://youtube.com/shorts/emGDg4LaSOY",
             "thumb": "https://i.ytimg.com/vi/emGDg4LaSOY/hqdefault.jpg",
-            "views": 93,
+            "views": 94,
             "likes": 2
           }
         ],
@@ -4678,8 +4701,8 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/uOspTN1Wi3M",
           "thumb": "https://i.ytimg.com/vi/uOspTN1Wi3M/hqdefault.jpg",
-          "views": 0,
-          "likes": 0
+          "views": 132,
+          "likes": 1
         }
       ],
       "views": 0,
@@ -4708,7 +4731,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/dBFC2UWMbMA",
           "thumb": "https://i.ytimg.com/vi/dBFC2UWMbMA/hqdefault.jpg",
-          "views": 0,
+          "views": 2,
           "likes": 0
         }
       ],
@@ -4721,6 +4744,36 @@
       "channel_accent": "#f97316",
       "universe": "finance",
       "language": "ZH"
+    },
+    {
+      "id": "TziVbSVg8vM",
+      "title": "Your \"Normal\" ALT Misses Silent Fatty Liver After 45 (GGT, FIB-4 & Reversal Math)",
+      "kind": "long",
+      "url": "https://youtu.be/TziVbSVg8vM",
+      "thumb": "https://i.ytimg.com/vi/TziVbSVg8vM/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/TziVbSVg8vM/hqdefault.jpg",
+      "date": "2026-12-06",
+      "duration": "11:37",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "cA2ySr0RcUU",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/cA2ySr0RcUU",
+          "thumb": "https://i.ytimg.com/vi/cA2ySr0RcUU/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "clearspan_longevity",
+      "channel_handle": "@ClearSpanLongevity",
+      "channel_name": "ClearSpan Longevity",
+      "channel_url": "https://www.youtube.com/@ClearSpanLongevity",
+      "channel_accent": "#14b8a6",
+      "universe": "science",
+      "language": "EN"
     },
     {
       "id": "YJ6_jPo8gK0",
@@ -5342,7 +5395,7 @@
           "likes": 1
         }
       ],
-      "views": 130,
+      "views": 132,
       "likes": 1,
       "channel_slug": "localstack_ai",
       "channel_handle": "@LocalStackAI",
@@ -5351,36 +5404,6 @@
       "channel_accent": "#6366f1",
       "universe": "tech",
       "language": "EN"
-    },
-    {
-      "id": "ghucir8tfqg",
-      "title": "造假22億退市竟反超星巴克？拆解瑞幸咖啡9.9元賣出62%毛利與493億供應鏈印鈔機！",
-      "kind": "long",
-      "url": "https://youtu.be/ghucir8tfqg",
-      "thumb": "https://i.ytimg.com/vi/ghucir8tfqg/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/ghucir8tfqg/hqdefault.jpg",
-      "date": "2026-12-01",
-      "duration": "12:24",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "2mh8TNbAQPA",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/2mh8TNbAQPA",
-          "thumb": "https://i.ytimg.com/vi/2mh8TNbAQPA/hqdefault.jpg",
-          "views": 25,
-          "likes": 1
-        }
-      ],
-      "views": 2,
-      "likes": 0,
-      "channel_slug": "biz_autopsy_zh",
-      "channel_handle": "@BizAutopsy4K",
-      "channel_name": "商業解剖室 BizAutopsy 4K",
-      "channel_url": "https://www.youtube.com/@BizAutopsy4K",
-      "channel_accent": "#f97316",
-      "universe": "finance",
-      "language": "ZH"
     }
   ],
   "featured_shorts": [
@@ -5389,7 +5412,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/dBFC2UWMbMA",
       "thumb": "https://i.ytimg.com/vi/dBFC2UWMbMA/hqdefault.jpg",
-      "views": 0,
+      "views": 2,
       "likes": 0,
       "parent_title": "同樣幫蘋果代工，毛利竟差10倍？拆解台積電59.9%、立訊與富士康6.1%的暴利帳本",
       "date": "2026-12-06",
@@ -5401,12 +5424,28 @@
       "language": "ZH"
     },
     {
+      "id": "cA2ySr0RcUU",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/cA2ySr0RcUU",
+      "thumb": "https://i.ytimg.com/vi/cA2ySr0RcUU/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "Your \"Normal\" ALT Misses Silent Fatty Liver After 45 (GGT, FIB-4 & Reversal Math)",
+      "date": "2026-12-06",
+      "channel_handle": "@ClearSpanLongevity",
+      "channel_name": "ClearSpan Longevity",
+      "channel_url": "https://www.youtube.com/@ClearSpanLongevity",
+      "channel_accent": "#14b8a6",
+      "universe": "science",
+      "language": "EN"
+    },
+    {
       "id": "uOspTN1Wi3M",
       "label": "Short",
       "url": "https://youtube.com/shorts/uOspTN1Wi3M",
       "thumb": "https://i.ytimg.com/vi/uOspTN1Wi3M/hqdefault.jpg",
-      "views": 0,
-      "likes": 0,
+      "views": 132,
+      "likes": 1,
       "parent_title": "【國風戲腔×古詩搖滾 · 1小時無損歌單】戲腔一開頭皮發麻🔥 千古名篇《蘭舟夜》《俠客行》不間斷循環｜讀書工作開車超燃BGM【4K動態MV】",
       "date": "2026-12-06",
       "channel_handle": "@StarIsleMusic4K",
@@ -5647,22 +5686,6 @@
       "channel_accent": "#f59e0b",
       "universe": "music",
       "language": "ZH"
-    },
-    {
-      "id": "aT1N5JTDZ5s",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/aT1N5JTDZ5s",
-      "thumb": "https://i.ytimg.com/vi/aT1N5JTDZ5s/hqdefault.jpg",
-      "views": 7,
-      "likes": 0,
-      "parent_title": "A Quiet Night Inside the Great Library of Alexandria — Calm History for Sleep (4K)",
-      "date": "2026-12-04",
-      "channel_handle": "@QuietCosmos4K",
-      "channel_name": "Quiet Cosmos 4K",
-      "channel_url": "https://www.youtube.com/@QuietCosmos4K",
-      "channel_accent": "#6366f1",
-      "universe": "science",
-      "language": "EN"
     }
   ]
 }
