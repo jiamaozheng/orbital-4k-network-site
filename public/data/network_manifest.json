@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T04:44:39Z",
+  "generated_at": "2026-12-07T06:44:40Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 194,
-    "shorts": 250,
+    "long_videos": 195,
+    "shorts": 251,
     "mega_movies_and_mixes": 13,
-    "total_public_releases": 444,
+    "total_public_releases": 446,
     "universes": 5,
     "languages": [
       "English",
@@ -95,44 +95,41 @@
         "Space Combat",
         "Action"
       ],
-      "long_count": 5,
-      "shorts_count": 11,
+      "long_count": 6,
+      "shorts_count": 12,
       "mega_count": 0,
-      "total_releases": 16,
+      "total_releases": 18,
       "channel_views": 1014,
       "subscribers": 3,
       "hero_video": {
-        "id": "uJGPRPH7pM8",
-        "title": "2 Ships Breach Enceladus's Ice Crust to Wake 10,000 Androids | Enceladus Ice Vault (4K Movie)",
+        "id": "C99MBFkuqe0",
+        "title": "Vol.1 Full 121-Min 4K Sci-Fi Anthology | Space, Orbit & Autonomous AI (Ep01-Ep05)",
         "kind": "long",
-        "url": "https://youtu.be/uJGPRPH7pM8",
-        "thumb": "https://i.ytimg.com/vi/uJGPRPH7pM8/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/uJGPRPH7pM8/hqdefault.jpg",
-        "date": "2026-12-06",
-        "duration": "16:32",
-        "badge": "Ep 05 · 4K Feature",
-        "shorts": [
-          {
-            "id": "NSu6kGCiYao",
-            "label": "Short A",
-            "url": "https://youtube.com/shorts/NSu6kGCiYao",
-            "thumb": "https://i.ytimg.com/vi/NSu6kGCiYao/hqdefault.jpg",
-            "views": 259,
-            "likes": 0
-          },
-          {
-            "id": "YuJh2XGDSn4",
-            "label": "Short B",
-            "url": "https://youtube.com/shorts/YuJh2XGDSn4",
-            "thumb": "https://i.ytimg.com/vi/YuJh2XGDSn4/hqdefault.jpg",
-            "views": 18,
-            "likes": 0
-          }
-        ],
-        "views": 14,
+        "url": "https://youtu.be/C99MBFkuqe0",
+        "thumb": "https://i.ytimg.com/vi/C99MBFkuqe0/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/C99MBFkuqe0/hqdefault.jpg",
+        "date": "2026-12-07",
+        "duration": "2:01:18",
+        "badge": "4K Release",
+        "shorts": [],
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "C99MBFkuqe0",
+          "title": "Vol.1 Full 121-Min 4K Sci-Fi Anthology | Space, Orbit & Autonomous AI (Ep01-Ep05)",
+          "kind": "long",
+          "url": "https://youtu.be/C99MBFkuqe0",
+          "thumb": "https://i.ytimg.com/vi/C99MBFkuqe0/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/C99MBFkuqe0/hqdefault.jpg",
+          "date": "2026-12-07",
+          "duration": "2:01:18",
+          "badge": "4K Release",
+          "shorts": [],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "uJGPRPH7pM8",
           "title": "2 Ships Breach Enceladus's Ice Crust to Wake 10,000 Androids | Enceladus Ice Vault (4K Movie)",
@@ -157,11 +154,19 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/YuJh2XGDSn4",
               "thumb": "https://i.ytimg.com/vi/YuJh2XGDSn4/hqdefault.jpg",
-              "views": 18,
+              "views": 31,
+              "likes": 0
+            },
+            {
+              "id": "3wcjvE8qUU8",
+              "label": "Short C",
+              "url": "https://youtube.com/shorts/3wcjvE8qUU8",
+              "thumb": "https://i.ytimg.com/vi/3wcjvE8qUU8/hqdefault.jpg",
+              "views": 0,
               "likes": 0
             }
           ],
-          "views": 14,
+          "views": 24,
           "likes": 0
         },
         {
@@ -285,7 +290,7 @@
               "likes": 2
             }
           ],
-          "views": 116,
+          "views": 117,
           "likes": 0
         }
       ]
@@ -449,7 +454,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/JrNibrQk2cg",
               "thumb": "https://i.ytimg.com/vi/JrNibrQk2cg/hqdefault.jpg",
-              "views": 34,
+              "views": 35,
               "likes": 2
             },
             {
@@ -496,7 +501,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/kH3e1GTWXpM",
               "thumb": "https://i.ytimg.com/vi/kH3e1GTWXpM/hqdefault.jpg",
-              "views": 186,
+              "views": 187,
               "likes": 1
             },
             {
@@ -761,7 +766,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/hxJg4gKS1cI",
               "thumb": "https://i.ytimg.com/vi/hxJg4gKS1cI/hqdefault.jpg",
-              "views": 175,
+              "views": 176,
               "likes": 4
             },
             {
@@ -777,7 +782,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/N9p1H4Wg470",
               "thumb": "https://i.ytimg.com/vi/N9p1H4Wg470/hqdefault.jpg",
-              "views": 163,
+              "views": 164,
               "likes": 5
             }
           ],
@@ -1538,7 +1543,7 @@
       "shorts_count": 17,
       "mega_count": 0,
       "total_releases": 34,
-      "channel_views": 409,
+      "channel_views": 414,
       "subscribers": 0,
       "hero_video": {
         "id": "woNU0DtRwsQ",
@@ -1987,7 +1992,7 @@
       "shorts_count": 7,
       "mega_count": 0,
       "total_releases": 14,
-      "channel_views": 158,
+      "channel_views": 161,
       "subscribers": 3,
       "hero_video": {
         "id": "6tB1pKSyQwg",
@@ -2224,7 +2229,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/m9s0HdiyibU",
             "thumb": "https://i.ytimg.com/vi/m9s0HdiyibU/hqdefault.jpg",
-            "views": 12,
+            "views": 13,
             "likes": 0
           }
         ],
@@ -2248,7 +2253,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/m9s0HdiyibU",
               "thumb": "https://i.ytimg.com/vi/m9s0HdiyibU/hqdefault.jpg",
-              "views": 12,
+              "views": 13,
               "likes": 0
             }
           ],
@@ -2298,7 +2303,7 @@
               "likes": 1
             }
           ],
-          "views": 132,
+          "views": 133,
           "likes": 1
         },
         {
@@ -2639,11 +2644,11 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/dBFC2UWMbMA",
             "thumb": "https://i.ytimg.com/vi/dBFC2UWMbMA/hqdefault.jpg",
-            "views": 91,
+            "views": 115,
             "likes": 3
           }
         ],
-        "views": 4,
+        "views": 5,
         "likes": 0
       },
       "videos": [
@@ -2663,11 +2668,11 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/dBFC2UWMbMA",
               "thumb": "https://i.ytimg.com/vi/dBFC2UWMbMA/hqdefault.jpg",
-              "views": 91,
+              "views": 115,
               "likes": 3
             }
           ],
-          "views": 4,
+          "views": 5,
           "likes": 0
         },
         {
@@ -2686,7 +2691,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/OwJa5IJBkhg",
               "thumb": "https://i.ytimg.com/vi/OwJa5IJBkhg/hqdefault.jpg",
-              "views": 33,
+              "views": 34,
               "likes": 1
             }
           ],
@@ -2858,7 +2863,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/cA2ySr0RcUU",
             "thumb": "https://i.ytimg.com/vi/cA2ySr0RcUU/hqdefault.jpg",
-            "views": 4,
+            "views": 3,
             "likes": 0
           }
         ],
@@ -2882,7 +2887,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/cA2ySr0RcUU",
               "thumb": "https://i.ytimg.com/vi/cA2ySr0RcUU/hqdefault.jpg",
-              "views": 4,
+              "views": 3,
               "likes": 0
             }
           ],
@@ -3109,7 +3114,7 @@
       "shorts_count": 53,
       "mega_count": 11,
       "total_releases": 106,
-      "channel_views": 10189,
+      "channel_views": 10491,
       "subscribers": 8,
       "hero_video": {
         "id": "99HyMFDzAgY",
@@ -3178,7 +3183,7 @@
               "likes": 1
             }
           ],
-          "views": 3,
+          "views": 8,
           "likes": 0
         },
         {
@@ -3454,7 +3459,7 @@
               "likes": 0
             }
           ],
-          "views": 27,
+          "views": 29,
           "likes": 0
         },
         {
@@ -3542,7 +3547,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/f6UfXM3jYEY",
               "thumb": "https://i.ytimg.com/vi/f6UfXM3jYEY/hqdefault.jpg",
-              "views": 45,
+              "views": 46,
               "likes": 0
             }
           ],
@@ -3634,7 +3639,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/8J_B0jCjjtY",
               "thumb": "https://i.ytimg.com/vi/8J_B0jCjjtY/hqdefault.jpg",
-              "views": 237,
+              "views": 239,
               "likes": 2
             }
           ],
@@ -3938,7 +3943,7 @@
       "shorts_count": 6,
       "mega_count": 0,
       "total_releases": 12,
-      "channel_views": 1406,
+      "channel_views": 1410,
       "subscribers": 1,
       "hero_video": {
         "id": "2ua5GZW7KIQ",
@@ -4053,7 +4058,7 @@
               "likes": 11
             }
           ],
-          "views": 112,
+          "views": 113,
           "likes": 1
         },
         {
@@ -4326,7 +4331,7 @@
       "cadence_en": "Mon–Fri 4 Daily MVs · Sat Cantonese 1-Hr · Sun Guofeng 1-Hr",
       "cadence_zh": "週一至五 4 支 4K MV · 週六粵語 1 小時 · 週日國風 1 小時",
       "total_releases": 106,
-      "channel_views": 10189,
+      "channel_views": 10491,
       "subscribers": 8,
       "top_video": {
         "id": "2F1lAphB5oo",
@@ -4769,6 +4774,27 @@
   ],
   "featured_videos": [
     {
+      "id": "C99MBFkuqe0",
+      "title": "Vol.1 Full 121-Min 4K Sci-Fi Anthology | Space, Orbit & Autonomous AI (Ep01-Ep05)",
+      "kind": "long",
+      "url": "https://youtu.be/C99MBFkuqe0",
+      "thumb": "https://i.ytimg.com/vi/C99MBFkuqe0/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/C99MBFkuqe0/hqdefault.jpg",
+      "date": "2026-12-07",
+      "duration": "2:01:18",
+      "badge": "4K Release",
+      "shorts": [],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "scifi_cinema",
+      "channel_handle": "@CyberOrbitCinema",
+      "channel_name": "Cyber & Orbit Cinema",
+      "channel_url": "https://www.youtube.com/@CyberOrbitCinema",
+      "channel_accent": "#a855f7",
+      "universe": "cinema",
+      "language": "EN"
+    },
+    {
       "id": "9g_ImYKTmfQ",
       "title": "馬斯克壓上 80% 特斯拉營收豪賭：揭開 Fremont 百萬人形機器人產線、5 秒造車與減速器瓶頸算帳",
       "kind": "long",
@@ -4848,7 +4874,7 @@
           "likes": 1
         }
       ],
-      "views": 3,
+      "views": 8,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -4912,11 +4938,19 @@
           "label": "Short B",
           "url": "https://youtube.com/shorts/YuJh2XGDSn4",
           "thumb": "https://i.ytimg.com/vi/YuJh2XGDSn4/hqdefault.jpg",
-          "views": 18,
+          "views": 31,
+          "likes": 0
+        },
+        {
+          "id": "3wcjvE8qUU8",
+          "label": "Short C",
+          "url": "https://youtube.com/shorts/3wcjvE8qUU8",
+          "thumb": "https://i.ytimg.com/vi/3wcjvE8qUU8/hqdefault.jpg",
+          "views": 0,
           "likes": 0
         }
       ],
-      "views": 14,
+      "views": 24,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -5023,11 +5057,11 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/dBFC2UWMbMA",
           "thumb": "https://i.ytimg.com/vi/dBFC2UWMbMA/hqdefault.jpg",
-          "views": 91,
+          "views": 115,
           "likes": 3
         }
       ],
-      "views": 4,
+      "views": 5,
       "likes": 0,
       "channel_slug": "biz_autopsy_zh",
       "channel_handle": "@BizAutopsy4K",
@@ -5053,7 +5087,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/cA2ySr0RcUU",
           "thumb": "https://i.ytimg.com/vi/cA2ySr0RcUU/hqdefault.jpg",
-          "views": 4,
+          "views": 3,
           "likes": 0
         }
       ],
@@ -5143,7 +5177,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/m9s0HdiyibU",
           "thumb": "https://i.ytimg.com/vi/m9s0HdiyibU/hqdefault.jpg",
-          "views": 12,
+          "views": 13,
           "likes": 0
         }
       ],
@@ -5263,7 +5297,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/OwJa5IJBkhg",
           "thumb": "https://i.ytimg.com/vi/OwJa5IJBkhg/hqdefault.jpg",
-          "views": 33,
+          "views": 34,
           "likes": 1
         }
       ],
@@ -5456,36 +5490,6 @@
       "channel_accent": "#f59e0b",
       "universe": "science",
       "language": "EN"
-    },
-    {
-      "id": "lzb_4R3QXO0",
-      "title": "How Two Secret Giants Own Every Travel Site (The $41.7B Booking & Expedia Autopsy)",
-      "kind": "long",
-      "url": "https://youtu.be/lzb_4R3QXO0",
-      "thumb": "https://i.ytimg.com/vi/lzb_4R3QXO0/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/lzb_4R3QXO0/hqdefault.jpg",
-      "date": "2026-12-02",
-      "duration": "13:00",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "O7itq6HYAks",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/O7itq6HYAks",
-          "thumb": "https://i.ytimg.com/vi/O7itq6HYAks/hqdefault.jpg",
-          "views": 6,
-          "likes": 0
-        }
-      ],
-      "views": 4,
-      "likes": 0,
-      "channel_slug": "margin_autopsy",
-      "channel_handle": "@MarginAutopsy4K",
-      "channel_name": "Margin Autopsy",
-      "channel_url": "https://www.youtube.com/@MarginAutopsy4K",
-      "channel_accent": "#ef4444",
-      "universe": "finance",
-      "language": "EN"
     }
   ],
   "featured_shorts": [
@@ -5572,7 +5576,23 @@
       "label": "Short B",
       "url": "https://youtube.com/shorts/YuJh2XGDSn4",
       "thumb": "https://i.ytimg.com/vi/YuJh2XGDSn4/hqdefault.jpg",
-      "views": 18,
+      "views": 31,
+      "likes": 0,
+      "parent_title": "2 Ships Breach Enceladus's Ice Crust to Wake 10,000 Androids | Enceladus Ice Vault (4K Movie)",
+      "date": "2026-12-06",
+      "channel_handle": "@CyberOrbitCinema",
+      "channel_name": "Cyber & Orbit Cinema",
+      "channel_url": "https://www.youtube.com/@CyberOrbitCinema",
+      "channel_accent": "#a855f7",
+      "universe": "cinema",
+      "language": "EN"
+    },
+    {
+      "id": "3wcjvE8qUU8",
+      "label": "Short C",
+      "url": "https://youtube.com/shorts/3wcjvE8qUU8",
+      "thumb": "https://i.ytimg.com/vi/3wcjvE8qUU8/hqdefault.jpg",
+      "views": 0,
       "likes": 0,
       "parent_title": "2 Ships Breach Enceladus's Ice Crust to Wake 10,000 Androids | Enceladus Ice Vault (4K Movie)",
       "date": "2026-12-06",
@@ -5634,7 +5654,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/dBFC2UWMbMA",
       "thumb": "https://i.ytimg.com/vi/dBFC2UWMbMA/hqdefault.jpg",
-      "views": 91,
+      "views": 115,
       "likes": 3,
       "parent_title": "同樣幫蘋果代工，毛利竟差10倍？拆解台積電59.9%、立訊與富士康6.1%的暴利帳本",
       "date": "2026-12-06",
@@ -5650,7 +5670,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/cA2ySr0RcUU",
       "thumb": "https://i.ytimg.com/vi/cA2ySr0RcUU/hqdefault.jpg",
-      "views": 4,
+      "views": 3,
       "likes": 0,
       "parent_title": "Your \"Normal\" ALT Misses Silent Fatty Liver After 45 (GGT, FIB-4 & Reversal Math)",
       "date": "2026-12-06",
@@ -5743,22 +5763,6 @@
       "views": 0,
       "likes": 0,
       "parent_title": "Why $3.5T Merger Talks Split TSLA $410 vs SPCX $132",
-      "date": "2026-12-05",
-      "channel_handle": "@CyberAndOrbit",
-      "channel_name": "Cyber & Orbit",
-      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
-      "channel_accent": "#38bdf8",
-      "universe": "tech",
-      "language": "EN"
-    },
-    {
-      "id": "JJE2v98KvVg",
-      "label": "Short 1",
-      "url": "https://youtube.com/shorts/JJE2v98KvVg",
-      "thumb": "https://i.ytimg.com/vi/JJE2v98KvVg/hqdefault.jpg",
-      "views": 1,
-      "likes": 0,
-      "parent_title": "Why a $3.5T Tesla Deal Could Dilute SpaceX by 50%",
       "date": "2026-12-05",
       "channel_handle": "@CyberAndOrbit",
       "channel_name": "Cyber & Orbit",
