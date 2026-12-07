@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T20:32:42Z",
+  "generated_at": "2026-12-07T20:39:40Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -11,9 +11,9 @@
   "stats": {
     "active_channels": 14,
     "long_videos": 203,
-    "shorts": 254,
+    "shorts": 255,
     "mega_movies_and_mixes": 13,
-    "total_public_releases": 457,
+    "total_public_releases": 458,
     "universes": 5,
     "languages": [
       "English",
@@ -166,7 +166,7 @@
               "likes": 0
             }
           ],
-          "views": 126,
+          "views": 103,
           "likes": 0
         },
         {
@@ -244,7 +244,7 @@
               "likes": 5
             }
           ],
-          "views": 10,
+          "views": 9,
           "likes": 1
         },
         {
@@ -493,11 +493,11 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/yGzdZLSeU0o",
               "thumb": "https://i.ytimg.com/vi/yGzdZLSeU0o/hqdefault.jpg",
-              "views": 81,
+              "views": 82,
               "likes": 0
             }
           ],
-          "views": 11,
+          "views": 12,
           "likes": 0
         },
         {
@@ -536,7 +536,7 @@
               "likes": 0
             }
           ],
-          "views": 18,
+          "views": 17,
           "likes": 0
         },
         {
@@ -610,7 +610,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/DEsd9y73aXY",
               "thumb": "https://i.ytimg.com/vi/DEsd9y73aXY/hqdefault.jpg",
-              "views": 45,
+              "views": 44,
               "likes": 2
             }
           ],
@@ -809,7 +809,7 @@
               "likes": 5
             }
           ],
-          "views": 68,
+          "views": 70,
           "likes": 1
         },
         {
@@ -883,7 +883,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/MDWpygScYr4",
               "thumb": "https://i.ytimg.com/vi/MDWpygScYr4/hqdefault.jpg",
-              "views": 256,
+              "views": 255,
               "likes": 7
             }
           ],
@@ -962,9 +962,9 @@
         "Daily News"
       ],
       "long_count": 55,
-      "shorts_count": 74,
+      "shorts_count": 75,
       "mega_count": 0,
-      "total_releases": 129,
+      "total_releases": 130,
       "channel_views": 24109,
       "subscribers": 39,
       "hero_video": {
@@ -983,7 +983,7 @@
             "label": "Short 1",
             "url": "https://youtube.com/shorts/6YvssXzGxWw",
             "thumb": "https://i.ytimg.com/vi/6YvssXzGxWw/hqdefault.jpg",
-            "views": 32,
+            "views": 29,
             "likes": 0
           }
         ],
@@ -1007,7 +1007,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/6YvssXzGxWw",
               "thumb": "https://i.ytimg.com/vi/6YvssXzGxWw/hqdefault.jpg",
-              "views": 32,
+              "views": 29,
               "likes": 0
             }
           ],
@@ -1044,7 +1044,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/YXhWWnfnJas",
               "thumb": "https://i.ytimg.com/vi/YXhWWnfnJas/hqdefault.jpg",
-              "views": 86,
+              "views": 87,
               "likes": 0
             }
           ],
@@ -2248,7 +2248,7 @@
       "shorts_count": 7,
       "mega_count": 0,
       "total_releases": 14,
-      "channel_views": 896,
+      "channel_views": 887,
       "subscribers": 2,
       "hero_video": {
         "id": "op_EgwyFnq8",
@@ -2628,7 +2628,7 @@
               "likes": 1
             }
           ],
-          "views": 25,
+          "views": 26,
           "likes": 0
         },
         {
@@ -2686,7 +2686,7 @@
       "shorts_count": 7,
       "mega_count": 0,
       "total_releases": 14,
-      "channel_views": 991,
+      "channel_views": 924,
       "subscribers": 2,
       "hero_video": {
         "id": "3L3zueB7CIM",
@@ -3192,7 +3192,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/BWnSjP30OPw",
             "thumb": "https://i.ytimg.com/vi/BWnSjP30OPw/hqdefault.jpg",
-            "views": 69,
+            "views": 71,
             "likes": 0
           }
         ],
@@ -3216,7 +3216,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/BWnSjP30OPw",
               "thumb": "https://i.ytimg.com/vi/BWnSjP30OPw/hqdefault.jpg",
-              "views": 69,
+              "views": 71,
               "likes": 0
             }
           ],
@@ -3285,7 +3285,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/Cs-VvQuMPWs",
               "thumb": "https://i.ytimg.com/vi/Cs-VvQuMPWs/hqdefault.jpg",
-              "views": 59,
+              "views": 69,
               "likes": 1
             }
           ],
@@ -3308,7 +3308,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/uOspTN1Wi3M",
               "thumb": "https://i.ytimg.com/vi/uOspTN1Wi3M/hqdefault.jpg",
-              "views": 271,
+              "views": 272,
               "likes": 1
             }
           ],
@@ -3492,7 +3492,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/CF0EMEU-Sw0",
               "thumb": "https://i.ytimg.com/vi/CF0EMEU-Sw0/hqdefault.jpg",
-              "views": 145,
+              "views": 147,
               "likes": 1
             }
           ],
@@ -4003,8 +4003,8 @@
       "shorts_count": 7,
       "mega_count": 0,
       "total_releases": 14,
-      "channel_views": 1412,
-      "subscribers": 2,
+      "channel_views": 1410,
+      "subscribers": 1,
       "hero_video": {
         "id": "Lr5DUYQkvn4",
         "title": "蘇-15戰機夜空開火擊落波音747：偏航500公里闖進蘇聯核禁區，被克里姆林宮藏匿十年的黑匣子藏著什麼真相？",
@@ -4021,7 +4021,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/HBzPhXpRbAA",
             "thumb": "https://i.ytimg.com/vi/HBzPhXpRbAA/hqdefault.jpg",
-            "views": 572,
+            "views": 573,
             "likes": 6
           }
         ],
@@ -4045,7 +4045,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/HBzPhXpRbAA",
               "thumb": "https://i.ytimg.com/vi/HBzPhXpRbAA/hqdefault.jpg",
-              "views": 572,
+              "views": 573,
               "likes": 6
             }
           ],
@@ -4164,7 +4164,7 @@
               "likes": 5
             }
           ],
-          "views": 20,
+          "views": 21,
           "likes": 0
         },
         {
@@ -4371,7 +4371,7 @@
       "pitch_zh": "機構級 Tesla / SpaceX 每日工程與監管檔案追蹤，搭配每週六美股深度量化解析。",
       "cadence_en": "Daily 08:02 CT + Sat 08:35 CT $TSLA / $SPCX Deep Dive",
       "cadence_zh": "每日 08:02 CT 日更 + 週六 08:35 CT 美股深度研報",
-      "total_releases": 129,
+      "total_releases": 130,
       "channel_views": 24109,
       "subscribers": 39,
       "top_video": {
@@ -4893,7 +4893,7 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/6YvssXzGxWw",
           "thumb": "https://i.ytimg.com/vi/6YvssXzGxWw/hqdefault.jpg",
-          "views": 32,
+          "views": 29,
           "likes": 0
         }
       ],
@@ -5034,7 +5034,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/BWnSjP30OPw",
           "thumb": "https://i.ytimg.com/vi/BWnSjP30OPw/hqdefault.jpg",
-          "views": 69,
+          "views": 71,
           "likes": 0
         }
       ],
@@ -5124,7 +5124,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/HBzPhXpRbAA",
           "thumb": "https://i.ytimg.com/vi/HBzPhXpRbAA/hqdefault.jpg",
-          "views": 572,
+          "views": 573,
           "likes": 6
         }
       ],
@@ -5174,7 +5174,7 @@
           "likes": 0
         }
       ],
-      "views": 126,
+      "views": 103,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -5200,7 +5200,7 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/YXhWWnfnJas",
           "thumb": "https://i.ytimg.com/vi/YXhWWnfnJas/hqdefault.jpg",
-          "views": 86,
+          "views": 87,
           "likes": 0
         }
       ],
@@ -5577,11 +5577,25 @@
   ],
   "featured_shorts": [
     {
+      "id": "pH7UZIUlJLg",
+      "label": "SpaceX Makes More From AI Compute Than Sta",
+      "url": "https://youtube.com/shorts/pH7UZIUlJLg",
+      "thumb": "https://i.ytimg.com/vi/pH7UZIUlJLg/hqdefault.jpg",
+      "parent_title": "SpaceX Makes More From AI Compute Than Starlink?",
+      "date": "2026-12-07",
+      "channel_handle": "@CyberAndOrbit",
+      "channel_name": "Cyber & Orbit",
+      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
+      "channel_accent": "#38bdf8",
+      "universe": "tech",
+      "language": "EN"
+    },
+    {
       "id": "6YvssXzGxWw",
       "label": "Short 1",
       "url": "https://youtube.com/shorts/6YvssXzGxWw",
       "thumb": "https://i.ytimg.com/vi/6YvssXzGxWw/hqdefault.jpg",
-      "views": 32,
+      "views": 29,
       "likes": 0,
       "parent_title": "Tesla & SpaceX Just Killed Their $3.5T Merger",
       "date": "2026-12-07",
@@ -5645,7 +5659,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/BWnSjP30OPw",
       "thumb": "https://i.ytimg.com/vi/BWnSjP30OPw/hqdefault.jpg",
-      "views": 69,
+      "views": 71,
       "likes": 0,
       "parent_title": "絕美催淚國風心碎大作：琵琶聲斷相思局【青鸞 Qingluan】《琴心斷》『誰撥朱弦斷舊盟，孤燈影裏恨難平』【4K動態歌詞MV】",
       "date": "2026-12-07",
@@ -5693,7 +5707,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/Cs-VvQuMPWs",
       "thumb": "https://i.ytimg.com/vi/Cs-VvQuMPWs/hqdefault.jpg",
-      "views": 59,
+      "views": 69,
       "likes": 1,
       "parent_title": "塞下秋來萬里霜 震撼滄桑煙嗓搖滾！【沈墨 Shen Mo】《漁家傲·秋思》『濁酒一杯家萬里』【4K動態歌詞MV】",
       "date": "2026-12-07",
@@ -5709,7 +5723,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/HBzPhXpRbAA",
       "thumb": "https://i.ytimg.com/vi/HBzPhXpRbAA/hqdefault.jpg",
-      "views": 572,
+      "views": 573,
       "likes": 6,
       "parent_title": "蘇-15戰機夜空開火擊落波音747：偏航500公里闖進蘇聯核禁區，被克里姆林宮藏匿十年的黑匣子藏著什麼真相？",
       "date": "2026-12-07",
@@ -5801,7 +5815,7 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/YXhWWnfnJas",
       "thumb": "https://i.ytimg.com/vi/YXhWWnfnJas/hqdefault.jpg",
-      "views": 86,
+      "views": 87,
       "likes": 0,
       "parent_title": "SpaceX's $105B Unlock Meets the China CFIUS Wall",
       "date": "2026-12-06",
@@ -5843,22 +5857,6 @@
       "channel_accent": "#f97316",
       "universe": "finance",
       "language": "ZH"
-    },
-    {
-      "id": "cA2ySr0RcUU",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/cA2ySr0RcUU",
-      "thumb": "https://i.ytimg.com/vi/cA2ySr0RcUU/hqdefault.jpg",
-      "views": 9,
-      "likes": 0,
-      "parent_title": "Your \"Normal\" ALT Misses Silent Fatty Liver After 45 (GGT, FIB-4 & Reversal Math)",
-      "date": "2026-12-06",
-      "channel_handle": "@ClearSpanLongevity",
-      "channel_name": "ClearSpan Longevity",
-      "channel_url": "https://www.youtube.com/@ClearSpanLongevity",
-      "channel_accent": "#14b8a6",
-      "universe": "science",
-      "language": "EN"
     }
   ]
 }
