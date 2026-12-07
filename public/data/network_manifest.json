@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T20:54:39Z",
+  "generated_at": "2026-12-07T21:29:49Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -45,8 +45,8 @@
       "id": "tech",
       "name_en": "Frontier Tech & AI",
       "name_zh": "前沿科技與 AI 實戰",
-      "desc_en": "Daily Tesla & SpaceX engineering briefings, satellite telemetry & self-hosted local AI automation.",
-      "desc_zh": "每日 Tesla / SpaceX 硬核工程與星艦追蹤，搭配本地開源 AI 與自動化工作流實測。",
+      "desc_en": "3x/week Tesla & SpaceX engineering deep-dives, satellite telemetry & self-hosted local AI automation.",
+      "desc_zh": "每週三更 Tesla / SpaceX 硬核工程與星艦追蹤，搭配本地開源 AI 與自動化工作流實測。",
       "accent": "#38bdf8",
       "icon": "🚀"
     },
@@ -112,7 +112,7 @@
         "duration": "2:01:18",
         "badge": "4K Release",
         "shorts": [],
-        "views": 6,
+        "views": 8,
         "likes": 0
       },
       "videos": [
@@ -127,7 +127,7 @@
           "duration": "2:01:18",
           "badge": "4K Release",
           "shorts": [],
-          "views": 6,
+          "views": 8,
           "likes": 0
         },
         {
@@ -610,7 +610,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/DEsd9y73aXY",
               "thumb": "https://i.ytimg.com/vi/DEsd9y73aXY/hqdefault.jpg",
-              "views": 44,
+              "views": 45,
               "likes": 2
             }
           ],
@@ -938,8 +938,8 @@
       "youtube_url": "https://www.youtube.com/@CyberAndOrbit",
       "universe": "tech",
       "language": "EN",
-      "language_label_en": "English · Daily 4K Briefing",
-      "language_label_zh": "英語 · 每日 4K 科技簡報",
+      "language_label_en": "English · 3x/Wk 4K Briefing",
+      "language_label_zh": "英語 · 每週三更 4K 科技深析",
       "accent": "#38bdf8",
       "cadence_en": "Daily 08:02 CT + Sat 08:35 CT $TSLA / $SPCX Deep Dive",
       "cadence_zh": "每日 08:02 CT 日更 + 週六 08:35 CT 美股深度研報",
@@ -953,13 +953,13 @@
         7
       ],
       "schedule_time_cst": "08:02 CT",
-      "pitch_en": "Institutional-grade daily briefings on SpaceX Starship, Tesla FSD/Robotaxi, Starlink FCC filings & weekly market telemetry.",
-      "pitch_zh": "機構級 Tesla / SpaceX 每日工程與監管檔案追蹤，搭配每週六美股深度量化解析。",
+      "pitch_en": "Institutional-grade Mon/Wed engineering briefings on SpaceX Starship, Tesla FSD/Robotaxi & Starlink FCC filings, plus Sat market telemetry.",
+      "pitch_zh": "每週一／三機構級 Tesla、SpaceX 與星鏈工程監管深度簡報，搭配每週六美股量化研報。",
       "tags": [
         "Tesla",
         "SpaceX",
         "Starship",
-        "Daily News"
+        "Deep Dive"
       ],
       "long_count": 55,
       "shorts_count": 75,
@@ -1025,7 +1025,7 @@
           "duration": "13:39",
           "badge": "4K Release",
           "shorts": [],
-          "views": 1,
+          "views": 2,
           "likes": 0
         },
         {
@@ -1044,7 +1044,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/YXhWWnfnJas",
               "thumb": "https://i.ytimg.com/vi/YXhWWnfnJas/hqdefault.jpg",
-              "views": 86,
+              "views": 87,
               "likes": 0
             }
           ],
@@ -2628,7 +2628,7 @@
               "likes": 1
             }
           ],
-          "views": 25,
+          "views": 26,
           "likes": 0
         },
         {
@@ -3239,7 +3239,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/FhuY42Ivrwg",
               "thumb": "https://i.ytimg.com/vi/FhuY42Ivrwg/hqdefault.jpg",
-              "views": 114,
+              "views": 129,
               "likes": 2
             }
           ],
@@ -3285,7 +3285,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/Cs-VvQuMPWs",
               "thumb": "https://i.ytimg.com/vi/Cs-VvQuMPWs/hqdefault.jpg",
-              "views": 68,
+              "views": 71,
               "likes": 1
             }
           ],
@@ -3492,7 +3492,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/CF0EMEU-Sw0",
               "thumb": "https://i.ytimg.com/vi/CF0EMEU-Sw0/hqdefault.jpg",
-              "views": 149,
+              "views": 145,
               "likes": 1
             }
           ],
@@ -4021,7 +4021,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/HBzPhXpRbAA",
             "thumb": "https://i.ytimg.com/vi/HBzPhXpRbAA/hqdefault.jpg",
-            "views": 583,
+            "views": 572,
             "likes": 6
           }
         ],
@@ -4045,7 +4045,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/HBzPhXpRbAA",
               "thumb": "https://i.ytimg.com/vi/HBzPhXpRbAA/hqdefault.jpg",
-              "views": 583,
+              "views": 572,
               "likes": 6
             }
           ],
@@ -4365,10 +4365,10 @@
       "universe": "tech",
       "accent": "#38bdf8",
       "language": "EN",
-      "language_label_en": "English · Daily 4K Briefing",
-      "language_label_zh": "英語 · 每日 4K 科技簡報",
-      "pitch_en": "Institutional-grade daily briefings on SpaceX Starship, Tesla FSD/Robotaxi, Starlink FCC filings & weekly market telemetry.",
-      "pitch_zh": "機構級 Tesla / SpaceX 每日工程與監管檔案追蹤，搭配每週六美股深度量化解析。",
+      "language_label_en": "English · 3x/Wk 4K Briefing",
+      "language_label_zh": "英語 · 每週三更 4K 科技深析",
+      "pitch_en": "Institutional-grade Mon/Wed engineering briefings on SpaceX Starship, Tesla FSD/Robotaxi & Starlink FCC filings, plus Sat market telemetry.",
+      "pitch_zh": "每週一／三機構級 Tesla、SpaceX 與星鏈工程監管深度簡報，搭配每週六美股量化研報。",
       "cadence_en": "Daily 08:02 CT + Sat 08:35 CT $TSLA / $SPCX Deep Dive",
       "cadence_zh": "每日 08:02 CT 日更 + 週六 08:35 CT 美股深度研報",
       "total_releases": 130,
@@ -4867,7 +4867,7 @@
       "duration": "2:01:18",
       "badge": "4K Release",
       "shorts": [],
-      "views": 6,
+      "views": 8,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -4918,7 +4918,7 @@
       "duration": "13:39",
       "badge": "4K Release",
       "shorts": [],
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "channel_slug": "cyber_orbit",
       "channel_handle": "@CyberAndOrbit",
@@ -5064,7 +5064,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/FhuY42Ivrwg",
           "thumb": "https://i.ytimg.com/vi/FhuY42Ivrwg/hqdefault.jpg",
-          "views": 114,
+          "views": 129,
           "likes": 2
         }
       ],
@@ -5124,7 +5124,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/HBzPhXpRbAA",
           "thumb": "https://i.ytimg.com/vi/HBzPhXpRbAA/hqdefault.jpg",
-          "views": 583,
+          "views": 572,
           "likes": 6
         }
       ],
@@ -5200,7 +5200,7 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/YXhWWnfnJas",
           "thumb": "https://i.ytimg.com/vi/YXhWWnfnJas/hqdefault.jpg",
-          "views": 86,
+          "views": 87,
           "likes": 0
         }
       ],
@@ -5675,7 +5675,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/FhuY42Ivrwg",
       "thumb": "https://i.ytimg.com/vi/FhuY42Ivrwg/hqdefault.jpg",
-      "views": 114,
+      "views": 129,
       "likes": 2,
       "parent_title": "90年代經典港風粵語催淚情歌【蘇晚 Su Wan】《深宵雨照》『雨夜銅鑼灣街頭 霓虹燈影伴隨色士風訴說無盡心酸』【4K動態歌詞MV】",
       "date": "2026-12-07",
@@ -5707,7 +5707,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/Cs-VvQuMPWs",
       "thumb": "https://i.ytimg.com/vi/Cs-VvQuMPWs/hqdefault.jpg",
-      "views": 68,
+      "views": 71,
       "likes": 1,
       "parent_title": "塞下秋來萬里霜 震撼滄桑煙嗓搖滾！【沈墨 Shen Mo】《漁家傲·秋思》『濁酒一杯家萬里』【4K動態歌詞MV】",
       "date": "2026-12-07",
@@ -5723,7 +5723,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/HBzPhXpRbAA",
       "thumb": "https://i.ytimg.com/vi/HBzPhXpRbAA/hqdefault.jpg",
-      "views": 583,
+      "views": 572,
       "likes": 6,
       "parent_title": "蘇-15戰機夜空開火擊落波音747：偏航500公里闖進蘇聯核禁區，被克里姆林宮藏匿十年的黑匣子藏著什麼真相？",
       "date": "2026-12-07",
@@ -5815,7 +5815,7 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/YXhWWnfnJas",
       "thumb": "https://i.ytimg.com/vi/YXhWWnfnJas/hqdefault.jpg",
-      "views": 86,
+      "views": 87,
       "likes": 0,
       "parent_title": "SpaceX's $105B Unlock Meets the China CFIUS Wall",
       "date": "2026-12-06",

@@ -30,8 +30,8 @@
       "id": "tech",
       "name_en": "Frontier Tech & AI",
       "name_zh": "前沿科技與 AI 實戰",
-      "desc_en": "Daily Tesla & SpaceX engineering briefings, satellite telemetry & self-hosted local AI automation.",
-      "desc_zh": "每日 Tesla / SpaceX 硬核工程與星艦追蹤，搭配本地開源 AI 與自動化工作流實測。",
+      "desc_en": "3x/week Tesla & SpaceX engineering deep-dives, satellite telemetry & self-hosted local AI automation.",
+      "desc_zh": "每週三更 Tesla / SpaceX 硬核工程與星艦追蹤，搭配本地開源 AI 與自動化工作流實測。",
       "accent": "#38bdf8",
       "icon": "🚀"
     },
@@ -86,16 +86,16 @@
     "cyber_orbit": {
       "universe": "tech",
       "language": "EN",
-      "language_label_en": "English · Daily 4K Briefing",
-      "language_label_zh": "英語 · 每日 4K 科技簡報",
+      "language_label_en": "English · 3x/Wk 4K Briefing",
+      "language_label_zh": "英語 · 每週三更 4K 科技深析",
       "accent": "#38bdf8",
       "cadence_en": "Mon / Wed 08:02 CT Deep News + Sat 08:35 CT $TSLA / $SPCX Deep Dive",
       "cadence_zh": "每週一 / 三 08:02 CT 深度簡報 + 週六 08:35 CT 美股深度研報",
       "schedule_dows": [1, 3, 6],
       "schedule_time_cst": "08:02 CT",
-      "pitch_en": "Institutional-grade daily briefings on SpaceX Starship, Tesla FSD/Robotaxi, Starlink FCC filings & weekly market telemetry.",
-      "pitch_zh": "機構級 Tesla / SpaceX 每日工程與監管檔案追蹤，搭配每週六美股深度量化解析。",
-      "tags": ["Tesla", "SpaceX", "Starship", "Daily News"]
+      "pitch_en": "Institutional-grade Mon/Wed engineering briefings on SpaceX Starship, Tesla FSD/Robotaxi & Starlink FCC filings, plus Sat market telemetry.",
+      "pitch_zh": "每週一／三機構級 Tesla、SpaceX 與星鏈工程監管深度簡報，搭配每週六美股量化研報。",
+      "tags": ["Tesla", "SpaceX", "Starship", "Deep Dive"]
     },
     "localstack_ai": {
       "universe": "tech",
