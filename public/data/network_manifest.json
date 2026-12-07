@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T21:29:49Z",
+  "generated_at": "2026-12-07T21:37:32Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -941,16 +941,12 @@
       "language_label_en": "English · 3x/Wk 4K Briefing",
       "language_label_zh": "英語 · 每週三更 4K 科技深析",
       "accent": "#38bdf8",
-      "cadence_en": "Daily 08:02 CT + Sat 08:35 CT $TSLA / $SPCX Deep Dive",
-      "cadence_zh": "每日 08:02 CT 日更 + 週六 08:35 CT 美股深度研報",
+      "cadence_en": "Mon / Wed 08:02 CT Deep News + Sat 08:35 CT $TSLA / $SPCX Deep Dive",
+      "cadence_zh": "每週一 / 三 08:02 CT 深度簡報 + 週六 08:35 CT 美股深度研報",
       "schedule_dows": [
         1,
-        2,
         3,
-        4,
-        5,
-        6,
-        7
+        6
       ],
       "schedule_time_cst": "08:02 CT",
       "pitch_en": "Institutional-grade Mon/Wed engineering briefings on SpaceX Starship, Tesla FSD/Robotaxi & Starlink FCC filings, plus Sat market telemetry.",
@@ -976,7 +972,7 @@
         "thumb_fallback": "https://i.ytimg.com/vi/p6uxyy-AeFo/hqdefault.jpg",
         "date": "2026-12-07",
         "duration": "15:29",
-        "badge": "Daily 4K Briefing",
+        "badge": "4K Deep Briefing",
         "shorts": [
           {
             "id": "6YvssXzGxWw",
@@ -1000,7 +996,7 @@
           "thumb_fallback": "https://i.ytimg.com/vi/p6uxyy-AeFo/hqdefault.jpg",
           "date": "2026-12-07",
           "duration": "15:29",
-          "badge": "Daily 4K Briefing",
+          "badge": "4K Deep Briefing",
           "shorts": [
             {
               "id": "6YvssXzGxWw",
@@ -1037,7 +1033,7 @@
           "thumb_fallback": "https://i.ytimg.com/vi/QMwSb30J7Rc/hqdefault.jpg",
           "date": "2026-12-06",
           "duration": "16:09",
-          "badge": "Daily 4K Briefing",
+          "badge": "4K Deep Briefing",
           "shorts": [
             {
               "id": "YXhWWnfnJas",
@@ -1097,7 +1093,7 @@
           "thumb_fallback": "https://i.ytimg.com/vi/oBl-1GqMGKU/hqdefault.jpg",
           "date": "2026-12-05",
           "duration": "14:16",
-          "badge": "Daily 4K Briefing",
+          "badge": "4K Deep Briefing",
           "shorts": [
             {
               "id": "JJE2v98KvVg",
@@ -1120,7 +1116,7 @@
           "thumb_fallback": "https://i.ytimg.com/vi/UFJkHkt2TeQ/hqdefault.jpg",
           "date": "2026-12-04",
           "duration": "13:18",
-          "badge": "Daily 4K Briefing",
+          "badge": "4K Deep Briefing",
           "shorts": [
             {
               "id": "ah4fY5zntno",
@@ -1143,7 +1139,7 @@
           "thumb_fallback": "https://i.ytimg.com/vi/GU54jhkaqBw/hqdefault.jpg",
           "date": "2026-12-03",
           "duration": "16:00",
-          "badge": "Daily 4K Briefing",
+          "badge": "4K Deep Briefing",
           "shorts": [
             {
               "id": "AEHy9-11WIo",
@@ -1166,7 +1162,7 @@
           "thumb_fallback": "https://i.ytimg.com/vi/Ji8WMG5u1tQ/hqdefault.jpg",
           "date": "2026-12-02",
           "duration": "12:29",
-          "badge": "Daily 4K Briefing",
+          "badge": "4K Deep Briefing",
           "shorts": [
             {
               "id": "tTkjLPshU84",
@@ -1189,7 +1185,7 @@
           "thumb_fallback": "https://i.ytimg.com/vi/wlundV-ybBg/hqdefault.jpg",
           "date": "2026-12-01",
           "duration": "13:38",
-          "badge": "Daily 4K Briefing",
+          "badge": "4K Deep Briefing",
           "shorts": [
             {
               "id": "-20UvXDVLUc",
@@ -1212,7 +1208,7 @@
           "thumb_fallback": "https://i.ytimg.com/vi/RIyJz0bj63E/hqdefault.jpg",
           "date": "2026-11-30",
           "duration": "13:05",
-          "badge": "Daily 4K Briefing",
+          "badge": "4K Deep Briefing",
           "shorts": [
             {
               "id": "GGAtaDVdm9o",
@@ -1235,7 +1231,7 @@
           "thumb_fallback": "https://i.ytimg.com/vi/AFiSE2RbUrk/hqdefault.jpg",
           "date": "2026-11-29",
           "duration": "15:03",
-          "badge": "Daily 4K Briefing",
+          "badge": "4K Deep Briefing",
           "shorts": [
             {
               "id": "1QN1fs5zMHE",
@@ -1281,7 +1277,7 @@
           "thumb_fallback": "https://i.ytimg.com/vi/CW4ujMHX9JM/hqdefault.jpg",
           "date": "2026-11-28",
           "duration": "14:39",
-          "badge": "Daily 4K Briefing",
+          "badge": "4K Deep Briefing",
           "shorts": [
             {
               "id": "bd56wQWRDgY",
@@ -1304,7 +1300,7 @@
           "thumb_fallback": "https://i.ytimg.com/vi/ujsRoVg6zFk/hqdefault.jpg",
           "date": "2026-11-27",
           "duration": "16:25",
-          "badge": "Daily 4K Briefing",
+          "badge": "4K Deep Briefing",
           "shorts": [
             {
               "id": "6Y6sey-de8o",
@@ -1327,7 +1323,7 @@
           "thumb_fallback": "https://i.ytimg.com/vi/4Nrczt19yxc/hqdefault.jpg",
           "date": "2026-11-26",
           "duration": "18:42",
-          "badge": "Daily 4K Briefing",
+          "badge": "4K Deep Briefing",
           "shorts": [
             {
               "id": "8dtt4ZKUn9w",
@@ -1350,7 +1346,7 @@
           "thumb_fallback": "https://i.ytimg.com/vi/g4kG9OZiu3U/hqdefault.jpg",
           "date": "2026-11-25",
           "duration": "15:12",
-          "badge": "Daily 4K Briefing",
+          "badge": "4K Deep Briefing",
           "shorts": [
             {
               "id": "BJmmWnctRgk",
@@ -1373,7 +1369,7 @@
           "thumb_fallback": "https://i.ytimg.com/vi/4xobLX3bOg4/hqdefault.jpg",
           "date": "2026-11-24",
           "duration": "13:38",
-          "badge": "Daily 4K Briefing",
+          "badge": "4K Deep Briefing",
           "shorts": [
             {
               "id": "jP1ew7fY_Tk",
@@ -1396,7 +1392,7 @@
           "thumb_fallback": "https://i.ytimg.com/vi/Eq-dXZP5jWg/hqdefault.jpg",
           "date": "2026-11-23",
           "duration": "12:26",
-          "badge": "Daily 4K Briefing",
+          "badge": "4K Deep Briefing",
           "shorts": [
             {
               "id": "AmPZNWzQCkE",
@@ -1419,7 +1415,7 @@
           "thumb_fallback": "https://i.ytimg.com/vi/wWEQzCrpu9g/hqdefault.jpg",
           "date": "2026-11-23",
           "duration": "13:46",
-          "badge": "Daily 4K Briefing",
+          "badge": "4K Deep Briefing",
           "shorts": [
             {
               "id": "D_IIDhZIzwg",
@@ -1442,7 +1438,7 @@
           "thumb_fallback": "https://i.ytimg.com/vi/hDLuRGtyU4g/hqdefault.jpg",
           "date": "2026-11-22",
           "duration": "11:09",
-          "badge": "Daily 4K Briefing",
+          "badge": "4K Deep Briefing",
           "shorts": [
             {
               "id": "c0M9DrbXhNg",
@@ -1465,7 +1461,7 @@
           "thumb_fallback": "https://i.ytimg.com/vi/gw-lITPohZQ/hqdefault.jpg",
           "date": "2026-11-21",
           "duration": "14:03",
-          "badge": "Daily 4K Briefing",
+          "badge": "4K Deep Briefing",
           "shorts": [
             {
               "id": "y0s2aACtmvs",
@@ -1511,7 +1507,7 @@
           "thumb_fallback": "https://i.ytimg.com/vi/_Ph8brqa_hA/hqdefault.jpg",
           "date": "2026-11-21",
           "duration": "10:27",
-          "badge": "Daily 4K Briefing",
+          "badge": "4K Deep Briefing",
           "shorts": [
             {
               "id": "QPivZyUDodw",
@@ -4369,8 +4365,8 @@
       "language_label_zh": "英語 · 每週三更 4K 科技深析",
       "pitch_en": "Institutional-grade Mon/Wed engineering briefings on SpaceX Starship, Tesla FSD/Robotaxi & Starlink FCC filings, plus Sat market telemetry.",
       "pitch_zh": "每週一／三機構級 Tesla、SpaceX 與星鏈工程監管深度簡報，搭配每週六美股量化研報。",
-      "cadence_en": "Daily 08:02 CT + Sat 08:35 CT $TSLA / $SPCX Deep Dive",
-      "cadence_zh": "每日 08:02 CT 日更 + 週六 08:35 CT 美股深度研報",
+      "cadence_en": "Mon / Wed 08:02 CT Deep News + Sat 08:35 CT $TSLA / $SPCX Deep Dive",
+      "cadence_zh": "每週一 / 三 08:02 CT 深度簡報 + 週六 08:35 CT 美股深度研報",
       "total_releases": 130,
       "channel_views": 24109,
       "subscribers": 39,
@@ -4383,7 +4379,7 @@
         "thumb_fallback": "https://i.ytimg.com/vi/Brm-zfjSBBw/hqdefault.jpg",
         "date": "2026-11-10",
         "duration": "15:30",
-        "badge": "Daily 4K Briefing",
+        "badge": "4K Deep Briefing",
         "shorts": [
           {
             "id": "fL-staWRtcs",
@@ -4551,7 +4547,7 @@
       "thumb_fallback": "https://i.ytimg.com/vi/Brm-zfjSBBw/hqdefault.jpg",
       "date": "2026-11-10",
       "duration": "15:30",
-      "badge": "Daily 4K Briefing",
+      "badge": "4K Deep Briefing",
       "shorts": [
         {
           "id": "fL-staWRtcs",
@@ -4582,7 +4578,7 @@
       "thumb_fallback": "https://i.ytimg.com/vi/2CJ7Wwid2bo/hqdefault.jpg",
       "date": "2026-11-20",
       "duration": "9:37",
-      "badge": "Daily 4K Briefing",
+      "badge": "4K Deep Briefing",
       "shorts": [
         {
           "id": "EJSkRivK9CE",
@@ -4886,7 +4882,7 @@
       "thumb_fallback": "https://i.ytimg.com/vi/p6uxyy-AeFo/hqdefault.jpg",
       "date": "2026-12-07",
       "duration": "15:29",
-      "badge": "Daily 4K Briefing",
+      "badge": "4K Deep Briefing",
       "shorts": [
         {
           "id": "6YvssXzGxWw",
@@ -5193,7 +5189,7 @@
       "thumb_fallback": "https://i.ytimg.com/vi/QMwSb30J7Rc/hqdefault.jpg",
       "date": "2026-12-06",
       "duration": "16:09",
-      "badge": "Daily 4K Briefing",
+      "badge": "4K Deep Briefing",
       "shorts": [
         {
           "id": "YXhWWnfnJas",
