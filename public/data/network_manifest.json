@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T20:03:39Z",
+  "generated_at": "2026-12-07T20:17:42Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 201,
-    "shorts": 253,
+    "long_videos": 202,
+    "shorts": 254,
     "mega_movies_and_mixes": 13,
-    "total_public_releases": 454,
+    "total_public_releases": 456,
     "universes": 5,
     "languages": [
       "English",
@@ -323,10 +323,10 @@
         "Mega-Movies",
         "中文原聲"
       ],
-      "long_count": 15,
-      "shorts_count": 41,
+      "long_count": 16,
+      "shorts_count": 42,
       "mega_count": 2,
-      "total_releases": 56,
+      "total_releases": 58,
       "channel_views": 5454,
       "subscribers": 7,
       "hero_video": {
@@ -400,6 +400,29 @@
           "likes": 2
         },
         {
+          "id": "yBMdCskvgaA",
+          "title": "紫金帝桥护法嘲笑三印剑修？林玄助清寒小雪晋升九星双帝，率三界联军决战星海古帝破九星轮！｜《凡尘断剑录》【第14集】4K",
+          "kind": "long",
+          "url": "https://youtu.be/yBMdCskvgaA",
+          "thumb": "https://i.ytimg.com/vi/yBMdCskvgaA/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/yBMdCskvgaA/hqdefault.jpg",
+          "date": "",
+          "duration": "10:59",
+          "badge": "第14集 · 4K 仙俠",
+          "shorts": [
+            {
+              "id": "S0PTHVnYLMM",
+              "label": "Short A",
+              "url": "https://youtube.com/shorts/S0PTHVnYLMM",
+              "thumb": "https://i.ytimg.com/vi/S0PTHVnYLMM/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
+        {
           "id": "R97rWdeNnDc",
           "title": "《凡尘断剑录》【第13集】万象星渊青莲护法嘲笑下界新剑？林玄携清寒小雪晋升青莲双帝，联手剑圣决战青莲剑尊破万象莲轮！4K中文原声修仙爽剧",
           "kind": "long",
@@ -462,7 +485,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/TJ_sBblFfj4",
               "thumb": "https://i.ytimg.com/vi/TJ_sBblFfj4/hqdefault.jpg",
-              "views": 205,
+              "views": 204,
               "likes": 1
             },
             {
@@ -474,7 +497,7 @@
               "likes": 0
             }
           ],
-          "views": 11,
+          "views": 12,
           "likes": 0
         },
         {
@@ -513,7 +536,7 @@
               "likes": 0
             }
           ],
-          "views": 18,
+          "views": 17,
           "likes": 0
         },
         {
@@ -587,7 +610,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/DEsd9y73aXY",
               "thumb": "https://i.ytimg.com/vi/DEsd9y73aXY/hqdefault.jpg",
-              "views": 45,
+              "views": 44,
               "likes": 2
             }
           ],
@@ -786,7 +809,7 @@
               "likes": 5
             }
           ],
-          "views": 67,
+          "views": 68,
           "likes": 1
         },
         {
@@ -960,7 +983,7 @@
             "label": "Short 1",
             "url": "https://youtube.com/shorts/6YvssXzGxWw",
             "thumb": "https://i.ytimg.com/vi/6YvssXzGxWw/hqdefault.jpg",
-            "views": 29,
+            "views": 32,
             "likes": 0
           }
         ],
@@ -984,7 +1007,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/6YvssXzGxWw",
               "thumb": "https://i.ytimg.com/vi/6YvssXzGxWw/hqdefault.jpg",
-              "views": 29,
+              "views": 32,
               "likes": 0
             }
           ],
@@ -1007,7 +1030,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/YXhWWnfnJas",
               "thumb": "https://i.ytimg.com/vi/YXhWWnfnJas/hqdefault.jpg",
-              "views": 85,
+              "views": 86,
               "likes": 0
             }
           ],
@@ -3178,7 +3201,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/BWnSjP30OPw",
             "thumb": "https://i.ytimg.com/vi/BWnSjP30OPw/hqdefault.jpg",
-            "views": 55,
+            "views": 69,
             "likes": 0
           }
         ],
@@ -3202,7 +3225,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/BWnSjP30OPw",
               "thumb": "https://i.ytimg.com/vi/BWnSjP30OPw/hqdefault.jpg",
-              "views": 55,
+              "views": 69,
               "likes": 0
             }
           ],
@@ -3225,7 +3248,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/FhuY42Ivrwg",
               "thumb": "https://i.ytimg.com/vi/FhuY42Ivrwg/hqdefault.jpg",
-              "views": 116,
+              "views": 126,
               "likes": 2
             }
           ],
@@ -3248,7 +3271,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/SZi_6J-PNlw",
               "thumb": "https://i.ytimg.com/vi/SZi_6J-PNlw/hqdefault.jpg",
-              "views": 105,
+              "views": 93,
               "likes": 1
             }
           ],
@@ -3271,7 +3294,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/Cs-VvQuMPWs",
               "thumb": "https://i.ytimg.com/vi/Cs-VvQuMPWs/hqdefault.jpg",
-              "views": 59,
+              "views": 57,
               "likes": 1
             }
           ],
@@ -3298,7 +3321,7 @@
               "likes": 1
             }
           ],
-          "views": 2,
+          "views": 3,
           "likes": 0
         },
         {
@@ -3340,7 +3363,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/A_jMvN0dg9U",
               "thumb": "https://i.ytimg.com/vi/A_jMvN0dg9U/hqdefault.jpg",
-              "views": 61,
+              "views": 63,
               "likes": 0
             }
           ],
@@ -3478,7 +3501,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/CF0EMEU-Sw0",
               "thumb": "https://i.ytimg.com/vi/CF0EMEU-Sw0/hqdefault.jpg",
-              "views": 145,
+              "views": 147,
               "likes": 1
             }
           ],
@@ -3643,7 +3666,7 @@
               "likes": 0
             }
           ],
-          "views": 53,
+          "views": 52,
           "likes": 1
         },
         {
@@ -3731,7 +3754,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/8J_B0jCjjtY",
               "thumb": "https://i.ytimg.com/vi/8J_B0jCjjtY/hqdefault.jpg",
-              "views": 239,
+              "views": 241,
               "likes": 2
             }
           ],
@@ -4007,11 +4030,11 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/HBzPhXpRbAA",
             "thumb": "https://i.ytimg.com/vi/HBzPhXpRbAA/hqdefault.jpg",
-            "views": 572,
+            "views": 573,
             "likes": 6
           }
         ],
-        "views": 2,
+        "views": 1,
         "likes": 0
       },
       "videos": [
@@ -4031,11 +4054,11 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/HBzPhXpRbAA",
               "thumb": "https://i.ytimg.com/vi/HBzPhXpRbAA/hqdefault.jpg",
-              "views": 572,
+              "views": 573,
               "likes": 6
             }
           ],
-          "views": 2,
+          "views": 1,
           "likes": 0
         },
         {
@@ -4173,7 +4196,7 @@
               "likes": 0
             }
           ],
-          "views": 140,
+          "views": 141,
           "likes": 0
         }
       ]
@@ -4441,7 +4464,7 @@
       "pitch_zh": "連載原創 4K 東方修仙史詩《凡塵斷劍錄》，每五集推出 40+ 分鐘無縫大電影合輯。",
       "cadence_en": "Mon–Fri · 11:00 CT · Daily 4K Episode + 5-Ep Mega-Movies",
       "cadence_zh": "週一至週五 11:00 CT 日更 · 4K 仙俠正片 + 五集大電影",
-      "total_releases": 56,
+      "total_releases": 58,
       "channel_views": 5454,
       "subscribers": 7,
       "top_video": {
@@ -4879,7 +4902,7 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/6YvssXzGxWw",
           "thumb": "https://i.ytimg.com/vi/6YvssXzGxWw/hqdefault.jpg",
-          "views": 29,
+          "views": 32,
           "likes": 0
         }
       ],
@@ -4999,7 +5022,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/BWnSjP30OPw",
           "thumb": "https://i.ytimg.com/vi/BWnSjP30OPw/hqdefault.jpg",
-          "views": 55,
+          "views": 69,
           "likes": 0
         }
       ],
@@ -5029,7 +5052,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/FhuY42Ivrwg",
           "thumb": "https://i.ytimg.com/vi/FhuY42Ivrwg/hqdefault.jpg",
-          "views": 116,
+          "views": 126,
           "likes": 2
         }
       ],
@@ -5059,7 +5082,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/SZi_6J-PNlw",
           "thumb": "https://i.ytimg.com/vi/SZi_6J-PNlw/hqdefault.jpg",
-          "views": 105,
+          "views": 93,
           "likes": 1
         }
       ],
@@ -5089,11 +5112,11 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/HBzPhXpRbAA",
           "thumb": "https://i.ytimg.com/vi/HBzPhXpRbAA/hqdefault.jpg",
-          "views": 572,
+          "views": 573,
           "likes": 6
         }
       ],
-      "views": 2,
+      "views": 1,
       "likes": 0,
       "channel_slug": "blackbox_files",
       "channel_handle": "@BlackBoxFiles4K",
@@ -5165,7 +5188,7 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/YXhWWnfnJas",
           "thumb": "https://i.ytimg.com/vi/YXhWWnfnJas/hqdefault.jpg",
-          "views": 85,
+          "views": 86,
           "likes": 0
         }
       ],
@@ -5567,7 +5590,7 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/6YvssXzGxWw",
       "thumb": "https://i.ytimg.com/vi/6YvssXzGxWw/hqdefault.jpg",
-      "views": 29,
+      "views": 32,
       "likes": 0,
       "parent_title": "Tesla & SpaceX Just Killed Their $3.5T Merger",
       "date": "2026-12-07",
@@ -5631,7 +5654,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/BWnSjP30OPw",
       "thumb": "https://i.ytimg.com/vi/BWnSjP30OPw/hqdefault.jpg",
-      "views": 55,
+      "views": 69,
       "likes": 0,
       "parent_title": "絕美催淚國風心碎大作：琵琶聲斷相思局【青鸞 Qingluan】《琴心斷》『誰撥朱弦斷舊盟，孤燈影裏恨難平』【4K動態歌詞MV】",
       "date": "2026-12-07",
@@ -5647,7 +5670,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/FhuY42Ivrwg",
       "thumb": "https://i.ytimg.com/vi/FhuY42Ivrwg/hqdefault.jpg",
-      "views": 116,
+      "views": 126,
       "likes": 2,
       "parent_title": "90年代經典港風粵語催淚情歌【蘇晚 Su Wan】《深宵雨照》『雨夜銅鑼灣街頭 霓虹燈影伴隨色士風訴說無盡心酸』【4K動態歌詞MV】",
       "date": "2026-12-07",
@@ -5663,7 +5686,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/SZi_6J-PNlw",
       "thumb": "https://i.ytimg.com/vi/SZi_6J-PNlw/hqdefault.jpg",
-      "views": 105,
+      "views": 93,
       "likes": 1,
       "parent_title": "90年代經典港風粵語對唱情歌，刻骨銘心的浪漫告白【蘇晚 × 陸辰】《相依此生》『繁華夢裡有你相隨，深情不減歲月無情』【4K動態歌詞MV】",
       "date": "2026-12-07",
@@ -5679,7 +5702,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/Cs-VvQuMPWs",
       "thumb": "https://i.ytimg.com/vi/Cs-VvQuMPWs/hqdefault.jpg",
-      "views": 59,
+      "views": 57,
       "likes": 1,
       "parent_title": "塞下秋來萬里霜 震撼滄桑煙嗓搖滾！【沈墨 Shen Mo】《漁家傲·秋思》『濁酒一杯家萬里』【4K動態歌詞MV】",
       "date": "2026-12-07",
@@ -5695,7 +5718,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/HBzPhXpRbAA",
       "thumb": "https://i.ytimg.com/vi/HBzPhXpRbAA/hqdefault.jpg",
-      "views": 572,
+      "views": 573,
       "likes": 6,
       "parent_title": "蘇-15戰機夜空開火擊落波音747：偏航500公里闖進蘇聯核禁區，被克里姆林宮藏匿十年的黑匣子藏著什麼真相？",
       "date": "2026-12-07",
@@ -5787,7 +5810,7 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/YXhWWnfnJas",
       "thumb": "https://i.ytimg.com/vi/YXhWWnfnJas/hqdefault.jpg",
-      "views": 85,
+      "views": 86,
       "likes": 0,
       "parent_title": "SpaceX's $105B Unlock Meets the China CFIUS Wall",
       "date": "2026-12-06",
