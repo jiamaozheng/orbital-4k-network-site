@@ -787,11 +787,36 @@
     });
   }
 
+  let _lastManifestFetchedAt = 0;
+
+  async function fetchFreshManifest() {
+    const cacheBucket = Math.floor(Date.now() / 180000);
+    const res = await fetch(`./data/network_manifest.json?v=${cacheBucket}`, { cache: "no-cache" });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    _lastManifestFetchedAt = Date.now();
+    return await res.json();
+  }
+
+  async function refreshManifestIfUpdated() {
+    if (document.hidden) return;
+    try {
+      const fresh = await fetchFreshManifest();
+      if (fresh && Array.isArray(fresh.channels) && fresh.channels.length) {
+        const prevGen = state.data && state.data.generated_at;
+        if (!prevGen || fresh.generated_at !== prevGen) {
+          state.data = fresh;
+          injectJsonLd(state.data);
+          renderAll();
+        }
+      }
+    } catch (_) {
+      // Non-fatal background refresh; keep existing rendered catalog
+    }
+  }
+
   async function init() {
     bindEvents();
-    const cacheBucket = Math.floor(Date.now() / 600000);
-    const res = await fetch(`./data/network_manifest.json?v=${cacheBucket}`, { cache: "no-cache" });
-    state.data = await res.json();
+    state.data = await fetchFreshManifest();
     // Prune matcher & directory universe filters against currently active universes (prevents ghost IDs on universe retirement!)
     const activeUnivIds = new Set((state.data.universes || []).map((u) => u.id));
     state.matcherUniverses = new Set([...state.matcherUniverses].filter((id) => activeUnivIds.has(id)));
@@ -807,6 +832,12 @@
       const target = document.querySelector(window.location.hash);
       if (target) target.scrollIntoView({ behavior: "smooth" });
     }
+    setInterval(refreshManifestIfUpdated, 300000);
+    document.addEventListener("visibilitychange", () => {
+      if (!document.hidden && Date.now() - _lastManifestFetchedAt >= 180000) {
+        refreshManifestIfUpdated();
+      }
+    });
   }
 
   init().catch((err) => {
