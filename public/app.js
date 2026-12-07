@@ -674,10 +674,14 @@
       url: (d.network && d.network.domain) || window.location.origin,
       sameAs: (d.channels || []).map((c) => c.youtube_url).filter(Boolean),
     };
-    const sc = document.createElement("script");
-    sc.type = "application/ld+json";
+    let sc = document.getElementById("orbital-jsonld");
+    if (!sc) {
+      sc = document.createElement("script");
+      sc.id = "orbital-jsonld";
+      sc.type = "application/ld+json";
+      document.head.appendChild(sc);
+    }
     sc.textContent = JSON.stringify(ld);
-    document.head.appendChild(sc);
   }
 
   function renderAll() {
@@ -805,6 +809,11 @@
         const prevGen = state.data && state.data.generated_at;
         if (!prevGen || fresh.generated_at !== prevGen) {
           state.data = fresh;
+          const activeUnivIds = new Set((state.data.universes || []).map((u) => u.id));
+          state.matcherUniverses = new Set([...state.matcherUniverses].filter((id) => activeUnivIds.has(id)));
+          if (state.universe !== "all" && !activeUnivIds.has(state.universe)) {
+            state.universe = "all";
+          }
           injectJsonLd(state.data);
           renderAll();
         }
