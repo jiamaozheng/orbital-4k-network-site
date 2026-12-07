@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T10:44:45Z",
+  "generated_at": "2026-12-07T12:29:45Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 196,
-    "shorts": 250,
+    "long_videos": 197,
+    "shorts": 251,
     "mega_movies_and_mixes": 13,
-    "total_public_releases": 446,
+    "total_public_releases": 448,
     "universes": 5,
     "languages": [
       "English",
@@ -112,7 +112,7 @@
         "duration": "2:01:18",
         "badge": "4K Release",
         "shorts": [],
-        "views": 1,
+        "views": 4,
         "likes": 0
       },
       "videos": [
@@ -127,7 +127,7 @@
           "duration": "2:01:18",
           "badge": "4K Release",
           "shorts": [],
-          "views": 1,
+          "views": 4,
           "likes": 0
         },
         {
@@ -162,11 +162,11 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/3wcjvE8qUU8",
               "thumb": "https://i.ytimg.com/vi/3wcjvE8qUU8/hqdefault.jpg",
-              "views": 11,
+              "views": 16,
               "likes": 0
             }
           ],
-          "views": 25,
+          "views": 41,
           "likes": 0
         },
         {
@@ -267,7 +267,7 @@
               "likes": 2
             }
           ],
-          "views": 291,
+          "views": 293,
           "likes": 3
         },
         {
@@ -2426,28 +2426,28 @@
         "ETF",
         "長期複利"
       ],
-      "long_count": 6,
-      "shorts_count": 6,
+      "long_count": 7,
+      "shorts_count": 7,
       "mega_count": 0,
-      "total_releases": 12,
+      "total_releases": 14,
       "channel_views": 322,
       "subscribers": 2,
       "hero_video": {
-        "id": "9g_ImYKTmfQ",
-        "title": "馬斯克壓上 80% 特斯拉營收豪賭：揭開 Fremont 百萬人形機器人產線、5 秒造車與減速器瓶頸算帳",
+        "id": "8VivWQIL4Q8",
+        "title": "SpaceX 悄悄變身 AI 算力巨頭：單季 75 億「超級智慧」營收超車 Starlink、Anthropic 租空 Colossus 算帳",
         "kind": "long",
-        "url": "https://youtu.be/9g_ImYKTmfQ",
-        "thumb": "https://i.ytimg.com/vi/9g_ImYKTmfQ/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/9g_ImYKTmfQ/hqdefault.jpg",
+        "url": "https://youtu.be/8VivWQIL4Q8",
+        "thumb": "https://i.ytimg.com/vi/8VivWQIL4Q8/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/8VivWQIL4Q8/hqdefault.jpg",
         "date": "2026-12-07",
-        "duration": "13:27",
+        "duration": "12:34",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "w6XtommVFLM",
+            "id": "SUzH-BXRNcg",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/w6XtommVFLM",
-            "thumb": "https://i.ytimg.com/vi/w6XtommVFLM/hqdefault.jpg",
+            "url": "https://youtube.com/shorts/SUzH-BXRNcg",
+            "thumb": "https://i.ytimg.com/vi/SUzH-BXRNcg/hqdefault.jpg",
             "views": 0,
             "likes": 0
           }
@@ -2456,6 +2456,29 @@
         "likes": 0
       },
       "videos": [
+        {
+          "id": "8VivWQIL4Q8",
+          "title": "SpaceX 悄悄變身 AI 算力巨頭：單季 75 億「超級智慧」營收超車 Starlink、Anthropic 租空 Colossus 算帳",
+          "kind": "long",
+          "url": "https://youtu.be/8VivWQIL4Q8",
+          "thumb": "https://i.ytimg.com/vi/8VivWQIL4Q8/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/8VivWQIL4Q8/hqdefault.jpg",
+          "date": "2026-12-07",
+          "duration": "12:34",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "SUzH-BXRNcg",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/SUzH-BXRNcg",
+              "thumb": "https://i.ytimg.com/vi/SUzH-BXRNcg/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "9g_ImYKTmfQ",
           "title": "馬斯克壓上 80% 特斯拉營收豪賭：揭開 Fremont 百萬人形機器人產線、5 秒造車與減速器瓶頸算帳",
@@ -2644,7 +2667,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/dBFC2UWMbMA",
             "thumb": "https://i.ytimg.com/vi/dBFC2UWMbMA/hqdefault.jpg",
-            "views": 134,
+            "views": 139,
             "likes": 3
           }
         ],
@@ -2668,7 +2691,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/dBFC2UWMbMA",
               "thumb": "https://i.ytimg.com/vi/dBFC2UWMbMA/hqdefault.jpg",
-              "views": 134,
+              "views": 139,
               "likes": 3
             }
           ],
@@ -3136,7 +3159,7 @@
             "likes": 0
           }
         ],
-        "views": 0,
+        "views": 1,
         "likes": 0
       },
       "videos": [
@@ -3160,7 +3183,7 @@
               "likes": 0
             }
           ],
-          "views": 0,
+          "views": 1,
           "likes": 0
         },
         {
@@ -3179,8 +3202,8 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/SZi_6J-PNlw",
               "thumb": "https://i.ytimg.com/vi/SZi_6J-PNlw/hqdefault.jpg",
-              "views": 0,
-              "likes": 0
+              "views": 16,
+              "likes": 1
             }
           ],
           "views": 0,
@@ -3229,7 +3252,7 @@
               "likes": 1
             }
           ],
-          "views": 0,
+          "views": 1,
           "likes": 0
         },
         {
@@ -4572,7 +4595,7 @@
           "likes": 2
         }
       ],
-      "views": 291,
+      "views": 293,
       "likes": 3,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -4784,7 +4807,7 @@
       "duration": "2:01:18",
       "badge": "4K Release",
       "shorts": [],
-      "views": 1,
+      "views": 4,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -4793,6 +4816,36 @@
       "channel_accent": "#a855f7",
       "universe": "cinema",
       "language": "EN"
+    },
+    {
+      "id": "8VivWQIL4Q8",
+      "title": "SpaceX 悄悄變身 AI 算力巨頭：單季 75 億「超級智慧」營收超車 Starlink、Anthropic 租空 Colossus 算帳",
+      "kind": "long",
+      "url": "https://youtu.be/8VivWQIL4Q8",
+      "thumb": "https://i.ytimg.com/vi/8VivWQIL4Q8/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/8VivWQIL4Q8/hqdefault.jpg",
+      "date": "2026-12-07",
+      "duration": "12:34",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "SUzH-BXRNcg",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/SUzH-BXRNcg",
+          "thumb": "https://i.ytimg.com/vi/SUzH-BXRNcg/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "silicon_alpha_zh",
+      "channel_handle": "@SiliconAlpha4K",
+      "channel_name": "矽谷美股算帳 SiliconAlpha 4K",
+      "channel_url": "https://www.youtube.com/@SiliconAlpha4K",
+      "channel_accent": "#22c55e",
+      "universe": "finance",
+      "language": "ZH"
     },
     {
       "id": "9g_ImYKTmfQ",
@@ -4844,7 +4897,7 @@
           "likes": 0
         }
       ],
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -4870,8 +4923,8 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/SZi_6J-PNlw",
           "thumb": "https://i.ytimg.com/vi/SZi_6J-PNlw/hqdefault.jpg",
-          "views": 0,
-          "likes": 0
+          "views": 16,
+          "likes": 1
         }
       ],
       "views": 0,
@@ -4946,11 +4999,11 @@
           "label": "Short C",
           "url": "https://youtube.com/shorts/3wcjvE8qUU8",
           "thumb": "https://i.ytimg.com/vi/3wcjvE8qUU8/hqdefault.jpg",
-          "views": 11,
+          "views": 16,
           "likes": 0
         }
       ],
-      "views": 25,
+      "views": 41,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -5057,7 +5110,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/dBFC2UWMbMA",
           "thumb": "https://i.ytimg.com/vi/dBFC2UWMbMA/hqdefault.jpg",
-          "views": 134,
+          "views": 139,
           "likes": 3
         }
       ],
@@ -5460,39 +5513,25 @@
       "channel_accent": "#06b6d4",
       "universe": "science",
       "language": "ZH"
-    },
-    {
-      "id": "dVJrXwll9Pg",
-      "title": "The 50,000°F Wall Voyager 1 Found at the Edge of the Solar System (Real Telemetry)",
-      "kind": "long",
-      "url": "https://youtu.be/dVJrXwll9Pg",
-      "thumb": "https://i.ytimg.com/vi/dVJrXwll9Pg/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/dVJrXwll9Pg/hqdefault.jpg",
-      "date": "2026-12-03",
-      "duration": "13:15",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "wTD0_2sF2ts",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/wTD0_2sF2ts",
-          "thumb": "https://i.ytimg.com/vi/wTD0_2sF2ts/hqdefault.jpg",
-          "views": 224,
-          "likes": 7
-        }
-      ],
-      "views": 6,
-      "likes": 0,
-      "channel_slug": "signal_zero",
-      "channel_handle": "@SignalZero4K",
-      "channel_name": "Signal Zero 4K",
-      "channel_url": "https://www.youtube.com/@SignalZero4K",
-      "channel_accent": "#f59e0b",
-      "universe": "science",
-      "language": "EN"
     }
   ],
   "featured_shorts": [
+    {
+      "id": "SUzH-BXRNcg",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/SUzH-BXRNcg",
+      "thumb": "https://i.ytimg.com/vi/SUzH-BXRNcg/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "SpaceX 悄悄變身 AI 算力巨頭：單季 75 億「超級智慧」營收超車 Starlink、Anthropic 租空 Colossus 算帳",
+      "date": "2026-12-07",
+      "channel_handle": "@SiliconAlpha4K",
+      "channel_name": "矽谷美股算帳 SiliconAlpha 4K",
+      "channel_url": "https://www.youtube.com/@SiliconAlpha4K",
+      "channel_accent": "#22c55e",
+      "universe": "finance",
+      "language": "ZH"
+    },
     {
       "id": "w6XtommVFLM",
       "label": "4K Short",
@@ -5530,8 +5569,8 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/SZi_6J-PNlw",
       "thumb": "https://i.ytimg.com/vi/SZi_6J-PNlw/hqdefault.jpg",
-      "views": 0,
-      "likes": 0,
+      "views": 16,
+      "likes": 1,
       "parent_title": "90年代經典港風粵語對唱情歌，刻骨銘心的浪漫告白【蘇晚 × 陸辰】《相依此生》『繁華夢裡有你相隨，深情不減歲月無情』【4K動態歌詞MV】",
       "date": "2026-12-07",
       "channel_handle": "@StarIsleMusic4K",
@@ -5608,7 +5647,7 @@
       "label": "Short C",
       "url": "https://youtube.com/shorts/3wcjvE8qUU8",
       "thumb": "https://i.ytimg.com/vi/3wcjvE8qUU8/hqdefault.jpg",
-      "views": 11,
+      "views": 16,
       "likes": 0,
       "parent_title": "2 Ships Breach Enceladus's Ice Crust to Wake 10,000 Androids | Enceladus Ice Vault (4K Movie)",
       "date": "2026-12-06",
@@ -5670,7 +5709,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/dBFC2UWMbMA",
       "thumb": "https://i.ytimg.com/vi/dBFC2UWMbMA/hqdefault.jpg",
-      "views": 134,
+      "views": 139,
       "likes": 3,
       "parent_title": "同樣幫蘋果代工，毛利竟差10倍？拆解台積電59.9%、立訊與富士康6.1%的暴利帳本",
       "date": "2026-12-06",
@@ -5749,20 +5788,6 @@
       "url": "https://youtube.com/shorts/LMAQknVjk-w",
       "thumb": "https://i.ytimg.com/vi/LMAQknVjk-w/hqdefault.jpg",
       "parent_title": "Why AST SpaceMobile Needs a $1.3B Rocket vs. SpaceX",
-      "date": "2026-12-05",
-      "channel_handle": "@CyberAndOrbit",
-      "channel_name": "Cyber & Orbit",
-      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
-      "channel_accent": "#38bdf8",
-      "universe": "tech",
-      "language": "EN"
-    },
-    {
-      "id": "HT8_UvaVg20",
-      "label": "Why Morgan Stanley Lifted TSLA to $440 Aft",
-      "url": "https://youtube.com/shorts/HT8_UvaVg20",
-      "thumb": "https://i.ytimg.com/vi/HT8_UvaVg20/hqdefault.jpg",
-      "parent_title": "Why Morgan Stanley Lifted TSLA to $440 After AGM",
       "date": "2026-12-05",
       "channel_handle": "@CyberAndOrbit",
       "channel_name": "Cyber & Orbit",
