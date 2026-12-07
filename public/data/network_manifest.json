@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T00:44:38Z",
+  "generated_at": "2026-12-07T00:59:40Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 192,
-    "shorts": 246,
+    "long_videos": 193,
+    "shorts": 248,
     "mega_movies_and_mixes": 13,
-    "total_public_releases": 438,
+    "total_public_releases": 441,
     "universes": 5,
     "languages": [
       "English",
@@ -117,7 +117,7 @@
             "label": "Short A",
             "url": "https://youtube.com/shorts/NSu6kGCiYao",
             "thumb": "https://i.ytimg.com/vi/NSu6kGCiYao/hqdefault.jpg",
-            "views": 230,
+            "views": 231,
             "likes": 0
           }
         ],
@@ -141,7 +141,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/NSu6kGCiYao",
               "thumb": "https://i.ytimg.com/vi/NSu6kGCiYao/hqdefault.jpg",
-              "views": 230,
+              "views": 231,
               "likes": 0
             }
           ],
@@ -246,7 +246,7 @@
               "likes": 2
             }
           ],
-          "views": 279,
+          "views": 271,
           "likes": 3
         },
         {
@@ -433,7 +433,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/JrNibrQk2cg",
               "thumb": "https://i.ytimg.com/vi/JrNibrQk2cg/hqdefault.jpg",
-              "views": 34,
+              "views": 33,
               "likes": 2
             },
             {
@@ -1027,7 +1027,7 @@
               "likes": 0
             }
           ],
-          "views": 4,
+          "views": 5,
           "likes": 0
         },
         {
@@ -2208,7 +2208,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/m9s0HdiyibU",
             "thumb": "https://i.ytimg.com/vi/m9s0HdiyibU/hqdefault.jpg",
-            "views": 8,
+            "views": 12,
             "likes": 0
           }
         ],
@@ -2232,7 +2232,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/m9s0HdiyibU",
               "thumb": "https://i.ytimg.com/vi/m9s0HdiyibU/hqdefault.jpg",
-              "views": 8,
+              "views": 12,
               "likes": 0
             }
           ],
@@ -2405,36 +2405,59 @@
         "ETF",
         "長期複利"
       ],
-      "long_count": 5,
-      "shorts_count": 5,
+      "long_count": 6,
+      "shorts_count": 6,
       "mega_count": 0,
-      "total_releases": 10,
+      "total_releases": 12,
       "channel_views": 322,
       "subscribers": 2,
       "hero_video": {
-        "id": "phTcKcM7wNg",
-        "title": "微軟 MSFT 對決亞馬遜 AMZN 誰該買？拆解 1.25 兆雲端積壓訂單、負現金流警訊與 JEPQ / QQQI 稅務算帳！",
+        "id": "9g_ImYKTmfQ",
+        "title": "馬斯克壓上 80% 特斯拉營收豪賭：揭開 Fremont 百萬人形機器人產線、5 秒造車與減速器瓶頸算帳",
         "kind": "long",
-        "url": "https://youtu.be/phTcKcM7wNg",
-        "thumb": "https://i.ytimg.com/vi/phTcKcM7wNg/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/phTcKcM7wNg/hqdefault.jpg",
-        "date": "2026-12-03",
-        "duration": "13:24",
+        "url": "https://youtu.be/9g_ImYKTmfQ",
+        "thumb": "https://i.ytimg.com/vi/9g_ImYKTmfQ/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/9g_ImYKTmfQ/hqdefault.jpg",
+        "date": "2026-12-07",
+        "duration": "13:27",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "Z-qqAKSafGM",
+            "id": "w6XtommVFLM",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/Z-qqAKSafGM",
-            "thumb": "https://i.ytimg.com/vi/Z-qqAKSafGM/hqdefault.jpg",
+            "url": "https://youtube.com/shorts/w6XtommVFLM",
+            "thumb": "https://i.ytimg.com/vi/w6XtommVFLM/hqdefault.jpg",
             "views": 0,
             "likes": 0
           }
         ],
-        "views": 2,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "9g_ImYKTmfQ",
+          "title": "馬斯克壓上 80% 特斯拉營收豪賭：揭開 Fremont 百萬人形機器人產線、5 秒造車與減速器瓶頸算帳",
+          "kind": "long",
+          "url": "https://youtu.be/9g_ImYKTmfQ",
+          "thumb": "https://i.ytimg.com/vi/9g_ImYKTmfQ/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/9g_ImYKTmfQ/hqdefault.jpg",
+          "date": "2026-12-07",
+          "duration": "13:27",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "w6XtommVFLM",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/w6XtommVFLM",
+              "thumb": "https://i.ytimg.com/vi/w6XtommVFLM/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "phTcKcM7wNg",
           "title": "微軟 MSFT 對決亞馬遜 AMZN 誰該買？拆解 1.25 兆雲端積壓訂單、負現金流警訊與 JEPQ / QQQI 稅務算帳！",
@@ -2870,7 +2893,7 @@
               "likes": 0
             }
           ],
-          "views": 2,
+          "views": 3,
           "likes": 0
         },
         {
@@ -3067,9 +3090,9 @@
         "1小時歌單"
       ],
       "long_count": 52,
-      "shorts_count": 51,
+      "shorts_count": 52,
       "mega_count": 11,
-      "total_releases": 103,
+      "total_releases": 104,
       "channel_views": 10189,
       "subscribers": 8,
       "hero_video": {
@@ -3082,7 +3105,16 @@
         "date": "2026-12-07",
         "duration": "3:01",
         "badge": "沈墨 Shen Mo",
-        "shorts": [],
+        "shorts": [
+          {
+            "id": "Cs-VvQuMPWs",
+            "label": "Chorus Short",
+            "url": "https://youtube.com/shorts/Cs-VvQuMPWs",
+            "thumb": "https://i.ytimg.com/vi/Cs-VvQuMPWs/hqdefault.jpg",
+            "views": 0,
+            "likes": 0
+          }
+        ],
         "views": 0,
         "likes": 0
       },
@@ -3097,7 +3129,16 @@
           "date": "2026-12-07",
           "duration": "3:01",
           "badge": "沈墨 Shen Mo",
-          "shorts": [],
+          "shorts": [
+            {
+              "id": "Cs-VvQuMPWs",
+              "label": "Chorus Short",
+              "url": "https://youtube.com/shorts/Cs-VvQuMPWs",
+              "thumb": "https://i.ytimg.com/vi/Cs-VvQuMPWs/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
           "views": 0,
           "likes": 0
         },
@@ -3117,7 +3158,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/uOspTN1Wi3M",
               "thumb": "https://i.ytimg.com/vi/uOspTN1Wi3M/hqdefault.jpg",
-              "views": 258,
+              "views": 257,
               "likes": 1
             }
           ],
@@ -3236,7 +3277,7 @@
               "likes": 2
             }
           ],
-          "views": 73,
+          "views": 72,
           "likes": 0
         },
         {
@@ -3374,7 +3415,7 @@
               "likes": 0
             }
           ],
-          "views": 27,
+          "views": 26,
           "likes": 0
         },
         {
@@ -4268,7 +4309,7 @@
       "pitch_zh": "固定歌手宇宙打造 90 年代港風粵語、絕美國風戲腔與古詩搖滾 4K 動態歌詞 MV，週末推出 1 小時無間斷金曲。",
       "cadence_en": "Mon–Fri 4 Daily MVs · Sat Cantonese 1-Hr · Sun Guofeng 1-Hr",
       "cadence_zh": "週一至五 4 支 4K MV · 週六粵語 1 小時 · 週日國風 1 小時",
-      "total_releases": 103,
+      "total_releases": 104,
       "channel_views": 10189,
       "subscribers": 8,
       "top_video": {
@@ -4510,7 +4551,7 @@
           "likes": 2
         }
       ],
-      "views": 279,
+      "views": 271,
       "likes": 3,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -4712,6 +4753,36 @@
   ],
   "featured_videos": [
     {
+      "id": "9g_ImYKTmfQ",
+      "title": "馬斯克壓上 80% 特斯拉營收豪賭：揭開 Fremont 百萬人形機器人產線、5 秒造車與減速器瓶頸算帳",
+      "kind": "long",
+      "url": "https://youtu.be/9g_ImYKTmfQ",
+      "thumb": "https://i.ytimg.com/vi/9g_ImYKTmfQ/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/9g_ImYKTmfQ/hqdefault.jpg",
+      "date": "2026-12-07",
+      "duration": "13:27",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "w6XtommVFLM",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/w6XtommVFLM",
+          "thumb": "https://i.ytimg.com/vi/w6XtommVFLM/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "silicon_alpha_zh",
+      "channel_handle": "@SiliconAlpha4K",
+      "channel_name": "矽谷美股算帳 SiliconAlpha 4K",
+      "channel_url": "https://www.youtube.com/@SiliconAlpha4K",
+      "channel_accent": "#22c55e",
+      "universe": "finance",
+      "language": "ZH"
+    },
+    {
       "id": "TEyJ9szhFcA",
       "title": "塞下秋來萬里霜 震撼滄桑煙嗓搖滾！【沈墨 Shen Mo】《漁家傲·秋思》『濁酒一杯家萬里』【4K動態歌詞MV】",
       "kind": "long",
@@ -4721,7 +4792,16 @@
       "date": "2026-12-07",
       "duration": "3:01",
       "badge": "沈墨 Shen Mo",
-      "shorts": [],
+      "shorts": [
+        {
+          "id": "Cs-VvQuMPWs",
+          "label": "Chorus Short",
+          "url": "https://youtube.com/shorts/Cs-VvQuMPWs",
+          "thumb": "https://i.ytimg.com/vi/Cs-VvQuMPWs/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
       "views": 0,
       "likes": 0,
       "channel_slug": "star_isle_music",
@@ -4748,7 +4828,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/uOspTN1Wi3M",
           "thumb": "https://i.ytimg.com/vi/uOspTN1Wi3M/hqdefault.jpg",
-          "views": 258,
+          "views": 257,
           "likes": 1
         }
       ],
@@ -4778,7 +4858,7 @@
           "label": "Short A",
           "url": "https://youtube.com/shorts/NSu6kGCiYao",
           "thumb": "https://i.ytimg.com/vi/NSu6kGCiYao/hqdefault.jpg",
-          "views": 230,
+          "views": 231,
           "likes": 0
         }
       ],
@@ -5039,7 +5119,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/m9s0HdiyibU",
           "thumb": "https://i.ytimg.com/vi/m9s0HdiyibU/hqdefault.jpg",
-          "views": 8,
+          "views": 12,
           "likes": 0
         }
       ],
@@ -5283,7 +5363,7 @@
           "likes": 0
         }
       ],
-      "views": 2,
+      "views": 3,
       "likes": 0,
       "channel_slug": "clearspan_longevity",
       "channel_handle": "@ClearSpanLongevity",
@@ -5382,39 +5462,41 @@
       "channel_accent": "#ef4444",
       "universe": "finance",
       "language": "EN"
-    },
-    {
-      "id": "-rPI6nT2Bd4",
-      "title": "SCHD vs JEPI vs JEPQ vs SGOV: $1,000,000 After-Tax Math",
-      "kind": "long",
-      "url": "https://youtu.be/-rPI6nT2Bd4",
-      "thumb": "https://i.ytimg.com/vi/-rPI6nT2Bd4/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/-rPI6nT2Bd4/hqdefault.jpg",
-      "date": "2026-12-02",
-      "duration": "12:21",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "NyWChUg23ds",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/NyWChUg23ds",
-          "thumb": "https://i.ytimg.com/vi/NyWChUg23ds/hqdefault.jpg",
-          "views": 61,
-          "likes": 0
-        }
-      ],
-      "views": 4,
-      "likes": 0,
-      "channel_slug": "clearyield_math",
-      "channel_handle": "@ClearYieldMath",
-      "channel_name": "ClearYield Retirement",
-      "channel_url": "https://www.youtube.com/@ClearYieldMath",
-      "channel_accent": "#10b981",
-      "universe": "finance",
-      "language": "EN"
     }
   ],
   "featured_shorts": [
+    {
+      "id": "w6XtommVFLM",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/w6XtommVFLM",
+      "thumb": "https://i.ytimg.com/vi/w6XtommVFLM/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "馬斯克壓上 80% 特斯拉營收豪賭：揭開 Fremont 百萬人形機器人產線、5 秒造車與減速器瓶頸算帳",
+      "date": "2026-12-07",
+      "channel_handle": "@SiliconAlpha4K",
+      "channel_name": "矽谷美股算帳 SiliconAlpha 4K",
+      "channel_url": "https://www.youtube.com/@SiliconAlpha4K",
+      "channel_accent": "#22c55e",
+      "universe": "finance",
+      "language": "ZH"
+    },
+    {
+      "id": "Cs-VvQuMPWs",
+      "label": "Chorus Short",
+      "url": "https://youtube.com/shorts/Cs-VvQuMPWs",
+      "thumb": "https://i.ytimg.com/vi/Cs-VvQuMPWs/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "塞下秋來萬里霜 震撼滄桑煙嗓搖滾！【沈墨 Shen Mo】《漁家傲·秋思》『濁酒一杯家萬里』【4K動態歌詞MV】",
+      "date": "2026-12-07",
+      "channel_handle": "@StarIsleMusic4K",
+      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
+      "channel_accent": "#f59e0b",
+      "universe": "music",
+      "language": "ZH"
+    },
     {
       "id": "OwP1crykDKI",
       "label": "Full 121-Min 4K Space Sci-Fi Saga Highligh",
@@ -5434,7 +5516,7 @@
       "label": "Short A",
       "url": "https://youtube.com/shorts/NSu6kGCiYao",
       "thumb": "https://i.ytimg.com/vi/NSu6kGCiYao/hqdefault.jpg",
-      "views": 230,
+      "views": 231,
       "likes": 0,
       "parent_title": "2 Ships Breach Enceladus's Ice Crust to Wake 10,000 Androids | Enceladus Ice Vault (4K Movie)",
       "date": "2026-12-06",
@@ -5528,7 +5610,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/uOspTN1Wi3M",
       "thumb": "https://i.ytimg.com/vi/uOspTN1Wi3M/hqdefault.jpg",
-      "views": 258,
+      "views": 257,
       "likes": 1,
       "parent_title": "【國風戲腔×古詩搖滾 · 1小時無損歌單】戲腔一開頭皮發麻🔥 千古名篇《蘭舟夜》《俠客行》不間斷循環｜讀書工作開車超燃BGM【4K動態MV】",
       "date": "2026-12-06",
@@ -5634,7 +5716,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/m9s0HdiyibU",
       "thumb": "https://i.ytimg.com/vi/m9s0HdiyibU/hqdefault.jpg",
-      "views": 8,
+      "views": 12,
       "likes": 0,
       "parent_title": "Self-Hosted n8n + Local OCR Agent: Replace $500/Mo SaaS",
       "date": "2026-12-05",
@@ -5660,38 +5742,6 @@
       "channel_accent": "#f59e0b",
       "universe": "music",
       "language": "ZH"
-    },
-    {
-      "id": "oiaabOa3eqw",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/oiaabOa3eqw",
-      "thumb": "https://i.ytimg.com/vi/oiaabOa3eqw/hqdefault.jpg",
-      "views": 31,
-      "likes": 1,
-      "parent_title": "垂直尾翼高空炸飛、4套液壓全歸零！日航123號無舵死撐32分鐘黑匣錄音，7年前波音單排鉚釘奪走520條命！",
-      "date": "2026-12-05",
-      "channel_handle": "@BlackBoxFiles4K",
-      "channel_name": "黑匣檔案 4K",
-      "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
-      "channel_accent": "#64748b",
-      "universe": "science",
-      "language": "ZH"
-    },
-    {
-      "id": "g5mJ0DHfiMc",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/g5mJ0DHfiMc",
-      "thumb": "https://i.ytimg.com/vi/g5mJ0DHfiMc/hqdefault.jpg",
-      "views": 0,
-      "likes": 0,
-      "parent_title": "Why America Makes You Pay to File Taxes (The $21.4B Intuit & TurboTax Monopoly)",
-      "date": "2026-12-04",
-      "channel_handle": "@MarginAutopsy4K",
-      "channel_name": "Margin Autopsy",
-      "channel_url": "https://www.youtube.com/@MarginAutopsy4K",
-      "channel_accent": "#ef4444",
-      "universe": "finance",
-      "language": "EN"
     }
   ]
 }
