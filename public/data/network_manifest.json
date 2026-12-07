@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T17:14:47Z",
+  "generated_at": "2026-12-07T18:44:48Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -166,7 +166,7 @@
               "likes": 0
             }
           ],
-          "views": 71,
+          "views": 90,
           "likes": 0
         },
         {
@@ -267,7 +267,7 @@
               "likes": 2
             }
           ],
-          "views": 296,
+          "views": 297,
           "likes": 3
         },
         {
@@ -327,7 +327,7 @@
       "shorts_count": 41,
       "mega_count": 2,
       "total_releases": 56,
-      "channel_views": 5439,
+      "channel_views": 5454,
       "subscribers": 7,
       "hero_video": {
         "id": "-TDFiNcAovQ",
@@ -349,7 +349,7 @@
             "likes": 1
           }
         ],
-        "views": 6,
+        "views": 8,
         "likes": 0
       },
       "videos": [
@@ -373,7 +373,7 @@
               "likes": 1
             }
           ],
-          "views": 6,
+          "views": 8,
           "likes": 0
         },
         {
@@ -708,7 +708,7 @@
               "likes": 4
             }
           ],
-          "views": 40,
+          "views": 41,
           "likes": 3
         },
         {
@@ -735,7 +735,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/bEbuQXE7TE0",
               "thumb": "https://i.ytimg.com/vi/bEbuQXE7TE0/hqdefault.jpg",
-              "views": 68,
+              "views": 69,
               "likes": 4
             },
             {
@@ -821,7 +821,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/VKCjHUn9ZLQ",
               "thumb": "https://i.ytimg.com/vi/VKCjHUn9ZLQ/hqdefault.jpg",
-              "views": 109,
+              "views": 110,
               "likes": 4
             }
           ],
@@ -860,7 +860,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/MDWpygScYr4",
               "thumb": "https://i.ytimg.com/vi/MDWpygScYr4/hqdefault.jpg",
-              "views": 255,
+              "views": 256,
               "likes": 7
             }
           ],
@@ -918,8 +918,8 @@
       "language_label_en": "English · Daily 4K Briefing",
       "language_label_zh": "英語 · 每日 4K 科技簡報",
       "accent": "#38bdf8",
-      "cadence_en": "Daily 08:02 CT + Sat 09:50 CT $TSLA / $SPCX Deep Dive",
-      "cadence_zh": "每日 08:02 CT 日更 + 週六 09:50 CT 美股深度研報",
+      "cadence_en": "Daily 08:02 CT + Sat 08:35 CT $TSLA / $SPCX Deep Dive",
+      "cadence_zh": "每日 08:02 CT 日更 + 週六 08:35 CT 美股深度研報",
       "schedule_dows": [
         1,
         2,
@@ -942,7 +942,7 @@
       "shorts_count": 74,
       "mega_count": 0,
       "total_releases": 128,
-      "channel_views": 23973,
+      "channel_views": 24109,
       "subscribers": 39,
       "hero_video": {
         "id": "p6uxyy-AeFo",
@@ -960,11 +960,11 @@
             "label": "Short 1",
             "url": "https://youtube.com/shorts/6YvssXzGxWw",
             "thumb": "https://i.ytimg.com/vi/6YvssXzGxWw/hqdefault.jpg",
-            "views": 4,
+            "views": 32,
             "likes": 0
           }
         ],
-        "views": 2,
+        "views": 3,
         "likes": 0
       },
       "videos": [
@@ -984,11 +984,11 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/6YvssXzGxWw",
               "thumb": "https://i.ytimg.com/vi/6YvssXzGxWw/hqdefault.jpg",
-              "views": 4,
+              "views": 32,
               "likes": 0
             }
           ],
-          "views": 2,
+          "views": 3,
           "likes": 0
         },
         {
@@ -1007,7 +1007,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/YXhWWnfnJas",
               "thumb": "https://i.ytimg.com/vi/YXhWWnfnJas/hqdefault.jpg",
-              "views": 70,
+              "views": 85,
               "likes": 0
             }
           ],
@@ -1067,7 +1067,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/JJE2v98KvVg",
               "thumb": "https://i.ytimg.com/vi/JJE2v98KvVg/hqdefault.jpg",
-              "views": 4,
+              "views": 5,
               "likes": 0
             }
           ],
@@ -1523,14 +1523,14 @@
       "language_label_en": "English · Business Investigations",
       "language_label_zh": "英語 · 商業壟斷調查",
       "accent": "#ef4444",
-      "cadence_en": "Wed / Fri / Sun · 08:45 CT",
-      "cadence_zh": "每週三 / 五 / 日 · 08:45 CT",
+      "cadence_en": "Wed / Fri / Sun · 08:35 CT",
+      "cadence_zh": "每週三 / 五 / 日 · 08:35 CT",
       "schedule_dows": [
         3,
         5,
         7
       ],
-      "schedule_time_cst": "08:45 CT",
+      "schedule_time_cst": "08:35 CT",
       "pitch_en": "Forensic 10-K breakdowns exposing hidden monopolies, private equity roll-ups, and the real unit economics behind everyday prices.",
       "pitch_zh": "翻開 SEC 10-K 財報，揭穿隱形壟斷巨頭、私募併購套路與日常帳單背後的暴利真相。",
       "tags": [
@@ -1543,7 +1543,7 @@
       "shorts_count": 17,
       "mega_count": 0,
       "total_releases": 34,
-      "channel_views": 414,
+      "channel_views": 416,
       "subscribers": 0,
       "hero_video": {
         "id": "woNU0DtRwsQ",
@@ -2010,7 +2010,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/2UbL6RrRjs4",
             "thumb": "https://i.ytimg.com/vi/2UbL6RrRjs4/hqdefault.jpg",
-            "views": 0,
+            "views": 2,
             "likes": 0
           }
         ],
@@ -2034,7 +2034,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/2UbL6RrRjs4",
               "thumb": "https://i.ytimg.com/vi/2UbL6RrRjs4/hqdefault.jpg",
-              "views": 0,
+              "views": 2,
               "likes": 0
             }
           ],
@@ -2214,14 +2214,14 @@
       "language_label_en": "English · Local AI & Automation",
       "language_label_zh": "英語 · 本地 AI 與自動化",
       "accent": "#6366f1",
-      "cadence_en": "Tue / Thu / Sat · 09:30 CT",
-      "cadence_zh": "每週二 / 四 / 六 · 09:30 CT",
+      "cadence_en": "Tue / Thu / Sat · 07:35 CT",
+      "cadence_zh": "每週二 / 四 / 六 · 07:35 CT",
       "schedule_dows": [
         2,
         4,
         6
       ],
-      "schedule_time_cst": "09:30 CT",
+      "schedule_time_cst": "07:35 CT",
       "pitch_en": "Zero-hype benchmarks of local LLMs, Mac Studio / GPU clusters, and self-hosted n8n workflows that cut cloud API bills to $0.",
       "pitch_zh": "硬核實測本地開源大模型、硬體算力對比與 n8n 自動化架構，幫你省下高額雲端 API 帳單。",
       "tags": [
@@ -2234,7 +2234,7 @@
       "shorts_count": 7,
       "mega_count": 0,
       "total_releases": 14,
-      "channel_views": 887,
+      "channel_views": 896,
       "subscribers": 2,
       "hero_video": {
         "id": "op_EgwyFnq8",
@@ -2349,7 +2349,7 @@
               "likes": 1
             }
           ],
-          "views": 4,
+          "views": 5,
           "likes": 0
         },
         {
@@ -2672,7 +2672,7 @@
       "shorts_count": 7,
       "mega_count": 0,
       "total_releases": 14,
-      "channel_views": 924,
+      "channel_views": 991,
       "subscribers": 2,
       "hero_video": {
         "id": "3L3zueB7CIM",
@@ -2690,7 +2690,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/dBFC2UWMbMA",
             "thumb": "https://i.ytimg.com/vi/dBFC2UWMbMA/hqdefault.jpg",
-            "views": 139,
+            "views": 140,
             "likes": 3
           }
         ],
@@ -2714,7 +2714,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/dBFC2UWMbMA",
               "thumb": "https://i.ytimg.com/vi/dBFC2UWMbMA/hqdefault.jpg",
-              "views": 139,
+              "views": 140,
               "likes": 3
             }
           ],
@@ -2871,14 +2871,14 @@
       "language_label_en": "English · Biomarker & Healthspan Science",
       "language_label_zh": "英語 · 長壽與生物標誌物科學",
       "accent": "#14b8a6",
-      "cadence_en": "Tue / Thu / Sun · 07:40 CT",
-      "cadence_zh": "每週二 / 四 / 日 · 07:40 CT",
+      "cadence_en": "Tue / Thu / Sun · 07:55 CT",
+      "cadence_zh": "每週二 / 四 / 日 · 07:55 CT",
       "schedule_dows": [
         2,
         4,
         7
       ],
-      "schedule_time_cst": "07:40 CT",
+      "schedule_time_cst": "07:55 CT",
       "pitch_en": "Evidence-based healthspan deep dives translating clinical trials, VO2 max, ApoB, sleep architecture, and metabolic biomarkers into clear math.",
       "pitch_zh": "翻譯頂尖臨床試驗與生物標誌物數據，講透代謝健康、睡眠結構與科學抗衰。",
       "tags": [
@@ -2891,7 +2891,7 @@
       "shorts_count": 9,
       "mega_count": 0,
       "total_releases": 18,
-      "channel_views": 335,
+      "channel_views": 340,
       "subscribers": 2,
       "hero_video": {
         "id": "TziVbSVg8vM",
@@ -3160,8 +3160,8 @@
       "shorts_count": 55,
       "mega_count": 11,
       "total_releases": 110,
-      "channel_views": 10491,
-      "subscribers": 8,
+      "channel_views": 10619,
+      "subscribers": 9,
       "hero_video": {
         "id": "99HyMFDzAgY",
         "title": "絕美催淚國風心碎大作：琵琶聲斷相思局【青鸞 Qingluan】《琴心斷》『誰撥朱弦斷舊盟，孤燈影裏恨難平』【4K動態歌詞MV】",
@@ -3178,7 +3178,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/BWnSjP30OPw",
             "thumb": "https://i.ytimg.com/vi/BWnSjP30OPw/hqdefault.jpg",
-            "views": 40,
+            "views": 48,
             "likes": 0
           }
         ],
@@ -3202,7 +3202,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/BWnSjP30OPw",
               "thumb": "https://i.ytimg.com/vi/BWnSjP30OPw/hqdefault.jpg",
-              "views": 40,
+              "views": 48,
               "likes": 0
             }
           ],
@@ -3225,8 +3225,8 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/FhuY42Ivrwg",
               "thumb": "https://i.ytimg.com/vi/FhuY42Ivrwg/hqdefault.jpg",
-              "views": 65,
-              "likes": 0
+              "views": 111,
+              "likes": 1
             }
           ],
           "views": 0,
@@ -3252,7 +3252,7 @@
               "likes": 1
             }
           ],
-          "views": 1,
+          "views": 2,
           "likes": 0
         },
         {
@@ -3271,7 +3271,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/Cs-VvQuMPWs",
               "thumb": "https://i.ytimg.com/vi/Cs-VvQuMPWs/hqdefault.jpg",
-              "views": 43,
+              "views": 59,
               "likes": 1
             }
           ],
@@ -3294,7 +3294,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/uOspTN1Wi3M",
               "thumb": "https://i.ytimg.com/vi/uOspTN1Wi3M/hqdefault.jpg",
-              "views": 267,
+              "views": 271,
               "likes": 1
             }
           ],
@@ -3321,7 +3321,7 @@
               "likes": 0
             }
           ],
-          "views": 8,
+          "views": 9,
           "likes": 0
         },
         {
@@ -3340,7 +3340,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/A_jMvN0dg9U",
               "thumb": "https://i.ytimg.com/vi/A_jMvN0dg9U/hqdefault.jpg",
-              "views": 60,
+              "views": 62,
               "likes": 0
             }
           ],
@@ -3386,7 +3386,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/AXqoEQGV2H4",
               "thumb": "https://i.ytimg.com/vi/AXqoEQGV2H4/hqdefault.jpg",
-              "views": 103,
+              "views": 105,
               "likes": 1
             }
           ],
@@ -3478,7 +3478,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/CF0EMEU-Sw0",
               "thumb": "https://i.ytimg.com/vi/CF0EMEU-Sw0/hqdefault.jpg",
-              "views": 139,
+              "views": 145,
               "likes": 1
             }
           ],
@@ -3524,7 +3524,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/emGDg4LaSOY",
               "thumb": "https://i.ytimg.com/vi/emGDg4LaSOY/hqdefault.jpg",
-              "views": 94,
+              "views": 95,
               "likes": 2
             }
           ],
@@ -3551,7 +3551,7 @@
               "likes": 0
             }
           ],
-          "views": 29,
+          "views": 30,
           "likes": 0
         },
         {
@@ -3750,14 +3750,14 @@
       "language_label_en": "Traditional Chinese · Cosmic Mysteries",
       "language_label_zh": "繁體中文 · 奇點檔案 4K",
       "accent": "#06b6d4",
-      "cadence_en": "Tue / Thu / Sun · 08:40 CT",
-      "cadence_zh": "每週二 / 四 / 日 · 08:40 CT",
+      "cadence_en": "Tue / Thu / Sat · 07:15 CT",
+      "cadence_zh": "每週二 / 四 / 六 · 07:15 CT",
       "schedule_dows": [
         2,
         4,
-        7
+        6
       ],
-      "schedule_time_cst": "08:40 CT",
+      "schedule_time_cst": "07:15 CT",
       "pitch_en": "Immersive Chinese storytelling on cosmic singularities, Fermi Paradox evidence, NASA papers, and ancient technological enigmas.",
       "pitch_zh": "結合 NASA 與頂刊考古解密，沉浸式拆解宇宙奇點、地外文明線索與遠古失落黑科技。",
       "tags": [
@@ -3770,7 +3770,7 @@
       "shorts_count": 7,
       "mega_count": 0,
       "total_releases": 14,
-      "channel_views": 4233,
+      "channel_views": 4234,
       "subscribers": 5,
       "hero_video": {
         "id": "XQf1ei04SyM",
@@ -3989,7 +3989,7 @@
       "shorts_count": 7,
       "mega_count": 0,
       "total_releases": 14,
-      "channel_views": 1410,
+      "channel_views": 1412,
       "subscribers": 2,
       "hero_video": {
         "id": "Lr5DUYQkvn4",
@@ -4007,7 +4007,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/HBzPhXpRbAA",
             "thumb": "https://i.ytimg.com/vi/HBzPhXpRbAA/hqdefault.jpg",
-            "views": 414,
+            "views": 508,
             "likes": 7
           }
         ],
@@ -4031,7 +4031,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/HBzPhXpRbAA",
               "thumb": "https://i.ytimg.com/vi/HBzPhXpRbAA/hqdefault.jpg",
-              "views": 414,
+              "views": 508,
               "likes": 7
             }
           ],
@@ -4054,7 +4054,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/oiaabOa3eqw",
               "thumb": "https://i.ytimg.com/vi/oiaabOa3eqw/hqdefault.jpg",
-              "views": 31,
+              "views": 33,
               "likes": 1
             }
           ],
@@ -4269,14 +4269,14 @@
       "language_label_en": "English · 30–45m Sleep History & Deep Space",
       "language_label_zh": "英語 · 靜心助眠歷史與深空紀錄片",
       "accent": "#6366f1",
-      "cadence_en": "Tue / Thu / Sun · 07:55 CT",
-      "cadence_zh": "每週二 / 四 / 日 · 07:55 CT",
+      "cadence_en": "Mon / Wed / Fri · 18:45 CT",
+      "cadence_zh": "每週一 / 三 / 五 · 18:45 CT",
       "schedule_dows": [
-        2,
-        4,
-        7
+        1,
+        3,
+        5
       ],
-      "schedule_time_cst": "07:55 CT",
+      "schedule_time_cst": "18:45 CT",
       "pitch_en": "Serene 30–45 minute British-narrated journeys through ancient history and deep-space astronomy engineered for effortless sleep and calm focus.",
       "pitch_zh": "溫潤英式男聲娓娓道來 30–45 分鐘遠古文明與深空宇宙助眠紀錄片，零突兀轉場、專為深度放鬆與入眠打造。",
       "tags": [
@@ -4355,10 +4355,10 @@
       "language_label_zh": "英語 · 每日 4K 科技簡報",
       "pitch_en": "Institutional-grade daily briefings on SpaceX Starship, Tesla FSD/Robotaxi, Starlink FCC filings & weekly market telemetry.",
       "pitch_zh": "機構級 Tesla / SpaceX 每日工程與監管檔案追蹤，搭配每週六美股深度量化解析。",
-      "cadence_en": "Daily 08:02 CT + Sat 09:50 CT $TSLA / $SPCX Deep Dive",
-      "cadence_zh": "每日 08:02 CT 日更 + 週六 09:50 CT 美股深度研報",
+      "cadence_en": "Daily 08:02 CT + Sat 08:35 CT $TSLA / $SPCX Deep Dive",
+      "cadence_zh": "每日 08:02 CT 日更 + 週六 08:35 CT 美股深度研報",
       "total_releases": 128,
-      "channel_views": 23973,
+      "channel_views": 24109,
       "subscribers": 39,
       "top_video": {
         "id": "Brm-zfjSBBw",
@@ -4400,8 +4400,8 @@
       "cadence_en": "Mon–Fri 4 Daily MVs · Sat Cantonese 1-Hr · Sun Guofeng 1-Hr",
       "cadence_zh": "週一至五 4 支 4K MV · 週六粵語 1 小時 · 週日國風 1 小時",
       "total_releases": 110,
-      "channel_views": 10491,
-      "subscribers": 8,
+      "channel_views": 10619,
+      "subscribers": 9,
       "top_video": {
         "id": "2F1lAphB5oo",
         "title": "【國風戲腔×古詩搖滾 Vol.2 · 4K無損連播】戲腔一開頭皮發麻🔥 《定風波》《蘭舟夜》8首千古名篇超燃串燒｜開車讀書高燃BGM",
@@ -4418,7 +4418,7 @@
             "label": "Short",
             "url": "https://youtube.com/shorts/emGDg4LaSOY",
             "thumb": "https://i.ytimg.com/vi/emGDg4LaSOY/hqdefault.jpg",
-            "views": 94,
+            "views": 95,
             "likes": 2
           }
         ],
@@ -4442,7 +4442,7 @@
       "cadence_en": "Mon–Fri · 11:00 CT · Daily 4K Episode + 5-Ep Mega-Movies",
       "cadence_zh": "週一至週五 11:00 CT 日更 · 4K 仙俠正片 + 五集大電影",
       "total_releases": 56,
-      "channel_views": 5439,
+      "channel_views": 5454,
       "subscribers": 7,
       "top_video": {
         "id": "O-YQvmVYpFs",
@@ -4497,10 +4497,10 @@
       "language_label_zh": "繁體中文 · 奇點檔案 4K",
       "pitch_en": "Immersive Chinese storytelling on cosmic singularities, Fermi Paradox evidence, NASA papers, and ancient technological enigmas.",
       "pitch_zh": "結合 NASA 與頂刊考古解密，沉浸式拆解宇宙奇點、地外文明線索與遠古失落黑科技。",
-      "cadence_en": "Tue / Thu / Sun · 08:40 CT",
-      "cadence_zh": "每週二 / 四 / 日 · 08:40 CT",
+      "cadence_en": "Tue / Thu / Sat · 07:15 CT",
+      "cadence_zh": "每週二 / 四 / 六 · 07:15 CT",
       "total_releases": 14,
-      "channel_views": 4233,
+      "channel_views": 4234,
       "subscribers": 5,
       "top_video": {
         "id": "NTryfNxmB6A",
@@ -4641,7 +4641,7 @@
           "likes": 2
         }
       ],
-      "views": 296,
+      "views": 297,
       "likes": 3,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -4879,11 +4879,11 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/6YvssXzGxWw",
           "thumb": "https://i.ytimg.com/vi/6YvssXzGxWw/hqdefault.jpg",
-          "views": 4,
+          "views": 32,
           "likes": 0
         }
       ],
-      "views": 2,
+      "views": 3,
       "likes": 0,
       "channel_slug": "cyber_orbit",
       "channel_handle": "@CyberAndOrbit",
@@ -4909,7 +4909,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/2UbL6RrRjs4",
           "thumb": "https://i.ytimg.com/vi/2UbL6RrRjs4/hqdefault.jpg",
-          "views": 0,
+          "views": 2,
           "likes": 0
         }
       ],
@@ -4999,7 +4999,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/BWnSjP30OPw",
           "thumb": "https://i.ytimg.com/vi/BWnSjP30OPw/hqdefault.jpg",
-          "views": 40,
+          "views": 48,
           "likes": 0
         }
       ],
@@ -5029,8 +5029,8 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/FhuY42Ivrwg",
           "thumb": "https://i.ytimg.com/vi/FhuY42Ivrwg/hqdefault.jpg",
-          "views": 65,
-          "likes": 0
+          "views": 111,
+          "likes": 1
         }
       ],
       "views": 0,
@@ -5063,7 +5063,7 @@
           "likes": 1
         }
       ],
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -5089,7 +5089,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/HBzPhXpRbAA",
           "thumb": "https://i.ytimg.com/vi/HBzPhXpRbAA/hqdefault.jpg",
-          "views": 414,
+          "views": 508,
           "likes": 7
         }
       ],
@@ -5139,7 +5139,7 @@
           "likes": 0
         }
       ],
-      "views": 71,
+      "views": 90,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -5165,7 +5165,7 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/YXhWWnfnJas",
           "thumb": "https://i.ytimg.com/vi/YXhWWnfnJas/hqdefault.jpg",
-          "views": 70,
+          "views": 85,
           "likes": 0
         }
       ],
@@ -5246,7 +5246,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/dBFC2UWMbMA",
           "thumb": "https://i.ytimg.com/vi/dBFC2UWMbMA/hqdefault.jpg",
-          "views": 139,
+          "views": 140,
           "likes": 3
         }
       ],
@@ -5366,7 +5366,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/oiaabOa3eqw",
           "thumb": "https://i.ytimg.com/vi/oiaabOa3eqw/hqdefault.jpg",
-          "views": 31,
+          "views": 33,
           "likes": 1
         }
       ],
@@ -5567,7 +5567,7 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/6YvssXzGxWw",
       "thumb": "https://i.ytimg.com/vi/6YvssXzGxWw/hqdefault.jpg",
-      "views": 4,
+      "views": 32,
       "likes": 0,
       "parent_title": "Tesla & SpaceX Just Killed Their $3.5T Merger",
       "date": "2026-12-07",
@@ -5583,7 +5583,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/2UbL6RrRjs4",
       "thumb": "https://i.ytimg.com/vi/2UbL6RrRjs4/hqdefault.jpg",
-      "views": 0,
+      "views": 2,
       "likes": 0,
       "parent_title": "$146,400 at 0% Tax? SCHD, DGRO, JEPQ Withdrawal Order",
       "date": "2026-12-07",
@@ -5631,7 +5631,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/BWnSjP30OPw",
       "thumb": "https://i.ytimg.com/vi/BWnSjP30OPw/hqdefault.jpg",
-      "views": 40,
+      "views": 48,
       "likes": 0,
       "parent_title": "絕美催淚國風心碎大作：琵琶聲斷相思局【青鸞 Qingluan】《琴心斷》『誰撥朱弦斷舊盟，孤燈影裏恨難平』【4K動態歌詞MV】",
       "date": "2026-12-07",
@@ -5647,8 +5647,8 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/FhuY42Ivrwg",
       "thumb": "https://i.ytimg.com/vi/FhuY42Ivrwg/hqdefault.jpg",
-      "views": 65,
-      "likes": 0,
+      "views": 111,
+      "likes": 1,
       "parent_title": "90年代經典港風粵語催淚情歌【蘇晚 Su Wan】《深宵雨照》『雨夜銅鑼灣街頭 霓虹燈影伴隨色士風訴說無盡心酸』【4K動態歌詞MV】",
       "date": "2026-12-07",
       "channel_handle": "@StarIsleMusic4K",
@@ -5679,7 +5679,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/Cs-VvQuMPWs",
       "thumb": "https://i.ytimg.com/vi/Cs-VvQuMPWs/hqdefault.jpg",
-      "views": 43,
+      "views": 59,
       "likes": 1,
       "parent_title": "塞下秋來萬里霜 震撼滄桑煙嗓搖滾！【沈墨 Shen Mo】《漁家傲·秋思》『濁酒一杯家萬里』【4K動態歌詞MV】",
       "date": "2026-12-07",
@@ -5695,7 +5695,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/HBzPhXpRbAA",
       "thumb": "https://i.ytimg.com/vi/HBzPhXpRbAA/hqdefault.jpg",
-      "views": 414,
+      "views": 508,
       "likes": 7,
       "parent_title": "蘇-15戰機夜空開火擊落波音747：偏航500公里闖進蘇聯核禁區，被克里姆林宮藏匿十年的黑匣子藏著什麼真相？",
       "date": "2026-12-07",
@@ -5787,7 +5787,7 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/YXhWWnfnJas",
       "thumb": "https://i.ytimg.com/vi/YXhWWnfnJas/hqdefault.jpg",
-      "views": 70,
+      "views": 85,
       "likes": 0,
       "parent_title": "SpaceX's $105B Unlock Meets the China CFIUS Wall",
       "date": "2026-12-06",
@@ -5819,7 +5819,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/dBFC2UWMbMA",
       "thumb": "https://i.ytimg.com/vi/dBFC2UWMbMA/hqdefault.jpg",
-      "views": 139,
+      "views": 140,
       "likes": 3,
       "parent_title": "同樣幫蘋果代工，毛利竟差10倍？拆解台積電59.9%、立訊與富士康6.1%的暴利帳本",
       "date": "2026-12-06",
