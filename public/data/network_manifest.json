@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T13:29:46Z",
+  "generated_at": "2026-12-07T14:14:46Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 198,
-    "shorts": 252,
+    "long_videos": 199,
+    "shorts": 253,
     "mega_movies_and_mixes": 13,
-    "total_public_releases": 450,
+    "total_public_releases": 452,
     "universes": 5,
     "languages": [
       "English",
@@ -166,7 +166,7 @@
               "likes": 0
             }
           ],
-          "views": 50,
+          "views": 41,
           "likes": 0
         },
         {
@@ -708,7 +708,7 @@
               "likes": 4
             }
           ],
-          "views": 39,
+          "views": 40,
           "likes": 3
         },
         {
@@ -1021,7 +1021,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/PX2GvbiuqKk",
               "thumb": "https://i.ytimg.com/vi/PX2GvbiuqKk/hqdefault.jpg",
-              "views": 1,
+              "views": 7,
               "likes": 0
             }
           ],
@@ -1746,7 +1746,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/zaGiOyBmO-U",
               "thumb": "https://i.ytimg.com/vi/zaGiOyBmO-U/hqdefault.jpg",
-              "views": 2,
+              "views": 3,
               "likes": 0
             }
           ],
@@ -1988,36 +1988,59 @@
         "4% Rule",
         "Personal Finance"
       ],
-      "long_count": 7,
-      "shorts_count": 7,
+      "long_count": 8,
+      "shorts_count": 8,
       "mega_count": 0,
-      "total_releases": 14,
+      "total_releases": 16,
       "channel_views": 161,
       "subscribers": 3,
       "hero_video": {
-        "id": "6tB1pKSyQwg",
-        "title": "Married Social Security: 62/70 Split vs Both 62 vs 70",
+        "id": "HsKkzcRnMKY",
+        "title": "$146,400 at 0% Tax? SCHD, DGRO, JEPQ Withdrawal Order",
         "kind": "long",
-        "url": "https://youtu.be/6tB1pKSyQwg",
-        "thumb": "https://i.ytimg.com/vi/6tB1pKSyQwg/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/6tB1pKSyQwg/hqdefault.jpg",
-        "date": "2026-12-04",
-        "duration": "11:47",
+        "url": "https://youtu.be/HsKkzcRnMKY",
+        "thumb": "https://i.ytimg.com/vi/HsKkzcRnMKY/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/HsKkzcRnMKY/hqdefault.jpg",
+        "date": "2026-12-07",
+        "duration": "13:14",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "s8XdA-8WM8Y",
+            "id": "2UbL6RrRjs4",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/s8XdA-8WM8Y",
-            "thumb": "https://i.ytimg.com/vi/s8XdA-8WM8Y/hqdefault.jpg",
-            "views": 8,
-            "likes": 1
+            "url": "https://youtube.com/shorts/2UbL6RrRjs4",
+            "thumb": "https://i.ytimg.com/vi/2UbL6RrRjs4/hqdefault.jpg",
+            "views": 0,
+            "likes": 0
           }
         ],
         "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "HsKkzcRnMKY",
+          "title": "$146,400 at 0% Tax? SCHD, DGRO, JEPQ Withdrawal Order",
+          "kind": "long",
+          "url": "https://youtu.be/HsKkzcRnMKY",
+          "thumb": "https://i.ytimg.com/vi/HsKkzcRnMKY/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/HsKkzcRnMKY/hqdefault.jpg",
+          "date": "2026-12-07",
+          "duration": "13:14",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "2UbL6RrRjs4",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/2UbL6RrRjs4",
+              "thumb": "https://i.ytimg.com/vi/2UbL6RrRjs4/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "6tB1pKSyQwg",
           "title": "Married Social Security: 62/70 Split vs Both 62 vs 70",
@@ -2886,7 +2909,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/cA2ySr0RcUU",
             "thumb": "https://i.ytimg.com/vi/cA2ySr0RcUU/hqdefault.jpg",
-            "views": 4,
+            "views": 8,
             "likes": 0
           }
         ],
@@ -2910,7 +2933,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/cA2ySr0RcUU",
               "thumb": "https://i.ytimg.com/vi/cA2ySr0RcUU/hqdefault.jpg",
-              "views": 4,
+              "views": 8,
               "likes": 0
             }
           ],
@@ -3225,7 +3248,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/Cs-VvQuMPWs",
               "thumb": "https://i.ytimg.com/vi/Cs-VvQuMPWs/hqdefault.jpg",
-              "views": 36,
+              "views": 43,
               "likes": 1
             }
           ],
@@ -3248,7 +3271,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/uOspTN1Wi3M",
               "thumb": "https://i.ytimg.com/vi/uOspTN1Wi3M/hqdefault.jpg",
-              "views": 266,
+              "views": 265,
               "likes": 1
             }
           ],
@@ -3344,7 +3367,7 @@
               "likes": 1
             }
           ],
-          "views": 21,
+          "views": 22,
           "likes": 0
         },
         {
@@ -4841,6 +4864,36 @@
       "language": "EN"
     },
     {
+      "id": "HsKkzcRnMKY",
+      "title": "$146,400 at 0% Tax? SCHD, DGRO, JEPQ Withdrawal Order",
+      "kind": "long",
+      "url": "https://youtu.be/HsKkzcRnMKY",
+      "thumb": "https://i.ytimg.com/vi/HsKkzcRnMKY/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/HsKkzcRnMKY/hqdefault.jpg",
+      "date": "2026-12-07",
+      "duration": "13:14",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "2UbL6RrRjs4",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/2UbL6RrRjs4",
+          "thumb": "https://i.ytimg.com/vi/2UbL6RrRjs4/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "clearyield_math",
+      "channel_handle": "@ClearYieldMath",
+      "channel_name": "ClearYield Retirement",
+      "channel_url": "https://www.youtube.com/@ClearYieldMath",
+      "channel_accent": "#10b981",
+      "universe": "finance",
+      "language": "EN"
+    },
+    {
       "id": "8VivWQIL4Q8",
       "title": "SpaceX 悄悄變身 AI 算力巨頭：單季 75 億「超級智慧」營收超車 Starlink、Anthropic 租空 Colossus 算帳",
       "kind": "long",
@@ -4976,7 +5029,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/Cs-VvQuMPWs",
           "thumb": "https://i.ytimg.com/vi/Cs-VvQuMPWs/hqdefault.jpg",
-          "views": 36,
+          "views": 43,
           "likes": 1
         }
       ],
@@ -5056,7 +5109,7 @@
           "likes": 0
         }
       ],
-      "views": 50,
+      "views": 41,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -5193,7 +5246,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/cA2ySr0RcUU",
           "thumb": "https://i.ytimg.com/vi/cA2ySr0RcUU/hqdefault.jpg",
-          "views": 4,
+          "views": 8,
           "likes": 0
         }
       ],
@@ -5253,7 +5306,7 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/PX2GvbiuqKk",
           "thumb": "https://i.ytimg.com/vi/PX2GvbiuqKk/hqdefault.jpg",
-          "views": 1,
+          "views": 7,
           "likes": 0
         }
       ],
@@ -5506,39 +5559,25 @@
       "channel_accent": "#22c55e",
       "universe": "finance",
       "language": "ZH"
-    },
-    {
-      "id": "sqw7gCLwHiQ",
-      "title": "Why Silent Inflammation Predicts Mortality Faster Than LDL After 45 (Omega-3 Index & hs-CRP Math)",
-      "kind": "long",
-      "url": "https://youtu.be/sqw7gCLwHiQ",
-      "thumb": "https://i.ytimg.com/vi/sqw7gCLwHiQ/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/sqw7gCLwHiQ/hqdefault.jpg",
-      "date": "2026-12-03",
-      "duration": "12:54",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "6n-CbjOwKjw",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/6n-CbjOwKjw",
-          "thumb": "https://i.ytimg.com/vi/6n-CbjOwKjw/hqdefault.jpg",
-          "views": 2,
-          "likes": 0
-        }
-      ],
-      "views": 3,
-      "likes": 0,
-      "channel_slug": "clearspan_longevity",
-      "channel_handle": "@ClearSpanLongevity",
-      "channel_name": "ClearSpan Longevity",
-      "channel_url": "https://www.youtube.com/@ClearSpanLongevity",
-      "channel_accent": "#14b8a6",
-      "universe": "science",
-      "language": "EN"
     }
   ],
   "featured_shorts": [
+    {
+      "id": "2UbL6RrRjs4",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/2UbL6RrRjs4",
+      "thumb": "https://i.ytimg.com/vi/2UbL6RrRjs4/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "$146,400 at 0% Tax? SCHD, DGRO, JEPQ Withdrawal Order",
+      "date": "2026-12-07",
+      "channel_handle": "@ClearYieldMath",
+      "channel_name": "ClearYield Retirement",
+      "channel_url": "https://www.youtube.com/@ClearYieldMath",
+      "channel_accent": "#10b981",
+      "universe": "finance",
+      "language": "EN"
+    },
     {
       "id": "SUzH-BXRNcg",
       "label": "4K Short",
@@ -5608,7 +5647,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/Cs-VvQuMPWs",
       "thumb": "https://i.ytimg.com/vi/Cs-VvQuMPWs/hqdefault.jpg",
-      "views": 36,
+      "views": 43,
       "likes": 1,
       "parent_title": "塞下秋來萬里霜 震撼滄桑煙嗓搖滾！【沈墨 Shen Mo】《漁家傲·秋思》『濁酒一杯家萬里』【4K動態歌詞MV】",
       "date": "2026-12-07",
@@ -5764,7 +5803,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/cA2ySr0RcUU",
       "thumb": "https://i.ytimg.com/vi/cA2ySr0RcUU/hqdefault.jpg",
-      "views": 4,
+      "views": 8,
       "likes": 0,
       "parent_title": "Your \"Normal\" ALT Misses Silent Fatty Liver After 45 (GGT, FIB-4 & Reversal Math)",
       "date": "2026-12-06",
@@ -5780,7 +5819,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/uOspTN1Wi3M",
       "thumb": "https://i.ytimg.com/vi/uOspTN1Wi3M/hqdefault.jpg",
-      "views": 266,
+      "views": 265,
       "likes": 1,
       "parent_title": "【國風戲腔×古詩搖滾 · 1小時無損歌單】戲腔一開頭皮發麻🔥 千古名篇《蘭舟夜》《俠客行》不間斷循環｜讀書工作開車超燃BGM【4K動態MV】",
       "date": "2026-12-06",
@@ -5806,20 +5845,6 @@
       "channel_accent": "#06b6d4",
       "universe": "science",
       "language": "ZH"
-    },
-    {
-      "id": "e7O6Fo2gHFI",
-      "label": "SpaceX $105B Unlock vs DXYZ 33% Discount: ",
-      "url": "https://youtube.com/shorts/e7O6Fo2gHFI",
-      "thumb": "https://i.ytimg.com/vi/e7O6Fo2gHFI/hqdefault.jpg",
-      "parent_title": "SpaceX $105B Unlock vs DXYZ 33% Discount: Real Math",
-      "date": "2026-12-05",
-      "channel_handle": "@CyberAndOrbit",
-      "channel_name": "Cyber & Orbit",
-      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
-      "channel_accent": "#38bdf8",
-      "universe": "tech",
-      "language": "EN"
     }
   ]
 }
