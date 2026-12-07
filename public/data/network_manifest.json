@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T12:29:45Z",
+  "generated_at": "2026-12-07T13:29:46Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 197,
-    "shorts": 251,
+    "long_videos": 198,
+    "shorts": 252,
     "mega_movies_and_mixes": 13,
-    "total_public_releases": 448,
+    "total_public_releases": 450,
     "universes": 5,
     "languages": [
       "English",
@@ -166,7 +166,7 @@
               "likes": 0
             }
           ],
-          "views": 41,
+          "views": 50,
           "likes": 0
         },
         {
@@ -435,7 +435,7 @@
               "likes": 0
             }
           ],
-          "views": 21,
+          "views": 22,
           "likes": 0
         },
         {
@@ -1842,7 +1842,7 @@
               "likes": 0
             }
           ],
-          "views": 9,
+          "views": 10,
           "likes": 0
         },
         {
@@ -2229,11 +2229,11 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/m9s0HdiyibU",
             "thumb": "https://i.ytimg.com/vi/m9s0HdiyibU/hqdefault.jpg",
-            "views": 16,
+            "views": 18,
             "likes": 0
           }
         ],
-        "views": 6,
+        "views": 7,
         "likes": 0
       },
       "videos": [
@@ -2253,11 +2253,11 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/m9s0HdiyibU",
               "thumb": "https://i.ytimg.com/vi/m9s0HdiyibU/hqdefault.jpg",
-              "views": 16,
+              "views": 18,
               "likes": 0
             }
           ],
-          "views": 6,
+          "views": 7,
           "likes": 0
         },
         {
@@ -3248,7 +3248,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/uOspTN1Wi3M",
               "thumb": "https://i.ytimg.com/vi/uOspTN1Wi3M/hqdefault.jpg",
-              "views": 265,
+              "views": 266,
               "likes": 1
             }
           ],
@@ -3367,7 +3367,7 @@
               "likes": 2
             }
           ],
-          "views": 76,
+          "views": 78,
           "likes": 0
         },
         {
@@ -3962,36 +3962,59 @@
         "世紀懸案",
         "硬核調查"
       ],
-      "long_count": 6,
-      "shorts_count": 6,
+      "long_count": 7,
+      "shorts_count": 7,
       "mega_count": 0,
-      "total_releases": 12,
+      "total_releases": 14,
       "channel_views": 1410,
       "subscribers": 1,
       "hero_video": {
-        "id": "2ua5GZW7KIQ",
-        "title": "垂直尾翼高空炸飛、4套液壓全歸零！日航123號無舵死撐32分鐘黑匣錄音，7年前波音單排鉚釘奪走520條命！",
+        "id": "Lr5DUYQkvn4",
+        "title": "蘇-15戰機夜空開火擊落波音747：偏航500公里闖進蘇聯核禁區，被克里姆林宮藏匿十年的黑匣子藏著什麼真相？",
         "kind": "long",
-        "url": "https://youtu.be/2ua5GZW7KIQ",
-        "thumb": "https://i.ytimg.com/vi/2ua5GZW7KIQ/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/2ua5GZW7KIQ/hqdefault.jpg",
-        "date": "2026-12-05",
-        "duration": "13:04",
+        "url": "https://youtu.be/Lr5DUYQkvn4",
+        "thumb": "https://i.ytimg.com/vi/Lr5DUYQkvn4/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/Lr5DUYQkvn4/hqdefault.jpg",
+        "date": "2026-12-07",
+        "duration": "11:22",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "oiaabOa3eqw",
+            "id": "HBzPhXpRbAA",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/oiaabOa3eqw",
-            "thumb": "https://i.ytimg.com/vi/oiaabOa3eqw/hqdefault.jpg",
-            "views": 31,
-            "likes": 1
+            "url": "https://youtube.com/shorts/HBzPhXpRbAA",
+            "thumb": "https://i.ytimg.com/vi/HBzPhXpRbAA/hqdefault.jpg",
+            "views": 4,
+            "likes": 0
           }
         ],
-        "views": 6,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "Lr5DUYQkvn4",
+          "title": "蘇-15戰機夜空開火擊落波音747：偏航500公里闖進蘇聯核禁區，被克里姆林宮藏匿十年的黑匣子藏著什麼真相？",
+          "kind": "long",
+          "url": "https://youtu.be/Lr5DUYQkvn4",
+          "thumb": "https://i.ytimg.com/vi/Lr5DUYQkvn4/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/Lr5DUYQkvn4/hqdefault.jpg",
+          "date": "2026-12-07",
+          "duration": "11:22",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "HBzPhXpRbAA",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/HBzPhXpRbAA",
+              "thumb": "https://i.ytimg.com/vi/HBzPhXpRbAA/hqdefault.jpg",
+              "views": 4,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "2ua5GZW7KIQ",
           "title": "垂直尾翼高空炸飛、4套液壓全歸零！日航123號無舵死撐32分鐘黑匣錄音，7年前波音單排鉚釘奪走520條命！",
@@ -4968,6 +4991,36 @@
       "language": "ZH"
     },
     {
+      "id": "Lr5DUYQkvn4",
+      "title": "蘇-15戰機夜空開火擊落波音747：偏航500公里闖進蘇聯核禁區，被克里姆林宮藏匿十年的黑匣子藏著什麼真相？",
+      "kind": "long",
+      "url": "https://youtu.be/Lr5DUYQkvn4",
+      "thumb": "https://i.ytimg.com/vi/Lr5DUYQkvn4/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/Lr5DUYQkvn4/hqdefault.jpg",
+      "date": "2026-12-07",
+      "duration": "11:22",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "HBzPhXpRbAA",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/HBzPhXpRbAA",
+          "thumb": "https://i.ytimg.com/vi/HBzPhXpRbAA/hqdefault.jpg",
+          "views": 4,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "blackbox_files",
+      "channel_handle": "@BlackBoxFiles4K",
+      "channel_name": "黑匣檔案 4K",
+      "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
+      "channel_accent": "#64748b",
+      "universe": "science",
+      "language": "ZH"
+    },
+    {
       "id": "uJGPRPH7pM8",
       "title": "2 Ships Breach Enceladus's Ice Crust to Wake 10,000 Androids | Enceladus Ice Vault (4K Movie)",
       "kind": "long",
@@ -5003,7 +5056,7 @@
           "likes": 0
         }
       ],
-      "views": 41,
+      "views": 50,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -5230,11 +5283,11 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/m9s0HdiyibU",
           "thumb": "https://i.ytimg.com/vi/m9s0HdiyibU/hqdefault.jpg",
-          "views": 16,
+          "views": 18,
           "likes": 0
         }
       ],
-      "views": 6,
+      "views": 7,
       "likes": 0,
       "channel_slug": "localstack_ai",
       "channel_handle": "@LocalStackAI",
@@ -5483,36 +5536,6 @@
       "channel_accent": "#14b8a6",
       "universe": "science",
       "language": "EN"
-    },
-    {
-      "id": "I-CCM-IcW7I",
-      "title": "11,600年前驚現「史前巨石神殿」？比金字塔早7000年、95%仍埋地底，揭開哥貝克力石陣與失落文明真相！",
-      "kind": "long",
-      "url": "https://youtu.be/I-CCM-IcW7I",
-      "thumb": "https://i.ytimg.com/vi/I-CCM-IcW7I/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/I-CCM-IcW7I/hqdefault.jpg",
-      "date": "2026-12-03",
-      "duration": "11:29",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "w95BitWo5As",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/w95BitWo5As",
-          "thumb": "https://i.ytimg.com/vi/w95BitWo5As/hqdefault.jpg",
-          "views": 1,
-          "likes": 0
-        }
-      ],
-      "views": 0,
-      "likes": 0,
-      "channel_slug": "mystery_files",
-      "channel_handle": "@SingularityFiles4K",
-      "channel_name": "奇點檔案 4K",
-      "channel_url": "https://www.youtube.com/@SingularityFiles4K",
-      "channel_accent": "#06b6d4",
-      "universe": "science",
-      "language": "ZH"
     }
   ],
   "featured_shorts": [
@@ -5594,6 +5617,22 @@
       "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
       "channel_accent": "#f59e0b",
       "universe": "music",
+      "language": "ZH"
+    },
+    {
+      "id": "HBzPhXpRbAA",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/HBzPhXpRbAA",
+      "thumb": "https://i.ytimg.com/vi/HBzPhXpRbAA/hqdefault.jpg",
+      "views": 4,
+      "likes": 0,
+      "parent_title": "蘇-15戰機夜空開火擊落波音747：偏航500公里闖進蘇聯核禁區，被克里姆林宮藏匿十年的黑匣子藏著什麼真相？",
+      "date": "2026-12-07",
+      "channel_handle": "@BlackBoxFiles4K",
+      "channel_name": "黑匣檔案 4K",
+      "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
+      "channel_accent": "#64748b",
+      "universe": "science",
       "language": "ZH"
     },
     {
@@ -5741,7 +5780,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/uOspTN1Wi3M",
       "thumb": "https://i.ytimg.com/vi/uOspTN1Wi3M/hqdefault.jpg",
-      "views": 265,
+      "views": 266,
       "likes": 1,
       "parent_title": "【國風戲腔×古詩搖滾 · 1小時無損歌單】戲腔一開頭皮發麻🔥 千古名篇《蘭舟夜》《俠客行》不間斷循環｜讀書工作開車超燃BGM【4K動態MV】",
       "date": "2026-12-06",
@@ -5774,20 +5813,6 @@
       "url": "https://youtube.com/shorts/e7O6Fo2gHFI",
       "thumb": "https://i.ytimg.com/vi/e7O6Fo2gHFI/hqdefault.jpg",
       "parent_title": "SpaceX $105B Unlock vs DXYZ 33% Discount: Real Math",
-      "date": "2026-12-05",
-      "channel_handle": "@CyberAndOrbit",
-      "channel_name": "Cyber & Orbit",
-      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
-      "channel_accent": "#38bdf8",
-      "universe": "tech",
-      "language": "EN"
-    },
-    {
-      "id": "LMAQknVjk-w",
-      "label": "Why AST SpaceMobile Needs a $1.3B Rocket v",
-      "url": "https://youtube.com/shorts/LMAQknVjk-w",
-      "thumb": "https://i.ytimg.com/vi/LMAQknVjk-w/hqdefault.jpg",
-      "parent_title": "Why AST SpaceMobile Needs a $1.3B Rocket vs. SpaceX",
       "date": "2026-12-05",
       "channel_handle": "@CyberAndOrbit",
       "channel_name": "Cyber & Orbit",
