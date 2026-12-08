@@ -159,10 +159,12 @@
     return /^https?:\/\//i.test(s) ? esc(s) : "#";
   }
 
-  function ytThumbTag(video, alt) {
+  function ytThumbTag(video, alt, opts) {
     const src = safeHref(video.thumb);
     const fb = safeHref(video.thumb_fallback || video.thumb);
-    return `<img src="${src}" data-fb="${fb}" alt="${esc(alt)}" loading="lazy" decoding="async" />`;
+    const eager = Boolean(opts && opts.eager);
+    const loadAttrs = eager ? 'fetchpriority="high" decoding="sync"' : 'loading="lazy" decoding="async"';
+    return `<img src="${src}" data-fb="${fb}" alt="${esc(alt)}" ${loadAttrs} />`;
   }
 
   document.addEventListener("error", (ev) => {
@@ -213,7 +215,7 @@
     const hv = featCh.hero_video;
     heroBox.innerHTML = `
       <div class="hero-poster" data-open-video="${esc(hv.id)}" data-ch-slug="${esc(featCh.slug)}">
-        ${ytThumbTag(hv, hv.title)}
+        ${ytThumbTag(hv, hv.title, { eager: true })}
         <div class="play-fab" aria-hidden="true">▶</div>
       </div>
       <div class="hero-feature-body">
@@ -564,10 +566,24 @@
     `).join("");
   }
 
+  function getChicagoDayOfWeek() {
+    try {
+      const wd = new Intl.DateTimeFormat("en-US", {
+        timeZone: "America/Chicago",
+        weekday: "short",
+      }).format(new Date());
+      const map = { Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6, Sun: 7 };
+      if (map[wd]) return map[wd];
+    } catch (_) {
+      // Fallback to local clock if Intl timeZone is unsupported
+    }
+    const jsDay = new Date().getDay();
+    return jsDay === 0 ? 7 : jsDay;
+  }
+
   function renderSchedule() {
     const d = state.data;
-    const jsDay = new Date().getDay(); // 0=Sun..6=Sat
-    const todayDow = jsDay === 0 ? 7 : jsDay; // 1=Mon..7=Sun
+    const todayDow = getChicagoDayOfWeek(); // 1=Mon..7=Sun in America/Chicago (matches channel drop schedule)
     const dayNames = t("days");
     document.getElementById("week-grid").innerHTML = [1, 2, 3, 4, 5, 6, 7].map((dow, i) => {
       const slots = (d.channels || []).filter((ch) => (ch.schedule_dows || []).includes(dow));
@@ -638,6 +654,7 @@
       : "";
 
     const modal = document.getElementById("video-modal");
+    modal.classList.toggle("modal-short", isShort);
     modal.hidden = false;
     modal.setAttribute("aria-hidden", "false");
     if (window.dsaieeeAnalytics) {
@@ -652,6 +669,7 @@
 
   function closeVideoModal() {
     const modal = document.getElementById("video-modal");
+    modal.classList.remove("modal-short");
     modal.hidden = true;
     modal.setAttribute("aria-hidden", "true");
     document.getElementById("modal-player").innerHTML = "";
@@ -858,8 +876,41 @@
     }
   }
 
+  let _eventsBound = false;
+  let _timersStarted = false;
+
+  function renderManifestError(err) {
+    const msg = state.lang === "zh"
+      ? "暫時無法載入即時 4K 片庫清單，請檢查網路後重試。"
+      : "Unable to load the live 4K catalog right now. Please check your connection and retry.";
+    const retryLbl = state.lang === "zh" ? "重新載入片庫" : "Retry Catalog Sync";
+    const html = `
+      <div class="manifest-error-banner" role="alert">
+        <div>
+          <strong>${esc(msg)}</strong>
+          <span class="manifest-error-detail">${esc(err && err.message ? err.message : "Network error")}</span>
+        </div>
+        <button class="btn btn-primary btn-sm manifest-retry-btn" type="button">${esc(retryLbl)}</button>
+      </div>
+    `;
+    const heroEl = document.getElementById("hero-feature");
+    const gridEl = document.getElementById("channels-grid");
+    const targetEl = heroEl || gridEl;
+    if (targetEl) targetEl.innerHTML = html;
+    if (gridEl && gridEl !== targetEl) gridEl.innerHTML = html;
+    document.querySelectorAll(".manifest-retry-btn").forEach((retryBtn) => {
+      retryBtn.addEventListener("click", () => {
+        document.querySelectorAll(".manifest-retry-btn").forEach((b) => { b.disabled = true; });
+        init().catch((e2) => renderManifestError(e2));
+      });
+    });
+  }
+
   async function init() {
-    bindEvents();
+    if (!_eventsBound) {
+      bindEvents();
+      _eventsBound = true;
+    }
     state.data = await fetchFreshManifest();
     // Prune matcher & directory universe filters against currently active universes (prevents ghost IDs on universe retirement!)
     const activeUnivIds = new Set((state.data.universes || []).map((u) => u.id));
@@ -880,15 +931,19 @@
         // Ignore malformed hash fragments so auto-refresh timers always initialize
       }
     }
-    setInterval(refreshManifestIfUpdated, 300000);
-    document.addEventListener("visibilitychange", () => {
-      if (!document.hidden && Date.now() - _lastManifestFetchedAt >= 180000) {
-        refreshManifestIfUpdated();
-      }
-    });
+    if (!_timersStarted) {
+      _timersStarted = true;
+      setInterval(refreshManifestIfUpdated, 300000);
+      document.addEventListener("visibilitychange", () => {
+        if (!document.hidden && Date.now() - _lastManifestFetchedAt >= 180000) {
+          refreshManifestIfUpdated();
+        }
+      });
+    }
   }
 
   init().catch((err) => {
     console.error("Failed to load network manifest:", err);
+    renderManifestError(err);
   });
 })();
