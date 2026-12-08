@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:35:48Z",
+  "generated_at": "2026-12-08T03:05:15Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -80,15 +80,15 @@
       "language_label_en": "English · 4K Cinema",
       "language_label_zh": "英語原聲 · 4K 科幻電影",
       "accent": "#a855f7",
-      "cadence_en": "Bi-Weekly Flagship · Sat 12:00 / Sun 12:15 CT · 30+ Min 4K Feature + 3 Weekly Shorts",
-      "cadence_zh": "雙週旗艦上新 · 週六 12:00 / 週日 12:15 CT · 30+ 分鐘 4K 科幻大片 + 每週短片",
+      "cadence_en": "Every Weekend · Sat 12:00 / Sun 12:15 CT · 30+ Min 4K Feature + 3 Shorts",
+      "cadence_zh": "每週末上新 · 週六 12:00 / 週日 12:15 CT · 30+ 分鐘 4K 科幻大片 + 3 支短片",
       "schedule_dows": [
         6,
         7
       ],
       "schedule_time_cst": "Sat 12:00 / Sun 12:15 CT",
-      "pitch_en": "Hard-sci-fi orbital combat, rogue starships, and 285-scene 30+ minute 4K theatrical movies engineered for big-screen immersion.",
-      "pitch_zh": "硬核軌道星艦對決與五幕式 285 鏡頭 30+ 分鐘 4K 科幻動作大片，為大螢幕沉浸觀影而生。",
+      "pitch_en": "Hard-sci-fi orbital combat, rogue starships, and weekly 260-scene 30+ minute 4K theatrical movies engineered for big-screen immersion.",
+      "pitch_zh": "硬核軌道星艦對決與每週五幕式 260 鏡頭 30+ 分鐘 4K 科幻動作大片，為大螢幕沉浸觀影而生。",
       "tags": [
         "Sci-Fi",
         "4K Movies",
@@ -290,7 +290,7 @@
               "likes": 2
             }
           ],
-          "views": 117,
+          "views": 118,
           "likes": 0
         }
       ]
@@ -979,7 +979,7 @@
             "label": "Short 1",
             "url": "https://youtube.com/shorts/6YvssXzGxWw",
             "thumb": "https://i.ytimg.com/vi/6YvssXzGxWw/hqdefault.jpg",
-            "views": 52,
+            "views": 51,
             "likes": 0
           }
         ],
@@ -1003,7 +1003,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/6YvssXzGxWw",
               "thumb": "https://i.ytimg.com/vi/6YvssXzGxWw/hqdefault.jpg",
-              "views": 52,
+              "views": 51,
               "likes": 0
             }
           ],
@@ -1468,7 +1468,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/y0s2aACtmvs",
               "thumb": "https://i.ytimg.com/vi/y0s2aACtmvs/hqdefault.jpg",
-              "views": 135,
+              "views": 136,
               "likes": 3
             }
           ],
@@ -4021,7 +4021,7 @@
             "likes": 5
           }
         ],
-        "views": 2,
+        "views": 3,
         "likes": 0
       },
       "videos": [
@@ -4045,7 +4045,7 @@
               "likes": 5
             }
           ],
-          "views": 2,
+          "views": 3,
           "likes": 0
         },
         {
@@ -4942,7 +4942,7 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/6YvssXzGxWw",
           "thumb": "https://i.ytimg.com/vi/6YvssXzGxWw/hqdefault.jpg",
-          "views": 52,
+          "views": 51,
           "likes": 0
         }
       ],
@@ -5177,7 +5177,7 @@
           "likes": 5
         }
       ],
-      "views": 2,
+      "views": 3,
       "likes": 0,
       "channel_slug": "blackbox_files",
       "channel_handle": "@BlackBoxFiles4K",
@@ -5630,7 +5630,7 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/6YvssXzGxWw",
       "thumb": "https://i.ytimg.com/vi/6YvssXzGxWw/hqdefault.jpg",
-      "views": 52,
+      "views": 51,
       "likes": 0,
       "parent_title": "Tesla & SpaceX Just Killed Their $3.5T Merger",
       "date": "2026-12-07",

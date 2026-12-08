@@ -61,12 +61,12 @@
       "language_label_en": "English · 4K Cinema",
       "language_label_zh": "英語原聲 · 4K 科幻電影",
       "accent": "#a855f7",
-      "cadence_en": "Bi-Weekly Flagship · Sat 12:00 / Sun 12:15 CT · 30+ Min 4K Feature + 3 Weekly Shorts",
-      "cadence_zh": "雙週旗艦上新 · 週六 12:00 / 週日 12:15 CT · 30+ 分鐘 4K 科幻大片 + 每週短片",
+      "cadence_en": "Every Weekend · Sat 12:00 / Sun 12:15 CT · 30+ Min 4K Feature + 3 Shorts",
+      "cadence_zh": "每週末上新 · 週六 12:00 / 週日 12:15 CT · 30+ 分鐘 4K 科幻大片 + 3 支短片",
       "schedule_dows": [6, 7],
       "schedule_time_cst": "Sat 12:00 / Sun 12:15 CT",
-      "pitch_en": "Hard-sci-fi orbital combat, rogue starships, and 285-scene 30+ minute 4K theatrical movies engineered for big-screen immersion.",
-      "pitch_zh": "硬核軌道星艦對決與五幕式 285 鏡頭 30+ 分鐘 4K 科幻動作大片，為大螢幕沉浸觀影而生。",
+      "pitch_en": "Hard-sci-fi orbital combat, rogue starships, and weekly 260-scene 30+ minute 4K theatrical movies engineered for big-screen immersion.",
+      "pitch_zh": "硬核軌道星艦對決與每週五幕式 260 鏡頭 30+ 分鐘 4K 科幻動作大片，為大螢幕沉浸觀影而生。",
       "tags": ["Sci-Fi", "4K Movies", "Space Combat", "Action"]
     },
     "immortal_cinema": {
