@@ -234,6 +234,7 @@
 
   function renderMatcher() {
     const d = state.data;
+    if (!d) return;
     const pillsEl = document.getElementById("matcher-interest-pills");
     pillsEl.innerHTML = (d.universes || []).map((u) => {
       const on = state.matcherUniverses.has(u.id);
@@ -423,6 +424,7 @@
 
   function renderDirectory() {
     const d = state.data;
+    if (!d || !Array.isArray(d.channels)) return;
     const counts = { all: d.channels.length };
     d.channels.forEach((c) => { counts[c.universe] = (counts[c.universe] || 0) + 1; });
 
@@ -493,6 +495,7 @@
 
   function renderScreeningRoom() {
     const d = state.data;
+    if (!d) return;
     const gridEl = document.getElementById("screening-grid");
     document.querySelectorAll("#screening-tabs .tab-btn").forEach((b) => {
       b.classList.toggle("active", b.getAttribute("data-kind") === state.screeningKind);
@@ -583,6 +586,7 @@
 
   function renderSchedule() {
     const d = state.data;
+    if (!d) return;
     const todayDow = getChicagoDayOfWeek(); // 1=Mon..7=Sun in America/Chicago (matches channel drop schedule)
     const dayNames = t("days");
     document.getElementById("week-grid").innerHTML = [1, 2, 3, 4, 5, 6, 7].map((dow, i) => {
@@ -739,6 +743,7 @@
 
   function renderAll() {
     applyStaticI18n();
+    if (!state.data) return;
     renderStatsAndHero();
     renderMatcher();
     renderPopular();
@@ -897,7 +902,6 @@
     const gridEl = document.getElementById("channels-grid");
     const targetEl = heroEl || gridEl;
     if (targetEl) targetEl.innerHTML = html;
-    if (gridEl && gridEl !== targetEl) gridEl.innerHTML = html;
     document.querySelectorAll(".manifest-retry-btn").forEach((retryBtn) => {
       retryBtn.addEventListener("click", () => {
         document.querySelectorAll(".manifest-retry-btn").forEach((b) => { b.disabled = true; });
