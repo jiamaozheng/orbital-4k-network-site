@@ -61,12 +61,12 @@
       "language_label_en": "English · 4K Cinema",
       "language_label_zh": "英語原聲 · 4K 科幻電影",
       "accent": "#a855f7",
-      "cadence_en": "Every Weekend · Sat 12:00 / Sun 12:15 CT · 15+ Min 4K Feature + 3 Shorts",
-      "cadence_zh": "每週末上新 · 週六 12:00 / 週日 12:15 CT · 15+ 分鐘 4K 科幻大片 + 3 支短片",
+      "cadence_en": "Bi-Weekly Flagship · Sat 12:00 / Sun 12:15 CT · 30+ Min 4K Feature + 3 Weekly Shorts",
+      "cadence_zh": "雙週旗艦上新 · 週六 12:00 / 週日 12:15 CT · 30+ 分鐘 4K 科幻大片 + 每週短片",
       "schedule_dows": [6, 7],
       "schedule_time_cst": "Sat 12:00 / Sun 12:15 CT",
-      "pitch_en": "Hard-sci-fi orbital combat, rogue starships, and 150-scene 4K action movies engineered for big-screen immersion.",
-      "pitch_zh": "硬核軌道星艦對決與五幕式 150 鏡頭 4K 科幻動作電影，為大螢幕沉浸觀影而生。",
+      "pitch_en": "Hard-sci-fi orbital combat, rogue starships, and 285-scene 30+ minute 4K theatrical movies engineered for big-screen immersion.",
+      "pitch_zh": "硬核軌道星艦對決與五幕式 285 鏡頭 30+ 分鐘 4K 科幻動作大片，為大螢幕沉浸觀影而生。",
       "tags": ["Sci-Fi", "4K Movies", "Space Combat", "Action"]
     },
     "immortal_cinema": {
@@ -89,12 +89,12 @@
       "language_label_en": "English · 3x/Wk 4K Briefing",
       "language_label_zh": "英語 · 每週三更 4K 科技深析",
       "accent": "#38bdf8",
-      "cadence_en": "Mon / Wed 08:02 CT Deep News + Sat 08:35 CT $TSLA / $SPCX Deep Dive",
-      "cadence_zh": "每週一 / 三 08:02 CT 深度簡報 + 週六 08:35 CT 美股深度研報",
+      "cadence_en": "Mon / Wed 08:02 CT Deep News + Sat 08:35 CT 16–22m $TSLA / $SPCX + Monthly 30m Doc",
+      "cadence_zh": "每週一 / 三 08:02 CT 深度簡報 + 週六 08:35 CT 16–22分研報 + 月度30分紀錄片",
       "schedule_dows": [1, 3, 6],
       "schedule_time_cst": "08:02 CT",
-      "pitch_en": "Institutional-grade Mon/Wed engineering briefings on SpaceX Starship, Tesla FSD/Robotaxi & Starlink FCC filings, plus Sat market telemetry.",
-      "pitch_zh": "每週一／三機構級 Tesla、SpaceX 與星鏈工程監管深度簡報，搭配每週六美股量化研報。",
+      "pitch_en": "Institutional-grade Mon/Wed briefings on SpaceX Starship, Tesla FSD & Starlink FCC filings, Sat 16–22m valuation deep dives, plus monthly 30+ min 4K documentaries.",
+      "pitch_zh": "每週一／三機構級 Tesla、SpaceX 與星鏈工程深度簡報，週六 16–22 分鐘量化研報，搭配每月 30+ 分鐘 4K 完整紀錄片。",
       "tags": ["Tesla", "SpaceX", "Starship", "Deep Dive"]
     },
     "localstack_ai": {
