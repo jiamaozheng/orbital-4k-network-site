@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T19:48:57Z",
+  "generated_at": "2026-12-08T20:31:19Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 209,
-    "shorts": 263,
+    "long_videos": 210,
+    "shorts": 264,
     "mega_movies_and_mixes": 14,
-    "total_public_releases": 472,
+    "total_public_releases": 474,
     "universes": 5,
     "languages": [
       "English",
@@ -99,7 +99,7 @@
       "shorts_count": 12,
       "mega_count": 1,
       "total_releases": 18,
-      "channel_views": 1565,
+      "channel_views": 1648,
       "subscribers": 3,
       "hero_video": {
         "id": "C99MBFkuqe0",
@@ -184,7 +184,7 @@
               "likes": 0
             }
           ],
-          "views": 213,
+          "views": 214,
           "likes": 0
         },
         {
@@ -223,7 +223,7 @@
               "likes": 0
             }
           ],
-          "views": 192,
+          "views": 194,
           "likes": 0
         },
         {
@@ -285,7 +285,7 @@
               "likes": 2
             }
           ],
-          "views": 335,
+          "views": 336,
           "likes": 3
         },
         {
@@ -345,7 +345,7 @@
       "shorts_count": 44,
       "mega_count": 2,
       "total_releases": 60,
-      "channel_views": 5633,
+      "channel_views": 5478,
       "subscribers": 7,
       "hero_video": {
         "id": "yBMdCskvgaA",
@@ -371,7 +371,7 @@
             "label": "Short B",
             "url": "https://youtube.com/shorts/cfyS9mFA7yI",
             "thumb": "https://i.ytimg.com/vi/cfyS9mFA7yI/hqdefault.jpg",
-            "views": 172,
+            "views": 173,
             "likes": 1
           },
           {
@@ -379,7 +379,7 @@
             "label": "Short C",
             "url": "https://youtube.com/shorts/ORN_36e683Q",
             "thumb": "https://i.ytimg.com/vi/ORN_36e683Q/hqdefault.jpg",
-            "views": 18,
+            "views": 16,
             "likes": 0
           }
         ],
@@ -411,7 +411,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/cfyS9mFA7yI",
               "thumb": "https://i.ytimg.com/vi/cfyS9mFA7yI/hqdefault.jpg",
-              "views": 172,
+              "views": 173,
               "likes": 1
             },
             {
@@ -419,7 +419,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/ORN_36e683Q",
               "thumb": "https://i.ytimg.com/vi/ORN_36e683Q/hqdefault.jpg",
-              "views": 18,
+              "views": 16,
               "likes": 0
             }
           ],
@@ -1007,36 +1007,41 @@
         "Starship",
         "Deep Dive"
       ],
-      "long_count": 55,
-      "shorts_count": 75,
+      "long_count": 56,
+      "shorts_count": 76,
       "mega_count": 0,
-      "total_releases": 130,
+      "total_releases": 132,
       "channel_views": 24431,
       "subscribers": 40,
       "hero_video": {
-        "id": "p6uxyy-AeFo",
-        "title": "Tesla & SpaceX Just Killed Their $3.5T Merger",
+        "id": "KJNIJjiLTx0",
+        "title": "3 Bottlenecks That Could Stall Musk's 2027 Empire",
         "kind": "long",
-        "url": "https://youtu.be/p6uxyy-AeFo",
-        "thumb": "https://i.ytimg.com/vi/p6uxyy-AeFo/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/p6uxyy-AeFo/hqdefault.jpg",
-        "date": "2026-12-07",
-        "duration": "15:29",
-        "badge": "4K Deep Briefing",
-        "shorts": [
-          {
-            "id": "6YvssXzGxWw",
-            "label": "Short 1",
-            "url": "https://youtube.com/shorts/6YvssXzGxWw",
-            "thumb": "https://i.ytimg.com/vi/6YvssXzGxWw/hqdefault.jpg",
-            "views": 67,
-            "likes": 0
-          }
-        ],
-        "views": 16,
+        "url": "https://youtu.be/KJNIJjiLTx0",
+        "thumb": "https://i.ytimg.com/vi/KJNIJjiLTx0/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/KJNIJjiLTx0/hqdefault.jpg",
+        "date": "2026-12-08",
+        "duration": "14:14",
+        "badge": "4K Release",
+        "shorts": [],
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "KJNIJjiLTx0",
+          "title": "3 Bottlenecks That Could Stall Musk's 2027 Empire",
+          "kind": "long",
+          "url": "https://youtu.be/KJNIJjiLTx0",
+          "thumb": "https://i.ytimg.com/vi/KJNIJjiLTx0/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/KJNIJjiLTx0/hqdefault.jpg",
+          "date": "2026-12-08",
+          "duration": "14:14",
+          "badge": "4K Release",
+          "shorts": [],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "p6uxyy-AeFo",
           "title": "Tesla & SpaceX Just Killed Their $3.5T Merger",
@@ -1071,7 +1076,7 @@
           "duration": "13:39",
           "badge": "4K Release",
           "shorts": [],
-          "views": 9,
+          "views": 10,
           "likes": 0
         },
         {
@@ -1338,7 +1343,7 @@
               "likes": 0
             }
           ],
-          "views": 14,
+          "views": 15,
           "likes": 0
         },
         {
@@ -1547,29 +1552,6 @@
           ],
           "views": 10,
           "likes": 1
-        },
-        {
-          "id": "_Ph8brqa_hA",
-          "title": "Why Lenders Banned SpaceX's $44B GPUs From Orbit",
-          "kind": "long",
-          "url": "https://youtu.be/_Ph8brqa_hA",
-          "thumb": "https://i.ytimg.com/vi/_Ph8brqa_hA/maxresdefault.jpg",
-          "thumb_fallback": "https://i.ytimg.com/vi/_Ph8brqa_hA/hqdefault.jpg",
-          "date": "2026-11-21",
-          "duration": "10:27",
-          "badge": "4K Deep Briefing",
-          "shorts": [
-            {
-              "id": "QPivZyUDodw",
-              "label": "Short 1",
-              "url": "https://youtube.com/shorts/QPivZyUDodw",
-              "thumb": "https://i.ytimg.com/vi/QPivZyUDodw/hqdefault.jpg",
-              "views": 13,
-              "likes": 2
-            }
-          ],
-          "views": 122,
-          "likes": 2
         }
       ]
     },
@@ -1603,7 +1585,7 @@
       "shorts_count": 17,
       "mega_count": 0,
       "total_releases": 34,
-      "channel_views": 418,
+      "channel_views": 422,
       "subscribers": 0,
       "hero_video": {
         "id": "woNU0DtRwsQ",
@@ -1783,7 +1765,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/EGfIxlBCEY0",
               "thumb": "https://i.ytimg.com/vi/EGfIxlBCEY0/hqdefault.jpg",
-              "views": 33,
+              "views": 32,
               "likes": 0
             }
           ],
@@ -2167,7 +2149,7 @@
               "likes": 0
             }
           ],
-          "views": 2,
+          "views": 4,
           "likes": 0
         },
         {
@@ -2294,7 +2276,7 @@
       "shorts_count": 8,
       "mega_count": 0,
       "total_releases": 16,
-      "channel_views": 911,
+      "channel_views": 902,
       "subscribers": 2,
       "hero_video": {
         "id": "aA8blZ8RIdE",
@@ -2312,7 +2294,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/IMJam6LV9D0",
             "thumb": "https://i.ytimg.com/vi/IMJam6LV9D0/hqdefault.jpg",
-            "views": 8,
+            "views": 6,
             "likes": 0
           }
         ],
@@ -2336,7 +2318,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/IMJam6LV9D0",
               "thumb": "https://i.ytimg.com/vi/IMJam6LV9D0/hqdefault.jpg",
-              "views": 8,
+              "views": 6,
               "likes": 0
             }
           ],
@@ -2777,7 +2759,7 @@
             "likes": 0
           }
         ],
-        "views": 2,
+        "views": 5,
         "likes": 0
       },
       "videos": [
@@ -2801,7 +2783,7 @@
               "likes": 0
             }
           ],
-          "views": 2,
+          "views": 5,
           "likes": 0
         },
         {
@@ -2820,7 +2802,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/dBFC2UWMbMA",
               "thumb": "https://i.ytimg.com/vi/dBFC2UWMbMA/hqdefault.jpg",
-              "views": 142,
+              "views": 143,
               "likes": 4
             }
           ],
@@ -3062,7 +3044,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/cA2ySr0RcUU",
               "thumb": "https://i.ytimg.com/vi/cA2ySr0RcUU/hqdefault.jpg",
-              "views": 16,
+              "views": 11,
               "likes": 0
             }
           ],
@@ -3307,7 +3289,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/AmemyD22CK8",
             "thumb": "https://i.ytimg.com/vi/AmemyD22CK8/hqdefault.jpg",
-            "views": 376,
+            "views": 328,
             "likes": 2
           }
         ],
@@ -3331,7 +3313,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/AmemyD22CK8",
               "thumb": "https://i.ytimg.com/vi/AmemyD22CK8/hqdefault.jpg",
-              "views": 376,
+              "views": 328,
               "likes": 2
             }
           ],
@@ -3377,7 +3359,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/FhuY42Ivrwg",
               "thumb": "https://i.ytimg.com/vi/FhuY42Ivrwg/hqdefault.jpg",
-              "views": 208,
+              "views": 211,
               "likes": 3
             }
           ],
@@ -3423,7 +3405,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/Cs-VvQuMPWs",
               "thumb": "https://i.ytimg.com/vi/Cs-VvQuMPWs/hqdefault.jpg",
-              "views": 93,
+              "views": 92,
               "likes": 1
             }
           ],
@@ -3446,7 +3428,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/uOspTN1Wi3M",
               "thumb": "https://i.ytimg.com/vi/uOspTN1Wi3M/hqdefault.jpg",
-              "views": 287,
+              "views": 289,
               "likes": 1
             }
           ],
@@ -3538,7 +3520,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/AXqoEQGV2H4",
               "thumb": "https://i.ytimg.com/vi/AXqoEQGV2H4/hqdefault.jpg",
-              "views": 106,
+              "views": 105,
               "likes": 1
             }
           ],
@@ -3561,11 +3543,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/SuZs5fAVTww",
               "thumb": "https://i.ytimg.com/vi/SuZs5fAVTww/hqdefault.jpg",
-              "views": 95,
+              "views": 94,
               "likes": 2
             }
           ],
-          "views": 78,
+          "views": 79,
           "likes": 0
         },
         {
@@ -3657,7 +3639,7 @@
               "likes": 3
             }
           ],
-          "views": 38,
+          "views": 39,
           "likes": 0
         },
         {
@@ -3699,7 +3681,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/wKLPNJr4Obs",
               "thumb": "https://i.ytimg.com/vi/wKLPNJr4Obs/hqdefault.jpg",
-              "views": 19,
+              "views": 17,
               "likes": 0
             }
           ],
@@ -3864,7 +3846,7 @@
               "likes": 7
             }
           ],
-          "views": 7,
+          "views": 8,
           "likes": 0
         }
       ]
@@ -3899,7 +3881,7 @@
       "shorts_count": 8,
       "mega_count": 0,
       "total_releases": 16,
-      "channel_views": 4238,
+      "channel_views": 4239,
       "subscribers": 5,
       "hero_video": {
         "id": "Nco32HeHGHY",
@@ -4360,7 +4342,7 @@
       "shorts_count": 2,
       "mega_count": 0,
       "total_releases": 4,
-      "channel_views": 230,
+      "channel_views": 231,
       "subscribers": 1,
       "hero_video": {
         "id": "LWxt9Q747p8",
@@ -4532,7 +4514,7 @@
       "pitch_zh": "每週一／三機構級 Tesla、SpaceX 與星鏈工程深度簡報，週六 16–22 分鐘量化研報，搭配每月 30+ 分鐘 4K 完整紀錄片。",
       "cadence_en": "Mon / Wed 08:02 CT Deep News + Sat 08:35 CT 16–22m $TSLA / $SPCX + Monthly 30m Doc",
       "cadence_zh": "每週一 / 三 08:02 CT 深度簡報 + 週六 08:35 CT 16–22分研報 + 月度30分紀錄片",
-      "total_releases": 130,
+      "total_releases": 132,
       "channel_views": 24431,
       "subscribers": 40,
       "top_video": {
@@ -4617,7 +4599,7 @@
       "cadence_en": "Mon–Fri · 11:00 CT · Daily 4K Episode + 5-Ep Mega-Movies",
       "cadence_zh": "週一至週五 11:00 CT 日更 · 4K 仙俠正片 + 五集大電影",
       "total_releases": 60,
-      "channel_views": 5633,
+      "channel_views": 5478,
       "subscribers": 7,
       "top_video": {
         "id": "O-YQvmVYpFs",
@@ -4675,7 +4657,7 @@
       "cadence_en": "Tue / Thu / Sat · 07:15 CT (21:15 CST / 20:15 CDT HKT)",
       "cadence_zh": "每週二 / 四 / 六 · 21:15/20:15 HKT (07:15 CT)",
       "total_releases": 16,
-      "channel_views": 4238,
+      "channel_views": 4239,
       "subscribers": 5,
       "top_video": {
         "id": "NTryfNxmB6A",
@@ -4785,7 +4767,7 @@
           "likes": 2
         }
       ],
-      "views": 335,
+      "views": 336,
       "likes": 3,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -4894,7 +4876,7 @@
           "likes": 0
         }
       ],
-      "views": 213,
+      "views": 214,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -5018,6 +5000,27 @@
   ],
   "featured_videos": [
     {
+      "id": "KJNIJjiLTx0",
+      "title": "3 Bottlenecks That Could Stall Musk's 2027 Empire",
+      "kind": "long",
+      "url": "https://youtu.be/KJNIJjiLTx0",
+      "thumb": "https://i.ytimg.com/vi/KJNIJjiLTx0/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/KJNIJjiLTx0/hqdefault.jpg",
+      "date": "2026-12-08",
+      "duration": "14:14",
+      "badge": "4K Release",
+      "shorts": [],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "cyber_orbit",
+      "channel_handle": "@CyberAndOrbit",
+      "channel_name": "Cyber & Orbit",
+      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
+      "channel_accent": "#38bdf8",
+      "universe": "tech",
+      "language": "EN"
+    },
+    {
       "id": "aA8blZ8RIdE",
       "title": "GGUF Q4_K_M vs Q6_K vs Q8_0 vs FP8: Stop Ruining Local LLMs",
       "kind": "long",
@@ -5033,7 +5036,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/IMJam6LV9D0",
           "thumb": "https://i.ytimg.com/vi/IMJam6LV9D0/hqdefault.jpg",
-          "views": 8,
+          "views": 6,
           "likes": 0
         }
       ],
@@ -5067,7 +5070,7 @@
           "likes": 0
         }
       ],
-      "views": 2,
+      "views": 5,
       "likes": 0,
       "channel_slug": "biz_autopsy_zh",
       "channel_handle": "@BizAutopsy4K",
@@ -5123,7 +5126,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/AmemyD22CK8",
           "thumb": "https://i.ytimg.com/vi/AmemyD22CK8/hqdefault.jpg",
-          "views": 376,
+          "views": 328,
           "likes": 2
         }
       ],
@@ -5221,7 +5224,7 @@
           "label": "Short B",
           "url": "https://youtube.com/shorts/cfyS9mFA7yI",
           "thumb": "https://i.ytimg.com/vi/cfyS9mFA7yI/hqdefault.jpg",
-          "views": 172,
+          "views": 173,
           "likes": 1
         },
         {
@@ -5229,7 +5232,7 @@
           "label": "Short C",
           "url": "https://youtube.com/shorts/ORN_36e683Q",
           "thumb": "https://i.ytimg.com/vi/ORN_36e683Q/hqdefault.jpg",
-          "views": 18,
+          "views": 16,
           "likes": 0
         }
       ],
@@ -5284,7 +5287,7 @@
       "duration": "13:39",
       "badge": "4K Release",
       "shorts": [],
-      "views": 9,
+      "views": 10,
       "likes": 0,
       "channel_slug": "cyber_orbit",
       "channel_handle": "@CyberAndOrbit",
@@ -5430,7 +5433,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/FhuY42Ivrwg",
           "thumb": "https://i.ytimg.com/vi/FhuY42Ivrwg/hqdefault.jpg",
-          "views": 208,
+          "views": 211,
           "likes": 3
         }
       ],
@@ -5540,7 +5543,7 @@
           "likes": 0
         }
       ],
-      "views": 213,
+      "views": 214,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -5548,36 +5551,6 @@
       "channel_url": "https://www.youtube.com/@CyberOrbitCinema",
       "channel_accent": "#a855f7",
       "universe": "cinema",
-      "language": "EN"
-    },
-    {
-      "id": "QMwSb30J7Rc",
-      "title": "SpaceX's $105B Unlock Meets the China CFIUS Wall",
-      "kind": "long",
-      "url": "https://youtu.be/QMwSb30J7Rc",
-      "thumb": "https://i.ytimg.com/vi/QMwSb30J7Rc/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/QMwSb30J7Rc/hqdefault.jpg",
-      "date": "2026-12-06",
-      "duration": "16:09",
-      "badge": "4K Deep Briefing",
-      "shorts": [
-        {
-          "id": "YXhWWnfnJas",
-          "label": "Short 1",
-          "url": "https://youtube.com/shorts/YXhWWnfnJas",
-          "thumb": "https://i.ytimg.com/vi/YXhWWnfnJas/hqdefault.jpg",
-          "views": 91,
-          "likes": 0
-        }
-      ],
-      "views": 2,
-      "likes": 0,
-      "channel_slug": "cyber_orbit",
-      "channel_handle": "@CyberAndOrbit",
-      "channel_name": "Cyber & Orbit",
-      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
-      "channel_accent": "#38bdf8",
-      "universe": "tech",
       "language": "EN"
     },
     {
@@ -5626,7 +5599,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/dBFC2UWMbMA",
           "thumb": "https://i.ytimg.com/vi/dBFC2UWMbMA/hqdefault.jpg",
-          "views": 142,
+          "views": 143,
           "likes": 4
         }
       ],
@@ -5656,7 +5629,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/cA2ySr0RcUU",
           "thumb": "https://i.ytimg.com/vi/cA2ySr0RcUU/hqdefault.jpg",
-          "views": 16,
+          "views": 11,
           "likes": 0
         }
       ],
@@ -5808,7 +5781,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/uOspTN1Wi3M",
           "thumb": "https://i.ytimg.com/vi/uOspTN1Wi3M/hqdefault.jpg",
-          "views": 287,
+          "views": 289,
           "likes": 1
         }
       ],
@@ -5898,7 +5871,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/wKLPNJr4Obs",
           "thumb": "https://i.ytimg.com/vi/wKLPNJr4Obs/hqdefault.jpg",
-          "views": 19,
+          "views": 17,
           "likes": 0
         }
       ],
@@ -5928,7 +5901,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/Pxiiby4aDQw",
           "thumb": "https://i.ytimg.com/vi/Pxiiby4aDQw/hqdefault.jpg",
-          "views": 100,
+          "views": 101,
           "likes": 0
         }
       ],
@@ -5962,7 +5935,7 @@
           "likes": 1
         }
       ],
-      "views": 14,
+      "views": 15,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6142,7 +6115,7 @@
           "likes": 0
         }
       ],
-      "views": 63,
+      "views": 62,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6185,11 +6158,25 @@
   ],
   "featured_shorts": [
     {
+      "id": "g32sJLk11AQ",
+      "label": "3 Bottlenecks That Could Stall Musk in 202",
+      "url": "https://youtube.com/shorts/g32sJLk11AQ",
+      "thumb": "https://i.ytimg.com/vi/g32sJLk11AQ/hqdefault.jpg",
+      "parent_title": "3 Bottlenecks That Could Stall Musk in 2027?",
+      "date": "2026-12-08",
+      "channel_handle": "@CyberAndOrbit",
+      "channel_name": "Cyber & Orbit",
+      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
+      "channel_accent": "#38bdf8",
+      "universe": "tech",
+      "language": "EN"
+    },
+    {
       "id": "IMJam6LV9D0",
       "label": "4K Short",
       "url": "https://youtube.com/shorts/IMJam6LV9D0",
       "thumb": "https://i.ytimg.com/vi/IMJam6LV9D0/hqdefault.jpg",
-      "views": 8,
+      "views": 6,
       "likes": 0,
       "parent_title": "GGUF Q4_K_M vs Q6_K vs Q8_0 vs FP8: Stop Ruining Local LLMs",
       "date": "2026-12-08",
@@ -6237,7 +6224,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/AmemyD22CK8",
       "thumb": "https://i.ytimg.com/vi/AmemyD22CK8/hqdefault.jpg",
-      "views": 376,
+      "views": 328,
       "likes": 2,
       "parent_title": "深宵彌敦道霓虹雨夜中獨自落淚 《寂寞彌敦》 蘇晚 Su Wan",
       "date": "2026-12-08",
@@ -6301,7 +6288,7 @@
       "label": "Short B",
       "url": "https://youtube.com/shorts/cfyS9mFA7yI",
       "thumb": "https://i.ytimg.com/vi/cfyS9mFA7yI/hqdefault.jpg",
-      "views": 172,
+      "views": 173,
       "likes": 1,
       "parent_title": "紫金帝桥护法嘲笑三印剑修？林玄助清寒小雪晋升九星双帝，率三界联军决战星海古帝破九星轮！｜《凡尘断剑录》【第14集】4K",
       "date": "2026-12-07",
@@ -6317,7 +6304,7 @@
       "label": "Short C",
       "url": "https://youtube.com/shorts/ORN_36e683Q",
       "thumb": "https://i.ytimg.com/vi/ORN_36e683Q/hqdefault.jpg",
-      "views": 18,
+      "views": 16,
       "likes": 0,
       "parent_title": "紫金帝桥护法嘲笑三印剑修？林玄助清寒小雪晋升九星双帝，率三界联军决战星海古帝破九星轮！｜《凡尘断剑录》【第14集】4K",
       "date": "2026-12-07",
@@ -6427,7 +6414,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/FhuY42Ivrwg",
       "thumb": "https://i.ytimg.com/vi/FhuY42Ivrwg/hqdefault.jpg",
-      "views": 208,
+      "views": 211,
       "likes": 3,
       "parent_title": "90年代經典港風粵語催淚情歌【蘇晚 Su Wan】《深宵雨照》『雨夜銅鑼灣街頭 霓虹燈影伴隨色士風訴說無盡心酸』【4K動態歌詞MV】",
       "date": "2026-12-07",
@@ -6452,22 +6439,6 @@
       "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
       "channel_accent": "#f59e0b",
       "universe": "music",
-      "language": "ZH"
-    },
-    {
-      "id": "HBzPhXpRbAA",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/HBzPhXpRbAA",
-      "thumb": "https://i.ytimg.com/vi/HBzPhXpRbAA/hqdefault.jpg",
-      "views": 642,
-      "likes": 6,
-      "parent_title": "蘇-15戰機夜空開火擊落波音747：偏航500公里闖進蘇聯核禁區，被克里姆林宮藏匿十年的黑匣子藏著什麼真相？",
-      "date": "2026-12-07",
-      "channel_handle": "@BlackBoxFiles4K",
-      "channel_name": "黑匣檔案 4K",
-      "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
-      "channel_accent": "#64748b",
-      "universe": "science",
       "language": "ZH"
     }
   ]
