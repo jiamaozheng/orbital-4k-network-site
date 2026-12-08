@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T07:10:03Z",
+  "generated_at": "2026-12-08T07:40:03Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -117,7 +117,7 @@
             "label": "Mega Short",
             "url": "https://youtube.com/shorts/OwP1crykDKI",
             "thumb": "https://i.ytimg.com/vi/OwP1crykDKI/hqdefault.jpg",
-            "views": 29,
+            "views": 30,
             "likes": 0
           }
         ],
@@ -141,7 +141,7 @@
               "label": "Mega Short",
               "url": "https://youtube.com/shorts/OwP1crykDKI",
               "thumb": "https://i.ytimg.com/vi/OwP1crykDKI/hqdefault.jpg",
-              "views": 29,
+              "views": 30,
               "likes": 0
             }
           ],
@@ -184,7 +184,7 @@
               "likes": 0
             }
           ],
-          "views": 171,
+          "views": 192,
           "likes": 0
         },
         {
@@ -285,7 +285,7 @@
               "likes": 2
             }
           ],
-          "views": 309,
+          "views": 319,
           "likes": 3
         },
         {
@@ -524,7 +524,7 @@
               "likes": 0
             }
           ],
-          "views": 21,
+          "views": 22,
           "likes": 0
         },
         {
@@ -1017,7 +1017,7 @@
             "likes": 0
           }
         ],
-        "views": 9,
+        "views": 12,
         "likes": 0
       },
       "videos": [
@@ -1041,7 +1041,7 @@
               "likes": 0
             }
           ],
-          "views": 9,
+          "views": 12,
           "likes": 0
         },
         {
@@ -1055,7 +1055,7 @@
           "duration": "13:39",
           "badge": "4K Release",
           "shorts": [],
-          "views": 4,
+          "views": 5,
           "likes": 0
         },
         {
@@ -3315,7 +3315,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/Cs-VvQuMPWs",
               "thumb": "https://i.ytimg.com/vi/Cs-VvQuMPWs/hqdefault.jpg",
-              "views": 88,
+              "views": 89,
               "likes": 1
             }
           ],
@@ -4708,7 +4708,7 @@
           "likes": 2
         }
       ],
-      "views": 309,
+      "views": 319,
       "likes": 3,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -4751,42 +4751,42 @@
       "rank": 5
     },
     {
-      "id": "sJY-tFJloLg",
-      "title": "3 Stealth Dreadnoughts Trap 1 Starship in Saturn's Rings | Saturn Ring Ambush (4K Sci-Fi Movie)",
+      "id": "uJGPRPH7pM8",
+      "title": "2 Ships Breach Enceladus's Ice Crust to Wake 10,000 Androids | Enceladus Ice Vault (4K Movie)",
       "kind": "long",
-      "url": "https://youtu.be/sJY-tFJloLg",
-      "thumb": "https://i.ytimg.com/vi/sJY-tFJloLg/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/sJY-tFJloLg/hqdefault.jpg",
-      "date": "2026-11-30",
-      "duration": "16:19",
-      "badge": "Ep 04 · 4K Feature",
+      "url": "https://youtu.be/uJGPRPH7pM8",
+      "thumb": "https://i.ytimg.com/vi/uJGPRPH7pM8/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/uJGPRPH7pM8/hqdefault.jpg",
+      "date": "2026-12-06",
+      "duration": "16:32",
+      "badge": "Ep 05 · 4K Feature",
       "shorts": [
         {
-          "id": "4jT2WJluG-k",
+          "id": "NSu6kGCiYao",
           "label": "Short A",
-          "url": "https://youtube.com/shorts/4jT2WJluG-k",
-          "thumb": "https://i.ytimg.com/vi/4jT2WJluG-k/hqdefault.jpg",
-          "views": 41,
-          "likes": 1
+          "url": "https://youtube.com/shorts/NSu6kGCiYao",
+          "thumb": "https://i.ytimg.com/vi/NSu6kGCiYao/hqdefault.jpg",
+          "views": 250,
+          "likes": 0
         },
         {
-          "id": "YW5kzBiCtWY",
+          "id": "YuJh2XGDSn4",
           "label": "Short B",
-          "url": "https://youtube.com/shorts/YW5kzBiCtWY",
-          "thumb": "https://i.ytimg.com/vi/YW5kzBiCtWY/hqdefault.jpg",
-          "views": 74,
-          "likes": 1
+          "url": "https://youtube.com/shorts/YuJh2XGDSn4",
+          "thumb": "https://i.ytimg.com/vi/YuJh2XGDSn4/hqdefault.jpg",
+          "views": 44,
+          "likes": 0
         },
         {
-          "id": "vJz6gF1U6k4",
+          "id": "3wcjvE8qUU8",
           "label": "Short C",
-          "url": "https://youtube.com/shorts/vJz6gF1U6k4",
-          "thumb": "https://i.ytimg.com/vi/vJz6gF1U6k4/hqdefault.jpg",
-          "views": 51,
+          "url": "https://youtube.com/shorts/3wcjvE8qUU8",
+          "thumb": "https://i.ytimg.com/vi/3wcjvE8qUU8/hqdefault.jpg",
+          "views": 19,
           "likes": 0
         }
       ],
-      "views": 191,
+      "views": 192,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -4997,7 +4997,7 @@
           "likes": 0
         }
       ],
-      "views": 9,
+      "views": 12,
       "likes": 0,
       "channel_slug": "cyber_orbit",
       "channel_handle": "@CyberAndOrbit",
@@ -5018,7 +5018,7 @@
       "duration": "13:39",
       "badge": "4K Release",
       "shorts": [],
-      "views": 4,
+      "views": 5,
       "likes": 0,
       "channel_slug": "cyber_orbit",
       "channel_handle": "@CyberAndOrbit",
@@ -5254,7 +5254,7 @@
           "label": "Mega Short",
           "url": "https://youtube.com/shorts/OwP1crykDKI",
           "thumb": "https://i.ytimg.com/vi/OwP1crykDKI/hqdefault.jpg",
-          "views": 29,
+          "views": 30,
           "likes": 0
         }
       ],
@@ -5304,7 +5304,7 @@
           "likes": 0
         }
       ],
-      "views": 171,
+      "views": 192,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -5678,7 +5678,7 @@
           "label": "Mega Short",
           "url": "https://youtube.com/shorts/OwP1crykDKI",
           "thumb": "https://i.ytimg.com/vi/OwP1crykDKI/hqdefault.jpg",
-          "views": 29,
+          "views": 30,
           "likes": 0
         }
       ],
@@ -6263,7 +6263,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/Cs-VvQuMPWs",
       "thumb": "https://i.ytimg.com/vi/Cs-VvQuMPWs/hqdefault.jpg",
-      "views": 88,
+      "views": 89,
       "likes": 1,
       "parent_title": "塞下秋來萬里霜 震撼滄桑煙嗓搖滾！【沈墨 Shen Mo】《漁家傲·秋思》『濁酒一杯家萬里』【4K動態歌詞MV】",
       "date": "2026-12-07",
@@ -6295,7 +6295,7 @@
       "label": "Mega Short",
       "url": "https://youtube.com/shorts/OwP1crykDKI",
       "thumb": "https://i.ytimg.com/vi/OwP1crykDKI/hqdefault.jpg",
-      "views": 29,
+      "views": 30,
       "likes": 0,
       "parent_title": "Vol.1 Full 121-Min 4K Sci-Fi Anthology | Space, Orbit & Autonomous AI (Ep01-Ep05)",
       "date": "2026-12-06",
