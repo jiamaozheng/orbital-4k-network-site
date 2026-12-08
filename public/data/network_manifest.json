@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:52:03Z",
+  "generated_at": "2026-12-08T14:18:51Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 206,
-    "shorts": 260,
+    "long_videos": 208,
+    "shorts": 262,
     "mega_movies_and_mixes": 14,
-    "total_public_releases": 466,
+    "total_public_releases": 470,
     "universes": 5,
     "languages": [
       "English",
@@ -184,7 +184,7 @@
               "likes": 0
             }
           ],
-          "views": 204,
+          "views": 205,
           "likes": 0
         },
         {
@@ -285,7 +285,7 @@
               "likes": 2
             }
           ],
-          "views": 326,
+          "views": 328,
           "likes": 3
         },
         {
@@ -371,7 +371,7 @@
             "label": "Short B",
             "url": "https://youtube.com/shorts/cfyS9mFA7yI",
             "thumb": "https://i.ytimg.com/vi/cfyS9mFA7yI/hqdefault.jpg",
-            "views": 137,
+            "views": 132,
             "likes": 1
           },
           {
@@ -379,11 +379,11 @@
             "label": "Short C",
             "url": "https://youtube.com/shorts/ORN_36e683Q",
             "thumb": "https://i.ytimg.com/vi/ORN_36e683Q/hqdefault.jpg",
-            "views": 2,
+            "views": 0,
             "likes": 0
           }
         ],
-        "views": 0,
+        "views": 1,
         "likes": 0
       },
       "videos": [
@@ -411,7 +411,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/cfyS9mFA7yI",
               "thumb": "https://i.ytimg.com/vi/cfyS9mFA7yI/hqdefault.jpg",
-              "views": 137,
+              "views": 132,
               "likes": 1
             },
             {
@@ -419,11 +419,11 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/ORN_36e683Q",
               "thumb": "https://i.ytimg.com/vi/ORN_36e683Q/hqdefault.jpg",
-              "views": 2,
+              "views": 0,
               "likes": 0
             }
           ],
-          "views": 0,
+          "views": 1,
           "likes": 0
         },
         {
@@ -898,7 +898,7 @@
               "likes": 4
             }
           ],
-          "views": 26,
+          "views": 25,
           "likes": 1
         },
         {
@@ -1029,7 +1029,7 @@
             "label": "Short 1",
             "url": "https://youtube.com/shorts/6YvssXzGxWw",
             "thumb": "https://i.ytimg.com/vi/6YvssXzGxWw/hqdefault.jpg",
-            "views": 62,
+            "views": 65,
             "likes": 0
           }
         ],
@@ -1053,7 +1053,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/6YvssXzGxWw",
               "thumb": "https://i.ytimg.com/vi/6YvssXzGxWw/hqdefault.jpg",
-              "views": 62,
+              "views": 65,
               "likes": 0
             }
           ],
@@ -1071,7 +1071,7 @@
           "duration": "13:39",
           "badge": "4K Release",
           "shorts": [],
-          "views": 8,
+          "views": 9,
           "likes": 0
         },
         {
@@ -1131,7 +1131,7 @@
               "likes": 0
             }
           ],
-          "views": 1,
+          "views": 2,
           "likes": 0
         },
         {
@@ -2070,7 +2070,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/2UbL6RrRjs4",
             "thumb": "https://i.ytimg.com/vi/2UbL6RrRjs4/hqdefault.jpg",
-            "views": 3,
+            "views": 4,
             "likes": 0
           }
         ],
@@ -2094,7 +2094,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/2UbL6RrRjs4",
               "thumb": "https://i.ytimg.com/vi/2UbL6RrRjs4/hqdefault.jpg",
-              "views": 3,
+              "views": 4,
               "likes": 0
             }
           ],
@@ -2290,36 +2290,59 @@
         "LLMs",
         "Self-Hosting"
       ],
-      "long_count": 7,
-      "shorts_count": 7,
+      "long_count": 8,
+      "shorts_count": 8,
       "mega_count": 0,
-      "total_releases": 14,
+      "total_releases": 16,
       "channel_views": 902,
       "subscribers": 2,
       "hero_video": {
-        "id": "op_EgwyFnq8",
-        "title": "Self-Hosted n8n + Local OCR Agent: Replace $500/Mo SaaS",
+        "id": "aA8blZ8RIdE",
+        "title": "GGUF Q4_K_M vs Q6_K vs Q8_0 vs FP8: Stop Ruining Local LLMs",
         "kind": "long",
-        "url": "https://youtu.be/op_EgwyFnq8",
-        "thumb": "https://i.ytimg.com/vi/op_EgwyFnq8/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/op_EgwyFnq8/hqdefault.jpg",
-        "date": "2026-12-05",
-        "duration": "13:06",
+        "url": "https://youtu.be/aA8blZ8RIdE",
+        "thumb": "https://i.ytimg.com/vi/aA8blZ8RIdE/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/aA8blZ8RIdE/hqdefault.jpg",
+        "date": "2026-12-08",
+        "duration": "12:42",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "m9s0HdiyibU",
+            "id": "IMJam6LV9D0",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/m9s0HdiyibU",
-            "thumb": "https://i.ytimg.com/vi/m9s0HdiyibU/hqdefault.jpg",
-            "views": 21,
+            "url": "https://youtube.com/shorts/IMJam6LV9D0",
+            "thumb": "https://i.ytimg.com/vi/IMJam6LV9D0/hqdefault.jpg",
+            "views": 0,
             "likes": 0
           }
         ],
-        "views": 12,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "aA8blZ8RIdE",
+          "title": "GGUF Q4_K_M vs Q6_K vs Q8_0 vs FP8: Stop Ruining Local LLMs",
+          "kind": "long",
+          "url": "https://youtu.be/aA8blZ8RIdE",
+          "thumb": "https://i.ytimg.com/vi/aA8blZ8RIdE/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/aA8blZ8RIdE/hqdefault.jpg",
+          "date": "2026-12-08",
+          "duration": "12:42",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "IMJam6LV9D0",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/IMJam6LV9D0",
+              "thumb": "https://i.ytimg.com/vi/IMJam6LV9D0/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "op_EgwyFnq8",
           "title": "Self-Hosted n8n + Local OCR Agent: Replace $500/Mo SaaS",
@@ -2478,7 +2501,7 @@
               "likes": 0
             }
           ],
-          "views": 41,
+          "views": 39,
           "likes": 2
         }
       ]
@@ -2939,7 +2962,7 @@
               "likes": 6
             }
           ],
-          "views": 15,
+          "views": 16,
           "likes": 1
         }
       ]
@@ -2970,29 +2993,29 @@
         "Clinical Science",
         "Healthspan"
       ],
-      "long_count": 9,
-      "shorts_count": 9,
+      "long_count": 10,
+      "shorts_count": 10,
       "mega_count": 0,
-      "total_releases": 18,
+      "total_releases": 20,
       "channel_views": 343,
       "subscribers": 2,
       "hero_video": {
-        "id": "TziVbSVg8vM",
-        "title": "Your \"Normal\" ALT Misses Silent Fatty Liver After 45 (GGT, FIB-4 & Reversal Math)",
+        "id": "YgJ9J4N_wXM",
+        "title": "82% of Fractures Happen Before Osteoporosis (DEXA, TBS & LIFTMOR Math)",
         "kind": "long",
-        "url": "https://youtu.be/TziVbSVg8vM",
-        "thumb": "https://i.ytimg.com/vi/TziVbSVg8vM/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/TziVbSVg8vM/hqdefault.jpg",
-        "date": "2026-12-06",
-        "duration": "11:37",
+        "url": "https://youtu.be/YgJ9J4N_wXM",
+        "thumb": "https://i.ytimg.com/vi/YgJ9J4N_wXM/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/YgJ9J4N_wXM/hqdefault.jpg",
+        "date": "2026-12-08",
+        "duration": "11:32",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "cA2ySr0RcUU",
+            "id": "p9SKjXmAahk",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/cA2ySr0RcUU",
-            "thumb": "https://i.ytimg.com/vi/cA2ySr0RcUU/hqdefault.jpg",
-            "views": 9,
+            "url": "https://youtube.com/shorts/p9SKjXmAahk",
+            "thumb": "https://i.ytimg.com/vi/p9SKjXmAahk/hqdefault.jpg",
+            "views": 0,
             "likes": 0
           }
         ],
@@ -3000,6 +3023,29 @@
         "likes": 0
       },
       "videos": [
+        {
+          "id": "YgJ9J4N_wXM",
+          "title": "82% of Fractures Happen Before Osteoporosis (DEXA, TBS & LIFTMOR Math)",
+          "kind": "long",
+          "url": "https://youtu.be/YgJ9J4N_wXM",
+          "thumb": "https://i.ytimg.com/vi/YgJ9J4N_wXM/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/YgJ9J4N_wXM/hqdefault.jpg",
+          "date": "2026-12-08",
+          "duration": "11:32",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "p9SKjXmAahk",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/p9SKjXmAahk",
+              "thumb": "https://i.ytimg.com/vi/p9SKjXmAahk/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "TziVbSVg8vM",
           "title": "Your \"Normal\" ALT Misses Silent Fatty Liver After 45 (GGT, FIB-4 & Reversal Math)",
@@ -3308,7 +3354,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/FhuY42Ivrwg",
               "thumb": "https://i.ytimg.com/vi/FhuY42Ivrwg/hqdefault.jpg",
-              "views": 207,
+              "views": 208,
               "likes": 3
             }
           ],
@@ -3331,7 +3377,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/SZi_6J-PNlw",
               "thumb": "https://i.ytimg.com/vi/SZi_6J-PNlw/hqdefault.jpg",
-              "views": 190,
+              "views": 192,
               "likes": 2
             }
           ],
@@ -3427,7 +3473,7 @@
               "likes": 0
             }
           ],
-          "views": 5,
+          "views": 6,
           "likes": 0
         },
         {
@@ -4113,11 +4159,11 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/HBzPhXpRbAA",
             "thumb": "https://i.ytimg.com/vi/HBzPhXpRbAA/hqdefault.jpg",
-            "views": 617,
+            "views": 621,
             "likes": 5
           }
         ],
-        "views": 4,
+        "views": 5,
         "likes": 0
       },
       "videos": [
@@ -4137,11 +4183,11 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/HBzPhXpRbAA",
               "thumb": "https://i.ytimg.com/vi/HBzPhXpRbAA/hqdefault.jpg",
-              "views": 617,
+              "views": 621,
               "likes": 5
             }
           ],
-          "views": 4,
+          "views": 5,
           "likes": 0
         },
         {
@@ -4279,7 +4325,7 @@
               "likes": 0
             }
           ],
-          "views": 141,
+          "views": 142,
           "likes": 0
         }
       ]
@@ -4770,7 +4816,7 @@
           "likes": 2
         }
       ],
-      "views": 326,
+      "views": 328,
       "likes": 3,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -4848,7 +4894,7 @@
           "likes": 0
         }
       ],
-      "views": 204,
+      "views": 205,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -4972,6 +5018,36 @@
   ],
   "featured_videos": [
     {
+      "id": "aA8blZ8RIdE",
+      "title": "GGUF Q4_K_M vs Q6_K vs Q8_0 vs FP8: Stop Ruining Local LLMs",
+      "kind": "long",
+      "url": "https://youtu.be/aA8blZ8RIdE",
+      "thumb": "https://i.ytimg.com/vi/aA8blZ8RIdE/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/aA8blZ8RIdE/hqdefault.jpg",
+      "date": "2026-12-08",
+      "duration": "12:42",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "IMJam6LV9D0",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/IMJam6LV9D0",
+          "thumb": "https://i.ytimg.com/vi/IMJam6LV9D0/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "localstack_ai",
+      "channel_handle": "@LocalStackAI",
+      "channel_name": "LocalStack AI",
+      "channel_url": "https://www.youtube.com/@LocalStackAI",
+      "channel_accent": "#6366f1",
+      "universe": "tech",
+      "language": "EN"
+    },
+    {
       "id": "AxGW7_VCy6E",
       "title": "五百元發熱衣淨利率竟逼平LV？Uniqlo、Zara與LVMH供應鏈速度對決",
       "kind": "long",
@@ -5000,6 +5076,36 @@
       "channel_accent": "#f97316",
       "universe": "finance",
       "language": "ZH"
+    },
+    {
+      "id": "YgJ9J4N_wXM",
+      "title": "82% of Fractures Happen Before Osteoporosis (DEXA, TBS & LIFTMOR Math)",
+      "kind": "long",
+      "url": "https://youtu.be/YgJ9J4N_wXM",
+      "thumb": "https://i.ytimg.com/vi/YgJ9J4N_wXM/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/YgJ9J4N_wXM/hqdefault.jpg",
+      "date": "2026-12-08",
+      "duration": "11:32",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "p9SKjXmAahk",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/p9SKjXmAahk",
+          "thumb": "https://i.ytimg.com/vi/p9SKjXmAahk/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "clearspan_longevity",
+      "channel_handle": "@ClearSpanLongevity",
+      "channel_name": "ClearSpan Longevity",
+      "channel_url": "https://www.youtube.com/@ClearSpanLongevity",
+      "channel_accent": "#14b8a6",
+      "universe": "science",
+      "language": "EN"
     },
     {
       "id": "Nco32HeHGHY",
@@ -5085,7 +5191,7 @@
           "label": "Short B",
           "url": "https://youtube.com/shorts/cfyS9mFA7yI",
           "thumb": "https://i.ytimg.com/vi/cfyS9mFA7yI/hqdefault.jpg",
-          "views": 137,
+          "views": 132,
           "likes": 1
         },
         {
@@ -5093,11 +5199,11 @@
           "label": "Short C",
           "url": "https://youtube.com/shorts/ORN_36e683Q",
           "thumb": "https://i.ytimg.com/vi/ORN_36e683Q/hqdefault.jpg",
-          "views": 2,
+          "views": 0,
           "likes": 0
         }
       ],
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "channel_slug": "immortal_cinema",
       "channel_handle": "@ImmortalCinema4K",
@@ -5123,7 +5229,7 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/6YvssXzGxWw",
           "thumb": "https://i.ytimg.com/vi/6YvssXzGxWw/hqdefault.jpg",
-          "views": 62,
+          "views": 65,
           "likes": 0
         }
       ],
@@ -5148,7 +5254,7 @@
       "duration": "13:39",
       "badge": "4K Release",
       "shorts": [],
-      "views": 8,
+      "views": 9,
       "likes": 0,
       "channel_slug": "cyber_orbit",
       "channel_handle": "@CyberAndOrbit",
@@ -5174,7 +5280,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/2UbL6RrRjs4",
           "thumb": "https://i.ytimg.com/vi/2UbL6RrRjs4/hqdefault.jpg",
-          "views": 3,
+          "views": 4,
           "likes": 0
         }
       ],
@@ -5294,7 +5400,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/FhuY42Ivrwg",
           "thumb": "https://i.ytimg.com/vi/FhuY42Ivrwg/hqdefault.jpg",
-          "views": 207,
+          "views": 208,
           "likes": 3
         }
       ],
@@ -5324,7 +5430,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/SZi_6J-PNlw",
           "thumb": "https://i.ytimg.com/vi/SZi_6J-PNlw/hqdefault.jpg",
-          "views": 190,
+          "views": 192,
           "likes": 2
         }
       ],
@@ -5354,11 +5460,11 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/HBzPhXpRbAA",
           "thumb": "https://i.ytimg.com/vi/HBzPhXpRbAA/hqdefault.jpg",
-          "views": 617,
+          "views": 621,
           "likes": 5
         }
       ],
-      "views": 4,
+      "views": 5,
       "likes": 0,
       "channel_slug": "blackbox_files",
       "channel_handle": "@BlackBoxFiles4K",
@@ -5434,7 +5540,7 @@
           "likes": 0
         }
       ],
-      "views": 204,
+      "views": 205,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -5653,82 +5759,6 @@
       "channel_accent": "#64748b",
       "universe": "science",
       "language": "ZH"
-    },
-    {
-      "id": "R97rWdeNnDc",
-      "title": "《凡尘断剑录》【第13集】万象星渊青莲护法嘲笑下界新剑？林玄携清寒小雪晋升青莲双帝，联手剑圣决战青莲剑尊破万象莲轮！4K中文原声修仙爽剧",
-      "kind": "long",
-      "url": "https://youtu.be/R97rWdeNnDc",
-      "thumb": "https://i.ytimg.com/vi/R97rWdeNnDc/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/R97rWdeNnDc/hqdefault.jpg",
-      "date": "2026-12-04",
-      "duration": "11:01",
-      "badge": "第13集 · 4K 仙俠",
-      "shorts": [
-        {
-          "id": "g1vetc_ax6E",
-          "label": "Short A",
-          "url": "https://youtube.com/shorts/g1vetc_ax6E",
-          "thumb": "https://i.ytimg.com/vi/g1vetc_ax6E/hqdefault.jpg",
-          "views": 72,
-          "likes": 1
-        },
-        {
-          "id": "2PoEB6IJy_U",
-          "label": "Short B",
-          "url": "https://youtube.com/shorts/2PoEB6IJy_U",
-          "thumb": "https://i.ytimg.com/vi/2PoEB6IJy_U/hqdefault.jpg",
-          "views": 226,
-          "likes": 0
-        },
-        {
-          "id": "aPSqZ_XUYY0",
-          "label": "Short C",
-          "url": "https://youtube.com/shorts/aPSqZ_XUYY0",
-          "thumb": "https://i.ytimg.com/vi/aPSqZ_XUYY0/hqdefault.jpg",
-          "views": 48,
-          "likes": 0
-        }
-      ],
-      "views": 23,
-      "likes": 0,
-      "channel_slug": "immortal_cinema",
-      "channel_handle": "@ImmortalCinema4K",
-      "channel_name": "万剑仙侠剧场 · Immortal Cinema 4K",
-      "channel_url": "https://www.youtube.com/@ImmortalCinema4K",
-      "channel_accent": "#c084fc",
-      "universe": "cinema",
-      "language": "ZH"
-    },
-    {
-      "id": "Q3D_T_FP-JQ",
-      "title": "Why America Makes You Pay to File Taxes (The $21.4B Intuit & TurboTax Monopoly)",
-      "kind": "long",
-      "url": "https://youtu.be/Q3D_T_FP-JQ",
-      "thumb": "https://i.ytimg.com/vi/Q3D_T_FP-JQ/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/Q3D_T_FP-JQ/hqdefault.jpg",
-      "date": "2026-12-04",
-      "duration": "13:34",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "g5mJ0DHfiMc",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/g5mJ0DHfiMc",
-          "thumb": "https://i.ytimg.com/vi/g5mJ0DHfiMc/hqdefault.jpg",
-          "views": 0,
-          "likes": 0
-        }
-      ],
-      "views": 2,
-      "likes": 0,
-      "channel_slug": "margin_autopsy",
-      "channel_handle": "@MarginAutopsy4K",
-      "channel_name": "Margin Autopsy",
-      "channel_url": "https://www.youtube.com/@MarginAutopsy4K",
-      "channel_accent": "#ef4444",
-      "universe": "finance",
-      "language": "EN"
     }
   ],
   "featured_megas": [
@@ -6155,6 +6185,22 @@
   ],
   "featured_shorts": [
     {
+      "id": "IMJam6LV9D0",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/IMJam6LV9D0",
+      "thumb": "https://i.ytimg.com/vi/IMJam6LV9D0/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "GGUF Q4_K_M vs Q6_K vs Q8_0 vs FP8: Stop Ruining Local LLMs",
+      "date": "2026-12-08",
+      "channel_handle": "@LocalStackAI",
+      "channel_name": "LocalStack AI",
+      "channel_url": "https://www.youtube.com/@LocalStackAI",
+      "channel_accent": "#6366f1",
+      "universe": "tech",
+      "language": "EN"
+    },
+    {
       "id": "02aBVorfY_8",
       "label": "4K Short",
       "url": "https://youtube.com/shorts/02aBVorfY_8",
@@ -6169,6 +6215,22 @@
       "channel_accent": "#f97316",
       "universe": "finance",
       "language": "ZH"
+    },
+    {
+      "id": "p9SKjXmAahk",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/p9SKjXmAahk",
+      "thumb": "https://i.ytimg.com/vi/p9SKjXmAahk/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "82% of Fractures Happen Before Osteoporosis (DEXA, TBS & LIFTMOR Math)",
+      "date": "2026-12-08",
+      "channel_handle": "@ClearSpanLongevity",
+      "channel_name": "ClearSpan Longevity",
+      "channel_url": "https://www.youtube.com/@ClearSpanLongevity",
+      "channel_accent": "#14b8a6",
+      "universe": "science",
+      "language": "EN"
     },
     {
       "id": "HAs7smd8OAM",
@@ -6223,7 +6285,7 @@
       "label": "Short B",
       "url": "https://youtube.com/shorts/cfyS9mFA7yI",
       "thumb": "https://i.ytimg.com/vi/cfyS9mFA7yI/hqdefault.jpg",
-      "views": 137,
+      "views": 132,
       "likes": 1,
       "parent_title": "紫金帝桥护法嘲笑三印剑修？林玄助清寒小雪晋升九星双帝，率三界联军决战星海古帝破九星轮！｜《凡尘断剑录》【第14集】4K",
       "date": "2026-12-07",
@@ -6239,7 +6301,7 @@
       "label": "Short C",
       "url": "https://youtube.com/shorts/ORN_36e683Q",
       "thumb": "https://i.ytimg.com/vi/ORN_36e683Q/hqdefault.jpg",
-      "views": 2,
+      "views": 0,
       "likes": 0,
       "parent_title": "紫金帝桥护法嘲笑三印剑修？林玄助清寒小雪晋升九星双帝，率三界联军决战星海古帝破九星轮！｜《凡尘断剑录》【第14集】4K",
       "date": "2026-12-07",
@@ -6269,7 +6331,7 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/6YvssXzGxWw",
       "thumb": "https://i.ytimg.com/vi/6YvssXzGxWw/hqdefault.jpg",
-      "views": 62,
+      "views": 65,
       "likes": 0,
       "parent_title": "Tesla & SpaceX Just Killed Their $3.5T Merger",
       "date": "2026-12-07",
@@ -6285,7 +6347,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/2UbL6RrRjs4",
       "thumb": "https://i.ytimg.com/vi/2UbL6RrRjs4/hqdefault.jpg",
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "parent_title": "$146,400 at 0% Tax? SCHD, DGRO, JEPQ Withdrawal Order",
       "date": "2026-12-07",
@@ -6349,7 +6411,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/FhuY42Ivrwg",
       "thumb": "https://i.ytimg.com/vi/FhuY42Ivrwg/hqdefault.jpg",
-      "views": 207,
+      "views": 208,
       "likes": 3,
       "parent_title": "90年代經典港風粵語催淚情歌【蘇晚 Su Wan】《深宵雨照》『雨夜銅鑼灣街頭 霓虹燈影伴隨色士風訴說無盡心酸』【4K動態歌詞MV】",
       "date": "2026-12-07",
@@ -6365,7 +6427,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/SZi_6J-PNlw",
       "thumb": "https://i.ytimg.com/vi/SZi_6J-PNlw/hqdefault.jpg",
-      "views": 190,
+      "views": 192,
       "likes": 2,
       "parent_title": "90年代經典港風粵語對唱情歌，刻骨銘心的浪漫告白【蘇晚 × 陸辰】《相依此生》『繁華夢裡有你相隨，深情不減歲月無情』【4K動態歌詞MV】",
       "date": "2026-12-07",
@@ -6397,7 +6459,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/HBzPhXpRbAA",
       "thumb": "https://i.ytimg.com/vi/HBzPhXpRbAA/hqdefault.jpg",
-      "views": 617,
+      "views": 621,
       "likes": 5,
       "parent_title": "蘇-15戰機夜空開火擊落波音747：偏航500公里闖進蘇聯核禁區，被克里姆林宮藏匿十年的黑匣子藏著什麼真相？",
       "date": "2026-12-07",
@@ -6407,38 +6469,6 @@
       "channel_accent": "#64748b",
       "universe": "science",
       "language": "ZH"
-    },
-    {
-      "id": "OwP1crykDKI",
-      "label": "Mega Short",
-      "url": "https://youtube.com/shorts/OwP1crykDKI",
-      "thumb": "https://i.ytimg.com/vi/OwP1crykDKI/hqdefault.jpg",
-      "views": 30,
-      "likes": 0,
-      "parent_title": "Vol.1 Full 121-Min 4K Sci-Fi Anthology | Space, Orbit & Autonomous AI (Ep01-Ep05)",
-      "date": "2026-12-06",
-      "channel_handle": "@CyberOrbitCinema",
-      "channel_name": "Cyber & Orbit Cinema",
-      "channel_url": "https://www.youtube.com/@CyberOrbitCinema",
-      "channel_accent": "#a855f7",
-      "universe": "cinema",
-      "language": "EN"
-    },
-    {
-      "id": "NSu6kGCiYao",
-      "label": "Short A",
-      "url": "https://youtube.com/shorts/NSu6kGCiYao",
-      "thumb": "https://i.ytimg.com/vi/NSu6kGCiYao/hqdefault.jpg",
-      "views": 250,
-      "likes": 0,
-      "parent_title": "2 Ships Breach Enceladus's Ice Crust to Wake 10,000 Androids | Enceladus Ice Vault (4K Movie)",
-      "date": "2026-12-06",
-      "channel_handle": "@CyberOrbitCinema",
-      "channel_name": "Cyber & Orbit Cinema",
-      "channel_url": "https://www.youtube.com/@CyberOrbitCinema",
-      "channel_accent": "#a855f7",
-      "universe": "cinema",
-      "language": "EN"
     }
   ]
 }
