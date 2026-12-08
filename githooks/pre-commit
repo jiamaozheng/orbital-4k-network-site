@@ -1,0 +1,33 @@
+#!/bin/zsh
+set -euo pipefail
+REPO_ROOT="$(/Library/Developer/CommandLineTools/usr/bin/git rev-parse --show-toplevel)"
+"${HOME}/.gemini/bin/python3" - "$REPO_ROOT" <<'PY'
+import pathlib, subprocess, sys
+sys.path.insert(0, str(pathlib.Path.home() / ".gemini" / "bin"))
+import publish_network_site as pns
+
+repo_dir = pathlib.Path(sys.argv[1])
+pns.assert_zero_pii_in_repo(repo_dir)
+
+# Also scan staged blobs directly so unstaged working-tree edits cannot mask staged secrets/PII
+staged = subprocess.check_output(
+    ["/Library/Developer/CommandLineTools/usr/bin/git", "-C", str(repo_dir), "diff", "--cached", "--name-only", "--diff-filter=ACM"],
+    text=True,
+).splitlines()
+for rel in staged:
+    if not rel:
+        continue
+    if pathlib.Path(rel).suffix.lower() in pns._REPO_BINARY_EXTS:
+        continue
+    blob = subprocess.check_output(
+        ["/Library/Developer/CommandLineTools/usr/bin/git", "-C", str(repo_dir), "show", f":{rel}"],
+    )
+    if b"\x00" in blob[:4096]:
+        continue
+    txt = blob.decode("utf-8", errors="ignore")
+    for pat in pns._REPO_PII_PATTERNS:
+        m = pat.search(txt)
+        if m:
+            raise SystemExit(f"ZERO-PII STAGED PRE-COMMIT GATE FAILED in {rel}: matched {m.group(0)!r}")
+print("✅ orbital-4k-network-site pre-commit Zero-PII & Secret Gate PASSED!")
+PY

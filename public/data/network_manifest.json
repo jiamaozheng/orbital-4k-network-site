@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T04:05:48Z",
+  "generated_at": "2026-12-08T04:55:03Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -11,9 +11,9 @@
   "stats": {
     "active_channels": 14,
     "long_videos": 204,
-    "shorts": 256,
-    "mega_movies_and_mixes": 13,
-    "total_public_releases": 460,
+    "shorts": 257,
+    "mega_movies_and_mixes": 14,
+    "total_public_releases": 461,
     "universes": 5,
     "languages": [
       "English",
@@ -97,21 +97,30 @@
       ],
       "long_count": 6,
       "shorts_count": 12,
-      "mega_count": 0,
+      "mega_count": 1,
       "total_releases": 18,
       "channel_views": 1439,
       "subscribers": 3,
       "hero_video": {
         "id": "C99MBFkuqe0",
         "title": "Vol.1 Full 121-Min 4K Sci-Fi Anthology | Space, Orbit & Autonomous AI (Ep01-Ep05)",
-        "kind": "long",
+        "kind": "mega",
         "url": "https://youtu.be/C99MBFkuqe0",
         "thumb": "https://i.ytimg.com/vi/C99MBFkuqe0/maxresdefault.jpg",
         "thumb_fallback": "https://i.ytimg.com/vi/C99MBFkuqe0/hqdefault.jpg",
-        "date": "2026-12-07",
-        "duration": "2:01:18",
-        "badge": "4K Release",
-        "shorts": [],
+        "date": "2026-12-06",
+        "duration": "121m",
+        "badge": "5-Ep Mega-Movie",
+        "shorts": [
+          {
+            "id": "OwP1crykDKI",
+            "label": "Mega Short",
+            "url": "https://youtube.com/shorts/OwP1crykDKI",
+            "thumb": "https://i.ytimg.com/vi/OwP1crykDKI/hqdefault.jpg",
+            "views": 29,
+            "likes": 0
+          }
+        ],
         "views": 10,
         "likes": 0
       },
@@ -119,14 +128,23 @@
         {
           "id": "C99MBFkuqe0",
           "title": "Vol.1 Full 121-Min 4K Sci-Fi Anthology | Space, Orbit & Autonomous AI (Ep01-Ep05)",
-          "kind": "long",
+          "kind": "mega",
           "url": "https://youtu.be/C99MBFkuqe0",
           "thumb": "https://i.ytimg.com/vi/C99MBFkuqe0/maxresdefault.jpg",
           "thumb_fallback": "https://i.ytimg.com/vi/C99MBFkuqe0/hqdefault.jpg",
-          "date": "2026-12-07",
-          "duration": "2:01:18",
-          "badge": "4K Release",
-          "shorts": [],
+          "date": "2026-12-06",
+          "duration": "121m",
+          "badge": "5-Ep Mega-Movie",
+          "shorts": [
+            {
+              "id": "OwP1crykDKI",
+              "label": "Mega Short",
+              "url": "https://youtube.com/shorts/OwP1crykDKI",
+              "thumb": "https://i.ytimg.com/vi/OwP1crykDKI/hqdefault.jpg",
+              "views": 29,
+              "likes": 0
+            }
+          ],
           "views": 10,
           "likes": 0
         },
@@ -166,7 +184,7 @@
               "likes": 0
             }
           ],
-          "views": 160,
+          "views": 168,
           "likes": 0
         },
         {
@@ -267,7 +285,7 @@
               "likes": 2
             }
           ],
-          "views": 301,
+          "views": 309,
           "likes": 3
         },
         {
@@ -324,81 +342,43 @@
         "中文原聲"
       ],
       "long_count": 16,
-      "shorts_count": 42,
+      "shorts_count": 43,
       "mega_count": 2,
-      "total_releases": 58,
-      "channel_views": 5454,
+      "total_releases": 59,
+      "channel_views": 5478,
       "subscribers": 7,
       "hero_video": {
-        "id": "-TDFiNcAovQ",
-        "title": "《凡尘断剑录》【Vol.2 第6-10集超长合集·无缝纯享版】一口气看完！从横扫鸿蒙起源界到一剑定万界永恒！40分钟4K中文原声修仙爽剧大电影",
-        "kind": "mega",
-        "url": "https://youtu.be/-TDFiNcAovQ",
-        "thumb": "https://i.ytimg.com/vi/-TDFiNcAovQ/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/-TDFiNcAovQ/hqdefault.jpg",
-        "date": "",
-        "duration": "40m",
-        "badge": "Vol.2 Mega-Movie",
+        "id": "yBMdCskvgaA",
+        "title": "紫金帝桥护法嘲笑三印剑修？林玄助清寒小雪晋升九星双帝，率三界联军决战星海古帝破九星轮！｜《凡尘断剑录》【第14集】4K",
+        "kind": "long",
+        "url": "https://youtu.be/yBMdCskvgaA",
+        "thumb": "https://i.ytimg.com/vi/yBMdCskvgaA/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/yBMdCskvgaA/hqdefault.jpg",
+        "date": "2026-12-07",
+        "duration": "10:59",
+        "badge": "第14集 · 4K 仙俠",
         "shorts": [
           {
-            "id": "UEb6JCW-O40",
-            "label": "Mega Short",
-            "url": "https://youtube.com/shorts/UEb6JCW-O40",
-            "thumb": "https://i.ytimg.com/vi/UEb6JCW-O40/hqdefault.jpg",
-            "views": 39,
+            "id": "S0PTHVnYLMM",
+            "label": "Short A",
+            "url": "https://youtube.com/shorts/S0PTHVnYLMM",
+            "thumb": "https://i.ytimg.com/vi/S0PTHVnYLMM/hqdefault.jpg",
+            "views": 19,
             "likes": 1
+          },
+          {
+            "id": "cfyS9mFA7yI",
+            "label": "Short B",
+            "url": "https://youtube.com/shorts/cfyS9mFA7yI",
+            "thumb": "https://i.ytimg.com/vi/cfyS9mFA7yI/hqdefault.jpg",
+            "views": 4,
+            "likes": 0
           }
         ],
-        "views": 8,
+        "views": 0,
         "likes": 0
       },
       "videos": [
-        {
-          "id": "-TDFiNcAovQ",
-          "title": "《凡尘断剑录》【Vol.2 第6-10集超长合集·无缝纯享版】一口气看完！从横扫鸿蒙起源界到一剑定万界永恒！40分钟4K中文原声修仙爽剧大电影",
-          "kind": "mega",
-          "url": "https://youtu.be/-TDFiNcAovQ",
-          "thumb": "https://i.ytimg.com/vi/-TDFiNcAovQ/maxresdefault.jpg",
-          "thumb_fallback": "https://i.ytimg.com/vi/-TDFiNcAovQ/hqdefault.jpg",
-          "date": "",
-          "duration": "40m",
-          "badge": "Vol.2 Mega-Movie",
-          "shorts": [
-            {
-              "id": "UEb6JCW-O40",
-              "label": "Mega Short",
-              "url": "https://youtube.com/shorts/UEb6JCW-O40",
-              "thumb": "https://i.ytimg.com/vi/UEb6JCW-O40/hqdefault.jpg",
-              "views": 39,
-              "likes": 1
-            }
-          ],
-          "views": 8,
-          "likes": 0
-        },
-        {
-          "id": "ef9XTrAPNv0",
-          "title": "《凡尘断剑录》【第1-5集超长合集·无缝纯享版】一口气看完！从凡界夺骨退婚、独断南天门到开启九狱剑塔五层一剑横扫太初神界三大神王！24分钟4K中文原声修仙爽剧大电影",
-          "kind": "mega",
-          "url": "https://youtu.be/ef9XTrAPNv0",
-          "thumb": "https://i.ytimg.com/vi/ef9XTrAPNv0/maxresdefault.jpg",
-          "thumb_fallback": "https://i.ytimg.com/vi/ef9XTrAPNv0/hqdefault.jpg",
-          "date": "",
-          "duration": "24m",
-          "badge": "Vol.1 Mega-Movie",
-          "shorts": [
-            {
-              "id": "sNhkmK3D9fs",
-              "label": "Mega Short",
-              "url": "https://youtube.com/shorts/sNhkmK3D9fs",
-              "thumb": "https://i.ytimg.com/vi/sNhkmK3D9fs/hqdefault.jpg",
-              "views": 24,
-              "likes": 2
-            }
-          ],
-          "views": 17,
-          "likes": 2
-        },
         {
           "id": "yBMdCskvgaA",
           "title": "紫金帝桥护法嘲笑三印剑修？林玄助清寒小雪晋升九星双帝，率三界联军决战星海古帝破九星轮！｜《凡尘断剑录》【第14集】4K",
@@ -406,7 +386,7 @@
           "url": "https://youtu.be/yBMdCskvgaA",
           "thumb": "https://i.ytimg.com/vi/yBMdCskvgaA/maxresdefault.jpg",
           "thumb_fallback": "https://i.ytimg.com/vi/yBMdCskvgaA/hqdefault.jpg",
-          "date": "",
+          "date": "2026-12-07",
           "duration": "10:59",
           "badge": "第14集 · 4K 仙俠",
           "shorts": [
@@ -417,6 +397,14 @@
               "thumb": "https://i.ytimg.com/vi/S0PTHVnYLMM/hqdefault.jpg",
               "views": 19,
               "likes": 1
+            },
+            {
+              "id": "cfyS9mFA7yI",
+              "label": "Short B",
+              "url": "https://youtube.com/shorts/cfyS9mFA7yI",
+              "thumb": "https://i.ytimg.com/vi/cfyS9mFA7yI/hqdefault.jpg",
+              "views": 4,
+              "likes": 0
             }
           ],
           "views": 0,
@@ -429,7 +417,7 @@
           "url": "https://youtu.be/R97rWdeNnDc",
           "thumb": "https://i.ytimg.com/vi/R97rWdeNnDc/maxresdefault.jpg",
           "thumb_fallback": "https://i.ytimg.com/vi/R97rWdeNnDc/hqdefault.jpg",
-          "date": "",
+          "date": "2026-12-04",
           "duration": "11:01",
           "badge": "第13集 · 4K 仙俠",
           "shorts": [
@@ -468,7 +456,7 @@
           "url": "https://youtu.be/F5Ybz4PVjao",
           "thumb": "https://i.ytimg.com/vi/F5Ybz4PVjao/maxresdefault.jpg",
           "thumb_fallback": "https://i.ytimg.com/vi/F5Ybz4PVjao/hqdefault.jpg",
-          "date": "",
+          "date": "2026-12-01",
           "duration": "10:57",
           "badge": "第12集 · 4K 仙俠",
           "shorts": [
@@ -507,7 +495,7 @@
           "url": "https://youtu.be/IRziP0vXOGQ",
           "thumb": "https://i.ytimg.com/vi/IRziP0vXOGQ/maxresdefault.jpg",
           "thumb_fallback": "https://i.ytimg.com/vi/IRziP0vXOGQ/hqdefault.jpg",
-          "date": "",
+          "date": "2026-11-28",
           "duration": "10:36",
           "badge": "第11集 · 4K 仙俠",
           "shorts": [
@@ -536,7 +524,30 @@
               "likes": 0
             }
           ],
-          "views": 19,
+          "views": 20,
+          "likes": 0
+        },
+        {
+          "id": "-TDFiNcAovQ",
+          "title": "《凡尘断剑录》【Vol.2 第6-10集超长合集·无缝纯享版】一口气看完！从横扫鸿蒙起源界到一剑定万界永恒！40分钟4K中文原声修仙爽剧大电影",
+          "kind": "mega",
+          "url": "https://youtu.be/-TDFiNcAovQ",
+          "thumb": "https://i.ytimg.com/vi/-TDFiNcAovQ/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/-TDFiNcAovQ/hqdefault.jpg",
+          "date": "2026-11-26",
+          "duration": "40m",
+          "badge": "Vol.2 Mega-Movie",
+          "shorts": [
+            {
+              "id": "UEb6JCW-O40",
+              "label": "Mega Short",
+              "url": "https://youtube.com/shorts/UEb6JCW-O40",
+              "thumb": "https://i.ytimg.com/vi/UEb6JCW-O40/hqdefault.jpg",
+              "views": 39,
+              "likes": 1
+            }
+          ],
+          "views": 8,
           "likes": 0
         },
         {
@@ -546,7 +557,7 @@
           "url": "https://youtu.be/zktFvAapprY",
           "thumb": "https://i.ytimg.com/vi/zktFvAapprY/maxresdefault.jpg",
           "thumb_fallback": "https://i.ytimg.com/vi/zktFvAapprY/hqdefault.jpg",
-          "date": "",
+          "date": "2026-11-26",
           "duration": "10:43",
           "badge": "第10集 · 4K 仙俠",
           "shorts": [
@@ -585,7 +596,7 @@
           "url": "https://youtu.be/CnH3oqFK3Zs",
           "thumb": "https://i.ytimg.com/vi/CnH3oqFK3Zs/maxresdefault.jpg",
           "thumb_fallback": "https://i.ytimg.com/vi/CnH3oqFK3Zs/hqdefault.jpg",
-          "date": "",
+          "date": "2026-11-24",
           "duration": "10:36",
           "badge": "第09集 · 4K 仙俠",
           "shorts": [
@@ -624,7 +635,7 @@
           "url": "https://youtu.be/1wQO2rwFgyo",
           "thumb": "https://i.ytimg.com/vi/1wQO2rwFgyo/maxresdefault.jpg",
           "thumb_fallback": "https://i.ytimg.com/vi/1wQO2rwFgyo/hqdefault.jpg",
-          "date": "",
+          "date": "2026-11-22",
           "duration": "10:57",
           "badge": "第08集 · 4K 仙俠",
           "shorts": [
@@ -663,7 +674,7 @@
           "url": "https://youtu.be/g_EdIBcbD1I",
           "thumb": "https://i.ytimg.com/vi/g_EdIBcbD1I/maxresdefault.jpg",
           "thumb_fallback": "https://i.ytimg.com/vi/g_EdIBcbD1I/hqdefault.jpg",
-          "date": "",
+          "date": "2026-11-21",
           "duration": "5:30",
           "badge": "第07集 · 4K 仙俠",
           "shorts": [
@@ -696,13 +707,36 @@
           "likes": 2
         },
         {
+          "id": "ef9XTrAPNv0",
+          "title": "《凡尘断剑录》【第1-5集超长合集·无缝纯享版】一口气看完！从凡界夺骨退婚、独断南天门到开启九狱剑塔五层一剑横扫太初神界三大神王！24分钟4K中文原声修仙爽剧大电影",
+          "kind": "mega",
+          "url": "https://youtu.be/ef9XTrAPNv0",
+          "thumb": "https://i.ytimg.com/vi/ef9XTrAPNv0/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/ef9XTrAPNv0/hqdefault.jpg",
+          "date": "2026-11-20",
+          "duration": "24m",
+          "badge": "Vol.1 Mega-Movie",
+          "shorts": [
+            {
+              "id": "sNhkmK3D9fs",
+              "label": "Mega Short",
+              "url": "https://youtube.com/shorts/sNhkmK3D9fs",
+              "thumb": "https://i.ytimg.com/vi/sNhkmK3D9fs/hqdefault.jpg",
+              "views": 24,
+              "likes": 2
+            }
+          ],
+          "views": 17,
+          "likes": 2
+        },
+        {
           "id": "XY9I17y5l-s",
           "title": "《凡尘断剑录》【第6集】三大创世古神嘲笑下界剑修不配踏入鸿蒙界？林玄开启九狱剑塔第六层唤醒鸿蒙祖剑，助绝美红颜与九尾天狐晋升圣女一剑斩碎古神王座！4K中文原声修仙爽剧",
           "kind": "long",
           "url": "https://youtu.be/XY9I17y5l-s",
           "thumb": "https://i.ytimg.com/vi/XY9I17y5l-s/maxresdefault.jpg",
           "thumb_fallback": "https://i.ytimg.com/vi/XY9I17y5l-s/hqdefault.jpg",
-          "date": "",
+          "date": "2026-11-20",
           "duration": "5:30",
           "badge": "第06集 · 4K 仙俠",
           "shorts": [
@@ -741,7 +775,7 @@
           "url": "https://youtu.be/e1HkYtCDg_o",
           "thumb": "https://i.ytimg.com/vi/e1HkYtCDg_o/maxresdefault.jpg",
           "thumb_fallback": "https://i.ytimg.com/vi/e1HkYtCDg_o/hqdefault.jpg",
-          "date": "",
+          "date": "2026-11-19",
           "duration": "5:30",
           "badge": "第05集 · 4K 仙俠",
           "shorts": [
@@ -780,7 +814,7 @@
           "url": "https://youtu.be/ApMZTkHaoZE",
           "thumb": "https://i.ytimg.com/vi/ApMZTkHaoZE/maxresdefault.jpg",
           "thumb_fallback": "https://i.ytimg.com/vi/ApMZTkHaoZE/hqdefault.jpg",
-          "date": "",
+          "date": "2026-11-19",
           "duration": "5:23",
           "badge": "第04集 · 4K 仙俠",
           "shorts": [
@@ -819,7 +853,7 @@
           "url": "https://youtu.be/i7ZnyXsr1ic",
           "thumb": "https://i.ytimg.com/vi/i7ZnyXsr1ic/maxresdefault.jpg",
           "thumb_fallback": "https://i.ytimg.com/vi/i7ZnyXsr1ic/hqdefault.jpg",
-          "date": "",
+          "date": "2026-11-18",
           "duration": "5:07",
           "badge": "第03集 · 4K 仙俠",
           "shorts": [
@@ -858,7 +892,7 @@
           "url": "https://youtu.be/OHwFgYQMbkM",
           "thumb": "https://i.ytimg.com/vi/OHwFgYQMbkM/maxresdefault.jpg",
           "thumb_fallback": "https://i.ytimg.com/vi/OHwFgYQMbkM/hqdefault.jpg",
-          "date": "",
+          "date": "2026-11-18",
           "duration": "5:50",
           "badge": "第02集 · 4K 仙俠",
           "shorts": [
@@ -897,7 +931,7 @@
           "url": "https://youtu.be/O-YQvmVYpFs",
           "thumb": "https://i.ytimg.com/vi/O-YQvmVYpFs/maxresdefault.jpg",
           "thumb_fallback": "https://i.ytimg.com/vi/O-YQvmVYpFs/hqdefault.jpg",
-          "date": "",
+          "date": "2026-11-17",
           "duration": "5:53",
           "badge": "第01集 · 4K 仙俠",
           "shorts": [
@@ -961,7 +995,7 @@
       "shorts_count": 75,
       "mega_count": 0,
       "total_releases": 130,
-      "channel_views": 24109,
+      "channel_views": 24270,
       "subscribers": 39,
       "hero_video": {
         "id": "p6uxyy-AeFo",
@@ -979,11 +1013,11 @@
             "label": "Short 1",
             "url": "https://youtube.com/shorts/6YvssXzGxWw",
             "thumb": "https://i.ytimg.com/vi/6YvssXzGxWw/hqdefault.jpg",
-            "views": 52,
+            "views": 56,
             "likes": 0
           }
         ],
-        "views": 5,
+        "views": 10,
         "likes": 0
       },
       "videos": [
@@ -1003,11 +1037,11 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/6YvssXzGxWw",
               "thumb": "https://i.ytimg.com/vi/6YvssXzGxWw/hqdefault.jpg",
-              "views": 52,
+              "views": 56,
               "likes": 0
             }
           ],
-          "views": 5,
+          "views": 10,
           "likes": 0
         },
         {
@@ -1040,7 +1074,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/YXhWWnfnJas",
               "thumb": "https://i.ytimg.com/vi/YXhWWnfnJas/hqdefault.jpg",
-              "views": 88,
+              "views": 89,
               "likes": 0
             }
           ],
@@ -1622,7 +1656,7 @@
               "likes": 0
             }
           ],
-          "views": 1,
+          "views": 2,
           "likes": 0
         },
         {
@@ -1783,7 +1817,7 @@
               "likes": 0
             }
           ],
-          "views": 18,
+          "views": 19,
           "likes": 0
         },
         {
@@ -2244,7 +2278,7 @@
       "shorts_count": 7,
       "mega_count": 0,
       "total_releases": 14,
-      "channel_views": 896,
+      "channel_views": 902,
       "subscribers": 2,
       "hero_video": {
         "id": "op_EgwyFnq8",
@@ -2704,7 +2738,7 @@
             "likes": 3
           }
         ],
-        "views": 5,
+        "views": 6,
         "likes": 0
       },
       "videos": [
@@ -2728,7 +2762,7 @@
               "likes": 3
             }
           ],
-          "views": 5,
+          "views": 6,
           "likes": 0
         },
         {
@@ -3188,7 +3222,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/BWnSjP30OPw",
             "thumb": "https://i.ytimg.com/vi/BWnSjP30OPw/hqdefault.jpg",
-            "views": 86,
+            "views": 91,
             "likes": 0
           }
         ],
@@ -3212,7 +3246,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/BWnSjP30OPw",
               "thumb": "https://i.ytimg.com/vi/BWnSjP30OPw/hqdefault.jpg",
-              "views": 86,
+              "views": 91,
               "likes": 0
             }
           ],
@@ -3235,7 +3269,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/FhuY42Ivrwg",
               "thumb": "https://i.ytimg.com/vi/FhuY42Ivrwg/hqdefault.jpg",
-              "views": 179,
+              "views": 185,
               "likes": 3
             }
           ],
@@ -3258,7 +3292,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/SZi_6J-PNlw",
               "thumb": "https://i.ytimg.com/vi/SZi_6J-PNlw/hqdefault.jpg",
-              "views": 153,
+              "views": 171,
               "likes": 1
             }
           ],
@@ -3281,7 +3315,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/Cs-VvQuMPWs",
               "thumb": "https://i.ytimg.com/vi/Cs-VvQuMPWs/hqdefault.jpg",
-              "views": 82,
+              "views": 88,
               "likes": 1
             }
           ],
@@ -3488,7 +3522,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/CF0EMEU-Sw0",
               "thumb": "https://i.ytimg.com/vi/CF0EMEU-Sw0/hqdefault.jpg",
-              "views": 153,
+              "views": 161,
               "likes": 1
             }
           ],
@@ -3511,7 +3545,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/o99I555tf1o",
               "thumb": "https://i.ytimg.com/vi/o99I555tf1o/hqdefault.jpg",
-              "views": 62,
+              "views": 64,
               "likes": 3
             }
           ],
@@ -3534,11 +3568,11 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/emGDg4LaSOY",
               "thumb": "https://i.ytimg.com/vi/emGDg4LaSOY/hqdefault.jpg",
-              "views": 96,
+              "views": 98,
               "likes": 2
             }
           ],
-          "views": 97,
+          "views": 99,
           "likes": 0
         },
         {
@@ -3561,7 +3595,7 @@
               "likes": 0
             }
           ],
-          "views": 30,
+          "views": 31,
           "likes": 0
         },
         {
@@ -3653,7 +3687,7 @@
               "likes": 0
             }
           ],
-          "views": 54,
+          "views": 53,
           "likes": 1
         },
         {
@@ -3999,7 +4033,7 @@
       "shorts_count": 7,
       "mega_count": 0,
       "total_releases": 14,
-      "channel_views": 2011,
+      "channel_views": 1412,
       "subscribers": 2,
       "hero_video": {
         "id": "Lr5DUYQkvn4",
@@ -4017,11 +4051,11 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/HBzPhXpRbAA",
             "thumb": "https://i.ytimg.com/vi/HBzPhXpRbAA/hqdefault.jpg",
-            "views": 602,
+            "views": 608,
             "likes": 5
           }
         ],
-        "views": 2,
+        "views": 3,
         "likes": 0
       },
       "videos": [
@@ -4041,11 +4075,11 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/HBzPhXpRbAA",
               "thumb": "https://i.ytimg.com/vi/HBzPhXpRbAA/hqdefault.jpg",
-              "views": 602,
+              "views": 608,
               "likes": 5
             }
           ],
-          "views": 2,
+          "views": 3,
           "likes": 0
         },
         {
@@ -4391,7 +4425,7 @@
       "cadence_en": "Mon / Wed 08:02 CT Deep News + Sat 08:35 CT 16–22m $TSLA / $SPCX + Monthly 30m Doc",
       "cadence_zh": "每週一 / 三 08:02 CT 深度簡報 + 週六 08:35 CT 16–22分研報 + 月度30分紀錄片",
       "total_releases": 130,
-      "channel_views": 24109,
+      "channel_views": 24270,
       "subscribers": 39,
       "top_video": {
         "id": "Brm-zfjSBBw",
@@ -4451,11 +4485,11 @@
             "label": "Short",
             "url": "https://youtube.com/shorts/emGDg4LaSOY",
             "thumb": "https://i.ytimg.com/vi/emGDg4LaSOY/hqdefault.jpg",
-            "views": 96,
+            "views": 98,
             "likes": 2
           }
         ],
-        "views": 97,
+        "views": 99,
         "likes": 0
       }
     },
@@ -4474,8 +4508,8 @@
       "pitch_zh": "連載原創 4K 東方修仙史詩《凡塵斷劍錄》，每五集推出 40+ 分鐘無縫大電影合輯。",
       "cadence_en": "Mon–Fri · 11:00 CT · Daily 4K Episode + 5-Ep Mega-Movies",
       "cadence_zh": "週一至週五 11:00 CT 日更 · 4K 仙俠正片 + 五集大電影",
-      "total_releases": 58,
-      "channel_views": 5454,
+      "total_releases": 59,
+      "channel_views": 5478,
       "subscribers": 7,
       "top_video": {
         "id": "O-YQvmVYpFs",
@@ -4484,7 +4518,7 @@
         "url": "https://youtu.be/O-YQvmVYpFs",
         "thumb": "https://i.ytimg.com/vi/O-YQvmVYpFs/maxresdefault.jpg",
         "thumb_fallback": "https://i.ytimg.com/vi/O-YQvmVYpFs/hqdefault.jpg",
-        "date": "",
+        "date": "2026-11-17",
         "duration": "5:53",
         "badge": "第01集 · 4K 仙俠",
         "shorts": [
@@ -4674,7 +4708,7 @@
           "likes": 2
         }
       ],
-      "views": 301,
+      "views": 309,
       "likes": 3,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -4863,7 +4897,7 @@
       "views": 573,
       "likes": 10,
       "parent_title": "《凡尘断剑录》【第4集】开启九狱剑塔第四层修成混沌剑帝真身！闯太古冰神殿助苏清寒晋升玄冰女帝，九尾天狐统御万妖仙域百万灵兽，一剑横扫九天八大仙帝！4K中文原声修仙爽剧",
-      "date": "",
+      "date": "2026-11-19",
       "channel_slug": "immortal_cinema",
       "channel_handle": "@ImmortalCinema4K",
       "channel_name": "万剑仙侠剧场 · Immortal Cinema 4K",
@@ -4906,25 +4940,42 @@
       "language": "EN"
     },
     {
-      "id": "C99MBFkuqe0",
-      "title": "Vol.1 Full 121-Min 4K Sci-Fi Anthology | Space, Orbit & Autonomous AI (Ep01-Ep05)",
+      "id": "yBMdCskvgaA",
+      "title": "紫金帝桥护法嘲笑三印剑修？林玄助清寒小雪晋升九星双帝，率三界联军决战星海古帝破九星轮！｜《凡尘断剑录》【第14集】4K",
       "kind": "long",
-      "url": "https://youtu.be/C99MBFkuqe0",
-      "thumb": "https://i.ytimg.com/vi/C99MBFkuqe0/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/C99MBFkuqe0/hqdefault.jpg",
+      "url": "https://youtu.be/yBMdCskvgaA",
+      "thumb": "https://i.ytimg.com/vi/yBMdCskvgaA/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/yBMdCskvgaA/hqdefault.jpg",
       "date": "2026-12-07",
-      "duration": "2:01:18",
-      "badge": "4K Release",
-      "shorts": [],
-      "views": 10,
+      "duration": "10:59",
+      "badge": "第14集 · 4K 仙俠",
+      "shorts": [
+        {
+          "id": "S0PTHVnYLMM",
+          "label": "Short A",
+          "url": "https://youtube.com/shorts/S0PTHVnYLMM",
+          "thumb": "https://i.ytimg.com/vi/S0PTHVnYLMM/hqdefault.jpg",
+          "views": 19,
+          "likes": 1
+        },
+        {
+          "id": "cfyS9mFA7yI",
+          "label": "Short B",
+          "url": "https://youtube.com/shorts/cfyS9mFA7yI",
+          "thumb": "https://i.ytimg.com/vi/cfyS9mFA7yI/hqdefault.jpg",
+          "views": 4,
+          "likes": 0
+        }
+      ],
+      "views": 0,
       "likes": 0,
-      "channel_slug": "scifi_cinema",
-      "channel_handle": "@CyberOrbitCinema",
-      "channel_name": "Cyber & Orbit Cinema",
-      "channel_url": "https://www.youtube.com/@CyberOrbitCinema",
-      "channel_accent": "#a855f7",
+      "channel_slug": "immortal_cinema",
+      "channel_handle": "@ImmortalCinema4K",
+      "channel_name": "万剑仙侠剧场 · Immortal Cinema 4K",
+      "channel_url": "https://www.youtube.com/@ImmortalCinema4K",
+      "channel_accent": "#c084fc",
       "universe": "cinema",
-      "language": "EN"
+      "language": "ZH"
     },
     {
       "id": "p6uxyy-AeFo",
@@ -4942,11 +4993,11 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/6YvssXzGxWw",
           "thumb": "https://i.ytimg.com/vi/6YvssXzGxWw/hqdefault.jpg",
-          "views": 52,
+          "views": 56,
           "likes": 0
         }
       ],
-      "views": 5,
+      "views": 10,
       "likes": 0,
       "channel_slug": "cyber_orbit",
       "channel_handle": "@CyberAndOrbit",
@@ -5083,7 +5134,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/BWnSjP30OPw",
           "thumb": "https://i.ytimg.com/vi/BWnSjP30OPw/hqdefault.jpg",
-          "views": 86,
+          "views": 91,
           "likes": 0
         }
       ],
@@ -5113,7 +5164,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/FhuY42Ivrwg",
           "thumb": "https://i.ytimg.com/vi/FhuY42Ivrwg/hqdefault.jpg",
-          "views": 179,
+          "views": 185,
           "likes": 3
         }
       ],
@@ -5143,7 +5194,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/SZi_6J-PNlw",
           "thumb": "https://i.ytimg.com/vi/SZi_6J-PNlw/hqdefault.jpg",
-          "views": 153,
+          "views": 171,
           "likes": 1
         }
       ],
@@ -5173,11 +5224,11 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/HBzPhXpRbAA",
           "thumb": "https://i.ytimg.com/vi/HBzPhXpRbAA/hqdefault.jpg",
-          "views": 602,
+          "views": 608,
           "likes": 5
         }
       ],
-      "views": 2,
+      "views": 3,
       "likes": 0,
       "channel_slug": "blackbox_files",
       "channel_handle": "@BlackBoxFiles4K",
@@ -5186,6 +5237,36 @@
       "channel_accent": "#64748b",
       "universe": "science",
       "language": "ZH"
+    },
+    {
+      "id": "C99MBFkuqe0",
+      "title": "Vol.1 Full 121-Min 4K Sci-Fi Anthology | Space, Orbit & Autonomous AI (Ep01-Ep05)",
+      "kind": "mega",
+      "url": "https://youtu.be/C99MBFkuqe0",
+      "thumb": "https://i.ytimg.com/vi/C99MBFkuqe0/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/C99MBFkuqe0/hqdefault.jpg",
+      "date": "2026-12-06",
+      "duration": "121m",
+      "badge": "5-Ep Mega-Movie",
+      "shorts": [
+        {
+          "id": "OwP1crykDKI",
+          "label": "Mega Short",
+          "url": "https://youtube.com/shorts/OwP1crykDKI",
+          "thumb": "https://i.ytimg.com/vi/OwP1crykDKI/hqdefault.jpg",
+          "views": 29,
+          "likes": 0
+        }
+      ],
+      "views": 10,
+      "likes": 0,
+      "channel_slug": "scifi_cinema",
+      "channel_handle": "@CyberOrbitCinema",
+      "channel_name": "Cyber & Orbit Cinema",
+      "channel_url": "https://www.youtube.com/@CyberOrbitCinema",
+      "channel_accent": "#a855f7",
+      "universe": "cinema",
+      "language": "EN"
     },
     {
       "id": "uJGPRPH7pM8",
@@ -5223,7 +5304,7 @@
           "likes": 0
         }
       ],
-      "views": 160,
+      "views": 168,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -5249,7 +5330,7 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/YXhWWnfnJas",
           "thumb": "https://i.ytimg.com/vi/YXhWWnfnJas/hqdefault.jpg",
-          "views": 88,
+          "views": 89,
           "likes": 0
         }
       ],
@@ -5313,7 +5394,7 @@
           "likes": 3
         }
       ],
-      "views": 5,
+      "views": 6,
       "likes": 0,
       "channel_slug": "biz_autopsy_zh",
       "channel_handle": "@BizAutopsy4K",
@@ -5444,6 +5525,52 @@
       "language": "ZH"
     },
     {
+      "id": "R97rWdeNnDc",
+      "title": "《凡尘断剑录》【第13集】万象星渊青莲护法嘲笑下界新剑？林玄携清寒小雪晋升青莲双帝，联手剑圣决战青莲剑尊破万象莲轮！4K中文原声修仙爽剧",
+      "kind": "long",
+      "url": "https://youtu.be/R97rWdeNnDc",
+      "thumb": "https://i.ytimg.com/vi/R97rWdeNnDc/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/R97rWdeNnDc/hqdefault.jpg",
+      "date": "2026-12-04",
+      "duration": "11:01",
+      "badge": "第13集 · 4K 仙俠",
+      "shorts": [
+        {
+          "id": "g1vetc_ax6E",
+          "label": "Short A",
+          "url": "https://youtube.com/shorts/g1vetc_ax6E",
+          "thumb": "https://i.ytimg.com/vi/g1vetc_ax6E/hqdefault.jpg",
+          "views": 71,
+          "likes": 1
+        },
+        {
+          "id": "2PoEB6IJy_U",
+          "label": "Short B",
+          "url": "https://youtube.com/shorts/2PoEB6IJy_U",
+          "thumb": "https://i.ytimg.com/vi/2PoEB6IJy_U/hqdefault.jpg",
+          "views": 227,
+          "likes": 0
+        },
+        {
+          "id": "aPSqZ_XUYY0",
+          "label": "Short C",
+          "url": "https://youtube.com/shorts/aPSqZ_XUYY0",
+          "thumb": "https://i.ytimg.com/vi/aPSqZ_XUYY0/hqdefault.jpg",
+          "views": 47,
+          "likes": 0
+        }
+      ],
+      "views": 23,
+      "likes": 0,
+      "channel_slug": "immortal_cinema",
+      "channel_handle": "@ImmortalCinema4K",
+      "channel_name": "万剑仙侠剧场 · Immortal Cinema 4K",
+      "channel_url": "https://www.youtube.com/@ImmortalCinema4K",
+      "channel_accent": "#c084fc",
+      "universe": "cinema",
+      "language": "ZH"
+    },
+    {
       "id": "Q3D_T_FP-JQ",
       "title": "Why America Makes You Pay to File Taxes (The $21.4B Intuit & TurboTax Monopoly)",
       "kind": "long",
@@ -5463,7 +5590,7 @@
           "likes": 0
         }
       ],
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "channel_slug": "margin_autopsy",
       "channel_handle": "@MarginAutopsy4K",
@@ -5532,66 +5659,428 @@
       "channel_accent": "#f97316",
       "universe": "finance",
       "language": "ZH"
-    },
+    }
+  ],
+  "featured_megas": [
     {
-      "id": "36u9JNMizoY",
-      "title": "A Quiet Night Inside the Great Library of Alexandria — Calm History for Sleep (4K)",
-      "kind": "long",
-      "url": "https://youtu.be/36u9JNMizoY",
-      "thumb": "https://i.ytimg.com/vi/36u9JNMizoY/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/36u9JNMizoY/hqdefault.jpg",
-      "date": "2026-12-04",
-      "duration": "12:19",
-      "badge": "4K Deep Dive",
+      "id": "C99MBFkuqe0",
+      "title": "Vol.1 Full 121-Min 4K Sci-Fi Anthology | Space, Orbit & Autonomous AI (Ep01-Ep05)",
+      "kind": "mega",
+      "url": "https://youtu.be/C99MBFkuqe0",
+      "thumb": "https://i.ytimg.com/vi/C99MBFkuqe0/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/C99MBFkuqe0/hqdefault.jpg",
+      "date": "2026-12-06",
+      "duration": "121m",
+      "badge": "5-Ep Mega-Movie",
       "shorts": [
         {
-          "id": "aT1N5JTDZ5s",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/aT1N5JTDZ5s",
-          "thumb": "https://i.ytimg.com/vi/aT1N5JTDZ5s/hqdefault.jpg",
-          "views": 7,
+          "id": "OwP1crykDKI",
+          "label": "Mega Short",
+          "url": "https://youtube.com/shorts/OwP1crykDKI",
+          "thumb": "https://i.ytimg.com/vi/OwP1crykDKI/hqdefault.jpg",
+          "views": 29,
           "likes": 0
         }
       ],
-      "views": 2,
+      "views": 10,
       "likes": 0,
-      "channel_slug": "quiet_cosmos",
-      "channel_handle": "@QuietCosmos4K",
-      "channel_name": "Quiet Cosmos 4K",
-      "channel_url": "https://www.youtube.com/@QuietCosmos4K",
-      "channel_accent": "#6366f1",
-      "universe": "science",
+      "channel_slug": "scifi_cinema",
+      "channel_handle": "@CyberOrbitCinema",
+      "channel_name": "Cyber & Orbit Cinema",
+      "channel_url": "https://www.youtube.com/@CyberOrbitCinema",
+      "channel_accent": "#a855f7",
+      "universe": "cinema",
       "language": "EN"
     },
     {
-      "id": "Mp8kozKVoi0",
-      "title": "Claude Code vs Cursor vs Local Qwen3: Real Cost Math",
-      "kind": "long",
-      "url": "https://youtu.be/Mp8kozKVoi0",
-      "thumb": "https://i.ytimg.com/vi/Mp8kozKVoi0/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/Mp8kozKVoi0/hqdefault.jpg",
-      "date": "2026-12-03",
-      "duration": "12:30",
-      "badge": "4K Deep Dive",
+      "id": "V7prfG_r1jU",
+      "title": "【國風戲腔×古詩搖滾 · 1小時無損歌單】戲腔一開頭皮發麻🔥 千古名篇《蘭舟夜》《俠客行》不間斷循環｜讀書工作開車超燃BGM【4K動態MV】",
+      "kind": "mega",
+      "url": "https://youtu.be/V7prfG_r1jU",
+      "thumb": "https://i.ytimg.com/vi/V7prfG_r1jU/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/V7prfG_r1jU/hqdefault.jpg",
+      "date": "2026-12-06",
+      "duration": "~60 min",
+      "badge": "1-Hr Mix",
       "shorts": [
         {
-          "id": "f86oFr7f8e0",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/f86oFr7f8e0",
-          "thumb": "https://i.ytimg.com/vi/f86oFr7f8e0/hqdefault.jpg",
-          "views": 57,
+          "id": "uOspTN1Wi3M",
+          "label": "Short",
+          "url": "https://youtube.com/shorts/uOspTN1Wi3M",
+          "thumb": "https://i.ytimg.com/vi/uOspTN1Wi3M/hqdefault.jpg",
+          "views": 275,
+          "likes": 1
+        }
+      ],
+      "views": 3,
+      "likes": 0,
+      "channel_slug": "star_isle_music",
+      "channel_handle": "@StarIsleMusic4K",
+      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
+      "channel_accent": "#f59e0b",
+      "universe": "music",
+      "language": "ZH"
+    },
+    {
+      "id": "YJ6_jPo8gK0",
+      "title": "【深夜粵語歌單 · 1小時無損循環】前奏一響瞬間回到90年代香港雨夜🌧️ 當背景音樂聽到第一首直接淪陷｜《霧鎖情深》《海角情深》港風獨唱×對唱｜讀書工作開車BGM",
+      "kind": "mega",
+      "url": "https://youtu.be/YJ6_jPo8gK0",
+      "thumb": "https://i.ytimg.com/vi/YJ6_jPo8gK0/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/YJ6_jPo8gK0/hqdefault.jpg",
+      "date": "2026-12-05",
+      "duration": "~60 min",
+      "badge": "1-Hr Mix",
+      "shorts": [
+        {
+          "id": "EPfE4W6V4nE",
+          "label": "Short",
+          "url": "https://youtube.com/shorts/EPfE4W6V4nE",
+          "thumb": "https://i.ytimg.com/vi/EPfE4W6V4nE/hqdefault.jpg",
+          "views": 3,
           "likes": 0
         }
       ],
-      "views": 5,
+      "views": 10,
       "likes": 0,
-      "channel_slug": "localstack_ai",
-      "channel_handle": "@LocalStackAI",
-      "channel_name": "LocalStack AI",
-      "channel_url": "https://www.youtube.com/@LocalStackAI",
-      "channel_accent": "#6366f1",
-      "universe": "tech",
-      "language": "EN"
+      "channel_slug": "star_isle_music",
+      "channel_handle": "@StarIsleMusic4K",
+      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
+      "channel_accent": "#f59e0b",
+      "universe": "music",
+      "language": "ZH"
+    },
+    {
+      "id": "2F1lAphB5oo",
+      "title": "【國風戲腔×古詩搖滾 Vol.2 · 4K無損連播】戲腔一開頭皮發麻🔥 《定風波》《蘭舟夜》8首千古名篇超燃串燒｜開車讀書高燃BGM",
+      "kind": "mega",
+      "url": "https://youtu.be/2F1lAphB5oo",
+      "thumb": "https://i.ytimg.com/vi/2F1lAphB5oo/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/2F1lAphB5oo/hqdefault.jpg",
+      "date": "2026-12-02",
+      "duration": "8 Tracks",
+      "badge": "8-Track Album",
+      "shorts": [
+        {
+          "id": "emGDg4LaSOY",
+          "label": "Short",
+          "url": "https://youtube.com/shorts/emGDg4LaSOY",
+          "thumb": "https://i.ytimg.com/vi/emGDg4LaSOY/hqdefault.jpg",
+          "views": 98,
+          "likes": 2
+        }
+      ],
+      "views": 99,
+      "likes": 0,
+      "channel_slug": "star_isle_music",
+      "channel_handle": "@StarIsleMusic4K",
+      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
+      "channel_accent": "#f59e0b",
+      "universe": "music",
+      "language": "ZH"
+    },
+    {
+      "id": "tdWFGqtuWnU",
+      "title": "【深夜港風粵語歌單 Vol.2 · 4K無損連播】前奏一響夢回90年代香港雨夜🌧️ 《長夜相依》《霧鎖情深》8首獨唱×對唱｜讀書工作深夜陪伴BGM",
+      "kind": "mega",
+      "url": "https://youtu.be/tdWFGqtuWnU",
+      "thumb": "https://i.ytimg.com/vi/tdWFGqtuWnU/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/tdWFGqtuWnU/hqdefault.jpg",
+      "date": "2026-12-02",
+      "duration": "8 Tracks",
+      "badge": "8-Track Album",
+      "shorts": [
+        {
+          "id": "wKLPNJr4Obs",
+          "label": "Short",
+          "url": "https://youtube.com/shorts/wKLPNJr4Obs",
+          "thumb": "https://i.ytimg.com/vi/wKLPNJr4Obs/hqdefault.jpg",
+          "views": 17,
+          "likes": 0
+        }
+      ],
+      "views": 31,
+      "likes": 0,
+      "channel_slug": "star_isle_music",
+      "channel_handle": "@StarIsleMusic4K",
+      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
+      "channel_accent": "#f59e0b",
+      "universe": "music",
+      "language": "ZH"
+    },
+    {
+      "id": "ML_U-ga8L1I",
+      "title": "【國風戲腔×古詩搖滾 · 1小時無損歌單】戲腔一開頭皮發麻🔥 千古名篇《滿江紅》《青玉案》不間斷循環｜讀書工作開車超燃BGM【4K動態MV】",
+      "kind": "mega",
+      "url": "https://youtu.be/ML_U-ga8L1I",
+      "thumb": "https://i.ytimg.com/vi/ML_U-ga8L1I/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/ML_U-ga8L1I/hqdefault.jpg",
+      "date": "2026-11-29",
+      "duration": "~60 min",
+      "badge": "1-Hr Mix",
+      "shorts": [
+        {
+          "id": "Pxiiby4aDQw",
+          "label": "Short",
+          "url": "https://youtube.com/shorts/Pxiiby4aDQw",
+          "thumb": "https://i.ytimg.com/vi/Pxiiby4aDQw/hqdefault.jpg",
+          "views": 100,
+          "likes": 0
+        }
+      ],
+      "views": 81,
+      "likes": 0,
+      "channel_slug": "star_isle_music",
+      "channel_handle": "@StarIsleMusic4K",
+      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
+      "channel_accent": "#f59e0b",
+      "universe": "music",
+      "language": "ZH"
+    },
+    {
+      "id": "-IJnLRgw1jg",
+      "title": "【深夜粵語歌單 · 1小時無損循環】前奏一響瞬間回到90年代香港雨夜🌧️ 當背景音樂聽到第一首直接淪陷｜《歲月如詩》《霧散霓虹》港風獨唱×對唱｜讀書工作開車BGM",
+      "kind": "mega",
+      "url": "https://youtu.be/-IJnLRgw1jg",
+      "thumb": "https://i.ytimg.com/vi/-IJnLRgw1jg/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/-IJnLRgw1jg/hqdefault.jpg",
+      "date": "2026-11-28",
+      "duration": "~60 min",
+      "badge": "1-Hr Mix",
+      "shorts": [
+        {
+          "id": "Smenfps5kUw",
+          "label": "Short",
+          "url": "https://youtube.com/shorts/Smenfps5kUw",
+          "thumb": "https://i.ytimg.com/vi/Smenfps5kUw/hqdefault.jpg",
+          "views": 187,
+          "likes": 1
+        }
+      ],
+      "views": 14,
+      "likes": 0,
+      "channel_slug": "star_isle_music",
+      "channel_handle": "@StarIsleMusic4K",
+      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
+      "channel_accent": "#f59e0b",
+      "universe": "music",
+      "language": "ZH"
+    },
+    {
+      "id": "M-uD5CKucyk",
+      "title": "【國風戲腔×古詩搖滾 Vol.1 · 4K無損連播】戲腔一開頭皮發麻🔥 《入戲太深》《將進酒》8首千古名篇超燃串燒｜開車讀書高燃BGM",
+      "kind": "mega",
+      "url": "https://youtu.be/M-uD5CKucyk",
+      "thumb": "https://i.ytimg.com/vi/M-uD5CKucyk/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/M-uD5CKucyk/hqdefault.jpg",
+      "date": "2026-11-26",
+      "duration": "8 Tracks",
+      "badge": "8-Track Album",
+      "shorts": [
+        {
+          "id": "MKhORskSro0",
+          "label": "Short",
+          "url": "https://youtube.com/shorts/MKhORskSro0",
+          "thumb": "https://i.ytimg.com/vi/MKhORskSro0/hqdefault.jpg",
+          "views": 76,
+          "likes": 0
+        }
+      ],
+      "views": 65,
+      "likes": 0,
+      "channel_slug": "star_isle_music",
+      "channel_handle": "@StarIsleMusic4K",
+      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
+      "channel_accent": "#f59e0b",
+      "universe": "music",
+      "language": "ZH"
+    },
+    {
+      "id": "-TDFiNcAovQ",
+      "title": "《凡尘断剑录》【Vol.2 第6-10集超长合集·无缝纯享版】一口气看完！从横扫鸿蒙起源界到一剑定万界永恒！40分钟4K中文原声修仙爽剧大电影",
+      "kind": "mega",
+      "url": "https://youtu.be/-TDFiNcAovQ",
+      "thumb": "https://i.ytimg.com/vi/-TDFiNcAovQ/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/-TDFiNcAovQ/hqdefault.jpg",
+      "date": "2026-11-26",
+      "duration": "40m",
+      "badge": "Vol.2 Mega-Movie",
+      "shorts": [
+        {
+          "id": "UEb6JCW-O40",
+          "label": "Mega Short",
+          "url": "https://youtube.com/shorts/UEb6JCW-O40",
+          "thumb": "https://i.ytimg.com/vi/UEb6JCW-O40/hqdefault.jpg",
+          "views": 39,
+          "likes": 1
+        }
+      ],
+      "views": 8,
+      "likes": 0,
+      "channel_slug": "immortal_cinema",
+      "channel_handle": "@ImmortalCinema4K",
+      "channel_name": "万剑仙侠剧场 · Immortal Cinema 4K",
+      "channel_url": "https://www.youtube.com/@ImmortalCinema4K",
+      "channel_accent": "#c084fc",
+      "universe": "cinema",
+      "language": "ZH"
+    },
+    {
+      "id": "WNkTN33ajko",
+      "title": "【深夜港風粵語歌單 Vol.2 · 4K無損連播】前奏一響夢回90年代香港雨夜🌧️ 《霓虹雨夜》《末班天星小輪》8首獨唱×對唱｜讀書工作深夜陪伴BGM",
+      "kind": "mega",
+      "url": "https://youtu.be/WNkTN33ajko",
+      "thumb": "https://i.ytimg.com/vi/WNkTN33ajko/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/WNkTN33ajko/hqdefault.jpg",
+      "date": "2026-11-25",
+      "duration": "8 Tracks",
+      "badge": "8-Track Album",
+      "shorts": [
+        {
+          "id": "dbzmog8lUMM",
+          "label": "Short",
+          "url": "https://youtube.com/shorts/dbzmog8lUMM",
+          "thumb": "https://i.ytimg.com/vi/dbzmog8lUMM/hqdefault.jpg",
+          "views": 290,
+          "likes": 2
+        }
+      ],
+      "views": 7,
+      "likes": 0,
+      "channel_slug": "star_isle_music",
+      "channel_handle": "@StarIsleMusic4K",
+      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
+      "channel_accent": "#f59e0b",
+      "universe": "music",
+      "language": "ZH"
+    },
+    {
+      "id": "0wPee-RYrf0",
+      "title": "【華語精選歌單 Vol.1 · 4K無損連播】當背景音樂聽到第一首直接淪陷🎧 8首國風戲腔×90年代港風粵語×古詩搖滾｜讀書工作深夜陪伴BGM",
+      "kind": "mega",
+      "url": "https://youtu.be/0wPee-RYrf0",
+      "thumb": "https://i.ytimg.com/vi/0wPee-RYrf0/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/0wPee-RYrf0/hqdefault.jpg",
+      "date": "2026-11-23",
+      "duration": "8 Tracks",
+      "badge": "8-Track Album",
+      "shorts": [
+        {
+          "id": "hnuno0Y6HgA",
+          "label": "Short",
+          "url": "https://youtube.com/shorts/hnuno0Y6HgA",
+          "thumb": "https://i.ytimg.com/vi/hnuno0Y6HgA/hqdefault.jpg",
+          "views": 48,
+          "likes": 1
+        }
+      ],
+      "views": 67,
+      "likes": 1,
+      "channel_slug": "star_isle_music",
+      "channel_handle": "@StarIsleMusic4K",
+      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
+      "channel_accent": "#f59e0b",
+      "universe": "music",
+      "language": "ZH"
+    },
+    {
+      "id": "U_eFw3v31F8",
+      "title": "【國風戲腔×古詩搖滾 · 1小時無損歌單】戲腔一開頭皮發麻🔥 千古名篇《入戲太深》《將進酒》不間斷循環｜讀書工作開車超燃BGM【4K動態MV】",
+      "kind": "mega",
+      "url": "https://youtu.be/U_eFw3v31F8",
+      "thumb": "https://i.ytimg.com/vi/U_eFw3v31F8/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/U_eFw3v31F8/hqdefault.jpg",
+      "date": "2026-11-22",
+      "duration": "~60 min",
+      "badge": "1-Hr Mix",
+      "shorts": [
+        {
+          "id": "wu0g2S0GPr4",
+          "label": "Short",
+          "url": "https://youtube.com/shorts/wu0g2S0GPr4",
+          "thumb": "https://i.ytimg.com/vi/wu0g2S0GPr4/hqdefault.jpg",
+          "views": 46,
+          "likes": 0
+        }
+      ],
+      "views": 69,
+      "likes": 0,
+      "channel_slug": "star_isle_music",
+      "channel_handle": "@StarIsleMusic4K",
+      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
+      "channel_accent": "#f59e0b",
+      "universe": "music",
+      "language": "ZH"
+    },
+    {
+      "id": "gzLGfdU_K3c",
+      "title": "【深夜粵語歌單 · 1小時無損循環】前奏一響瞬間回到90年代香港雨夜🌧️ 當背景音樂聽到第一首直接淪陷｜《霓虹雨夜》《末班天星小輪》港風獨唱×對唱｜讀書工作開車BGM",
+      "kind": "mega",
+      "url": "https://youtu.be/gzLGfdU_K3c",
+      "thumb": "https://i.ytimg.com/vi/gzLGfdU_K3c/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/gzLGfdU_K3c/hqdefault.jpg",
+      "date": "2026-11-21",
+      "duration": "~60 min",
+      "badge": "1-Hr Mix",
+      "shorts": [
+        {
+          "id": "eafkg5BGsDI",
+          "label": "Short",
+          "url": "https://youtube.com/shorts/eafkg5BGsDI",
+          "thumb": "https://i.ytimg.com/vi/eafkg5BGsDI/hqdefault.jpg",
+          "views": 27,
+          "likes": 0
+        }
+      ],
+      "views": 57,
+      "likes": 0,
+      "channel_slug": "star_isle_music",
+      "channel_handle": "@StarIsleMusic4K",
+      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
+      "channel_accent": "#f59e0b",
+      "universe": "music",
+      "language": "ZH"
+    },
+    {
+      "id": "ef9XTrAPNv0",
+      "title": "《凡尘断剑录》【第1-5集超长合集·无缝纯享版】一口气看完！从凡界夺骨退婚、独断南天门到开启九狱剑塔五层一剑横扫太初神界三大神王！24分钟4K中文原声修仙爽剧大电影",
+      "kind": "mega",
+      "url": "https://youtu.be/ef9XTrAPNv0",
+      "thumb": "https://i.ytimg.com/vi/ef9XTrAPNv0/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/ef9XTrAPNv0/hqdefault.jpg",
+      "date": "2026-11-20",
+      "duration": "24m",
+      "badge": "Vol.1 Mega-Movie",
+      "shorts": [
+        {
+          "id": "sNhkmK3D9fs",
+          "label": "Mega Short",
+          "url": "https://youtube.com/shorts/sNhkmK3D9fs",
+          "thumb": "https://i.ytimg.com/vi/sNhkmK3D9fs/hqdefault.jpg",
+          "views": 24,
+          "likes": 2
+        }
+      ],
+      "views": 17,
+      "likes": 2,
+      "channel_slug": "immortal_cinema",
+      "channel_handle": "@ImmortalCinema4K",
+      "channel_name": "万剑仙侠剧场 · Immortal Cinema 4K",
+      "channel_url": "https://www.youtube.com/@ImmortalCinema4K",
+      "channel_accent": "#c084fc",
+      "universe": "cinema",
+      "language": "ZH"
     }
   ],
   "featured_shorts": [
@@ -5612,6 +6101,38 @@
       "language": "EN"
     },
     {
+      "id": "S0PTHVnYLMM",
+      "label": "Short A",
+      "url": "https://youtube.com/shorts/S0PTHVnYLMM",
+      "thumb": "https://i.ytimg.com/vi/S0PTHVnYLMM/hqdefault.jpg",
+      "views": 19,
+      "likes": 1,
+      "parent_title": "紫金帝桥护法嘲笑三印剑修？林玄助清寒小雪晋升九星双帝，率三界联军决战星海古帝破九星轮！｜《凡尘断剑录》【第14集】4K",
+      "date": "2026-12-07",
+      "channel_handle": "@ImmortalCinema4K",
+      "channel_name": "万剑仙侠剧场 · Immortal Cinema 4K",
+      "channel_url": "https://www.youtube.com/@ImmortalCinema4K",
+      "channel_accent": "#c084fc",
+      "universe": "cinema",
+      "language": "ZH"
+    },
+    {
+      "id": "cfyS9mFA7yI",
+      "label": "Short B",
+      "url": "https://youtube.com/shorts/cfyS9mFA7yI",
+      "thumb": "https://i.ytimg.com/vi/cfyS9mFA7yI/hqdefault.jpg",
+      "views": 4,
+      "likes": 0,
+      "parent_title": "紫金帝桥护法嘲笑三印剑修？林玄助清寒小雪晋升九星双帝，率三界联军决战星海古帝破九星轮！｜《凡尘断剑录》【第14集】4K",
+      "date": "2026-12-07",
+      "channel_handle": "@ImmortalCinema4K",
+      "channel_name": "万剑仙侠剧场 · Immortal Cinema 4K",
+      "channel_url": "https://www.youtube.com/@ImmortalCinema4K",
+      "channel_accent": "#c084fc",
+      "universe": "cinema",
+      "language": "ZH"
+    },
+    {
       "id": "pH7UZIUlJLg",
       "label": "SpaceX Makes More From AI Compute Than Sta",
       "url": "https://youtube.com/shorts/pH7UZIUlJLg",
@@ -5630,7 +6151,7 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/6YvssXzGxWw",
       "thumb": "https://i.ytimg.com/vi/6YvssXzGxWw/hqdefault.jpg",
-      "views": 52,
+      "views": 56,
       "likes": 0,
       "parent_title": "Tesla & SpaceX Just Killed Their $3.5T Merger",
       "date": "2026-12-07",
@@ -5694,7 +6215,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/BWnSjP30OPw",
       "thumb": "https://i.ytimg.com/vi/BWnSjP30OPw/hqdefault.jpg",
-      "views": 86,
+      "views": 91,
       "likes": 0,
       "parent_title": "絕美催淚國風心碎大作：琵琶聲斷相思局【青鸞 Qingluan】《琴心斷》『誰撥朱弦斷舊盟，孤燈影裏恨難平』【4K動態歌詞MV】",
       "date": "2026-12-07",
@@ -5710,7 +6231,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/FhuY42Ivrwg",
       "thumb": "https://i.ytimg.com/vi/FhuY42Ivrwg/hqdefault.jpg",
-      "views": 179,
+      "views": 185,
       "likes": 3,
       "parent_title": "90年代經典港風粵語催淚情歌【蘇晚 Su Wan】《深宵雨照》『雨夜銅鑼灣街頭 霓虹燈影伴隨色士風訴說無盡心酸』【4K動態歌詞MV】",
       "date": "2026-12-07",
@@ -5726,7 +6247,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/SZi_6J-PNlw",
       "thumb": "https://i.ytimg.com/vi/SZi_6J-PNlw/hqdefault.jpg",
-      "views": 153,
+      "views": 171,
       "likes": 1,
       "parent_title": "90年代經典港風粵語對唱情歌，刻骨銘心的浪漫告白【蘇晚 × 陸辰】《相依此生》『繁華夢裡有你相隨，深情不減歲月無情』【4K動態歌詞MV】",
       "date": "2026-12-07",
@@ -5742,7 +6263,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/Cs-VvQuMPWs",
       "thumb": "https://i.ytimg.com/vi/Cs-VvQuMPWs/hqdefault.jpg",
-      "views": 82,
+      "views": 88,
       "likes": 1,
       "parent_title": "塞下秋來萬里霜 震撼滄桑煙嗓搖滾！【沈墨 Shen Mo】《漁家傲·秋思》『濁酒一杯家萬里』【4K動態歌詞MV】",
       "date": "2026-12-07",
@@ -5758,7 +6279,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/HBzPhXpRbAA",
       "thumb": "https://i.ytimg.com/vi/HBzPhXpRbAA/hqdefault.jpg",
-      "views": 602,
+      "views": 608,
       "likes": 5,
       "parent_title": "蘇-15戰機夜空開火擊落波音747：偏航500公里闖進蘇聯核禁區，被克里姆林宮藏匿十年的黑匣子藏著什麼真相？",
       "date": "2026-12-07",
@@ -5771,10 +6292,12 @@
     },
     {
       "id": "OwP1crykDKI",
-      "label": "Full 121-Min 4K Space Sci-Fi Saga Highligh",
+      "label": "Mega Short",
       "url": "https://youtube.com/shorts/OwP1crykDKI",
       "thumb": "https://i.ytimg.com/vi/OwP1crykDKI/hqdefault.jpg",
-      "parent_title": "Full 121-Min 4K Space Sci-Fi Saga Highlights (Vol.1) #shorts",
+      "views": 29,
+      "likes": 0,
+      "parent_title": "Vol.1 Full 121-Min 4K Sci-Fi Anthology | Space, Orbit & Autonomous AI (Ep01-Ep05)",
       "date": "2026-12-06",
       "channel_handle": "@CyberOrbitCinema",
       "channel_name": "Cyber & Orbit Cinema",
@@ -5843,38 +6366,6 @@
       "channel_url": "https://www.youtube.com/@CyberAndOrbit",
       "channel_accent": "#38bdf8",
       "universe": "tech",
-      "language": "EN"
-    },
-    {
-      "id": "YXhWWnfnJas",
-      "label": "Short 1",
-      "url": "https://youtube.com/shorts/YXhWWnfnJas",
-      "thumb": "https://i.ytimg.com/vi/YXhWWnfnJas/hqdefault.jpg",
-      "views": 88,
-      "likes": 0,
-      "parent_title": "SpaceX's $105B Unlock Meets the China CFIUS Wall",
-      "date": "2026-12-06",
-      "channel_handle": "@CyberAndOrbit",
-      "channel_name": "Cyber & Orbit",
-      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
-      "channel_accent": "#38bdf8",
-      "universe": "tech",
-      "language": "EN"
-    },
-    {
-      "id": "4LrUG_t1Yz4",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/4LrUG_t1Yz4",
-      "thumb": "https://i.ytimg.com/vi/4LrUG_t1Yz4/hqdefault.jpg",
-      "views": 0,
-      "likes": 0,
-      "parent_title": "How the $100B Real Estate Cartel Survived the Lawsuit (NAR, Zillow & CoStar Autopsy)",
-      "date": "2026-12-06",
-      "channel_handle": "@MarginAutopsy4K",
-      "channel_name": "Margin Autopsy",
-      "channel_url": "https://www.youtube.com/@MarginAutopsy4K",
-      "channel_accent": "#ef4444",
-      "universe": "finance",
       "language": "EN"
     }
   ]

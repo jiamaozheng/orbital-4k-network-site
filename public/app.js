@@ -162,8 +162,17 @@
   function ytThumbTag(video, alt) {
     const src = safeHref(video.thumb);
     const fb = safeHref(video.thumb_fallback || video.thumb);
-    return `<img src="${src}" alt="${esc(alt)}" loading="lazy" decoding="async" onerror="if(this.dataset.fbDone)return;this.dataset.fbDone='1';this.src='${fb}';" />`;
+    return `<img src="${src}" data-fb="${fb}" alt="${esc(alt)}" loading="lazy" decoding="async" />`;
   }
+
+  document.addEventListener("error", (ev) => {
+    const img = ev && ev.target;
+    if (!img || img.tagName !== "IMG") return;
+    const fb = img.getAttribute("data-fb");
+    if (!fb || fb === "#" || img.dataset.fbDone === "1") return;
+    img.dataset.fbDone = "1";
+    if (img.getAttribute("src") !== fb) img.setAttribute("src", fb);
+  }, true);
 
   function applyStaticI18n() {
     document.documentElement.lang = state.lang === "zh" ? "zh-Hant" : "en";
@@ -508,9 +517,35 @@
     }
 
     gridEl.classList.remove("shorts-mode");
-    const srcList = state.screeningKind === "mega"
-      ? (d.featured_videos || []).filter((v) => v.kind === "mega")
-      : (d.featured_videos || []);
+    let srcList = d.featured_videos || [];
+    if (state.screeningKind === "mega") {
+      if (Array.isArray(d.featured_megas) && d.featured_megas.length > 0) {
+        srcList = d.featured_megas;
+      } else {
+        const agg = [];
+        for (const ch of d.channels || []) {
+          for (const v of ch.videos || []) {
+            if (v.kind === "mega") {
+              agg.push({
+                ...v,
+                channel_slug: ch.slug,
+                channel_handle: ch.handle,
+                channel_name: ch.name,
+                channel_url: ch.youtube_url,
+                channel_accent: ch.accent,
+                universe: ch.universe,
+                language: ch.language,
+              });
+            }
+          }
+        }
+        srcList = agg.sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")));
+      }
+    }
+    if (!srcList.length) {
+      gridEl.innerHTML = `<p style="color:#94a3b8;padding:24px 0;">${state.lang === "zh" ? "目前尚無合輯影片，將於最新大電影發布後自動同步。" : "No Mega-Movies or 1-Hr mixes queued yet — synced automatically on release."}</p>`;
+      return;
+    }
     gridEl.innerHTML = srcList.slice(0, 12).map((v) => `
       <article class="vid-card" data-open-video="${esc(v.id)}" data-ch-slug="${esc(v.channel_slug)}">
         <div class="vid-thumb">
@@ -838,8 +873,12 @@
     injectJsonLd(state.data);
     renderAll();
     if (window.location.hash && window.location.hash.startsWith("#channel-")) {
-      const target = document.querySelector(window.location.hash);
-      if (target) target.scrollIntoView({ behavior: "smooth" });
+      try {
+        const target = document.getElementById(decodeURIComponent(window.location.hash.slice(1)));
+        if (target) target.scrollIntoView({ behavior: "smooth" });
+      } catch (_hashErr) {
+        // Ignore malformed hash fragments so auto-refresh timers always initialize
+      }
     }
     setInterval(refreshManifestIfUpdated, 300000);
     document.addEventListener("visibilitychange", () => {
