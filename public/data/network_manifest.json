@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:12:59Z",
+  "generated_at": "2026-12-08T13:37:03Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 205,
-    "shorts": 259,
+    "long_videos": 206,
+    "shorts": 260,
     "mega_movies_and_mixes": 14,
-    "total_public_releases": 464,
+    "total_public_releases": 466,
     "universes": 5,
     "languages": [
       "English",
@@ -285,7 +285,7 @@
               "likes": 2
             }
           ],
-          "views": 328,
+          "views": 324,
           "likes": 3
         },
         {
@@ -371,7 +371,7 @@
             "label": "Short B",
             "url": "https://youtube.com/shorts/cfyS9mFA7yI",
             "thumb": "https://i.ytimg.com/vi/cfyS9mFA7yI/hqdefault.jpg",
-            "views": 150,
+            "views": 135,
             "likes": 1
           },
           {
@@ -411,7 +411,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/cfyS9mFA7yI",
               "thumb": "https://i.ytimg.com/vi/cfyS9mFA7yI/hqdefault.jpg",
-              "views": 150,
+              "views": 135,
               "likes": 1
             },
             {
@@ -2474,11 +2474,11 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/DhntWLfnArw",
               "thumb": "https://i.ytimg.com/vi/DhntWLfnArw/hqdefault.jpg",
-              "views": 3,
+              "views": 4,
               "likes": 0
             }
           ],
-          "views": 41,
+          "views": 39,
           "likes": 2
         }
       ]
@@ -3308,7 +3308,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/FhuY42Ivrwg",
               "thumb": "https://i.ytimg.com/vi/FhuY42Ivrwg/hqdefault.jpg",
-              "views": 206,
+              "views": 208,
               "likes": 3
             }
           ],
@@ -3331,7 +3331,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/SZi_6J-PNlw",
               "thumb": "https://i.ytimg.com/vi/SZi_6J-PNlw/hqdefault.jpg",
-              "views": 190,
+              "views": 189,
               "likes": 2
             }
           ],
@@ -3423,7 +3423,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/A_jMvN0dg9U",
               "thumb": "https://i.ytimg.com/vi/A_jMvN0dg9U/hqdefault.jpg",
-              "views": 63,
+              "views": 64,
               "likes": 0
             }
           ],
@@ -3849,36 +3849,59 @@
         "遠古黑科技",
         "科學說書"
       ],
-      "long_count": 7,
-      "shorts_count": 7,
+      "long_count": 8,
+      "shorts_count": 8,
       "mega_count": 0,
-      "total_releases": 14,
+      "total_releases": 16,
       "channel_views": 4238,
       "subscribers": 5,
       "hero_video": {
-        "id": "XQf1ei04SyM",
-        "title": "南極4000米冰層下竟藏「1500萬年活湖」？鑽透3769米冰芯與血瀑布解密，揭開9000萬年前南極雨林真相",
+        "id": "Nco32HeHGHY",
+        "title": "韋伯望遠鏡拍到「不該存在」的怪物星系？宇宙誕生2.8億年竟藏神祕黑洞繭",
         "kind": "long",
-        "url": "https://youtu.be/XQf1ei04SyM",
-        "thumb": "https://i.ytimg.com/vi/XQf1ei04SyM/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/XQf1ei04SyM/hqdefault.jpg",
-        "date": "2026-12-06",
-        "duration": "11:37",
+        "url": "https://youtu.be/Nco32HeHGHY",
+        "thumb": "https://i.ytimg.com/vi/Nco32HeHGHY/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/Nco32HeHGHY/hqdefault.jpg",
+        "date": "2026-12-08",
+        "duration": "10:58",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "wPp3N9DaUgo",
+            "id": "HAs7smd8OAM",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/wPp3N9DaUgo",
-            "thumb": "https://i.ytimg.com/vi/wPp3N9DaUgo/hqdefault.jpg",
+            "url": "https://youtube.com/shorts/HAs7smd8OAM",
+            "thumb": "https://i.ytimg.com/vi/HAs7smd8OAM/hqdefault.jpg",
             "views": 0,
             "likes": 0
           }
         ],
-        "views": 2,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "Nco32HeHGHY",
+          "title": "韋伯望遠鏡拍到「不該存在」的怪物星系？宇宙誕生2.8億年竟藏神祕黑洞繭",
+          "kind": "long",
+          "url": "https://youtu.be/Nco32HeHGHY",
+          "thumb": "https://i.ytimg.com/vi/Nco32HeHGHY/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/Nco32HeHGHY/hqdefault.jpg",
+          "date": "2026-12-08",
+          "duration": "10:58",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "HAs7smd8OAM",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/HAs7smd8OAM",
+              "thumb": "https://i.ytimg.com/vi/HAs7smd8OAM/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "XQf1ei04SyM",
           "title": "南極4000米冰層下竟藏「1500萬年活湖」？鑽透3769米冰芯與血瀑布解密，揭開9000萬年前南極雨林真相",
@@ -4256,7 +4279,7 @@
               "likes": 0
             }
           ],
-          "views": 141,
+          "views": 142,
           "likes": 0
         }
       ]
@@ -4605,7 +4628,7 @@
       "pitch_zh": "結合 NASA 與頂刊考古解密，沉浸式拆解宇宙奇點、地外文明線索與遠古失落黑科技。",
       "cadence_en": "Tue / Thu / Sat · 07:15 CT (21:15 CST / 20:15 CDT HKT)",
       "cadence_zh": "每週二 / 四 / 六 · 21:15/20:15 HKT (07:15 CT)",
-      "total_releases": 14,
+      "total_releases": 16,
       "channel_views": 4238,
       "subscribers": 5,
       "top_video": {
@@ -4747,7 +4770,7 @@
           "likes": 2
         }
       ],
-      "views": 328,
+      "views": 324,
       "likes": 3,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -4979,6 +5002,36 @@
       "language": "ZH"
     },
     {
+      "id": "Nco32HeHGHY",
+      "title": "韋伯望遠鏡拍到「不該存在」的怪物星系？宇宙誕生2.8億年竟藏神祕黑洞繭",
+      "kind": "long",
+      "url": "https://youtu.be/Nco32HeHGHY",
+      "thumb": "https://i.ytimg.com/vi/Nco32HeHGHY/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/Nco32HeHGHY/hqdefault.jpg",
+      "date": "2026-12-08",
+      "duration": "10:58",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "HAs7smd8OAM",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/HAs7smd8OAM",
+          "thumb": "https://i.ytimg.com/vi/HAs7smd8OAM/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "mystery_files",
+      "channel_handle": "@SingularityFiles4K",
+      "channel_name": "奇點檔案 4K",
+      "channel_url": "https://www.youtube.com/@SingularityFiles4K",
+      "channel_accent": "#06b6d4",
+      "universe": "science",
+      "language": "ZH"
+    },
+    {
       "id": "LWxt9Q747p8",
       "title": "Air France 447: The Stall Alarm That Went Silent in Freefall",
       "kind": "long",
@@ -5032,7 +5085,7 @@
           "label": "Short B",
           "url": "https://youtube.com/shorts/cfyS9mFA7yI",
           "thumb": "https://i.ytimg.com/vi/cfyS9mFA7yI/hqdefault.jpg",
-          "views": 150,
+          "views": 135,
           "likes": 1
         },
         {
@@ -5241,7 +5294,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/FhuY42Ivrwg",
           "thumb": "https://i.ytimg.com/vi/FhuY42Ivrwg/hqdefault.jpg",
-          "views": 206,
+          "views": 208,
           "likes": 3
         }
       ],
@@ -5271,7 +5324,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/SZi_6J-PNlw",
           "thumb": "https://i.ytimg.com/vi/SZi_6J-PNlw/hqdefault.jpg",
-          "views": 190,
+          "views": 189,
           "likes": 2
         }
       ],
@@ -5674,36 +5727,6 @@
       "channel_name": "Margin Autopsy",
       "channel_url": "https://www.youtube.com/@MarginAutopsy4K",
       "channel_accent": "#ef4444",
-      "universe": "finance",
-      "language": "EN"
-    },
-    {
-      "id": "6tB1pKSyQwg",
-      "title": "Married Social Security: 62/70 Split vs Both 62 vs 70",
-      "kind": "long",
-      "url": "https://youtu.be/6tB1pKSyQwg",
-      "thumb": "https://i.ytimg.com/vi/6tB1pKSyQwg/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/6tB1pKSyQwg/hqdefault.jpg",
-      "date": "2026-12-04",
-      "duration": "11:47",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "s8XdA-8WM8Y",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/s8XdA-8WM8Y",
-          "thumb": "https://i.ytimg.com/vi/s8XdA-8WM8Y/hqdefault.jpg",
-          "views": 8,
-          "likes": 1
-        }
-      ],
-      "views": 0,
-      "likes": 0,
-      "channel_slug": "clearyield_math",
-      "channel_handle": "@ClearYieldMath",
-      "channel_name": "ClearYield Retirement",
-      "channel_url": "https://www.youtube.com/@ClearYieldMath",
-      "channel_accent": "#10b981",
       "universe": "finance",
       "language": "EN"
     }
@@ -6148,6 +6171,22 @@
       "language": "ZH"
     },
     {
+      "id": "HAs7smd8OAM",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/HAs7smd8OAM",
+      "thumb": "https://i.ytimg.com/vi/HAs7smd8OAM/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "韋伯望遠鏡拍到「不該存在」的怪物星系？宇宙誕生2.8億年竟藏神祕黑洞繭",
+      "date": "2026-12-08",
+      "channel_handle": "@SingularityFiles4K",
+      "channel_name": "奇點檔案 4K",
+      "channel_url": "https://www.youtube.com/@SingularityFiles4K",
+      "channel_accent": "#06b6d4",
+      "universe": "science",
+      "language": "ZH"
+    },
+    {
       "id": "Hv-si-mgFyA",
       "label": "4K Short",
       "url": "https://youtube.com/shorts/Hv-si-mgFyA",
@@ -6184,7 +6223,7 @@
       "label": "Short B",
       "url": "https://youtube.com/shorts/cfyS9mFA7yI",
       "thumb": "https://i.ytimg.com/vi/cfyS9mFA7yI/hqdefault.jpg",
-      "views": 150,
+      "views": 135,
       "likes": 1,
       "parent_title": "紫金帝桥护法嘲笑三印剑修？林玄助清寒小雪晋升九星双帝，率三界联军决战星海古帝破九星轮！｜《凡尘断剑录》【第14集】4K",
       "date": "2026-12-07",
@@ -6310,7 +6349,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/FhuY42Ivrwg",
       "thumb": "https://i.ytimg.com/vi/FhuY42Ivrwg/hqdefault.jpg",
-      "views": 206,
+      "views": 208,
       "likes": 3,
       "parent_title": "90年代經典港風粵語催淚情歌【蘇晚 Su Wan】《深宵雨照》『雨夜銅鑼灣街頭 霓虹燈影伴隨色士風訴說無盡心酸』【4K動態歌詞MV】",
       "date": "2026-12-07",
@@ -6326,7 +6365,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/SZi_6J-PNlw",
       "thumb": "https://i.ytimg.com/vi/SZi_6J-PNlw/hqdefault.jpg",
-      "views": 190,
+      "views": 189,
       "likes": 2,
       "parent_title": "90年代經典港風粵語對唱情歌，刻骨銘心的浪漫告白【蘇晚 × 陸辰】《相依此生》『繁華夢裡有你相隨，深情不減歲月無情』【4K動態歌詞MV】",
       "date": "2026-12-07",
@@ -6391,22 +6430,6 @@
       "url": "https://youtube.com/shorts/NSu6kGCiYao",
       "thumb": "https://i.ytimg.com/vi/NSu6kGCiYao/hqdefault.jpg",
       "views": 250,
-      "likes": 0,
-      "parent_title": "2 Ships Breach Enceladus's Ice Crust to Wake 10,000 Androids | Enceladus Ice Vault (4K Movie)",
-      "date": "2026-12-06",
-      "channel_handle": "@CyberOrbitCinema",
-      "channel_name": "Cyber & Orbit Cinema",
-      "channel_url": "https://www.youtube.com/@CyberOrbitCinema",
-      "channel_accent": "#a855f7",
-      "universe": "cinema",
-      "language": "EN"
-    },
-    {
-      "id": "YuJh2XGDSn4",
-      "label": "Short B",
-      "url": "https://youtube.com/shorts/YuJh2XGDSn4",
-      "thumb": "https://i.ytimg.com/vi/YuJh2XGDSn4/hqdefault.jpg",
-      "views": 44,
       "likes": 0,
       "parent_title": "2 Ships Breach Enceladus's Ice Crust to Wake 10,000 Androids | Enceladus Ice Vault (4K Movie)",
       "date": "2026-12-06",
