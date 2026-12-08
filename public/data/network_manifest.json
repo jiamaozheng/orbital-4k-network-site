@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T00:09:08Z",
+  "generated_at": "2026-12-08T01:05:52Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 203,
-    "shorts": 255,
+    "long_videos": 204,
+    "shorts": 256,
     "mega_movies_and_mixes": 13,
-    "total_public_releases": 458,
+    "total_public_releases": 460,
     "universes": 5,
     "languages": [
       "English",
@@ -166,7 +166,7 @@
               "likes": 0
             }
           ],
-          "views": 138,
+          "views": 160,
           "likes": 0
         },
         {
@@ -267,7 +267,7 @@
               "likes": 2
             }
           ],
-          "views": 299,
+          "views": 301,
           "likes": 3
         },
         {
@@ -610,7 +610,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/DEsd9y73aXY",
               "thumb": "https://i.ytimg.com/vi/DEsd9y73aXY/hqdefault.jpg",
-              "views": 45,
+              "views": 46,
               "likes": 2
             }
           ],
@@ -770,7 +770,7 @@
               "likes": 4
             }
           ],
-          "views": 29,
+          "views": 30,
           "likes": 2
         },
         {
@@ -979,11 +979,11 @@
             "label": "Short 1",
             "url": "https://youtube.com/shorts/6YvssXzGxWw",
             "thumb": "https://i.ytimg.com/vi/6YvssXzGxWw/hqdefault.jpg",
-            "views": 51,
+            "views": 52,
             "likes": 0
           }
         ],
-        "views": 4,
+        "views": 5,
         "likes": 0
       },
       "videos": [
@@ -1003,11 +1003,11 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/6YvssXzGxWw",
               "thumb": "https://i.ytimg.com/vi/6YvssXzGxWw/hqdefault.jpg",
-              "views": 51,
+              "views": 52,
               "likes": 0
             }
           ],
-          "views": 4,
+          "views": 5,
           "likes": 0
         },
         {
@@ -1875,7 +1875,7 @@
               "likes": 0
             }
           ],
-          "views": 17,
+          "views": 18,
           "likes": 0
         },
         {
@@ -2332,7 +2332,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/Smtqs_qCeMs",
               "thumb": "https://i.ytimg.com/vi/Smtqs_qCeMs/hqdefault.jpg",
-              "views": 85,
+              "views": 87,
               "likes": 1
             }
           ],
@@ -2378,7 +2378,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/TDnIlf6Js3Q",
               "thumb": "https://i.ytimg.com/vi/TDnIlf6Js3Q/hqdefault.jpg",
-              "views": 62,
+              "views": 63,
               "likes": 3
             }
           ],
@@ -2574,7 +2574,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/w4iwRxdxulM",
               "thumb": "https://i.ytimg.com/vi/w4iwRxdxulM/hqdefault.jpg",
-              "views": 53,
+              "views": 54,
               "likes": 1
             }
           ],
@@ -3258,7 +3258,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/SZi_6J-PNlw",
               "thumb": "https://i.ytimg.com/vi/SZi_6J-PNlw/hqdefault.jpg",
-              "views": 135,
+              "views": 132,
               "likes": 1
             }
           ],
@@ -3281,7 +3281,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/Cs-VvQuMPWs",
               "thumb": "https://i.ytimg.com/vi/Cs-VvQuMPWs/hqdefault.jpg",
-              "views": 79,
+              "views": 82,
               "likes": 1
             }
           ],
@@ -3488,7 +3488,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/CF0EMEU-Sw0",
               "thumb": "https://i.ytimg.com/vi/CF0EMEU-Sw0/hqdefault.jpg",
-              "views": 152,
+              "views": 151,
               "likes": 1
             }
           ],
@@ -3515,7 +3515,7 @@
               "likes": 3
             }
           ],
-          "views": 36,
+          "views": 35,
           "likes": 0
         },
         {
@@ -4017,8 +4017,8 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/HBzPhXpRbAA",
             "thumb": "https://i.ytimg.com/vi/HBzPhXpRbAA/hqdefault.jpg",
-            "views": 593,
-            "likes": 6
+            "views": 602,
+            "likes": 5
           }
         ],
         "views": 2,
@@ -4041,8 +4041,8 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/HBzPhXpRbAA",
               "thumb": "https://i.ytimg.com/vi/HBzPhXpRbAA/hqdefault.jpg",
-              "views": 593,
-              "likes": 6
+              "views": 602,
+              "likes": 5
             }
           ],
           "views": 2,
@@ -4214,36 +4214,59 @@
         "Science Anomalies",
         "Forensics"
       ],
-      "long_count": 1,
-      "shorts_count": 1,
+      "long_count": 2,
+      "shorts_count": 2,
       "mega_count": 0,
-      "total_releases": 2,
+      "total_releases": 4,
       "channel_views": 230,
       "subscribers": 1,
       "hero_video": {
-        "id": "dVJrXwll9Pg",
-        "title": "The 50,000°F Wall Voyager 1 Found at the Edge of the Solar System (Real Telemetry)",
+        "id": "LWxt9Q747p8",
+        "title": "Air France 447: The Stall Alarm That Went Silent in Freefall",
         "kind": "long",
-        "url": "https://youtu.be/dVJrXwll9Pg",
-        "thumb": "https://i.ytimg.com/vi/dVJrXwll9Pg/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/dVJrXwll9Pg/hqdefault.jpg",
-        "date": "2026-12-03",
-        "duration": "13:15",
+        "url": "https://youtu.be/LWxt9Q747p8",
+        "thumb": "https://i.ytimg.com/vi/LWxt9Q747p8/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/LWxt9Q747p8/hqdefault.jpg",
+        "date": "2026-12-08",
+        "duration": "12:23",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "wTD0_2sF2ts",
+            "id": "Hv-si-mgFyA",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/wTD0_2sF2ts",
-            "thumb": "https://i.ytimg.com/vi/wTD0_2sF2ts/hqdefault.jpg",
-            "views": 224,
-            "likes": 7
+            "url": "https://youtube.com/shorts/Hv-si-mgFyA",
+            "thumb": "https://i.ytimg.com/vi/Hv-si-mgFyA/hqdefault.jpg",
+            "views": 0,
+            "likes": 0
           }
         ],
-        "views": 6,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "LWxt9Q747p8",
+          "title": "Air France 447: The Stall Alarm That Went Silent in Freefall",
+          "kind": "long",
+          "url": "https://youtu.be/LWxt9Q747p8",
+          "thumb": "https://i.ytimg.com/vi/LWxt9Q747p8/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/LWxt9Q747p8/hqdefault.jpg",
+          "date": "2026-12-08",
+          "duration": "12:23",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "Hv-si-mgFyA",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/Hv-si-mgFyA",
+              "thumb": "https://i.ytimg.com/vi/Hv-si-mgFyA/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "dVJrXwll9Pg",
           "title": "The 50,000°F Wall Voyager 1 Found at the Edge of the Solar System (Real Telemetry)",
@@ -4651,7 +4674,7 @@
           "likes": 2
         }
       ],
-      "views": 299,
+      "views": 301,
       "likes": 3,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -4853,6 +4876,36 @@
   ],
   "featured_videos": [
     {
+      "id": "LWxt9Q747p8",
+      "title": "Air France 447: The Stall Alarm That Went Silent in Freefall",
+      "kind": "long",
+      "url": "https://youtu.be/LWxt9Q747p8",
+      "thumb": "https://i.ytimg.com/vi/LWxt9Q747p8/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/LWxt9Q747p8/hqdefault.jpg",
+      "date": "2026-12-08",
+      "duration": "12:23",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "Hv-si-mgFyA",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/Hv-si-mgFyA",
+          "thumb": "https://i.ytimg.com/vi/Hv-si-mgFyA/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "signal_zero",
+      "channel_handle": "@SignalZero4K",
+      "channel_name": "Signal Zero 4K",
+      "channel_url": "https://www.youtube.com/@SignalZero4K",
+      "channel_accent": "#f59e0b",
+      "universe": "science",
+      "language": "EN"
+    },
+    {
       "id": "C99MBFkuqe0",
       "title": "Vol.1 Full 121-Min 4K Sci-Fi Anthology | Space, Orbit & Autonomous AI (Ep01-Ep05)",
       "kind": "long",
@@ -4889,11 +4942,11 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/6YvssXzGxWw",
           "thumb": "https://i.ytimg.com/vi/6YvssXzGxWw/hqdefault.jpg",
-          "views": 51,
+          "views": 52,
           "likes": 0
         }
       ],
-      "views": 4,
+      "views": 5,
       "likes": 0,
       "channel_slug": "cyber_orbit",
       "channel_handle": "@CyberAndOrbit",
@@ -5090,7 +5143,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/SZi_6J-PNlw",
           "thumb": "https://i.ytimg.com/vi/SZi_6J-PNlw/hqdefault.jpg",
-          "views": 135,
+          "views": 132,
           "likes": 1
         }
       ],
@@ -5120,8 +5173,8 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/HBzPhXpRbAA",
           "thumb": "https://i.ytimg.com/vi/HBzPhXpRbAA/hqdefault.jpg",
-          "views": 593,
-          "likes": 6
+          "views": 602,
+          "likes": 5
         }
       ],
       "views": 2,
@@ -5170,7 +5223,7 @@
           "likes": 0
         }
       ],
-      "views": 138,
+      "views": 160,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -5539,39 +5592,25 @@
       "channel_accent": "#6366f1",
       "universe": "tech",
       "language": "EN"
-    },
-    {
-      "id": "phTcKcM7wNg",
-      "title": "微軟 MSFT 對決亞馬遜 AMZN 誰該買？拆解 1.25 兆雲端積壓訂單、負現金流警訊與 JEPQ / QQQI 稅務算帳！",
-      "kind": "long",
-      "url": "https://youtu.be/phTcKcM7wNg",
-      "thumb": "https://i.ytimg.com/vi/phTcKcM7wNg/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/phTcKcM7wNg/hqdefault.jpg",
-      "date": "2026-12-03",
-      "duration": "13:24",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "Z-qqAKSafGM",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/Z-qqAKSafGM",
-          "thumb": "https://i.ytimg.com/vi/Z-qqAKSafGM/hqdefault.jpg",
-          "views": 0,
-          "likes": 0
-        }
-      ],
-      "views": 2,
-      "likes": 0,
-      "channel_slug": "silicon_alpha_zh",
-      "channel_handle": "@SiliconAlpha4K",
-      "channel_name": "矽谷美股算帳 SiliconAlpha 4K",
-      "channel_url": "https://www.youtube.com/@SiliconAlpha4K",
-      "channel_accent": "#22c55e",
-      "universe": "finance",
-      "language": "ZH"
     }
   ],
   "featured_shorts": [
+    {
+      "id": "Hv-si-mgFyA",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/Hv-si-mgFyA",
+      "thumb": "https://i.ytimg.com/vi/Hv-si-mgFyA/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "Air France 447: The Stall Alarm That Went Silent in Freefall",
+      "date": "2026-12-08",
+      "channel_handle": "@SignalZero4K",
+      "channel_name": "Signal Zero 4K",
+      "channel_url": "https://www.youtube.com/@SignalZero4K",
+      "channel_accent": "#f59e0b",
+      "universe": "science",
+      "language": "EN"
+    },
     {
       "id": "pH7UZIUlJLg",
       "label": "SpaceX Makes More From AI Compute Than Sta",
@@ -5591,7 +5630,7 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/6YvssXzGxWw",
       "thumb": "https://i.ytimg.com/vi/6YvssXzGxWw/hqdefault.jpg",
-      "views": 51,
+      "views": 52,
       "likes": 0,
       "parent_title": "Tesla & SpaceX Just Killed Their $3.5T Merger",
       "date": "2026-12-07",
@@ -5687,7 +5726,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/SZi_6J-PNlw",
       "thumb": "https://i.ytimg.com/vi/SZi_6J-PNlw/hqdefault.jpg",
-      "views": 135,
+      "views": 132,
       "likes": 1,
       "parent_title": "90年代經典港風粵語對唱情歌，刻骨銘心的浪漫告白【蘇晚 × 陸辰】《相依此生》『繁華夢裡有你相隨，深情不減歲月無情』【4K動態歌詞MV】",
       "date": "2026-12-07",
@@ -5703,7 +5742,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/Cs-VvQuMPWs",
       "thumb": "https://i.ytimg.com/vi/Cs-VvQuMPWs/hqdefault.jpg",
-      "views": 79,
+      "views": 82,
       "likes": 1,
       "parent_title": "塞下秋來萬里霜 震撼滄桑煙嗓搖滾！【沈墨 Shen Mo】《漁家傲·秋思》『濁酒一杯家萬里』【4K動態歌詞MV】",
       "date": "2026-12-07",
@@ -5719,8 +5758,8 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/HBzPhXpRbAA",
       "thumb": "https://i.ytimg.com/vi/HBzPhXpRbAA/hqdefault.jpg",
-      "views": 593,
-      "likes": 6,
+      "views": 602,
+      "likes": 5,
       "parent_title": "蘇-15戰機夜空開火擊落波音747：偏航500公里闖進蘇聯核禁區，被克里姆林宮藏匿十年的黑匣子藏著什麼真相？",
       "date": "2026-12-07",
       "channel_handle": "@BlackBoxFiles4K",
@@ -5837,22 +5876,6 @@
       "channel_accent": "#ef4444",
       "universe": "finance",
       "language": "EN"
-    },
-    {
-      "id": "dBFC2UWMbMA",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/dBFC2UWMbMA",
-      "thumb": "https://i.ytimg.com/vi/dBFC2UWMbMA/hqdefault.jpg",
-      "views": 141,
-      "likes": 3,
-      "parent_title": "同樣幫蘋果代工，毛利竟差10倍？拆解台積電59.9%、立訊與富士康6.1%的暴利帳本",
-      "date": "2026-12-06",
-      "channel_handle": "@BizAutopsy4K",
-      "channel_name": "商業解剖室 BizAutopsy 4K",
-      "channel_url": "https://www.youtube.com/@BizAutopsy4K",
-      "channel_accent": "#f97316",
-      "universe": "finance",
-      "language": "ZH"
     }
   ]
 }
