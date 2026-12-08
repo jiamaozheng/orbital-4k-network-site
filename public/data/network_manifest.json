@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T12:49:57Z",
+  "generated_at": "2026-12-08T12:57:59Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 204,
-    "shorts": 258,
+    "long_videos": 205,
+    "shorts": 259,
     "mega_movies_and_mixes": 14,
-    "total_public_releases": 462,
+    "total_public_releases": 464,
     "universes": 5,
     "languages": [
       "English",
@@ -379,7 +379,7 @@
             "label": "Short C",
             "url": "https://youtube.com/shorts/ORN_36e683Q",
             "thumb": "https://i.ytimg.com/vi/ORN_36e683Q/hqdefault.jpg",
-            "views": 1,
+            "views": 2,
             "likes": 0
           }
         ],
@@ -419,7 +419,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/ORN_36e683Q",
               "thumb": "https://i.ytimg.com/vi/ORN_36e683Q/hqdefault.jpg",
-              "views": 1,
+              "views": 2,
               "likes": 0
             }
           ],
@@ -489,7 +489,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/TJ_sBblFfj4",
               "thumb": "https://i.ytimg.com/vi/TJ_sBblFfj4/hqdefault.jpg",
-              "views": 207,
+              "views": 208,
               "likes": 1
             },
             {
@@ -898,7 +898,7 @@
               "likes": 4
             }
           ],
-          "views": 25,
+          "views": 26,
           "likes": 1
         },
         {
@@ -2455,7 +2455,7 @@
               "likes": 0
             }
           ],
-          "views": 81,
+          "views": 82,
           "likes": 0
         },
         {
@@ -2478,7 +2478,7 @@
               "likes": 0
             }
           ],
-          "views": 39,
+          "views": 41,
           "likes": 2
         }
       ]
@@ -2728,36 +2728,59 @@
         "暴利真相",
         "深度紀錄片"
       ],
-      "long_count": 7,
-      "shorts_count": 7,
+      "long_count": 8,
+      "shorts_count": 8,
       "mega_count": 0,
-      "total_releases": 14,
+      "total_releases": 16,
       "channel_views": 993,
       "subscribers": 2,
       "hero_video": {
-        "id": "3L3zueB7CIM",
-        "title": "同樣幫蘋果代工，毛利竟差10倍？拆解台積電59.9%、立訊與富士康6.1%的暴利帳本",
+        "id": "AxGW7_VCy6E",
+        "title": "五百元發熱衣淨利率竟逼平LV？Uniqlo、Zara與LVMH供應鏈速度對決",
         "kind": "long",
-        "url": "https://youtu.be/3L3zueB7CIM",
-        "thumb": "https://i.ytimg.com/vi/3L3zueB7CIM/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/3L3zueB7CIM/hqdefault.jpg",
-        "date": "2026-12-06",
-        "duration": "12:31",
+        "url": "https://youtu.be/AxGW7_VCy6E",
+        "thumb": "https://i.ytimg.com/vi/AxGW7_VCy6E/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/AxGW7_VCy6E/hqdefault.jpg",
+        "date": "2026-12-08",
+        "duration": "11:10",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "dBFC2UWMbMA",
+            "id": "02aBVorfY_8",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/dBFC2UWMbMA",
-            "thumb": "https://i.ytimg.com/vi/dBFC2UWMbMA/hqdefault.jpg",
-            "views": 141,
-            "likes": 4
+            "url": "https://youtube.com/shorts/02aBVorfY_8",
+            "thumb": "https://i.ytimg.com/vi/02aBVorfY_8/hqdefault.jpg",
+            "views": 0,
+            "likes": 0
           }
         ],
-        "views": 6,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "AxGW7_VCy6E",
+          "title": "五百元發熱衣淨利率竟逼平LV？Uniqlo、Zara與LVMH供應鏈速度對決",
+          "kind": "long",
+          "url": "https://youtu.be/AxGW7_VCy6E",
+          "thumb": "https://i.ytimg.com/vi/AxGW7_VCy6E/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/AxGW7_VCy6E/hqdefault.jpg",
+          "date": "2026-12-08",
+          "duration": "11:10",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "02aBVorfY_8",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/02aBVorfY_8",
+              "thumb": "https://i.ytimg.com/vi/02aBVorfY_8/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "3L3zueB7CIM",
           "title": "同樣幫蘋果代工，毛利竟差10倍？拆解台積電59.9%、立訊與富士康6.1%的暴利帳本",
@@ -3285,7 +3308,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/FhuY42Ivrwg",
               "thumb": "https://i.ytimg.com/vi/FhuY42Ivrwg/hqdefault.jpg",
-              "views": 206,
+              "views": 208,
               "likes": 3
             }
           ],
@@ -3308,7 +3331,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/SZi_6J-PNlw",
               "thumb": "https://i.ytimg.com/vi/SZi_6J-PNlw/hqdefault.jpg",
-              "views": 187,
+              "views": 190,
               "likes": 2
             }
           ],
@@ -3331,7 +3354,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/Cs-VvQuMPWs",
               "thumb": "https://i.ytimg.com/vi/Cs-VvQuMPWs/hqdefault.jpg",
-              "views": 90,
+              "views": 92,
               "likes": 1
             }
           ],
@@ -3538,7 +3561,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/CF0EMEU-Sw0",
               "thumb": "https://i.ytimg.com/vi/CF0EMEU-Sw0/hqdefault.jpg",
-              "views": 173,
+              "views": 174,
               "likes": 1
             }
           ],
@@ -3722,7 +3745,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/vR8ErynkUH4",
               "thumb": "https://i.ytimg.com/vi/vR8ErynkUH4/hqdefault.jpg",
-              "views": 95,
+              "views": 96,
               "likes": 1
             }
           ],
@@ -3791,7 +3814,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/8J_B0jCjjtY",
               "thumb": "https://i.ytimg.com/vi/8J_B0jCjjtY/hqdefault.jpg",
-              "views": 241,
+              "views": 242,
               "likes": 2
             }
           ],
@@ -4067,7 +4090,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/HBzPhXpRbAA",
             "thumb": "https://i.ytimg.com/vi/HBzPhXpRbAA/hqdefault.jpg",
-            "views": 615,
+            "views": 614,
             "likes": 5
           }
         ],
@@ -4091,7 +4114,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/HBzPhXpRbAA",
               "thumb": "https://i.ytimg.com/vi/HBzPhXpRbAA/hqdefault.jpg",
-              "views": 615,
+              "views": 614,
               "likes": 5
             }
           ],
@@ -4926,6 +4949,36 @@
   ],
   "featured_videos": [
     {
+      "id": "AxGW7_VCy6E",
+      "title": "五百元發熱衣淨利率竟逼平LV？Uniqlo、Zara與LVMH供應鏈速度對決",
+      "kind": "long",
+      "url": "https://youtu.be/AxGW7_VCy6E",
+      "thumb": "https://i.ytimg.com/vi/AxGW7_VCy6E/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/AxGW7_VCy6E/hqdefault.jpg",
+      "date": "2026-12-08",
+      "duration": "11:10",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "02aBVorfY_8",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/02aBVorfY_8",
+          "thumb": "https://i.ytimg.com/vi/02aBVorfY_8/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "biz_autopsy_zh",
+      "channel_handle": "@BizAutopsy4K",
+      "channel_name": "商業解剖室 BizAutopsy 4K",
+      "channel_url": "https://www.youtube.com/@BizAutopsy4K",
+      "channel_accent": "#f97316",
+      "universe": "finance",
+      "language": "ZH"
+    },
+    {
       "id": "LWxt9Q747p8",
       "title": "Air France 447: The Stall Alarm That Went Silent in Freefall",
       "kind": "long",
@@ -4987,7 +5040,7 @@
           "label": "Short C",
           "url": "https://youtube.com/shorts/ORN_36e683Q",
           "thumb": "https://i.ytimg.com/vi/ORN_36e683Q/hqdefault.jpg",
-          "views": 1,
+          "views": 2,
           "likes": 0
         }
       ],
@@ -5188,7 +5241,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/FhuY42Ivrwg",
           "thumb": "https://i.ytimg.com/vi/FhuY42Ivrwg/hqdefault.jpg",
-          "views": 206,
+          "views": 208,
           "likes": 3
         }
       ],
@@ -5218,7 +5271,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/SZi_6J-PNlw",
           "thumb": "https://i.ytimg.com/vi/SZi_6J-PNlw/hqdefault.jpg",
-          "views": 187,
+          "views": 190,
           "likes": 2
         }
       ],
@@ -5248,7 +5301,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/HBzPhXpRbAA",
           "thumb": "https://i.ytimg.com/vi/HBzPhXpRbAA/hqdefault.jpg",
-          "views": 615,
+          "views": 614,
           "likes": 5
         }
       ],
@@ -5653,36 +5706,6 @@
       "channel_accent": "#10b981",
       "universe": "finance",
       "language": "EN"
-    },
-    {
-      "id": "4VZtbze4IQk",
-      "title": "手握百萬現金也買不到勞力士？拆解「非營利基金會」年收110億瑞郎與33%市佔缺貨印鈔機！",
-      "kind": "long",
-      "url": "https://youtu.be/4VZtbze4IQk",
-      "thumb": "https://i.ytimg.com/vi/4VZtbze4IQk/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/4VZtbze4IQk/hqdefault.jpg",
-      "date": "2026-12-04",
-      "duration": "11:32",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "OwJa5IJBkhg",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/OwJa5IJBkhg",
-          "thumb": "https://i.ytimg.com/vi/OwJa5IJBkhg/hqdefault.jpg",
-          "views": 34,
-          "likes": 1
-        }
-      ],
-      "views": 6,
-      "likes": 0,
-      "channel_slug": "biz_autopsy_zh",
-      "channel_handle": "@BizAutopsy4K",
-      "channel_name": "商業解剖室 BizAutopsy 4K",
-      "channel_url": "https://www.youtube.com/@BizAutopsy4K",
-      "channel_accent": "#f97316",
-      "universe": "finance",
-      "language": "ZH"
     }
   ],
   "featured_megas": [
@@ -6109,6 +6132,22 @@
   ],
   "featured_shorts": [
     {
+      "id": "02aBVorfY_8",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/02aBVorfY_8",
+      "thumb": "https://i.ytimg.com/vi/02aBVorfY_8/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "五百元發熱衣淨利率竟逼平LV？Uniqlo、Zara與LVMH供應鏈速度對決",
+      "date": "2026-12-08",
+      "channel_handle": "@BizAutopsy4K",
+      "channel_name": "商業解剖室 BizAutopsy 4K",
+      "channel_url": "https://www.youtube.com/@BizAutopsy4K",
+      "channel_accent": "#f97316",
+      "universe": "finance",
+      "language": "ZH"
+    },
+    {
       "id": "Hv-si-mgFyA",
       "label": "4K Short",
       "url": "https://youtube.com/shorts/Hv-si-mgFyA",
@@ -6161,7 +6200,7 @@
       "label": "Short C",
       "url": "https://youtube.com/shorts/ORN_36e683Q",
       "thumb": "https://i.ytimg.com/vi/ORN_36e683Q/hqdefault.jpg",
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "parent_title": "紫金帝桥护法嘲笑三印剑修？林玄助清寒小雪晋升九星双帝，率三界联军决战星海古帝破九星轮！｜《凡尘断剑录》【第14集】4K",
       "date": "2026-12-07",
@@ -6271,7 +6310,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/FhuY42Ivrwg",
       "thumb": "https://i.ytimg.com/vi/FhuY42Ivrwg/hqdefault.jpg",
-      "views": 206,
+      "views": 208,
       "likes": 3,
       "parent_title": "90年代經典港風粵語催淚情歌【蘇晚 Su Wan】《深宵雨照》『雨夜銅鑼灣街頭 霓虹燈影伴隨色士風訴說無盡心酸』【4K動態歌詞MV】",
       "date": "2026-12-07",
@@ -6287,7 +6326,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/SZi_6J-PNlw",
       "thumb": "https://i.ytimg.com/vi/SZi_6J-PNlw/hqdefault.jpg",
-      "views": 187,
+      "views": 190,
       "likes": 2,
       "parent_title": "90年代經典港風粵語對唱情歌，刻骨銘心的浪漫告白【蘇晚 × 陸辰】《相依此生》『繁華夢裡有你相隨，深情不減歲月無情』【4K動態歌詞MV】",
       "date": "2026-12-07",
@@ -6303,7 +6342,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/Cs-VvQuMPWs",
       "thumb": "https://i.ytimg.com/vi/Cs-VvQuMPWs/hqdefault.jpg",
-      "views": 90,
+      "views": 92,
       "likes": 1,
       "parent_title": "塞下秋來萬里霜 震撼滄桑煙嗓搖滾！【沈墨 Shen Mo】《漁家傲·秋思》『濁酒一杯家萬里』【4K動態歌詞MV】",
       "date": "2026-12-07",
@@ -6319,7 +6358,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/HBzPhXpRbAA",
       "thumb": "https://i.ytimg.com/vi/HBzPhXpRbAA/hqdefault.jpg",
-      "views": 615,
+      "views": 614,
       "likes": 5,
       "parent_title": "蘇-15戰機夜空開火擊落波音747：偏航500公里闖進蘇聯核禁區，被克里姆林宮藏匿十年的黑匣子藏著什麼真相？",
       "date": "2026-12-07",
@@ -6368,22 +6407,6 @@
       "url": "https://youtube.com/shorts/YuJh2XGDSn4",
       "thumb": "https://i.ytimg.com/vi/YuJh2XGDSn4/hqdefault.jpg",
       "views": 44,
-      "likes": 0,
-      "parent_title": "2 Ships Breach Enceladus's Ice Crust to Wake 10,000 Androids | Enceladus Ice Vault (4K Movie)",
-      "date": "2026-12-06",
-      "channel_handle": "@CyberOrbitCinema",
-      "channel_name": "Cyber & Orbit Cinema",
-      "channel_url": "https://www.youtube.com/@CyberOrbitCinema",
-      "channel_accent": "#a855f7",
-      "universe": "cinema",
-      "language": "EN"
-    },
-    {
-      "id": "3wcjvE8qUU8",
-      "label": "Short C",
-      "url": "https://youtube.com/shorts/3wcjvE8qUU8",
-      "thumb": "https://i.ytimg.com/vi/3wcjvE8qUU8/hqdefault.jpg",
-      "views": 19,
       "likes": 0,
       "parent_title": "2 Ships Breach Enceladus's Ice Crust to Wake 10,000 Androids | Enceladus Ice Vault (4K Movie)",
       "date": "2026-12-06",
