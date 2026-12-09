@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T13:42:58Z",
+  "generated_at": "2026-12-09T14:56:09Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 213,
-    "shorts": 267,
+    "long_videos": 214,
+    "shorts": 268,
     "mega_movies_and_mixes": 14,
-    "total_public_releases": 480,
+    "total_public_releases": 482,
     "universes": 5,
     "languages": [
       "English",
@@ -371,7 +371,7 @@
             "label": "Short B",
             "url": "https://youtube.com/shorts/cfyS9mFA7yI",
             "thumb": "https://i.ytimg.com/vi/cfyS9mFA7yI/hqdefault.jpg",
-            "views": 189,
+            "views": 192,
             "likes": 2
           },
           {
@@ -411,7 +411,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/cfyS9mFA7yI",
               "thumb": "https://i.ytimg.com/vi/cfyS9mFA7yI/hqdefault.jpg",
-              "views": 189,
+              "views": 192,
               "likes": 2
             },
             {
@@ -641,7 +641,7 @@
               "likes": 2
             }
           ],
-          "views": 37,
+          "views": 35,
           "likes": 0
         },
         {
@@ -1058,11 +1058,11 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/6YvssXzGxWw",
               "thumb": "https://i.ytimg.com/vi/6YvssXzGxWw/hqdefault.jpg",
-              "views": 70,
+              "views": 72,
               "likes": 0
             }
           ],
-          "views": 18,
+          "views": 19,
           "likes": 0
         },
         {
@@ -1581,36 +1581,59 @@
         "Private Equity",
         "Economics"
       ],
-      "long_count": 17,
-      "shorts_count": 17,
+      "long_count": 18,
+      "shorts_count": 18,
       "mega_count": 0,
-      "total_releases": 34,
+      "total_releases": 36,
       "channel_views": 425,
       "subscribers": 0,
       "hero_video": {
-        "id": "woNU0DtRwsQ",
-        "title": "How the $100B Real Estate Cartel Survived the Lawsuit (NAR, Zillow & CoStar Autopsy)",
+        "id": "bXc1kJh_dkg",
+        "title": "Your Car Is Spying on You: Inside America's $370B Auto Insurance Trap",
         "kind": "long",
-        "url": "https://youtu.be/woNU0DtRwsQ",
-        "thumb": "https://i.ytimg.com/vi/woNU0DtRwsQ/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/woNU0DtRwsQ/hqdefault.jpg",
-        "date": "2026-12-06",
-        "duration": "14:22",
+        "url": "https://youtu.be/bXc1kJh_dkg",
+        "thumb": "https://i.ytimg.com/vi/bXc1kJh_dkg/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/bXc1kJh_dkg/hqdefault.jpg",
+        "date": "2026-12-09",
+        "duration": "",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "4LrUG_t1Yz4",
+            "id": "XAAjeSjdn_g",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/4LrUG_t1Yz4",
-            "thumb": "https://i.ytimg.com/vi/4LrUG_t1Yz4/hqdefault.jpg",
+            "url": "https://youtube.com/shorts/XAAjeSjdn_g",
+            "thumb": "https://i.ytimg.com/vi/XAAjeSjdn_g/hqdefault.jpg",
             "views": 0,
             "likes": 0
           }
         ],
-        "views": 1,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "bXc1kJh_dkg",
+          "title": "Your Car Is Spying on You: Inside America's $370B Auto Insurance Trap",
+          "kind": "long",
+          "url": "https://youtu.be/bXc1kJh_dkg",
+          "thumb": "https://i.ytimg.com/vi/bXc1kJh_dkg/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/bXc1kJh_dkg/hqdefault.jpg",
+          "date": "2026-12-09",
+          "duration": "",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "XAAjeSjdn_g",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/XAAjeSjdn_g",
+              "thumb": "https://i.ytimg.com/vi/XAAjeSjdn_g/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "woNU0DtRwsQ",
           "title": "How the $100B Real Estate Cartel Survived the Lawsuit (NAR, Zillow & CoStar Autopsy)",
@@ -2052,7 +2075,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/KptGmc1spTU",
             "thumb": "https://i.ytimg.com/vi/KptGmc1spTU/hqdefault.jpg",
-            "views": 0,
+            "views": 3,
             "likes": 0
           }
         ],
@@ -2076,7 +2099,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/KptGmc1spTU",
               "thumb": "https://i.ytimg.com/vi/KptGmc1spTU/hqdefault.jpg",
-              "views": 0,
+              "views": 3,
               "likes": 0
             }
           ],
@@ -2317,11 +2340,11 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/IMJam6LV9D0",
             "thumb": "https://i.ytimg.com/vi/IMJam6LV9D0/hqdefault.jpg",
-            "views": 12,
+            "views": 11,
             "likes": 0
           }
         ],
-        "views": 6,
+        "views": 4,
         "likes": 0
       },
       "videos": [
@@ -2341,11 +2364,11 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/IMJam6LV9D0",
               "thumb": "https://i.ytimg.com/vi/IMJam6LV9D0/hqdefault.jpg",
-              "views": 12,
+              "views": 11,
               "likes": 0
             }
           ],
-          "views": 6,
+          "views": 4,
           "likes": 0
         },
         {
@@ -3312,7 +3335,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/XqMBeSrA0PE",
             "thumb": "https://i.ytimg.com/vi/XqMBeSrA0PE/hqdefault.jpg",
-            "views": 229,
+            "views": 221,
             "likes": 5
           }
         ],
@@ -3336,7 +3359,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/XqMBeSrA0PE",
               "thumb": "https://i.ytimg.com/vi/XqMBeSrA0PE/hqdefault.jpg",
-              "views": 229,
+              "views": 221,
               "likes": 5
             }
           ],
@@ -3359,7 +3382,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/AmemyD22CK8",
               "thumb": "https://i.ytimg.com/vi/AmemyD22CK8/hqdefault.jpg",
-              "views": 392,
+              "views": 391,
               "likes": 2
             }
           ],
@@ -4164,8 +4187,8 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/WCAPy9UkriM",
             "thumb": "https://i.ytimg.com/vi/WCAPy9UkriM/hqdefault.jpg",
-            "views": 2,
-            "likes": 0
+            "views": 32,
+            "likes": 1
           }
         ],
         "views": 0,
@@ -4188,8 +4211,8 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/WCAPy9UkriM",
               "thumb": "https://i.ytimg.com/vi/WCAPy9UkriM/hqdefault.jpg",
-              "views": 2,
-              "likes": 0
+              "views": 32,
+              "likes": 1
             }
           ],
           "views": 0,
@@ -4211,7 +4234,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/HBzPhXpRbAA",
               "thumb": "https://i.ytimg.com/vi/HBzPhXpRbAA/hqdefault.jpg",
-              "views": 664,
+              "views": 675,
               "likes": 6
             }
           ],
@@ -5030,7 +5053,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/HBzPhXpRbAA",
       "thumb": "https://i.ytimg.com/vi/HBzPhXpRbAA/hqdefault.jpg",
-      "views": 664,
+      "views": 675,
       "likes": 6,
       "parent_title": "蘇-15戰機夜空開火擊落波音747：偏航500公里闖進蘇聯核禁區，被克里姆林宮藏匿十年的黑匣子藏著什麼真相？",
       "date": "2026-12-07",
@@ -5045,6 +5068,36 @@
     }
   ],
   "featured_videos": [
+    {
+      "id": "bXc1kJh_dkg",
+      "title": "Your Car Is Spying on You: Inside America's $370B Auto Insurance Trap",
+      "kind": "long",
+      "url": "https://youtu.be/bXc1kJh_dkg",
+      "thumb": "https://i.ytimg.com/vi/bXc1kJh_dkg/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/bXc1kJh_dkg/hqdefault.jpg",
+      "date": "2026-12-09",
+      "duration": "",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "XAAjeSjdn_g",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/XAAjeSjdn_g",
+          "thumb": "https://i.ytimg.com/vi/XAAjeSjdn_g/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "margin_autopsy",
+      "channel_handle": "@MarginAutopsy4K",
+      "channel_name": "Margin Autopsy",
+      "channel_url": "https://www.youtube.com/@MarginAutopsy4K",
+      "channel_accent": "#ef4444",
+      "universe": "finance",
+      "language": "EN"
+    },
     {
       "id": "MOUOaCG6qyg",
       "title": "Retire at 60 on $500K? The 5-Year Bridge & ACA Tax Math",
@@ -5061,7 +5114,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/KptGmc1spTU",
           "thumb": "https://i.ytimg.com/vi/KptGmc1spTU/hqdefault.jpg",
-          "views": 0,
+          "views": 3,
           "likes": 0
         }
       ],
@@ -5091,7 +5144,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/XqMBeSrA0PE",
           "thumb": "https://i.ytimg.com/vi/XqMBeSrA0PE/hqdefault.jpg",
-          "views": 229,
+          "views": 221,
           "likes": 5
         }
       ],
@@ -5121,8 +5174,8 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/WCAPy9UkriM",
           "thumb": "https://i.ytimg.com/vi/WCAPy9UkriM/hqdefault.jpg",
-          "views": 2,
-          "likes": 0
+          "views": 32,
+          "likes": 1
         }
       ],
       "views": 0,
@@ -5172,11 +5225,11 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/IMJam6LV9D0",
           "thumb": "https://i.ytimg.com/vi/IMJam6LV9D0/hqdefault.jpg",
-          "views": 12,
+          "views": 11,
           "likes": 0
         }
       ],
-      "views": 6,
+      "views": 4,
       "likes": 0,
       "channel_slug": "localstack_ai",
       "channel_handle": "@LocalStackAI",
@@ -5262,7 +5315,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/AmemyD22CK8",
           "thumb": "https://i.ytimg.com/vi/AmemyD22CK8/hqdefault.jpg",
-          "views": 392,
+          "views": 391,
           "likes": 2
         }
       ],
@@ -5360,7 +5413,7 @@
           "label": "Short B",
           "url": "https://youtube.com/shorts/cfyS9mFA7yI",
           "thumb": "https://i.ytimg.com/vi/cfyS9mFA7yI/hqdefault.jpg",
-          "views": 189,
+          "views": 192,
           "likes": 2
         },
         {
@@ -5398,11 +5451,11 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/6YvssXzGxWw",
           "thumb": "https://i.ytimg.com/vi/6YvssXzGxWw/hqdefault.jpg",
-          "views": 70,
+          "views": 72,
           "likes": 0
         }
       ],
-      "views": 18,
+      "views": 19,
       "likes": 0,
       "channel_slug": "cyber_orbit",
       "channel_handle": "@CyberAndOrbit",
@@ -5569,7 +5622,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/HBzPhXpRbAA",
           "thumb": "https://i.ytimg.com/vi/HBzPhXpRbAA/hqdefault.jpg",
-          "views": 664,
+          "views": 675,
           "likes": 6
         }
       ],
@@ -5748,36 +5801,6 @@
       "channel_accent": "#14b8a6",
       "universe": "science",
       "language": "EN"
-    },
-    {
-      "id": "XQf1ei04SyM",
-      "title": "南極4000米冰層下竟藏「1500萬年活湖」？鑽透3769米冰芯與血瀑布解密，揭開9000萬年前南極雨林真相",
-      "kind": "long",
-      "url": "https://youtu.be/XQf1ei04SyM",
-      "thumb": "https://i.ytimg.com/vi/XQf1ei04SyM/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/XQf1ei04SyM/hqdefault.jpg",
-      "date": "2026-12-06",
-      "duration": "11:37",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "wPp3N9DaUgo",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/wPp3N9DaUgo",
-          "thumb": "https://i.ytimg.com/vi/wPp3N9DaUgo/hqdefault.jpg",
-          "views": 0,
-          "likes": 0
-        }
-      ],
-      "views": 2,
-      "likes": 0,
-      "channel_slug": "mystery_files",
-      "channel_handle": "@SingularityFiles4K",
-      "channel_name": "奇點檔案 4K",
-      "channel_url": "https://www.youtube.com/@SingularityFiles4K",
-      "channel_accent": "#06b6d4",
-      "universe": "science",
-      "language": "ZH"
     }
   ],
   "featured_megas": [
@@ -6204,11 +6227,27 @@
   ],
   "featured_shorts": [
     {
+      "id": "XAAjeSjdn_g",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/XAAjeSjdn_g",
+      "thumb": "https://i.ytimg.com/vi/XAAjeSjdn_g/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "Your Car Is Spying on You: Inside America's $370B Auto Insurance Trap",
+      "date": "2026-12-09",
+      "channel_handle": "@MarginAutopsy4K",
+      "channel_name": "Margin Autopsy",
+      "channel_url": "https://www.youtube.com/@MarginAutopsy4K",
+      "channel_accent": "#ef4444",
+      "universe": "finance",
+      "language": "EN"
+    },
+    {
       "id": "KptGmc1spTU",
       "label": "4K Short",
       "url": "https://youtube.com/shorts/KptGmc1spTU",
       "thumb": "https://i.ytimg.com/vi/KptGmc1spTU/hqdefault.jpg",
-      "views": 0,
+      "views": 3,
       "likes": 0,
       "parent_title": "Retire at 60 on $500K? The 5-Year Bridge & ACA Tax Math",
       "date": "2026-12-09",
@@ -6224,7 +6263,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/XqMBeSrA0PE",
       "thumb": "https://i.ytimg.com/vi/XqMBeSrA0PE/hqdefault.jpg",
-      "views": 229,
+      "views": 221,
       "likes": 5,
       "parent_title": "戲腔一開頭皮發麻！青鸞《梵音斷》孤燈雨夜琵琶斷腸｜國風戲腔",
       "date": "2026-12-09",
@@ -6240,8 +6279,8 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/WCAPy9UkriM",
       "thumb": "https://i.ytimg.com/vi/WCAPy9UkriM/hqdefault.jpg",
-      "views": 2,
-      "likes": 0,
+      "views": 32,
+      "likes": 1,
       "parent_title": "電腦喊爬升、塔台喊下降：44秒釀烏伯林根高空相撞，600天後空管遇刺案",
       "date": "2026-12-09",
       "channel_handle": "@BlackBoxFiles4K",
@@ -6270,7 +6309,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/IMJam6LV9D0",
       "thumb": "https://i.ytimg.com/vi/IMJam6LV9D0/hqdefault.jpg",
-      "views": 12,
+      "views": 11,
       "likes": 0,
       "parent_title": "GGUF Q4_K_M vs Q6_K vs Q8_0 vs FP8: Stop Ruining Local LLMs",
       "date": "2026-12-08",
@@ -6318,7 +6357,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/AmemyD22CK8",
       "thumb": "https://i.ytimg.com/vi/AmemyD22CK8/hqdefault.jpg",
-      "views": 392,
+      "views": 391,
       "likes": 2,
       "parent_title": "深宵彌敦道霓虹雨夜中獨自落淚 《寂寞彌敦》 蘇晚 Su Wan",
       "date": "2026-12-08",
@@ -6382,7 +6421,7 @@
       "label": "Short B",
       "url": "https://youtube.com/shorts/cfyS9mFA7yI",
       "thumb": "https://i.ytimg.com/vi/cfyS9mFA7yI/hqdefault.jpg",
-      "views": 189,
+      "views": 192,
       "likes": 2,
       "parent_title": "紫金帝桥护法嘲笑三印剑修？林玄助清寒小雪晋升九星双帝，率三界联军决战星海古帝破九星轮！｜《凡尘断剑录》【第14集】4K",
       "date": "2026-12-07",
@@ -6428,7 +6467,7 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/6YvssXzGxWw",
       "thumb": "https://i.ytimg.com/vi/6YvssXzGxWw/hqdefault.jpg",
-      "views": 70,
+      "views": 72,
       "likes": 0,
       "parent_title": "Tesla & SpaceX Just Killed Their $3.5T Merger",
       "date": "2026-12-07",
@@ -6463,22 +6502,6 @@
       "views": 0,
       "likes": 0,
       "parent_title": "SpaceX 悄悄變身 AI 算力巨頭：單季 75 億「超級智慧」營收超車 Starlink、Anthropic 租空 Colossus 算帳",
-      "date": "2026-12-07",
-      "channel_handle": "@SiliconAlpha4K",
-      "channel_name": "矽谷美股算帳 SiliconAlpha 4K",
-      "channel_url": "https://www.youtube.com/@SiliconAlpha4K",
-      "channel_accent": "#22c55e",
-      "universe": "finance",
-      "language": "ZH"
-    },
-    {
-      "id": "w6XtommVFLM",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/w6XtommVFLM",
-      "thumb": "https://i.ytimg.com/vi/w6XtommVFLM/hqdefault.jpg",
-      "views": 0,
-      "likes": 0,
-      "parent_title": "馬斯克壓上 80% 特斯拉營收豪賭：揭開 Fremont 百萬人形機器人產線、5 秒造車與減速器瓶頸算帳",
       "date": "2026-12-07",
       "channel_handle": "@SiliconAlpha4K",
       "channel_name": "矽谷美股算帳 SiliconAlpha 4K",
