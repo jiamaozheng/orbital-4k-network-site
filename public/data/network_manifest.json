@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T13:35:23Z",
+  "generated_at": "2026-12-09T13:42:58Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 212,
-    "shorts": 266,
+    "long_videos": 213,
+    "shorts": 267,
     "mega_movies_and_mixes": 14,
-    "total_public_releases": 478,
+    "total_public_releases": 480,
     "universes": 5,
     "languages": [
       "English",
@@ -641,7 +641,7 @@
               "likes": 2
             }
           ],
-          "views": 35,
+          "views": 37,
           "likes": 0
         },
         {
@@ -898,7 +898,7 @@
               "likes": 4
             }
           ],
-          "views": 28,
+          "views": 27,
           "likes": 1
         },
         {
@@ -2030,36 +2030,59 @@
         "4% Rule",
         "Personal Finance"
       ],
-      "long_count": 8,
-      "shorts_count": 8,
+      "long_count": 9,
+      "shorts_count": 9,
       "mega_count": 0,
-      "total_releases": 16,
+      "total_releases": 18,
       "channel_views": 171,
       "subscribers": 3,
       "hero_video": {
-        "id": "HsKkzcRnMKY",
-        "title": "$146,400 at 0% Tax? SCHD, DGRO, JEPQ Withdrawal Order",
+        "id": "MOUOaCG6qyg",
+        "title": "Retire at 60 on $500K? The 5-Year Bridge & ACA Tax Math",
         "kind": "long",
-        "url": "https://youtu.be/HsKkzcRnMKY",
-        "thumb": "https://i.ytimg.com/vi/HsKkzcRnMKY/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/HsKkzcRnMKY/hqdefault.jpg",
-        "date": "2026-12-07",
-        "duration": "13:14",
+        "url": "https://youtu.be/MOUOaCG6qyg",
+        "thumb": "https://i.ytimg.com/vi/MOUOaCG6qyg/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/MOUOaCG6qyg/hqdefault.jpg",
+        "date": "2026-12-09",
+        "duration": "12:14",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "2UbL6RrRjs4",
+            "id": "KptGmc1spTU",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/2UbL6RrRjs4",
-            "thumb": "https://i.ytimg.com/vi/2UbL6RrRjs4/hqdefault.jpg",
-            "views": 4,
+            "url": "https://youtube.com/shorts/KptGmc1spTU",
+            "thumb": "https://i.ytimg.com/vi/KptGmc1spTU/hqdefault.jpg",
+            "views": 0,
             "likes": 0
           }
         ],
-        "views": 1,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "MOUOaCG6qyg",
+          "title": "Retire at 60 on $500K? The 5-Year Bridge & ACA Tax Math",
+          "kind": "long",
+          "url": "https://youtu.be/MOUOaCG6qyg",
+          "thumb": "https://i.ytimg.com/vi/MOUOaCG6qyg/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/MOUOaCG6qyg/hqdefault.jpg",
+          "date": "2026-12-09",
+          "duration": "12:14",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "KptGmc1spTU",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/KptGmc1spTU",
+              "thumb": "https://i.ytimg.com/vi/KptGmc1spTU/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "HsKkzcRnMKY",
           "title": "$146,400 at 0% Tax? SCHD, DGRO, JEPQ Withdrawal Order",
@@ -2341,7 +2364,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/m9s0HdiyibU",
               "thumb": "https://i.ytimg.com/vi/m9s0HdiyibU/hqdefault.jpg",
-              "views": 23,
+              "views": 22,
               "likes": 0
             }
           ],
@@ -3336,7 +3359,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/AmemyD22CK8",
               "thumb": "https://i.ytimg.com/vi/AmemyD22CK8/hqdefault.jpg",
-              "views": 391,
+              "views": 392,
               "likes": 2
             }
           ],
@@ -4141,7 +4164,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/WCAPy9UkriM",
             "thumb": "https://i.ytimg.com/vi/WCAPy9UkriM/hqdefault.jpg",
-            "views": 0,
+            "views": 2,
             "likes": 0
           }
         ],
@@ -4165,7 +4188,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/WCAPy9UkriM",
               "thumb": "https://i.ytimg.com/vi/WCAPy9UkriM/hqdefault.jpg",
-              "views": 0,
+              "views": 2,
               "likes": 0
             }
           ],
@@ -5023,6 +5046,36 @@
   ],
   "featured_videos": [
     {
+      "id": "MOUOaCG6qyg",
+      "title": "Retire at 60 on $500K? The 5-Year Bridge & ACA Tax Math",
+      "kind": "long",
+      "url": "https://youtu.be/MOUOaCG6qyg",
+      "thumb": "https://i.ytimg.com/vi/MOUOaCG6qyg/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/MOUOaCG6qyg/hqdefault.jpg",
+      "date": "2026-12-09",
+      "duration": "12:14",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "KptGmc1spTU",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/KptGmc1spTU",
+          "thumb": "https://i.ytimg.com/vi/KptGmc1spTU/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "clearyield_math",
+      "channel_handle": "@ClearYieldMath",
+      "channel_name": "ClearYield Retirement",
+      "channel_url": "https://www.youtube.com/@ClearYieldMath",
+      "channel_accent": "#10b981",
+      "universe": "finance",
+      "language": "EN"
+    },
+    {
       "id": "sk7NXa1XzQA",
       "title": "戲腔一開頭皮發麻！青鸞《梵音斷》孤燈雨夜琵琶斷腸｜國風戲腔",
       "kind": "long",
@@ -5068,7 +5121,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/WCAPy9UkriM",
           "thumb": "https://i.ytimg.com/vi/WCAPy9UkriM/hqdefault.jpg",
-          "views": 0,
+          "views": 2,
           "likes": 0
         }
       ],
@@ -5209,7 +5262,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/AmemyD22CK8",
           "thumb": "https://i.ytimg.com/vi/AmemyD22CK8/hqdefault.jpg",
-          "views": 391,
+          "views": 392,
           "likes": 2
         }
       ],
@@ -5725,36 +5778,6 @@
       "channel_accent": "#06b6d4",
       "universe": "science",
       "language": "ZH"
-    },
-    {
-      "id": "op_EgwyFnq8",
-      "title": "Self-Hosted n8n + Local OCR Agent: Replace $500/Mo SaaS",
-      "kind": "long",
-      "url": "https://youtu.be/op_EgwyFnq8",
-      "thumb": "https://i.ytimg.com/vi/op_EgwyFnq8/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/op_EgwyFnq8/hqdefault.jpg",
-      "date": "2026-12-05",
-      "duration": "13:06",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "m9s0HdiyibU",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/m9s0HdiyibU",
-          "thumb": "https://i.ytimg.com/vi/m9s0HdiyibU/hqdefault.jpg",
-          "views": 23,
-          "likes": 0
-        }
-      ],
-      "views": 14,
-      "likes": 0,
-      "channel_slug": "localstack_ai",
-      "channel_handle": "@LocalStackAI",
-      "channel_name": "LocalStack AI",
-      "channel_url": "https://www.youtube.com/@LocalStackAI",
-      "channel_accent": "#6366f1",
-      "universe": "tech",
-      "language": "EN"
     }
   ],
   "featured_megas": [
@@ -6181,6 +6204,22 @@
   ],
   "featured_shorts": [
     {
+      "id": "KptGmc1spTU",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/KptGmc1spTU",
+      "thumb": "https://i.ytimg.com/vi/KptGmc1spTU/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "Retire at 60 on $500K? The 5-Year Bridge & ACA Tax Math",
+      "date": "2026-12-09",
+      "channel_handle": "@ClearYieldMath",
+      "channel_name": "ClearYield Retirement",
+      "channel_url": "https://www.youtube.com/@ClearYieldMath",
+      "channel_accent": "#10b981",
+      "universe": "finance",
+      "language": "EN"
+    },
+    {
       "id": "XqMBeSrA0PE",
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/XqMBeSrA0PE",
@@ -6201,7 +6240,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/WCAPy9UkriM",
       "thumb": "https://i.ytimg.com/vi/WCAPy9UkriM/hqdefault.jpg",
-      "views": 0,
+      "views": 2,
       "likes": 0,
       "parent_title": "電腦喊爬升、塔台喊下降：44秒釀烏伯林根高空相撞，600天後空管遇刺案",
       "date": "2026-12-09",
@@ -6279,7 +6318,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/AmemyD22CK8",
       "thumb": "https://i.ytimg.com/vi/AmemyD22CK8/hqdefault.jpg",
-      "views": 391,
+      "views": 392,
       "likes": 2,
       "parent_title": "深宵彌敦道霓虹雨夜中獨自落淚 《寂寞彌敦》 蘇晚 Su Wan",
       "date": "2026-12-08",
@@ -6446,22 +6485,6 @@
       "channel_url": "https://www.youtube.com/@SiliconAlpha4K",
       "channel_accent": "#22c55e",
       "universe": "finance",
-      "language": "ZH"
-    },
-    {
-      "id": "BWnSjP30OPw",
-      "label": "Chorus Short",
-      "url": "https://youtube.com/shorts/BWnSjP30OPw",
-      "thumb": "https://i.ytimg.com/vi/BWnSjP30OPw/hqdefault.jpg",
-      "views": 99,
-      "likes": 0,
-      "parent_title": "絕美催淚國風心碎大作：琵琶聲斷相思局【青鸞 Qingluan】《琴心斷》『誰撥朱弦斷舊盟，孤燈影裏恨難平』【4K動態歌詞MV】",
-      "date": "2026-12-07",
-      "channel_handle": "@StarIsleMusic4K",
-      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
-      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
-      "channel_accent": "#f59e0b",
-      "universe": "music",
       "language": "ZH"
     }
   ]
