@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T12:41:24Z",
+  "generated_at": "2026-12-09T13:20:21Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 211,
-    "shorts": 265,
+    "long_videos": 212,
+    "shorts": 266,
     "mega_movies_and_mixes": 14,
-    "total_public_releases": 476,
+    "total_public_releases": 478,
     "universes": 5,
     "languages": [
       "English",
@@ -363,7 +363,7 @@
             "label": "Short A",
             "url": "https://youtube.com/shorts/S0PTHVnYLMM",
             "thumb": "https://i.ytimg.com/vi/S0PTHVnYLMM/hqdefault.jpg",
-            "views": 28,
+            "views": 30,
             "likes": 1
           },
           {
@@ -403,7 +403,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/S0PTHVnYLMM",
               "thumb": "https://i.ytimg.com/vi/S0PTHVnYLMM/hqdefault.jpg",
-              "views": 28,
+              "views": 30,
               "likes": 1
             },
             {
@@ -458,7 +458,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/aPSqZ_XUYY0",
               "thumb": "https://i.ytimg.com/vi/aPSqZ_XUYY0/hqdefault.jpg",
-              "views": 50,
+              "views": 51,
               "likes": 0
             }
           ],
@@ -2387,7 +2387,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/Smtqs_qCeMs",
               "thumb": "https://i.ytimg.com/vi/Smtqs_qCeMs/hqdefault.jpg",
-              "views": 90,
+              "views": 92,
               "likes": 1
             }
           ],
@@ -2433,7 +2433,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/TDnIlf6Js3Q",
               "thumb": "https://i.ytimg.com/vi/TDnIlf6Js3Q/hqdefault.jpg",
-              "views": 63,
+              "views": 64,
               "likes": 3
             }
           ],
@@ -3001,7 +3001,7 @@
             "likes": 0
           }
         ],
-        "views": 0,
+        "views": 1,
         "likes": 0
       },
       "videos": [
@@ -3025,7 +3025,7 @@
               "likes": 0
             }
           ],
-          "views": 0,
+          "views": 1,
           "likes": 0
         },
         {
@@ -3289,7 +3289,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/XqMBeSrA0PE",
             "thumb": "https://i.ytimg.com/vi/XqMBeSrA0PE/hqdefault.jpg",
-            "views": 209,
+            "views": 221,
             "likes": 5
           }
         ],
@@ -3313,7 +3313,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/XqMBeSrA0PE",
               "thumb": "https://i.ytimg.com/vi/XqMBeSrA0PE/hqdefault.jpg",
-              "views": 209,
+              "views": 221,
               "likes": 5
             }
           ],
@@ -3336,7 +3336,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/AmemyD22CK8",
               "thumb": "https://i.ytimg.com/vi/AmemyD22CK8/hqdefault.jpg",
-              "views": 389,
+              "views": 391,
               "likes": 2
             }
           ],
@@ -3382,7 +3382,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/FhuY42Ivrwg",
               "thumb": "https://i.ytimg.com/vi/FhuY42Ivrwg/hqdefault.jpg",
-              "views": 213,
+              "views": 216,
               "likes": 3
             }
           ],
@@ -3405,7 +3405,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/SZi_6J-PNlw",
               "thumb": "https://i.ytimg.com/vi/SZi_6J-PNlw/hqdefault.jpg",
-              "views": 193,
+              "views": 194,
               "likes": 2
             }
           ],
@@ -3451,7 +3451,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/uOspTN1Wi3M",
               "thumb": "https://i.ytimg.com/vi/uOspTN1Wi3M/hqdefault.jpg",
-              "views": 291,
+              "views": 294,
               "likes": 1
             }
           ],
@@ -4119,36 +4119,59 @@
         "世紀懸案",
         "硬核調查"
       ],
-      "long_count": 7,
-      "shorts_count": 7,
+      "long_count": 8,
+      "shorts_count": 8,
       "mega_count": 0,
-      "total_releases": 14,
+      "total_releases": 16,
       "channel_views": 2077,
       "subscribers": 2,
       "hero_video": {
-        "id": "Lr5DUYQkvn4",
-        "title": "蘇-15戰機夜空開火擊落波音747：偏航500公里闖進蘇聯核禁區，被克里姆林宮藏匿十年的黑匣子藏著什麼真相？",
+        "id": "UY9Ct4teeNI",
+        "title": "電腦喊爬升、塔台喊下降：44秒釀烏伯林根高空相撞，600天後空管遇刺案",
         "kind": "long",
-        "url": "https://youtu.be/Lr5DUYQkvn4",
-        "thumb": "https://i.ytimg.com/vi/Lr5DUYQkvn4/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/Lr5DUYQkvn4/hqdefault.jpg",
-        "date": "2026-12-07",
-        "duration": "11:22",
+        "url": "https://youtu.be/UY9Ct4teeNI",
+        "thumb": "https://i.ytimg.com/vi/UY9Ct4teeNI/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/UY9Ct4teeNI/hqdefault.jpg",
+        "date": "2026-12-09",
+        "duration": "11:54",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "HBzPhXpRbAA",
+            "id": "WCAPy9UkriM",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/HBzPhXpRbAA",
-            "thumb": "https://i.ytimg.com/vi/HBzPhXpRbAA/hqdefault.jpg",
-            "views": 664,
-            "likes": 6
+            "url": "https://youtube.com/shorts/WCAPy9UkriM",
+            "thumb": "https://i.ytimg.com/vi/WCAPy9UkriM/hqdefault.jpg",
+            "views": 0,
+            "likes": 0
           }
         ],
-        "views": 7,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "UY9Ct4teeNI",
+          "title": "電腦喊爬升、塔台喊下降：44秒釀烏伯林根高空相撞，600天後空管遇刺案",
+          "kind": "long",
+          "url": "https://youtu.be/UY9Ct4teeNI",
+          "thumb": "https://i.ytimg.com/vi/UY9Ct4teeNI/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/UY9Ct4teeNI/hqdefault.jpg",
+          "date": "2026-12-09",
+          "duration": "11:54",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "WCAPy9UkriM",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/WCAPy9UkriM",
+              "thumb": "https://i.ytimg.com/vi/WCAPy9UkriM/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "Lr5DUYQkvn4",
           "title": "蘇-15戰機夜空開火擊落波音747：偏航500公里闖進蘇聯核禁區，被克里姆林宮藏匿十年的黑匣子藏著什麼真相？",
@@ -4257,7 +4280,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/iosJ6WHrkRI",
               "thumb": "https://i.ytimg.com/vi/iosJ6WHrkRI/hqdefault.jpg",
-              "views": 918,
+              "views": 917,
               "likes": 11
             }
           ],
@@ -4930,7 +4953,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/iosJ6WHrkRI",
       "thumb": "https://i.ytimg.com/vi/iosJ6WHrkRI/hqdefault.jpg",
-      "views": 918,
+      "views": 917,
       "likes": 11,
       "parent_title": "F-16戰機升空攔截「幽靈航班」！機長離奇失蹤、全機121人沉睡，太陽神522號黑匣揭開空服員最後14分鐘！",
       "date": "2026-11-28",
@@ -5015,7 +5038,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/XqMBeSrA0PE",
           "thumb": "https://i.ytimg.com/vi/XqMBeSrA0PE/hqdefault.jpg",
-          "views": 209,
+          "views": 221,
           "likes": 5
         }
       ],
@@ -5027,6 +5050,36 @@
       "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
       "channel_accent": "#f59e0b",
       "universe": "music",
+      "language": "ZH"
+    },
+    {
+      "id": "UY9Ct4teeNI",
+      "title": "電腦喊爬升、塔台喊下降：44秒釀烏伯林根高空相撞，600天後空管遇刺案",
+      "kind": "long",
+      "url": "https://youtu.be/UY9Ct4teeNI",
+      "thumb": "https://i.ytimg.com/vi/UY9Ct4teeNI/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/UY9Ct4teeNI/hqdefault.jpg",
+      "date": "2026-12-09",
+      "duration": "11:54",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "WCAPy9UkriM",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/WCAPy9UkriM",
+          "thumb": "https://i.ytimg.com/vi/WCAPy9UkriM/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "blackbox_files",
+      "channel_handle": "@BlackBoxFiles4K",
+      "channel_name": "黑匣檔案 4K",
+      "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
+      "channel_accent": "#64748b",
+      "universe": "science",
       "language": "ZH"
     },
     {
@@ -5130,7 +5183,7 @@
           "likes": 0
         }
       ],
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "channel_slug": "clearspan_longevity",
       "channel_handle": "@ClearSpanLongevity",
@@ -5156,7 +5209,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/AmemyD22CK8",
           "thumb": "https://i.ytimg.com/vi/AmemyD22CK8/hqdefault.jpg",
-          "views": 389,
+          "views": 391,
           "likes": 2
         }
       ],
@@ -5246,7 +5299,7 @@
           "label": "Short A",
           "url": "https://youtube.com/shorts/S0PTHVnYLMM",
           "thumb": "https://i.ytimg.com/vi/S0PTHVnYLMM/hqdefault.jpg",
-          "views": 28,
+          "views": 30,
           "likes": 1
         },
         {
@@ -5702,36 +5755,6 @@
       "channel_accent": "#6366f1",
       "universe": "tech",
       "language": "EN"
-    },
-    {
-      "id": "2ua5GZW7KIQ",
-      "title": "垂直尾翼高空炸飛、4套液壓全歸零！日航123號無舵死撐32分鐘黑匣錄音，7年前波音單排鉚釘奪走520條命！",
-      "kind": "long",
-      "url": "https://youtu.be/2ua5GZW7KIQ",
-      "thumb": "https://i.ytimg.com/vi/2ua5GZW7KIQ/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/2ua5GZW7KIQ/hqdefault.jpg",
-      "date": "2026-12-05",
-      "duration": "13:04",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "oiaabOa3eqw",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/oiaabOa3eqw",
-          "thumb": "https://i.ytimg.com/vi/oiaabOa3eqw/hqdefault.jpg",
-          "views": 33,
-          "likes": 1
-        }
-      ],
-      "views": 6,
-      "likes": 0,
-      "channel_slug": "blackbox_files",
-      "channel_handle": "@BlackBoxFiles4K",
-      "channel_name": "黑匣檔案 4K",
-      "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
-      "channel_accent": "#64748b",
-      "universe": "science",
-      "language": "ZH"
     }
   ],
   "featured_megas": [
@@ -5781,7 +5804,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/uOspTN1Wi3M",
           "thumb": "https://i.ytimg.com/vi/uOspTN1Wi3M/hqdefault.jpg",
-          "views": 291,
+          "views": 294,
           "likes": 1
         }
       ],
@@ -6111,7 +6134,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/eafkg5BGsDI",
           "thumb": "https://i.ytimg.com/vi/eafkg5BGsDI/hqdefault.jpg",
-          "views": 27,
+          "views": 28,
           "likes": 0
         }
       ],
@@ -6162,7 +6185,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/XqMBeSrA0PE",
       "thumb": "https://i.ytimg.com/vi/XqMBeSrA0PE/hqdefault.jpg",
-      "views": 209,
+      "views": 221,
       "likes": 5,
       "parent_title": "戲腔一開頭皮發麻！青鸞《梵音斷》孤燈雨夜琵琶斷腸｜國風戲腔",
       "date": "2026-12-09",
@@ -6171,6 +6194,22 @@
       "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
       "channel_accent": "#f59e0b",
       "universe": "music",
+      "language": "ZH"
+    },
+    {
+      "id": "WCAPy9UkriM",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/WCAPy9UkriM",
+      "thumb": "https://i.ytimg.com/vi/WCAPy9UkriM/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "電腦喊爬升、塔台喊下降：44秒釀烏伯林根高空相撞，600天後空管遇刺案",
+      "date": "2026-12-09",
+      "channel_handle": "@BlackBoxFiles4K",
+      "channel_name": "黑匣檔案 4K",
+      "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
+      "channel_accent": "#64748b",
+      "universe": "science",
       "language": "ZH"
     },
     {
@@ -6240,7 +6279,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/AmemyD22CK8",
       "thumb": "https://i.ytimg.com/vi/AmemyD22CK8/hqdefault.jpg",
-      "views": 389,
+      "views": 391,
       "likes": 2,
       "parent_title": "深宵彌敦道霓虹雨夜中獨自落淚 《寂寞彌敦》 蘇晚 Su Wan",
       "date": "2026-12-08",
@@ -6288,7 +6327,7 @@
       "label": "Short A",
       "url": "https://youtube.com/shorts/S0PTHVnYLMM",
       "thumb": "https://i.ytimg.com/vi/S0PTHVnYLMM/hqdefault.jpg",
-      "views": 28,
+      "views": 30,
       "likes": 1,
       "parent_title": "紫金帝桥护法嘲笑三印剑修？林玄助清寒小雪晋升九星双帝，率三界联军决战星海古帝破九星轮！｜《凡尘断剑录》【第14集】4K",
       "date": "2026-12-07",
@@ -6417,22 +6456,6 @@
       "views": 99,
       "likes": 0,
       "parent_title": "絕美催淚國風心碎大作：琵琶聲斷相思局【青鸞 Qingluan】《琴心斷》『誰撥朱弦斷舊盟，孤燈影裏恨難平』【4K動態歌詞MV】",
-      "date": "2026-12-07",
-      "channel_handle": "@StarIsleMusic4K",
-      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
-      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
-      "channel_accent": "#f59e0b",
-      "universe": "music",
-      "language": "ZH"
-    },
-    {
-      "id": "FhuY42Ivrwg",
-      "label": "Chorus Short",
-      "url": "https://youtube.com/shorts/FhuY42Ivrwg",
-      "thumb": "https://i.ytimg.com/vi/FhuY42Ivrwg/hqdefault.jpg",
-      "views": 213,
-      "likes": 3,
-      "parent_title": "90年代經典港風粵語催淚情歌【蘇晚 Su Wan】《深宵雨照》『雨夜銅鑼灣街頭 霓虹燈影伴隨色士風訴說無盡心酸』【4K動態歌詞MV】",
       "date": "2026-12-07",
       "channel_handle": "@StarIsleMusic4K",
       "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
