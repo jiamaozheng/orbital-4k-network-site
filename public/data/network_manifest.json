@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T00:12:44Z",
+  "generated_at": "2026-12-10T01:04:52Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 214,
-    "shorts": 268,
+    "long_videos": 215,
+    "shorts": 269,
     "mega_movies_and_mixes": 14,
-    "total_public_releases": 482,
+    "total_public_releases": 484,
     "universes": 5,
     "languages": [
       "English",
@@ -520,7 +520,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/-1o84kpC8rI",
               "thumb": "https://i.ytimg.com/vi/-1o84kpC8rI/hqdefault.jpg",
-              "views": 80,
+              "views": 81,
               "likes": 1
             },
             {
@@ -629,7 +629,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/K3TiIgI0GfA",
               "thumb": "https://i.ytimg.com/vi/K3TiIgI0GfA/hqdefault.jpg",
-              "views": 20,
+              "views": 21,
               "likes": 2
             },
             {
@@ -2168,7 +2168,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/NyWChUg23ds",
               "thumb": "https://i.ytimg.com/vi/NyWChUg23ds/hqdefault.jpg",
-              "views": 61,
+              "views": 62,
               "likes": 0
             }
           ],
@@ -2340,7 +2340,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/IMJam6LV9D0",
             "thumb": "https://i.ytimg.com/vi/IMJam6LV9D0/hqdefault.jpg",
-            "views": 15,
+            "views": 17,
             "likes": 1
           }
         ],
@@ -2364,7 +2364,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/IMJam6LV9D0",
               "thumb": "https://i.ytimg.com/vi/IMJam6LV9D0/hqdefault.jpg",
-              "views": 15,
+              "views": 17,
               "likes": 1
             }
           ],
@@ -4187,7 +4187,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/WCAPy9UkriM",
             "thumb": "https://i.ytimg.com/vi/WCAPy9UkriM/hqdefault.jpg",
-            "views": 102,
+            "views": 114,
             "likes": 1
           }
         ],
@@ -4211,7 +4211,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/WCAPy9UkriM",
               "thumb": "https://i.ytimg.com/vi/WCAPy9UkriM/hqdefault.jpg",
-              "views": 102,
+              "views": 114,
               "likes": 1
             }
           ],
@@ -4511,36 +4511,59 @@
         "Deep Space",
         "Astronomy"
       ],
-      "long_count": 1,
-      "shorts_count": 1,
+      "long_count": 2,
+      "shorts_count": 2,
       "mega_count": 0,
-      "total_releases": 2,
+      "total_releases": 4,
       "channel_views": 9,
       "subscribers": 0,
       "hero_video": {
-        "id": "36u9JNMizoY",
-        "title": "A Quiet Night Inside the Great Library of Alexandria — Calm History for Sleep (4K)",
+        "id": "mZMkIlT1gJc",
+        "title": "Drifting Past Voyager 1 Into Interstellar Night — Sleep Story (4K)",
         "kind": "long",
-        "url": "https://youtu.be/36u9JNMizoY",
-        "thumb": "https://i.ytimg.com/vi/36u9JNMizoY/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/36u9JNMizoY/hqdefault.jpg",
-        "date": "2026-12-04",
-        "duration": "12:19",
+        "url": "https://youtu.be/mZMkIlT1gJc",
+        "thumb": "https://i.ytimg.com/vi/mZMkIlT1gJc/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/mZMkIlT1gJc/hqdefault.jpg",
+        "date": "2026-12-10",
+        "duration": "12:04",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "aT1N5JTDZ5s",
+            "id": "vjW9bu3_GH4",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/aT1N5JTDZ5s",
-            "thumb": "https://i.ytimg.com/vi/aT1N5JTDZ5s/hqdefault.jpg",
-            "views": 7,
+            "url": "https://youtube.com/shorts/vjW9bu3_GH4",
+            "thumb": "https://i.ytimg.com/vi/vjW9bu3_GH4/hqdefault.jpg",
+            "views": 0,
             "likes": 0
           }
         ],
-        "views": 2,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "mZMkIlT1gJc",
+          "title": "Drifting Past Voyager 1 Into Interstellar Night — Sleep Story (4K)",
+          "kind": "long",
+          "url": "https://youtu.be/mZMkIlT1gJc",
+          "thumb": "https://i.ytimg.com/vi/mZMkIlT1gJc/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/mZMkIlT1gJc/hqdefault.jpg",
+          "date": "2026-12-10",
+          "duration": "12:04",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "vjW9bu3_GH4",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/vjW9bu3_GH4",
+              "thumb": "https://i.ytimg.com/vi/vjW9bu3_GH4/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "36u9JNMizoY",
           "title": "A Quiet Night Inside the Great Library of Alexandria — Calm History for Sleep (4K)",
@@ -5069,6 +5092,36 @@
   ],
   "featured_videos": [
     {
+      "id": "mZMkIlT1gJc",
+      "title": "Drifting Past Voyager 1 Into Interstellar Night — Sleep Story (4K)",
+      "kind": "long",
+      "url": "https://youtu.be/mZMkIlT1gJc",
+      "thumb": "https://i.ytimg.com/vi/mZMkIlT1gJc/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/mZMkIlT1gJc/hqdefault.jpg",
+      "date": "2026-12-10",
+      "duration": "12:04",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "vjW9bu3_GH4",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/vjW9bu3_GH4",
+          "thumb": "https://i.ytimg.com/vi/vjW9bu3_GH4/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "quiet_cosmos",
+      "channel_handle": "@QuietCosmos4K",
+      "channel_name": "Quiet Cosmos 4K",
+      "channel_url": "https://www.youtube.com/@QuietCosmos4K",
+      "channel_accent": "#6366f1",
+      "universe": "science",
+      "language": "EN"
+    },
+    {
       "id": "bXc1kJh_dkg",
       "title": "Your Car Is Spying on You: Inside America's $370B Auto Insurance Trap",
       "kind": "long",
@@ -5174,7 +5227,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/WCAPy9UkriM",
           "thumb": "https://i.ytimg.com/vi/WCAPy9UkriM/hqdefault.jpg",
-          "views": 102,
+          "views": 114,
           "likes": 1
         }
       ],
@@ -5225,7 +5278,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/IMJam6LV9D0",
           "thumb": "https://i.ytimg.com/vi/IMJam6LV9D0/hqdefault.jpg",
-          "views": 15,
+          "views": 17,
           "likes": 1
         }
       ],
@@ -5771,36 +5824,6 @@
       "channel_accent": "#f97316",
       "universe": "finance",
       "language": "ZH"
-    },
-    {
-      "id": "TziVbSVg8vM",
-      "title": "Your \"Normal\" ALT Misses Silent Fatty Liver After 45 (GGT, FIB-4 & Reversal Math)",
-      "kind": "long",
-      "url": "https://youtu.be/TziVbSVg8vM",
-      "thumb": "https://i.ytimg.com/vi/TziVbSVg8vM/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/TziVbSVg8vM/hqdefault.jpg",
-      "date": "2026-12-06",
-      "duration": "11:37",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "cA2ySr0RcUU",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/cA2ySr0RcUU",
-          "thumb": "https://i.ytimg.com/vi/cA2ySr0RcUU/hqdefault.jpg",
-          "views": 19,
-          "likes": 0
-        }
-      ],
-      "views": 0,
-      "likes": 0,
-      "channel_slug": "clearspan_longevity",
-      "channel_handle": "@ClearSpanLongevity",
-      "channel_name": "ClearSpan Longevity",
-      "channel_url": "https://www.youtube.com/@ClearSpanLongevity",
-      "channel_accent": "#14b8a6",
-      "universe": "science",
-      "language": "EN"
     }
   ],
   "featured_megas": [
@@ -6227,6 +6250,22 @@
   ],
   "featured_shorts": [
     {
+      "id": "vjW9bu3_GH4",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/vjW9bu3_GH4",
+      "thumb": "https://i.ytimg.com/vi/vjW9bu3_GH4/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "Drifting Past Voyager 1 Into Interstellar Night — Sleep Story (4K)",
+      "date": "2026-12-10",
+      "channel_handle": "@QuietCosmos4K",
+      "channel_name": "Quiet Cosmos 4K",
+      "channel_url": "https://www.youtube.com/@QuietCosmos4K",
+      "channel_accent": "#6366f1",
+      "universe": "science",
+      "language": "EN"
+    },
+    {
       "id": "XAAjeSjdn_g",
       "label": "4K Short",
       "url": "https://youtube.com/shorts/XAAjeSjdn_g",
@@ -6279,7 +6318,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/WCAPy9UkriM",
       "thumb": "https://i.ytimg.com/vi/WCAPy9UkriM/hqdefault.jpg",
-      "views": 102,
+      "views": 114,
       "likes": 1,
       "parent_title": "電腦喊爬升、塔台喊下降：44秒釀烏伯林根高空相撞，600天後空管遇刺案",
       "date": "2026-12-09",
@@ -6309,7 +6348,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/IMJam6LV9D0",
       "thumb": "https://i.ytimg.com/vi/IMJam6LV9D0/hqdefault.jpg",
-      "views": 15,
+      "views": 17,
       "likes": 1,
       "parent_title": "GGUF Q4_K_M vs Q6_K vs Q8_0 vs FP8: Stop Ruining Local LLMs",
       "date": "2026-12-08",
@@ -6493,22 +6532,6 @@
       "channel_accent": "#10b981",
       "universe": "finance",
       "language": "EN"
-    },
-    {
-      "id": "SUzH-BXRNcg",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/SUzH-BXRNcg",
-      "thumb": "https://i.ytimg.com/vi/SUzH-BXRNcg/hqdefault.jpg",
-      "views": 0,
-      "likes": 0,
-      "parent_title": "SpaceX 悄悄變身 AI 算力巨頭：單季 75 億「超級智慧」營收超車 Starlink、Anthropic 租空 Colossus 算帳",
-      "date": "2026-12-07",
-      "channel_handle": "@SiliconAlpha4K",
-      "channel_name": "矽谷美股算帳 SiliconAlpha 4K",
-      "channel_url": "https://www.youtube.com/@SiliconAlpha4K",
-      "channel_accent": "#22c55e",
-      "universe": "finance",
-      "language": "ZH"
     }
   ]
 }
