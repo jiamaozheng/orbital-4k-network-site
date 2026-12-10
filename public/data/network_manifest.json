@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T11:55:04Z",
+  "generated_at": "2026-12-10T12:55:04Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -285,7 +285,7 @@
               "likes": 2
             }
           ],
-          "views": 374,
+          "views": 376,
           "likes": 3
         },
         {
@@ -489,7 +489,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/TJ_sBblFfj4",
               "thumb": "https://i.ytimg.com/vi/TJ_sBblFfj4/hqdefault.jpg",
-              "views": 214,
+              "views": 215,
               "likes": 1
             },
             {
@@ -528,7 +528,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/kH3e1GTWXpM",
               "thumb": "https://i.ytimg.com/vi/kH3e1GTWXpM/hqdefault.jpg",
-              "views": 193,
+              "views": 194,
               "likes": 1
             },
             {
@@ -641,7 +641,7 @@
               "likes": 2
             }
           ],
-          "views": 37,
+          "views": 38,
           "likes": 0
         },
         {
@@ -680,7 +680,7 @@
               "likes": 5
             }
           ],
-          "views": 64,
+          "views": 65,
           "likes": 2
         },
         {
@@ -2340,7 +2340,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/IMJam6LV9D0",
             "thumb": "https://i.ytimg.com/vi/IMJam6LV9D0/hqdefault.jpg",
-            "views": 18,
+            "views": 19,
             "likes": 1
           }
         ],
@@ -2364,7 +2364,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/IMJam6LV9D0",
               "thumb": "https://i.ytimg.com/vi/IMJam6LV9D0/hqdefault.jpg",
-              "views": 18,
+              "views": 19,
               "likes": 1
             }
           ],
@@ -3025,7 +3025,7 @@
       "shorts_count": 10,
       "mega_count": 0,
       "total_releases": 20,
-      "channel_views": 371,
+      "channel_views": 374,
       "subscribers": 2,
       "hero_video": {
         "id": "YgJ9J4N_wXM",
@@ -3405,11 +3405,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/AmemyD22CK8",
               "thumb": "https://i.ytimg.com/vi/AmemyD22CK8/hqdefault.jpg",
-              "views": 393,
+              "views": 394,
               "likes": 2
             }
           ],
-          "views": 1,
+          "views": 5,
           "likes": 0
         },
         {
@@ -3635,7 +3635,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/SuZs5fAVTww",
               "thumb": "https://i.ytimg.com/vi/SuZs5fAVTww/hqdefault.jpg",
-              "views": 95,
+              "views": 97,
               "likes": 2
             }
           ],
@@ -3892,7 +3892,7 @@
               "likes": 1
             }
           ],
-          "views": 2,
+          "views": 3,
           "likes": 0
         }
       ]
@@ -4859,7 +4859,7 @@
           "likes": 2
         }
       ],
-      "views": 374,
+      "views": 376,
       "likes": 3,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -5308,7 +5308,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/IMJam6LV9D0",
           "thumb": "https://i.ytimg.com/vi/IMJam6LV9D0/hqdefault.jpg",
-          "views": 18,
+          "views": 19,
           "likes": 1
         }
       ],
@@ -5398,11 +5398,11 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/AmemyD22CK8",
           "thumb": "https://i.ytimg.com/vi/AmemyD22CK8/hqdefault.jpg",
-          "views": 393,
+          "views": 394,
           "likes": 2
         }
       ],
-      "views": 1,
+      "views": 5,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6364,7 +6364,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/IMJam6LV9D0",
       "thumb": "https://i.ytimg.com/vi/IMJam6LV9D0/hqdefault.jpg",
-      "views": 18,
+      "views": 19,
       "likes": 1,
       "parent_title": "GGUF Q4_K_M vs Q6_K vs Q8_0 vs FP8: Stop Ruining Local LLMs",
       "date": "2026-12-08",
@@ -6412,7 +6412,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/AmemyD22CK8",
       "thumb": "https://i.ytimg.com/vi/AmemyD22CK8/hqdefault.jpg",
-      "views": 393,
+      "views": 394,
       "likes": 2,
       "parent_title": "深宵彌敦道霓虹雨夜中獨自落淚 《寂寞彌敦》 蘇晚 Su Wan",
       "date": "2026-12-08",
