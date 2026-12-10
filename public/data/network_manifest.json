@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T14:00:20Z",
+  "generated_at": "2026-12-10T14:08:08Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 217,
-    "shorts": 271,
+    "long_videos": 218,
+    "shorts": 272,
     "mega_movies_and_mixes": 14,
-    "total_public_releases": 488,
+    "total_public_releases": 490,
     "universes": 5,
     "languages": [
       "English",
@@ -184,7 +184,7 @@
               "likes": 0
             }
           ],
-          "views": 275,
+          "views": 276,
           "likes": 0
         },
         {
@@ -2318,36 +2318,59 @@
         "LLMs",
         "Self-Hosting"
       ],
-      "long_count": 8,
-      "shorts_count": 8,
+      "long_count": 9,
+      "shorts_count": 9,
       "mega_count": 0,
-      "total_releases": 16,
+      "total_releases": 18,
       "channel_views": 956,
       "subscribers": 2,
       "hero_video": {
-        "id": "aA8blZ8RIdE",
-        "title": "GGUF Q4_K_M vs Q6_K vs Q8_0 vs FP8: Stop Ruining Local LLMs",
+        "id": "O4lE-ionl0E",
+        "title": "Sparse MoE vs Dense Local LLMs: 4x Faster, One Catch",
         "kind": "long",
-        "url": "https://youtu.be/aA8blZ8RIdE",
-        "thumb": "https://i.ytimg.com/vi/aA8blZ8RIdE/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/aA8blZ8RIdE/hqdefault.jpg",
-        "date": "2026-12-08",
-        "duration": "12:42",
+        "url": "https://youtu.be/O4lE-ionl0E",
+        "thumb": "https://i.ytimg.com/vi/O4lE-ionl0E/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/O4lE-ionl0E/hqdefault.jpg",
+        "date": "2026-12-10",
+        "duration": "14:13",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "IMJam6LV9D0",
+            "id": "ag2VL_iMVdI",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/IMJam6LV9D0",
-            "thumb": "https://i.ytimg.com/vi/IMJam6LV9D0/hqdefault.jpg",
-            "views": 19,
-            "likes": 1
+            "url": "https://youtube.com/shorts/ag2VL_iMVdI",
+            "thumb": "https://i.ytimg.com/vi/ag2VL_iMVdI/hqdefault.jpg",
+            "views": 0,
+            "likes": 0
           }
         ],
-        "views": 12,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "O4lE-ionl0E",
+          "title": "Sparse MoE vs Dense Local LLMs: 4x Faster, One Catch",
+          "kind": "long",
+          "url": "https://youtu.be/O4lE-ionl0E",
+          "thumb": "https://i.ytimg.com/vi/O4lE-ionl0E/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/O4lE-ionl0E/hqdefault.jpg",
+          "date": "2026-12-10",
+          "duration": "14:13",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "ag2VL_iMVdI",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/ag2VL_iMVdI",
+              "thumb": "https://i.ytimg.com/vi/ag2VL_iMVdI/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "aA8blZ8RIdE",
           "title": "GGUF Q4_K_M vs Q6_K vs Q8_0 vs FP8: Stop Ruining Local LLMs",
@@ -3382,7 +3405,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/XqMBeSrA0PE",
               "thumb": "https://i.ytimg.com/vi/XqMBeSrA0PE/hqdefault.jpg",
-              "views": 280,
+              "views": 282,
               "likes": 5
             }
           ],
@@ -3405,7 +3428,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/AmemyD22CK8",
               "thumb": "https://i.ytimg.com/vi/AmemyD22CK8/hqdefault.jpg",
-              "views": 394,
+              "views": 393,
               "likes": 2
             }
           ],
@@ -3543,7 +3566,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/EPfE4W6V4nE",
               "thumb": "https://i.ytimg.com/vi/EPfE4W6V4nE/hqdefault.jpg",
-              "views": 5,
+              "views": 6,
               "likes": 0
             }
           ],
@@ -3773,7 +3796,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/wKLPNJr4Obs",
               "thumb": "https://i.ytimg.com/vi/wKLPNJr4Obs/hqdefault.jpg",
-              "views": 20,
+              "views": 19,
               "likes": 0
             }
           ],
@@ -4280,7 +4303,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/oiaabOa3eqw",
               "thumb": "https://i.ytimg.com/vi/oiaabOa3eqw/hqdefault.jpg",
-              "views": 34,
+              "views": 33,
               "likes": 1
             }
           ],
@@ -4395,7 +4418,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/aBw1B3M8T2E",
               "thumb": "https://i.ytimg.com/vi/aBw1B3M8T2E/hqdefault.jpg",
-              "views": 60,
+              "views": 61,
               "likes": 0
             }
           ],
@@ -4960,7 +4983,7 @@
           "likes": 0
         }
       ],
-      "views": 275,
+      "views": 276,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -5114,6 +5137,36 @@
     }
   ],
   "featured_videos": [
+    {
+      "id": "O4lE-ionl0E",
+      "title": "Sparse MoE vs Dense Local LLMs: 4x Faster, One Catch",
+      "kind": "long",
+      "url": "https://youtu.be/O4lE-ionl0E",
+      "thumb": "https://i.ytimg.com/vi/O4lE-ionl0E/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/O4lE-ionl0E/hqdefault.jpg",
+      "date": "2026-12-10",
+      "duration": "14:13",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "ag2VL_iMVdI",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/ag2VL_iMVdI",
+          "thumb": "https://i.ytimg.com/vi/ag2VL_iMVdI/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "localstack_ai",
+      "channel_handle": "@LocalStackAI",
+      "channel_name": "LocalStack AI",
+      "channel_url": "https://www.youtube.com/@LocalStackAI",
+      "channel_accent": "#6366f1",
+      "universe": "tech",
+      "language": "EN"
+    },
     {
       "id": "IAOkf31OeKk",
       "title": "深夜維港燈火下的雨中告別 《星光舊愛》 蘇晚 × 陸辰",
@@ -5280,7 +5333,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/XqMBeSrA0PE",
           "thumb": "https://i.ytimg.com/vi/XqMBeSrA0PE/hqdefault.jpg",
-          "views": 280,
+          "views": 282,
           "likes": 5
         }
       ],
@@ -5451,7 +5504,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/AmemyD22CK8",
           "thumb": "https://i.ytimg.com/vi/AmemyD22CK8/hqdefault.jpg",
-          "views": 394,
+          "views": 393,
           "likes": 2
         }
       ],
@@ -5808,7 +5861,7 @@
           "likes": 0
         }
       ],
-      "views": 275,
+      "views": 276,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -5816,36 +5869,6 @@
       "channel_url": "https://www.youtube.com/@CyberOrbitCinema",
       "channel_accent": "#a855f7",
       "universe": "cinema",
-      "language": "EN"
-    },
-    {
-      "id": "woNU0DtRwsQ",
-      "title": "How the $100B Real Estate Cartel Survived the Lawsuit (NAR, Zillow & CoStar Autopsy)",
-      "kind": "long",
-      "url": "https://youtu.be/woNU0DtRwsQ",
-      "thumb": "https://i.ytimg.com/vi/woNU0DtRwsQ/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/woNU0DtRwsQ/hqdefault.jpg",
-      "date": "2026-12-06",
-      "duration": "14:22",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "4LrUG_t1Yz4",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/4LrUG_t1Yz4",
-          "thumb": "https://i.ytimg.com/vi/4LrUG_t1Yz4/hqdefault.jpg",
-          "views": 0,
-          "likes": 0
-        }
-      ],
-      "views": 1,
-      "likes": 0,
-      "channel_slug": "margin_autopsy",
-      "channel_handle": "@MarginAutopsy4K",
-      "channel_name": "Margin Autopsy",
-      "channel_url": "https://www.youtube.com/@MarginAutopsy4K",
-      "channel_accent": "#ef4444",
-      "universe": "finance",
       "language": "EN"
     }
   ],
@@ -5926,7 +5949,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/EPfE4W6V4nE",
           "thumb": "https://i.ytimg.com/vi/EPfE4W6V4nE/hqdefault.jpg",
-          "views": 5,
+          "views": 6,
           "likes": 0
         }
       ],
@@ -5986,7 +6009,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/wKLPNJr4Obs",
           "thumb": "https://i.ytimg.com/vi/wKLPNJr4Obs/hqdefault.jpg",
-          "views": 20,
+          "views": 19,
           "likes": 0
         }
       ],
@@ -6050,7 +6073,7 @@
           "likes": 1
         }
       ],
-      "views": 18,
+      "views": 17,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6140,7 +6163,7 @@
           "likes": 2
         }
       ],
-      "views": 13,
+      "views": 12,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6273,6 +6296,22 @@
   ],
   "featured_shorts": [
     {
+      "id": "ag2VL_iMVdI",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/ag2VL_iMVdI",
+      "thumb": "https://i.ytimg.com/vi/ag2VL_iMVdI/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "Sparse MoE vs Dense Local LLMs: 4x Faster, One Catch",
+      "date": "2026-12-10",
+      "channel_handle": "@LocalStackAI",
+      "channel_name": "LocalStack AI",
+      "channel_url": "https://www.youtube.com/@LocalStackAI",
+      "channel_accent": "#6366f1",
+      "universe": "tech",
+      "language": "EN"
+    },
+    {
       "id": "FcmUWEQ-Svg",
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/FcmUWEQ-Svg",
@@ -6357,7 +6396,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/XqMBeSrA0PE",
       "thumb": "https://i.ytimg.com/vi/XqMBeSrA0PE/hqdefault.jpg",
-      "views": 280,
+      "views": 282,
       "likes": 5,
       "parent_title": "戲腔一開頭皮發麻！青鸞《梵音斷》孤燈雨夜琵琶斷腸｜國風戲腔",
       "date": "2026-12-09",
@@ -6451,7 +6490,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/AmemyD22CK8",
       "thumb": "https://i.ytimg.com/vi/AmemyD22CK8/hqdefault.jpg",
-      "views": 394,
+      "views": 393,
       "likes": 2,
       "parent_title": "深宵彌敦道霓虹雨夜中獨自落淚 《寂寞彌敦》 蘇晚 Su Wan",
       "date": "2026-12-08",
@@ -6541,20 +6580,6 @@
       "channel_accent": "#c084fc",
       "universe": "cinema",
       "language": "ZH"
-    },
-    {
-      "id": "pH7UZIUlJLg",
-      "label": "SpaceX Makes More From AI Compute Than Sta",
-      "url": "https://youtube.com/shorts/pH7UZIUlJLg",
-      "thumb": "https://i.ytimg.com/vi/pH7UZIUlJLg/hqdefault.jpg",
-      "parent_title": "SpaceX Makes More From AI Compute Than Starlink?",
-      "date": "2026-12-07",
-      "channel_handle": "@CyberAndOrbit",
-      "channel_name": "Cyber & Orbit",
-      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
-      "channel_accent": "#38bdf8",
-      "universe": "tech",
-      "language": "EN"
     }
   ]
 }
