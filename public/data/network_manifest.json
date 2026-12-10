@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T07:19:55Z",
+  "generated_at": "2026-12-10T08:19:56Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -285,7 +285,7 @@
               "likes": 2
             }
           ],
-          "views": 369,
+          "views": 371,
           "likes": 3
         },
         {
@@ -345,7 +345,7 @@
       "shorts_count": 44,
       "mega_count": 2,
       "total_releases": 60,
-      "channel_views": 5743,
+      "channel_views": 5796,
       "subscribers": 7,
       "hero_video": {
         "id": "yBMdCskvgaA",
@@ -363,7 +363,7 @@
             "label": "Short A",
             "url": "https://youtube.com/shorts/S0PTHVnYLMM",
             "thumb": "https://i.ytimg.com/vi/S0PTHVnYLMM/hqdefault.jpg",
-            "views": 36,
+            "views": 38,
             "likes": 1
           },
           {
@@ -379,7 +379,7 @@
             "label": "Short C",
             "url": "https://youtube.com/shorts/ORN_36e683Q",
             "thumb": "https://i.ytimg.com/vi/ORN_36e683Q/hqdefault.jpg",
-            "views": 29,
+            "views": 30,
             "likes": 0
           }
         ],
@@ -403,7 +403,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/S0PTHVnYLMM",
               "thumb": "https://i.ytimg.com/vi/S0PTHVnYLMM/hqdefault.jpg",
-              "views": 36,
+              "views": 38,
               "likes": 1
             },
             {
@@ -419,7 +419,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/ORN_36e683Q",
               "thumb": "https://i.ytimg.com/vi/ORN_36e683Q/hqdefault.jpg",
-              "views": 29,
+              "views": 30,
               "likes": 0
             }
           ],
@@ -933,7 +933,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/MDWpygScYr4",
               "thumb": "https://i.ytimg.com/vi/MDWpygScYr4/hqdefault.jpg",
-              "views": 257,
+              "views": 258,
               "likes": 7
             }
           ],
@@ -2322,7 +2322,7 @@
       "shorts_count": 8,
       "mega_count": 0,
       "total_releases": 16,
-      "channel_views": 941,
+      "channel_views": 956,
       "subscribers": 2,
       "hero_video": {
         "id": "aA8blZ8RIdE",
@@ -2340,7 +2340,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/IMJam6LV9D0",
             "thumb": "https://i.ytimg.com/vi/IMJam6LV9D0/hqdefault.jpg",
-            "views": 17,
+            "views": 18,
             "likes": 1
           }
         ],
@@ -2364,7 +2364,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/IMJam6LV9D0",
               "thumb": "https://i.ytimg.com/vi/IMJam6LV9D0/hqdefault.jpg",
-              "views": 17,
+              "views": 18,
               "likes": 1
             }
           ],
@@ -3635,7 +3635,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/-jhVQ3BN7vI",
               "thumb": "https://i.ytimg.com/vi/-jhVQ3BN7vI/hqdefault.jpg",
-              "views": 69,
+              "views": 70,
               "likes": 0
             }
           ],
@@ -4169,7 +4169,7 @@
       "shorts_count": 8,
       "mega_count": 0,
       "total_releases": 16,
-      "channel_views": 2095,
+      "channel_views": 2222,
       "subscribers": 2,
       "hero_video": {
         "id": "UY9Ct4teeNI",
@@ -4238,7 +4238,7 @@
               "likes": 6
             }
           ],
-          "views": 8,
+          "views": 7,
           "likes": 0
         },
         {
@@ -4691,7 +4691,7 @@
       "cadence_en": "Mon–Fri · 11:00 CT · Daily 4K Episode + 5-Ep Mega-Movies",
       "cadence_zh": "週一至週五 11:00 CT 日更 · 4K 仙俠正片 + 五集大電影",
       "total_releases": 60,
-      "channel_views": 5743,
+      "channel_views": 5796,
       "subscribers": 7,
       "top_video": {
         "id": "O-YQvmVYpFs",
@@ -4859,7 +4859,7 @@
           "likes": 2
         }
       ],
-      "views": 369,
+      "views": 371,
       "likes": 3,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -5278,7 +5278,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/IMJam6LV9D0",
           "thumb": "https://i.ytimg.com/vi/IMJam6LV9D0/hqdefault.jpg",
-          "views": 17,
+          "views": 18,
           "likes": 1
         }
       ],
@@ -5458,7 +5458,7 @@
           "label": "Short A",
           "url": "https://youtube.com/shorts/S0PTHVnYLMM",
           "thumb": "https://i.ytimg.com/vi/S0PTHVnYLMM/hqdefault.jpg",
-          "views": 36,
+          "views": 38,
           "likes": 1
         },
         {
@@ -5474,7 +5474,7 @@
           "label": "Short C",
           "url": "https://youtube.com/shorts/ORN_36e683Q",
           "thumb": "https://i.ytimg.com/vi/ORN_36e683Q/hqdefault.jpg",
-          "views": 29,
+          "views": 30,
           "likes": 0
         }
       ],
@@ -5679,7 +5679,7 @@
           "likes": 6
         }
       ],
-      "views": 8,
+      "views": 7,
       "likes": 0,
       "channel_slug": "blackbox_files",
       "channel_handle": "@BlackBoxFiles4K",
@@ -6348,7 +6348,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/IMJam6LV9D0",
       "thumb": "https://i.ytimg.com/vi/IMJam6LV9D0/hqdefault.jpg",
-      "views": 17,
+      "views": 18,
       "likes": 1,
       "parent_title": "GGUF Q4_K_M vs Q6_K vs Q8_0 vs FP8: Stop Ruining Local LLMs",
       "date": "2026-12-08",
@@ -6444,7 +6444,7 @@
       "label": "Short A",
       "url": "https://youtube.com/shorts/S0PTHVnYLMM",
       "thumb": "https://i.ytimg.com/vi/S0PTHVnYLMM/hqdefault.jpg",
-      "views": 36,
+      "views": 38,
       "likes": 1,
       "parent_title": "紫金帝桥护法嘲笑三印剑修？林玄助清寒小雪晋升九星双帝，率三界联军决战星海古帝破九星轮！｜《凡尘断剑录》【第14集】4K",
       "date": "2026-12-07",
@@ -6476,7 +6476,7 @@
       "label": "Short C",
       "url": "https://youtube.com/shorts/ORN_36e683Q",
       "thumb": "https://i.ytimg.com/vi/ORN_36e683Q/hqdefault.jpg",
-      "views": 29,
+      "views": 30,
       "likes": 0,
       "parent_title": "紫金帝桥护法嘲笑三印剑修？林玄助清寒小雪晋升九星双帝，率三界联军决战星海古帝破九星轮！｜《凡尘断剑录》【第14集】4K",
       "date": "2026-12-07",
