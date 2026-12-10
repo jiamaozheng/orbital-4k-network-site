@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T02:19:53Z",
+  "generated_at": "2026-12-10T03:19:54Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -164,7 +164,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/NSu6kGCiYao",
               "thumb": "https://i.ytimg.com/vi/NSu6kGCiYao/hqdefault.jpg",
-              "views": 250,
+              "views": 251,
               "likes": 0
             },
             {
@@ -184,7 +184,7 @@
               "likes": 0
             }
           ],
-          "views": 259,
+          "views": 263,
           "likes": 0
         },
         {
@@ -379,7 +379,7 @@
             "label": "Short C",
             "url": "https://youtube.com/shorts/ORN_36e683Q",
             "thumb": "https://i.ytimg.com/vi/ORN_36e683Q/hqdefault.jpg",
-            "views": 28,
+            "views": 29,
             "likes": 0
           }
         ],
@@ -419,7 +419,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/ORN_36e683Q",
               "thumb": "https://i.ytimg.com/vi/ORN_36e683Q/hqdefault.jpg",
-              "views": 28,
+              "views": 29,
               "likes": 0
             }
           ],
@@ -680,7 +680,7 @@
               "likes": 5
             }
           ],
-          "views": 62,
+          "views": 63,
           "likes": 2
         },
         {
@@ -800,7 +800,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/wKM0W8buGEc",
               "thumb": "https://i.ytimg.com/vi/wKM0W8buGEc/hqdefault.jpg",
-              "views": 181,
+              "views": 182,
               "likes": 3
             },
             {
@@ -3754,7 +3754,7 @@
               "likes": 0
             }
           ],
-          "views": 34,
+          "views": 35,
           "likes": 0
         },
         {
@@ -3846,7 +3846,7 @@
               "likes": 0
             }
           ],
-          "views": 60,
+          "views": 61,
           "likes": 1
         },
         {
@@ -4902,6 +4902,53 @@
       "rank": 4
     },
     {
+      "id": "uJGPRPH7pM8",
+      "title": "2 Ships Breach Enceladus's Ice Crust to Wake 10,000 Androids | Enceladus Ice Vault (4K Movie)",
+      "kind": "long",
+      "url": "https://youtu.be/uJGPRPH7pM8",
+      "thumb": "https://i.ytimg.com/vi/uJGPRPH7pM8/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/uJGPRPH7pM8/hqdefault.jpg",
+      "date": "2026-12-06",
+      "duration": "16:32",
+      "badge": "Ep 05 · 4K Feature",
+      "shorts": [
+        {
+          "id": "NSu6kGCiYao",
+          "label": "Short A",
+          "url": "https://youtube.com/shorts/NSu6kGCiYao",
+          "thumb": "https://i.ytimg.com/vi/NSu6kGCiYao/hqdefault.jpg",
+          "views": 251,
+          "likes": 0
+        },
+        {
+          "id": "YuJh2XGDSn4",
+          "label": "Short B",
+          "url": "https://youtube.com/shorts/YuJh2XGDSn4",
+          "thumb": "https://i.ytimg.com/vi/YuJh2XGDSn4/hqdefault.jpg",
+          "views": 44,
+          "likes": 0
+        },
+        {
+          "id": "3wcjvE8qUU8",
+          "label": "Short C",
+          "url": "https://youtube.com/shorts/3wcjvE8qUU8",
+          "thumb": "https://i.ytimg.com/vi/3wcjvE8qUU8/hqdefault.jpg",
+          "views": 20,
+          "likes": 0
+        }
+      ],
+      "views": 263,
+      "likes": 0,
+      "channel_slug": "scifi_cinema",
+      "channel_handle": "@CyberOrbitCinema",
+      "channel_name": "Cyber & Orbit Cinema",
+      "channel_url": "https://www.youtube.com/@CyberOrbitCinema",
+      "channel_accent": "#a855f7",
+      "universe": "cinema",
+      "language": "EN",
+      "rank": 5
+    },
+    {
       "id": "tBtC_3DmX7g",
       "title": "人類曾差點滅絕只剩1280人？DNA驚現「未知幽靈人種」與第2號染色體神秘焊接，揭開人類大腦暴漲3倍真相！",
       "kind": "long",
@@ -4930,53 +4977,6 @@
       "channel_accent": "#06b6d4",
       "universe": "science",
       "language": "ZH",
-      "rank": 5
-    },
-    {
-      "id": "uJGPRPH7pM8",
-      "title": "2 Ships Breach Enceladus's Ice Crust to Wake 10,000 Androids | Enceladus Ice Vault (4K Movie)",
-      "kind": "long",
-      "url": "https://youtu.be/uJGPRPH7pM8",
-      "thumb": "https://i.ytimg.com/vi/uJGPRPH7pM8/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/uJGPRPH7pM8/hqdefault.jpg",
-      "date": "2026-12-06",
-      "duration": "16:32",
-      "badge": "Ep 05 · 4K Feature",
-      "shorts": [
-        {
-          "id": "NSu6kGCiYao",
-          "label": "Short A",
-          "url": "https://youtube.com/shorts/NSu6kGCiYao",
-          "thumb": "https://i.ytimg.com/vi/NSu6kGCiYao/hqdefault.jpg",
-          "views": 250,
-          "likes": 0
-        },
-        {
-          "id": "YuJh2XGDSn4",
-          "label": "Short B",
-          "url": "https://youtube.com/shorts/YuJh2XGDSn4",
-          "thumb": "https://i.ytimg.com/vi/YuJh2XGDSn4/hqdefault.jpg",
-          "views": 44,
-          "likes": 0
-        },
-        {
-          "id": "3wcjvE8qUU8",
-          "label": "Short C",
-          "url": "https://youtube.com/shorts/3wcjvE8qUU8",
-          "thumb": "https://i.ytimg.com/vi/3wcjvE8qUU8/hqdefault.jpg",
-          "views": 20,
-          "likes": 0
-        }
-      ],
-      "views": 259,
-      "likes": 0,
-      "channel_slug": "scifi_cinema",
-      "channel_handle": "@CyberOrbitCinema",
-      "channel_name": "Cyber & Orbit Cinema",
-      "channel_url": "https://www.youtube.com/@CyberOrbitCinema",
-      "channel_accent": "#a855f7",
-      "universe": "cinema",
-      "language": "EN",
       "rank": 6
     }
   ],
@@ -5474,7 +5474,7 @@
           "label": "Short C",
           "url": "https://youtube.com/shorts/ORN_36e683Q",
           "thumb": "https://i.ytimg.com/vi/ORN_36e683Q/hqdefault.jpg",
-          "views": 28,
+          "views": 29,
           "likes": 0
         }
       ],
@@ -5735,7 +5735,7 @@
           "label": "Short A",
           "url": "https://youtube.com/shorts/NSu6kGCiYao",
           "thumb": "https://i.ytimg.com/vi/NSu6kGCiYao/hqdefault.jpg",
-          "views": 250,
+          "views": 251,
           "likes": 0
         },
         {
@@ -5755,7 +5755,7 @@
           "likes": 0
         }
       ],
-      "views": 259,
+      "views": 263,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -5967,7 +5967,7 @@
           "likes": 0
         }
       ],
-      "views": 34,
+      "views": 35,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6027,7 +6027,7 @@
           "likes": 1
         }
       ],
-      "views": 17,
+      "views": 16,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6117,7 +6117,7 @@
           "likes": 2
         }
       ],
-      "views": 10,
+      "views": 12,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6476,7 +6476,7 @@
       "label": "Short C",
       "url": "https://youtube.com/shorts/ORN_36e683Q",
       "thumb": "https://i.ytimg.com/vi/ORN_36e683Q/hqdefault.jpg",
-      "views": 28,
+      "views": 29,
       "likes": 0,
       "parent_title": "紫金帝桥护法嘲笑三印剑修？林玄助清寒小雪晋升九星双帝，率三界联军决战星海古帝破九星轮！｜《凡尘断剑录》【第14集】4K",
       "date": "2026-12-07",
