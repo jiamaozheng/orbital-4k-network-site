@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T07:43:49Z",
+  "generated_at": "2026-12-11T08:13:53Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 219,
-    "shorts": 273,
-    "mega_movies_and_mixes": 14,
-    "total_public_releases": 492,
+    "long_videos": 220,
+    "shorts": 274,
+    "mega_movies_and_mixes": 15,
+    "total_public_releases": 494,
     "universes": 5,
     "languages": [
       "English",
@@ -184,7 +184,7 @@
               "likes": 0
             }
           ],
-          "views": 275,
+          "views": 276,
           "likes": 0
         },
         {
@@ -3359,36 +3359,59 @@
         "古詩搖滾",
         "1小時歌單"
       ],
-      "long_count": 58,
-      "shorts_count": 58,
-      "mega_count": 11,
-      "total_releases": 116,
+      "long_count": 59,
+      "shorts_count": 59,
+      "mega_count": 12,
+      "total_releases": 118,
       "channel_views": 12391,
-      "subscribers": 11,
+      "subscribers": 12,
       "hero_video": {
-        "id": "IAOkf31OeKk",
-        "title": "深夜維港燈火下的雨中告別 《星光舊愛》 蘇晚 × 陸辰",
-        "kind": "long",
-        "url": "https://youtu.be/IAOkf31OeKk",
-        "thumb": "https://i.ytimg.com/vi/IAOkf31OeKk/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/IAOkf31OeKk/hqdefault.jpg",
-        "date": "2026-12-10",
-        "duration": "3:02",
-        "badge": "蘇晚 × 陸辰",
+        "id": "Tk9onqvDRqs",
+        "title": "【深夜港風粵語歌單 Vol.3 · 4K無損連播】前奏一響夢回90年代香港雨夜🌧️ 《雨夜重逢》《月色同行》8首獨唱×對唱｜讀書工作深夜陪伴BGM",
+        "kind": "mega",
+        "url": "https://youtu.be/Tk9onqvDRqs",
+        "thumb": "https://i.ytimg.com/vi/Tk9onqvDRqs/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/Tk9onqvDRqs/hqdefault.jpg",
+        "date": "2026-12-11",
+        "duration": "8 Tracks",
+        "badge": "8-Track Album",
         "shorts": [
           {
-            "id": "FcmUWEQ-Svg",
-            "label": "Chorus Short",
-            "url": "https://youtube.com/shorts/FcmUWEQ-Svg",
-            "thumb": "https://i.ytimg.com/vi/FcmUWEQ-Svg/hqdefault.jpg",
-            "views": 162,
+            "id": "CI83P32fvTM",
+            "label": "Short",
+            "url": "https://youtube.com/shorts/CI83P32fvTM",
+            "thumb": "https://i.ytimg.com/vi/CI83P32fvTM/hqdefault.jpg",
+            "views": 4,
             "likes": 0
           }
         ],
-        "views": 1,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "Tk9onqvDRqs",
+          "title": "【深夜港風粵語歌單 Vol.3 · 4K無損連播】前奏一響夢回90年代香港雨夜🌧️ 《雨夜重逢》《月色同行》8首獨唱×對唱｜讀書工作深夜陪伴BGM",
+          "kind": "mega",
+          "url": "https://youtu.be/Tk9onqvDRqs",
+          "thumb": "https://i.ytimg.com/vi/Tk9onqvDRqs/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/Tk9onqvDRqs/hqdefault.jpg",
+          "date": "2026-12-11",
+          "duration": "8 Tracks",
+          "badge": "8-Track Album",
+          "shorts": [
+            {
+              "id": "CI83P32fvTM",
+              "label": "Short",
+              "url": "https://youtube.com/shorts/CI83P32fvTM",
+              "thumb": "https://i.ytimg.com/vi/CI83P32fvTM/hqdefault.jpg",
+              "views": 4,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "IAOkf31OeKk",
           "title": "深夜維港燈火下的雨中告別 《星光舊愛》 蘇晚 × 陸辰",
@@ -3405,7 +3428,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/FcmUWEQ-Svg",
               "thumb": "https://i.ytimg.com/vi/FcmUWEQ-Svg/hqdefault.jpg",
-              "views": 162,
+              "views": 161,
               "likes": 0
             }
           ],
@@ -3915,31 +3938,8 @@
               "likes": 0
             }
           ],
-          "views": 62,
+          "views": 61,
           "likes": 1
-        },
-        {
-          "id": "N009wRdkJHQ",
-          "title": "90年代港風情歌天花板！失落銅鑼灣雨夜的破碎感【蘇晚 Su Wan】《痴心錯付》『幾多深情換來孤單背影，轉身之後眼淚濕透霓虹』【4K動態歌詞MV】",
-          "kind": "long",
-          "url": "https://youtu.be/N009wRdkJHQ",
-          "thumb": "https://i.ytimg.com/vi/N009wRdkJHQ/maxresdefault.jpg",
-          "thumb_fallback": "https://i.ytimg.com/vi/N009wRdkJHQ/hqdefault.jpg",
-          "date": "2026-11-30",
-          "duration": "3:03",
-          "badge": "蘇晚 Su Wan",
-          "shorts": [
-            {
-              "id": "vR8ErynkUH4",
-              "label": "Chorus Short",
-              "url": "https://youtube.com/shorts/vR8ErynkUH4",
-              "thumb": "https://i.ytimg.com/vi/vR8ErynkUH4/hqdefault.jpg",
-              "views": 96,
-              "likes": 1
-            }
-          ],
-          "views": 3,
-          "likes": 0
         }
       ]
     },
@@ -4395,7 +4395,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/iosJ6WHrkRI",
               "thumb": "https://i.ytimg.com/vi/iosJ6WHrkRI/hqdefault.jpg",
-              "views": 920,
+              "views": 922,
               "likes": 11
             }
           ],
@@ -4717,9 +4717,9 @@
       "pitch_zh": "固定歌手宇宙打造 90 年代港風粵語、絕美國風戲腔與古詩搖滾 4K 動態歌詞 MV，週末推出 1 小時無間斷金曲。",
       "cadence_en": "Mon–Fri 1 Rotating 4K MV/Day · Sat Cantonese 1-Hr · Sun Guofeng 1-Hr",
       "cadence_zh": "週一至五每日 1 支輪播 4K MV · 週六粵語 1 小時 · 週日國風 1 小時",
-      "total_releases": 116,
+      "total_releases": 118,
       "channel_views": 12391,
-      "subscribers": 11,
+      "subscribers": 12,
       "top_video": {
         "id": "2F1lAphB5oo",
         "title": "【國風戲腔×古詩搖滾 Vol.2 · 4K無損連播】戲腔一開頭皮發麻🔥 《定風波》《蘭舟夜》8首千古名篇超燃串燒｜開車讀書高燃BGM",
@@ -5006,7 +5006,7 @@
           "likes": 0
         }
       ],
-      "views": 275,
+      "views": 276,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -5091,7 +5091,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/iosJ6WHrkRI",
       "thumb": "https://i.ytimg.com/vi/iosJ6WHrkRI/hqdefault.jpg",
-      "views": 920,
+      "views": 922,
       "likes": 11,
       "parent_title": "F-16戰機升空攔截「幽靈航班」！機長離奇失蹤、全機121人沉睡，太陽神522號黑匣揭開空服員最後14分鐘！",
       "date": "2026-11-28",
@@ -5160,6 +5160,36 @@
     }
   ],
   "featured_videos": [
+    {
+      "id": "Tk9onqvDRqs",
+      "title": "【深夜港風粵語歌單 Vol.3 · 4K無損連播】前奏一響夢回90年代香港雨夜🌧️ 《雨夜重逢》《月色同行》8首獨唱×對唱｜讀書工作深夜陪伴BGM",
+      "kind": "mega",
+      "url": "https://youtu.be/Tk9onqvDRqs",
+      "thumb": "https://i.ytimg.com/vi/Tk9onqvDRqs/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/Tk9onqvDRqs/hqdefault.jpg",
+      "date": "2026-12-11",
+      "duration": "8 Tracks",
+      "badge": "8-Track Album",
+      "shorts": [
+        {
+          "id": "CI83P32fvTM",
+          "label": "Short",
+          "url": "https://youtube.com/shorts/CI83P32fvTM",
+          "thumb": "https://i.ytimg.com/vi/CI83P32fvTM/hqdefault.jpg",
+          "views": 4,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "star_isle_music",
+      "channel_handle": "@StarIsleMusic4K",
+      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
+      "channel_accent": "#f59e0b",
+      "universe": "music",
+      "language": "ZH"
+    },
     {
       "id": "O4lE-ionl0E",
       "title": "Sparse MoE vs Dense Local LLMs: 4x Faster, One Catch",
@@ -5236,7 +5266,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/FcmUWEQ-Svg",
           "thumb": "https://i.ytimg.com/vi/FcmUWEQ-Svg/hqdefault.jpg",
-          "views": 162,
+          "views": 161,
           "likes": 0
         }
       ],
@@ -5540,36 +5570,6 @@
       "channel_accent": "#14b8a6",
       "universe": "science",
       "language": "EN"
-    },
-    {
-      "id": "TttMv-HM1zA",
-      "title": "深宵彌敦道霓虹雨夜中獨自落淚 《寂寞彌敦》 蘇晚 Su Wan",
-      "kind": "long",
-      "url": "https://youtu.be/TttMv-HM1zA",
-      "thumb": "https://i.ytimg.com/vi/TttMv-HM1zA/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/TttMv-HM1zA/hqdefault.jpg",
-      "date": "2026-12-08",
-      "duration": "2:58",
-      "badge": "蘇晚 Su Wan",
-      "shorts": [
-        {
-          "id": "AmemyD22CK8",
-          "label": "Chorus Short",
-          "url": "https://youtube.com/shorts/AmemyD22CK8",
-          "thumb": "https://i.ytimg.com/vi/AmemyD22CK8/hqdefault.jpg",
-          "views": 399,
-          "likes": 2
-        }
-      ],
-      "views": 5,
-      "likes": 0,
-      "channel_slug": "star_isle_music",
-      "channel_handle": "@StarIsleMusic4K",
-      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
-      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
-      "channel_accent": "#f59e0b",
-      "universe": "music",
-      "language": "ZH"
     },
     {
       "id": "Nco32HeHGHY",
@@ -5881,6 +5881,36 @@
   ],
   "featured_megas": [
     {
+      "id": "Tk9onqvDRqs",
+      "title": "【深夜港風粵語歌單 Vol.3 · 4K無損連播】前奏一響夢回90年代香港雨夜🌧️ 《雨夜重逢》《月色同行》8首獨唱×對唱｜讀書工作深夜陪伴BGM",
+      "kind": "mega",
+      "url": "https://youtu.be/Tk9onqvDRqs",
+      "thumb": "https://i.ytimg.com/vi/Tk9onqvDRqs/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/Tk9onqvDRqs/hqdefault.jpg",
+      "date": "2026-12-11",
+      "duration": "8 Tracks",
+      "badge": "8-Track Album",
+      "shorts": [
+        {
+          "id": "CI83P32fvTM",
+          "label": "Short",
+          "url": "https://youtube.com/shorts/CI83P32fvTM",
+          "thumb": "https://i.ytimg.com/vi/CI83P32fvTM/hqdefault.jpg",
+          "views": 4,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "star_isle_music",
+      "channel_handle": "@StarIsleMusic4K",
+      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
+      "channel_accent": "#f59e0b",
+      "universe": "music",
+      "language": "ZH"
+    },
+    {
       "id": "C99MBFkuqe0",
       "title": "Vol.1 Full 121-Min 4K Sci-Fi Anthology | Space, Orbit & Autonomous AI (Ep01-Ep05)",
       "kind": "mega",
@@ -6110,7 +6140,7 @@
           "likes": 0
         }
       ],
-      "views": 67,
+      "views": 66,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6303,6 +6333,22 @@
   ],
   "featured_shorts": [
     {
+      "id": "CI83P32fvTM",
+      "label": "Short",
+      "url": "https://youtube.com/shorts/CI83P32fvTM",
+      "thumb": "https://i.ytimg.com/vi/CI83P32fvTM/hqdefault.jpg",
+      "views": 4,
+      "likes": 0,
+      "parent_title": "【深夜港風粵語歌單 Vol.3 · 4K無損連播】前奏一響夢回90年代香港雨夜🌧️ 《雨夜重逢》《月色同行》8首獨唱×對唱｜讀書工作深夜陪伴BGM",
+      "date": "2026-12-11",
+      "channel_handle": "@StarIsleMusic4K",
+      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
+      "channel_accent": "#f59e0b",
+      "universe": "music",
+      "language": "ZH"
+    },
+    {
       "id": "ag2VL_iMVdI",
       "label": "4K Short",
       "url": "https://youtube.com/shorts/ag2VL_iMVdI",
@@ -6339,7 +6385,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/FcmUWEQ-Svg",
       "thumb": "https://i.ytimg.com/vi/FcmUWEQ-Svg/hqdefault.jpg",
-      "views": 162,
+      "views": 161,
       "likes": 0,
       "parent_title": "深夜維港燈火下的雨中告別 《星光舊愛》 蘇晚 × 陸辰",
       "date": "2026-12-10",
@@ -6563,22 +6609,6 @@
       "thumb": "https://i.ytimg.com/vi/S0PTHVnYLMM/hqdefault.jpg",
       "views": 41,
       "likes": 1,
-      "parent_title": "紫金帝桥护法嘲笑三印剑修？林玄助清寒小雪晋升九星双帝，率三界联军决战星海古帝破九星轮！｜《凡尘断剑录》【第14集】4K",
-      "date": "2026-12-07",
-      "channel_handle": "@ImmortalCinema4K",
-      "channel_name": "万剑仙侠剧场 · Immortal Cinema 4K",
-      "channel_url": "https://www.youtube.com/@ImmortalCinema4K",
-      "channel_accent": "#c084fc",
-      "universe": "cinema",
-      "language": "ZH"
-    },
-    {
-      "id": "cfyS9mFA7yI",
-      "label": "Short B",
-      "url": "https://youtube.com/shorts/cfyS9mFA7yI",
-      "thumb": "https://i.ytimg.com/vi/cfyS9mFA7yI/hqdefault.jpg",
-      "views": 208,
-      "likes": 2,
       "parent_title": "紫金帝桥护法嘲笑三印剑修？林玄助清寒小雪晋升九星双帝，率三界联军决战星海古帝破九星轮！｜《凡尘断剑录》【第14集】4K",
       "date": "2026-12-07",
       "channel_handle": "@ImmortalCinema4K",
