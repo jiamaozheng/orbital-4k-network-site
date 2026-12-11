@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T12:42:45Z",
+  "generated_at": "2026-12-11T13:41:20Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 220,
-    "shorts": 274,
+    "long_videos": 221,
+    "shorts": 275,
     "mega_movies_and_mixes": 15,
-    "total_public_releases": 494,
+    "total_public_releases": 496,
     "universes": 5,
     "languages": [
       "English",
@@ -450,7 +450,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/2PoEB6IJy_U",
               "thumb": "https://i.ytimg.com/vi/2PoEB6IJy_U/hqdefault.jpg",
-              "views": 228,
+              "views": 229,
               "likes": 0
             },
             {
@@ -680,7 +680,7 @@
               "likes": 5
             }
           ],
-          "views": 68,
+          "views": 70,
           "likes": 2
         },
         {
@@ -1024,7 +1024,7 @@
         "duration": "14:14",
         "badge": "4K Release",
         "shorts": [],
-        "views": 12,
+        "views": 14,
         "likes": 0
       },
       "videos": [
@@ -1039,7 +1039,7 @@
           "duration": "14:14",
           "badge": "4K Release",
           "shorts": [],
-          "views": 12,
+          "views": 14,
           "likes": 0
         },
         {
@@ -2053,29 +2053,29 @@
         "4% Rule",
         "Personal Finance"
       ],
-      "long_count": 9,
-      "shorts_count": 9,
+      "long_count": 10,
+      "shorts_count": 10,
       "mega_count": 0,
-      "total_releases": 18,
+      "total_releases": 20,
       "channel_views": 182,
       "subscribers": 3,
       "hero_video": {
-        "id": "MOUOaCG6qyg",
-        "title": "Retire at 60 on $500K? The 5-Year Bridge & ACA Tax Math",
+        "id": "rFmf0c2UXfs",
+        "title": "Living on $300,000 + Social Security? SCHD, SPYI & JEPQ Math",
         "kind": "long",
-        "url": "https://youtu.be/MOUOaCG6qyg",
-        "thumb": "https://i.ytimg.com/vi/MOUOaCG6qyg/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/MOUOaCG6qyg/hqdefault.jpg",
-        "date": "2026-12-09",
-        "duration": "12:14",
+        "url": "https://youtu.be/rFmf0c2UXfs",
+        "thumb": "https://i.ytimg.com/vi/rFmf0c2UXfs/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/rFmf0c2UXfs/hqdefault.jpg",
+        "date": "2026-12-11",
+        "duration": "11:18",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "KptGmc1spTU",
+            "id": "exeeC5nCjpc",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/KptGmc1spTU",
-            "thumb": "https://i.ytimg.com/vi/KptGmc1spTU/hqdefault.jpg",
-            "views": 6,
+            "url": "https://youtube.com/shorts/exeeC5nCjpc",
+            "thumb": "https://i.ytimg.com/vi/exeeC5nCjpc/hqdefault.jpg",
+            "views": 0,
             "likes": 0
           }
         ],
@@ -2083,6 +2083,29 @@
         "likes": 0
       },
       "videos": [
+        {
+          "id": "rFmf0c2UXfs",
+          "title": "Living on $300,000 + Social Security? SCHD, SPYI & JEPQ Math",
+          "kind": "long",
+          "url": "https://youtu.be/rFmf0c2UXfs",
+          "thumb": "https://i.ytimg.com/vi/rFmf0c2UXfs/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/rFmf0c2UXfs/hqdefault.jpg",
+          "date": "2026-12-11",
+          "duration": "11:18",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "exeeC5nCjpc",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/exeeC5nCjpc",
+              "thumb": "https://i.ytimg.com/vi/exeeC5nCjpc/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "MOUOaCG6qyg",
           "title": "Retire at 60 on $500K? The 5-Year Bridge & ACA Tax Math",
@@ -2340,7 +2363,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/ag2VL_iMVdI",
             "thumb": "https://i.ytimg.com/vi/ag2VL_iMVdI/hqdefault.jpg",
-            "views": 20,
+            "views": 21,
             "likes": 0
           }
         ],
@@ -2364,7 +2387,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/ag2VL_iMVdI",
               "thumb": "https://i.ytimg.com/vi/ag2VL_iMVdI/hqdefault.jpg",
-              "views": 20,
+              "views": 21,
               "likes": 0
             }
           ],
@@ -2898,7 +2921,7 @@
               "likes": 1
             }
           ],
-          "views": 7,
+          "views": 9,
           "likes": 0
         },
         {
@@ -3428,7 +3451,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/FcmUWEQ-Svg",
               "thumb": "https://i.ytimg.com/vi/FcmUWEQ-Svg/hqdefault.jpg",
-              "views": 164,
+              "views": 175,
               "likes": 0
             }
           ],
@@ -3616,7 +3639,7 @@
               "likes": 0
             }
           ],
-          "views": 22,
+          "views": 24,
           "likes": 0
         },
         {
@@ -3704,7 +3727,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/SuZs5fAVTww",
               "thumb": "https://i.ytimg.com/vi/SuZs5fAVTww/hqdefault.jpg",
-              "views": 98,
+              "views": 99,
               "likes": 2
             }
           ],
@@ -3912,7 +3935,7 @@
               "url": "https://youtube.com/shorts/jjFj3mNbv_U",
               "thumb": "https://i.ytimg.com/vi/jjFj3mNbv_U/hqdefault.jpg",
               "views": 168,
-              "likes": 3
+              "likes": 4
             }
           ],
           "views": 6,
@@ -4042,7 +4065,7 @@
               "likes": 0
             }
           ],
-          "views": 3,
+          "views": 4,
           "likes": 0
         },
         {
@@ -5191,6 +5214,36 @@
       "language": "ZH"
     },
     {
+      "id": "rFmf0c2UXfs",
+      "title": "Living on $300,000 + Social Security? SCHD, SPYI & JEPQ Math",
+      "kind": "long",
+      "url": "https://youtu.be/rFmf0c2UXfs",
+      "thumb": "https://i.ytimg.com/vi/rFmf0c2UXfs/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/rFmf0c2UXfs/hqdefault.jpg",
+      "date": "2026-12-11",
+      "duration": "11:18",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "exeeC5nCjpc",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/exeeC5nCjpc",
+          "thumb": "https://i.ytimg.com/vi/exeeC5nCjpc/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "clearyield_math",
+      "channel_handle": "@ClearYieldMath",
+      "channel_name": "ClearYield Retirement",
+      "channel_url": "https://www.youtube.com/@ClearYieldMath",
+      "channel_accent": "#10b981",
+      "universe": "finance",
+      "language": "EN"
+    },
+    {
       "id": "O4lE-ionl0E",
       "title": "Sparse MoE vs Dense Local LLMs: 4x Faster, One Catch",
       "kind": "long",
@@ -5206,7 +5259,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/ag2VL_iMVdI",
           "thumb": "https://i.ytimg.com/vi/ag2VL_iMVdI/hqdefault.jpg",
-          "views": 20,
+          "views": 21,
           "likes": 0
         }
       ],
@@ -5266,7 +5319,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/FcmUWEQ-Svg",
           "thumb": "https://i.ytimg.com/vi/FcmUWEQ-Svg/hqdefault.jpg",
-          "views": 164,
+          "views": 175,
           "likes": 0
         }
       ],
@@ -5471,7 +5524,7 @@
       "duration": "14:14",
       "badge": "4K Release",
       "shorts": [],
-      "views": 12,
+      "views": 14,
       "likes": 0,
       "channel_slug": "cyber_orbit",
       "channel_handle": "@CyberAndOrbit",
@@ -5591,7 +5644,7 @@
           "likes": 0
         }
       ],
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "channel_slug": "mystery_files",
       "channel_handle": "@SingularityFiles4K",
@@ -5847,36 +5900,6 @@
       "channel_accent": "#64748b",
       "universe": "science",
       "language": "ZH"
-    },
-    {
-      "id": "C99MBFkuqe0",
-      "title": "Vol.1 Full 121-Min 4K Sci-Fi Anthology | Space, Orbit & Autonomous AI (Ep01-Ep05)",
-      "kind": "mega",
-      "url": "https://youtu.be/C99MBFkuqe0",
-      "thumb": "https://i.ytimg.com/vi/C99MBFkuqe0/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/C99MBFkuqe0/hqdefault.jpg",
-      "date": "2026-12-06",
-      "duration": "121m",
-      "badge": "5-Ep Mega-Movie",
-      "shorts": [
-        {
-          "id": "OwP1crykDKI",
-          "label": "Mega Short",
-          "url": "https://youtube.com/shorts/OwP1crykDKI",
-          "thumb": "https://i.ytimg.com/vi/OwP1crykDKI/hqdefault.jpg",
-          "views": 30,
-          "likes": 0
-        }
-      ],
-      "views": 16,
-      "likes": 0,
-      "channel_slug": "scifi_cinema",
-      "channel_handle": "@CyberOrbitCinema",
-      "channel_name": "Cyber & Orbit Cinema",
-      "channel_url": "https://www.youtube.com/@CyberOrbitCinema",
-      "channel_accent": "#a855f7",
-      "universe": "cinema",
-      "language": "EN"
     }
   ],
   "featured_megas": [
@@ -5990,7 +6013,7 @@
           "likes": 0
         }
       ],
-      "views": 22,
+      "views": 24,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6110,7 +6133,7 @@
           "likes": 1
         }
       ],
-      "views": 23,
+      "views": 24,
       "likes": 1,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6333,6 +6356,22 @@
   ],
   "featured_shorts": [
     {
+      "id": "exeeC5nCjpc",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/exeeC5nCjpc",
+      "thumb": "https://i.ytimg.com/vi/exeeC5nCjpc/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "Living on $300,000 + Social Security? SCHD, SPYI & JEPQ Math",
+      "date": "2026-12-11",
+      "channel_handle": "@ClearYieldMath",
+      "channel_name": "ClearYield Retirement",
+      "channel_url": "https://www.youtube.com/@ClearYieldMath",
+      "channel_accent": "#10b981",
+      "universe": "finance",
+      "language": "EN"
+    },
+    {
       "id": "CI83P32fvTM",
       "label": "Short",
       "url": "https://youtube.com/shorts/CI83P32fvTM",
@@ -6353,7 +6392,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/ag2VL_iMVdI",
       "thumb": "https://i.ytimg.com/vi/ag2VL_iMVdI/hqdefault.jpg",
-      "views": 20,
+      "views": 21,
       "likes": 0,
       "parent_title": "Sparse MoE vs Dense Local LLMs: 4x Faster, One Catch",
       "date": "2026-12-10",
@@ -6385,7 +6424,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/FcmUWEQ-Svg",
       "thumb": "https://i.ytimg.com/vi/FcmUWEQ-Svg/hqdefault.jpg",
-      "views": 164,
+      "views": 175,
       "likes": 0,
       "parent_title": "深夜維港燈火下的雨中告別 《星光舊愛》 蘇晚 × 陸辰",
       "date": "2026-12-10",
@@ -6601,22 +6640,6 @@
       "channel_accent": "#f59e0b",
       "universe": "science",
       "language": "EN"
-    },
-    {
-      "id": "S0PTHVnYLMM",
-      "label": "Short A",
-      "url": "https://youtube.com/shorts/S0PTHVnYLMM",
-      "thumb": "https://i.ytimg.com/vi/S0PTHVnYLMM/hqdefault.jpg",
-      "views": 41,
-      "likes": 1,
-      "parent_title": "紫金帝桥护法嘲笑三印剑修？林玄助清寒小雪晋升九星双帝，率三界联军决战星海古帝破九星轮！｜《凡尘断剑录》【第14集】4K",
-      "date": "2026-12-07",
-      "channel_handle": "@ImmortalCinema4K",
-      "channel_name": "万剑仙侠剧场 · Immortal Cinema 4K",
-      "channel_url": "https://www.youtube.com/@ImmortalCinema4K",
-      "channel_accent": "#c084fc",
-      "universe": "cinema",
-      "language": "ZH"
     }
   ]
 }
