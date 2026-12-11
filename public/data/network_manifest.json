@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T10:42:44Z",
+  "generated_at": "2026-12-11T11:42:44Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -285,7 +285,7 @@
               "likes": 2
             }
           ],
-          "views": 390,
+          "views": 397,
           "likes": 4
         },
         {
@@ -371,7 +371,7 @@
             "label": "Short B",
             "url": "https://youtube.com/shorts/cfyS9mFA7yI",
             "thumb": "https://i.ytimg.com/vi/cfyS9mFA7yI/hqdefault.jpg",
-            "views": 208,
+            "views": 209,
             "likes": 2
           },
           {
@@ -411,7 +411,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/cfyS9mFA7yI",
               "thumb": "https://i.ytimg.com/vi/cfyS9mFA7yI/hqdefault.jpg",
-              "views": 208,
+              "views": 209,
               "likes": 2
             },
             {
@@ -450,7 +450,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/2PoEB6IJy_U",
               "thumb": "https://i.ytimg.com/vi/2PoEB6IJy_U/hqdefault.jpg",
-              "views": 227,
+              "views": 228,
               "likes": 0
             },
             {
@@ -2340,7 +2340,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/ag2VL_iMVdI",
             "thumb": "https://i.ytimg.com/vi/ag2VL_iMVdI/hqdefault.jpg",
-            "views": 20,
+            "views": 21,
             "likes": 0
           }
         ],
@@ -2364,7 +2364,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/ag2VL_iMVdI",
               "thumb": "https://i.ytimg.com/vi/ag2VL_iMVdI/hqdefault.jpg",
-              "views": 20,
+              "views": 21,
               "likes": 0
             }
           ],
@@ -3616,7 +3616,7 @@
               "likes": 0
             }
           ],
-          "views": 21,
+          "views": 22,
           "likes": 0
         },
         {
@@ -3823,7 +3823,7 @@
               "likes": 2
             }
           ],
-          "views": 100,
+          "views": 101,
           "likes": 0
         },
         {
@@ -4740,7 +4740,7 @@
             "likes": 2
           }
         ],
-        "views": 100,
+        "views": 101,
         "likes": 0
       }
     },
@@ -4928,7 +4928,7 @@
           "likes": 2
         }
       ],
-      "views": 390,
+      "views": 397,
       "likes": 4,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -5206,7 +5206,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/ag2VL_iMVdI",
           "thumb": "https://i.ytimg.com/vi/ag2VL_iMVdI/hqdefault.jpg",
-          "views": 20,
+          "views": 21,
           "likes": 0
         }
       ],
@@ -5655,7 +5655,7 @@
           "label": "Short B",
           "url": "https://youtube.com/shorts/cfyS9mFA7yI",
           "thumb": "https://i.ytimg.com/vi/cfyS9mFA7yI/hqdefault.jpg",
-          "views": 208,
+          "views": 209,
           "likes": 2
         },
         {
@@ -5990,7 +5990,7 @@
           "likes": 0
         }
       ],
-      "views": 21,
+      "views": 22,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6020,7 +6020,7 @@
           "likes": 2
         }
       ],
-      "views": 100,
+      "views": 101,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6110,7 +6110,7 @@
           "likes": 1
         }
       ],
-      "views": 22,
+      "views": 23,
       "likes": 1,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6260,7 +6260,7 @@
           "likes": 0
         }
       ],
-      "views": 71,
+      "views": 72,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6353,7 +6353,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/ag2VL_iMVdI",
       "thumb": "https://i.ytimg.com/vi/ag2VL_iMVdI/hqdefault.jpg",
-      "views": 20,
+      "views": 21,
       "likes": 0,
       "parent_title": "Sparse MoE vs Dense Local LLMs: 4x Faster, One Catch",
       "date": "2026-12-10",
