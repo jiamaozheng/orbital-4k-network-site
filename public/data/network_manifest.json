@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T03:43:47Z",
+  "generated_at": "2026-12-11T04:43:47Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -781,7 +781,7 @@
               "likes": 4
             }
           ],
-          "views": 41,
+          "views": 42,
           "likes": 3
         },
         {
@@ -1907,7 +1907,7 @@
               "likes": 0
             }
           ],
-          "views": 12,
+          "views": 13,
           "likes": 0
         },
         {
@@ -2322,7 +2322,7 @@
       "shorts_count": 9,
       "mega_count": 0,
       "total_releases": 18,
-      "channel_views": 965,
+      "channel_views": 993,
       "subscribers": 2,
       "hero_video": {
         "id": "O4lE-ionl0E",
@@ -2387,7 +2387,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/IMJam6LV9D0",
               "thumb": "https://i.ytimg.com/vi/IMJam6LV9D0/hqdefault.jpg",
-              "views": 20,
+              "views": 21,
               "likes": 1
             }
           ],
@@ -3381,7 +3381,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/FcmUWEQ-Svg",
             "thumb": "https://i.ytimg.com/vi/FcmUWEQ-Svg/hqdefault.jpg",
-            "views": 159,
+            "views": 160,
             "likes": 0
           }
         ],
@@ -3405,7 +3405,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/FcmUWEQ-Svg",
               "thumb": "https://i.ytimg.com/vi/FcmUWEQ-Svg/hqdefault.jpg",
-              "views": 159,
+              "views": 160,
               "likes": 0
             }
           ],
@@ -3432,7 +3432,7 @@
               "likes": 5
             }
           ],
-          "views": 2,
+          "views": 3,
           "likes": 0
         },
         {
@@ -3685,7 +3685,7 @@
               "likes": 2
             }
           ],
-          "views": 82,
+          "views": 83,
           "likes": 0
         },
         {
@@ -3973,7 +3973,7 @@
       "shorts_count": 9,
       "mega_count": 0,
       "total_releases": 18,
-      "channel_views": 4249,
+      "channel_views": 4251,
       "subscribers": 5,
       "hero_video": {
         "id": "kMHpS2QWsWA",
@@ -4238,7 +4238,7 @@
       "shorts_count": 8,
       "mega_count": 0,
       "total_releases": 16,
-      "channel_views": 2253,
+      "channel_views": 2262,
       "subscribers": 2,
       "hero_video": {
         "id": "UY9Ct4teeNI",
@@ -4818,7 +4818,7 @@
       "cadence_en": "Tue / Thu / Sat · 07:15 CT (21:15 CST / 20:15 CDT HKT)",
       "cadence_zh": "每週二 / 四 / 六 · 21:15/20:15 HKT (07:15 CT)",
       "total_releases": 18,
-      "channel_views": 4249,
+      "channel_views": 4251,
       "subscribers": 5,
       "top_video": {
         "id": "NTryfNxmB6A",
@@ -5236,7 +5236,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/FcmUWEQ-Svg",
           "thumb": "https://i.ytimg.com/vi/FcmUWEQ-Svg/hqdefault.jpg",
-          "views": 159,
+          "views": 160,
           "likes": 0
         }
       ],
@@ -5390,7 +5390,7 @@
           "likes": 5
         }
       ],
-      "views": 2,
+      "views": 3,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -5467,7 +5467,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/IMJam6LV9D0",
           "thumb": "https://i.ytimg.com/vi/IMJam6LV9D0/hqdefault.jpg",
-          "views": 20,
+          "views": 21,
           "likes": 1
         }
       ],
@@ -6339,7 +6339,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/FcmUWEQ-Svg",
       "thumb": "https://i.ytimg.com/vi/FcmUWEQ-Svg/hqdefault.jpg",
-      "views": 159,
+      "views": 160,
       "likes": 0,
       "parent_title": "深夜維港燈火下的雨中告別 《星光舊愛》 蘇晚 × 陸辰",
       "date": "2026-12-10",
@@ -6465,7 +6465,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/IMJam6LV9D0",
       "thumb": "https://i.ytimg.com/vi/IMJam6LV9D0/hqdefault.jpg",
-      "views": 20,
+      "views": 21,
       "likes": 1,
       "parent_title": "GGUF Q4_K_M vs Q6_K vs Q8_0 vs FP8: Stop Ruining Local LLMs",
       "date": "2026-12-08",
