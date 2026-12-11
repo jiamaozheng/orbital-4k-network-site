@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T23:35:38Z",
+  "generated_at": "2026-12-11T23:50:39Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -172,7 +172,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/YuJh2XGDSn4",
               "thumb": "https://i.ytimg.com/vi/YuJh2XGDSn4/hqdefault.jpg",
-              "views": 59,
+              "views": 60,
               "likes": 0
             },
             {
@@ -285,7 +285,7 @@
               "likes": 2
             }
           ],
-          "views": 407,
+          "views": 406,
           "likes": 4
         },
         {
@@ -2416,7 +2416,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/ag2VL_iMVdI",
             "thumb": "https://i.ytimg.com/vi/ag2VL_iMVdI/hqdefault.jpg",
-            "views": 22,
+            "views": 23,
             "likes": 0
           }
         ],
@@ -2440,7 +2440,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/ag2VL_iMVdI",
               "thumb": "https://i.ytimg.com/vi/ag2VL_iMVdI/hqdefault.jpg",
-              "views": 22,
+              "views": 23,
               "likes": 0
             }
           ],
@@ -2467,7 +2467,7 @@
               "likes": 1
             }
           ],
-          "views": 14,
+          "views": 17,
           "likes": 0
         },
         {
@@ -3504,7 +3504,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/X7W0awsK7zg",
               "thumb": "https://i.ytimg.com/vi/X7W0awsK7zg/hqdefault.jpg",
-              "views": 95,
+              "views": 94,
               "likes": 1
             }
           ],
@@ -3527,7 +3527,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/FcmUWEQ-Svg",
               "thumb": "https://i.ytimg.com/vi/FcmUWEQ-Svg/hqdefault.jpg",
-              "views": 197,
+              "views": 209,
               "likes": 0
             }
           ],
@@ -5004,7 +5004,7 @@
           "likes": 2
         }
       ],
-      "views": 407,
+      "views": 406,
       "likes": 4,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -5070,7 +5070,7 @@
           "label": "Short B",
           "url": "https://youtube.com/shorts/YuJh2XGDSn4",
           "thumb": "https://i.ytimg.com/vi/YuJh2XGDSn4/hqdefault.jpg",
-          "views": 59,
+          "views": 60,
           "likes": 0
         },
         {
@@ -5402,7 +5402,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/X7W0awsK7zg",
           "thumb": "https://i.ytimg.com/vi/X7W0awsK7zg/hqdefault.jpg",
-          "views": 95,
+          "views": 94,
           "likes": 1
         }
       ],
@@ -5432,7 +5432,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/ag2VL_iMVdI",
           "thumb": "https://i.ytimg.com/vi/ag2VL_iMVdI/hqdefault.jpg",
-          "views": 22,
+          "views": 23,
           "likes": 0
         }
       ],
@@ -5492,7 +5492,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/FcmUWEQ-Svg",
           "thumb": "https://i.ytimg.com/vi/FcmUWEQ-Svg/hqdefault.jpg",
-          "views": 197,
+          "views": 209,
           "likes": 0
         }
       ],
@@ -5697,7 +5697,7 @@
           "likes": 1
         }
       ],
-      "views": 14,
+      "views": 17,
       "likes": 0,
       "channel_slug": "localstack_ai",
       "channel_handle": "@LocalStackAI",
@@ -6523,7 +6523,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/X7W0awsK7zg",
       "thumb": "https://i.ytimg.com/vi/X7W0awsK7zg/hqdefault.jpg",
-      "views": 95,
+      "views": 94,
       "likes": 1,
       "parent_title": "深宵銅鑼灣細雨燈光下獨自徘徊的破碎感 《寂寞告白》 蘇晚 Su Wan",
       "date": "2026-12-11",
@@ -6539,7 +6539,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/ag2VL_iMVdI",
       "thumb": "https://i.ytimg.com/vi/ag2VL_iMVdI/hqdefault.jpg",
-      "views": 22,
+      "views": 23,
       "likes": 0,
       "parent_title": "Sparse MoE vs Dense Local LLMs: 4x Faster, One Catch",
       "date": "2026-12-10",
@@ -6571,7 +6571,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/FcmUWEQ-Svg",
       "thumb": "https://i.ytimg.com/vi/FcmUWEQ-Svg/hqdefault.jpg",
-      "views": 197,
+      "views": 209,
       "likes": 0,
       "parent_title": "深夜維港燈火下的雨中告別 《星光舊愛》 蘇晚 × 陸辰",
       "date": "2026-12-10",
