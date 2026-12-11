@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T23:45:58Z",
+  "generated_at": "2026-12-11T00:13:50Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -956,7 +956,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/KOsW_gyD-uc",
               "thumb": "https://i.ytimg.com/vi/KOsW_gyD-uc/hqdefault.jpg",
-              "views": 51,
+              "views": 52,
               "likes": 3
             },
             {
@@ -2387,7 +2387,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/IMJam6LV9D0",
               "thumb": "https://i.ytimg.com/vi/IMJam6LV9D0/hqdefault.jpg",
-              "views": 19,
+              "views": 20,
               "likes": 1
             }
           ],
@@ -2456,7 +2456,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/Smtqs_qCeMs",
               "thumb": "https://i.ytimg.com/vi/Smtqs_qCeMs/hqdefault.jpg",
-              "views": 97,
+              "views": 99,
               "likes": 1
             }
           ],
@@ -4778,7 +4778,7 @@
             "label": "Short A",
             "url": "https://youtube.com/shorts/KOsW_gyD-uc",
             "thumb": "https://i.ytimg.com/vi/KOsW_gyD-uc/hqdefault.jpg",
-            "views": 51,
+            "views": 52,
             "likes": 3
           },
           {
@@ -5467,7 +5467,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/IMJam6LV9D0",
           "thumb": "https://i.ytimg.com/vi/IMJam6LV9D0/hqdefault.jpg",
-          "views": 19,
+          "views": 20,
           "likes": 1
         }
       ],
@@ -6465,7 +6465,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/IMJam6LV9D0",
       "thumb": "https://i.ytimg.com/vi/IMJam6LV9D0/hqdefault.jpg",
-      "views": 19,
+      "views": 20,
       "likes": 1,
       "parent_title": "GGUF Q4_K_M vs Q6_K vs Q8_0 vs FP8: Stop Ruining Local LLMs",
       "date": "2026-12-08",
