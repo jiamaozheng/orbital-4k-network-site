@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T22:09:12Z",
+  "generated_at": "2026-12-11T23:09:13Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 223,
-    "shorts": 277,
+    "long_videos": 224,
+    "shorts": 278,
     "mega_movies_and_mixes": 15,
-    "total_public_releases": 500,
+    "total_public_releases": 502,
     "universes": 5,
     "languages": [
       "English",
@@ -172,7 +172,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/YuJh2XGDSn4",
               "thumb": "https://i.ytimg.com/vi/YuJh2XGDSn4/hqdefault.jpg",
-              "views": 58,
+              "views": 59,
               "likes": 0
             },
             {
@@ -285,7 +285,7 @@
               "likes": 2
             }
           ],
-          "views": 407,
+          "views": 406,
           "likes": 4
         },
         {
@@ -341,52 +341,59 @@
         "Mega-Movies",
         "中文原聲"
       ],
-      "long_count": 16,
-      "shorts_count": 44,
+      "long_count": 17,
+      "shorts_count": 45,
       "mega_count": 2,
-      "total_releases": 60,
+      "total_releases": 62,
       "channel_views": 5853,
       "subscribers": 7,
       "hero_video": {
-        "id": "yBMdCskvgaA",
-        "title": "紫金帝桥护法嘲笑三印剑修？林玄助清寒小雪晋升九星双帝，率三界联军决战星海古帝破九星轮！｜《凡尘断剑录》【第14集】4K",
+        "id": "X1nVKhkG5Qo",
+        "title": "【第15集·卷三终章】道源护法嘲笑四印剑修？林玄助双女帝破晓登阶，率四界万舟决战道源古剑主！｜《凡尘断剑录》【第15集】4K",
         "kind": "long",
-        "url": "https://youtu.be/yBMdCskvgaA",
-        "thumb": "https://i.ytimg.com/vi/yBMdCskvgaA/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/yBMdCskvgaA/hqdefault.jpg",
-        "date": "2026-12-07",
-        "duration": "10:59",
-        "badge": "第14集 · 4K 仙俠",
+        "url": "https://youtu.be/X1nVKhkG5Qo",
+        "thumb": "https://i.ytimg.com/vi/X1nVKhkG5Qo/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/X1nVKhkG5Qo/hqdefault.jpg",
+        "date": "2026-12-11",
+        "duration": "11:24",
+        "badge": "第15集 · 4K 仙俠",
         "shorts": [
           {
-            "id": "S0PTHVnYLMM",
+            "id": "GBhmaHET7BI",
             "label": "Short A",
-            "url": "https://youtube.com/shorts/S0PTHVnYLMM",
-            "thumb": "https://i.ytimg.com/vi/S0PTHVnYLMM/hqdefault.jpg",
-            "views": 41,
-            "likes": 1
-          },
-          {
-            "id": "cfyS9mFA7yI",
-            "label": "Short B",
-            "url": "https://youtube.com/shorts/cfyS9mFA7yI",
-            "thumb": "https://i.ytimg.com/vi/cfyS9mFA7yI/hqdefault.jpg",
-            "views": 210,
-            "likes": 2
-          },
-          {
-            "id": "ORN_36e683Q",
-            "label": "Short C",
-            "url": "https://youtube.com/shorts/ORN_36e683Q",
-            "thumb": "https://i.ytimg.com/vi/ORN_36e683Q/hqdefault.jpg",
-            "views": 29,
+            "url": "https://youtube.com/shorts/GBhmaHET7BI",
+            "thumb": "https://i.ytimg.com/vi/GBhmaHET7BI/hqdefault.jpg",
+            "views": 0,
             "likes": 0
           }
         ],
-        "views": 4,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "X1nVKhkG5Qo",
+          "title": "【第15集·卷三终章】道源护法嘲笑四印剑修？林玄助双女帝破晓登阶，率四界万舟决战道源古剑主！｜《凡尘断剑录》【第15集】4K",
+          "kind": "long",
+          "url": "https://youtu.be/X1nVKhkG5Qo",
+          "thumb": "https://i.ytimg.com/vi/X1nVKhkG5Qo/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/X1nVKhkG5Qo/hqdefault.jpg",
+          "date": "2026-12-11",
+          "duration": "11:24",
+          "badge": "第15集 · 4K 仙俠",
+          "shorts": [
+            {
+              "id": "GBhmaHET7BI",
+              "label": "Short A",
+              "url": "https://youtube.com/shorts/GBhmaHET7BI",
+              "thumb": "https://i.ytimg.com/vi/GBhmaHET7BI/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "yBMdCskvgaA",
           "title": "紫金帝桥护法嘲笑三印剑修？林玄助清寒小雪晋升九星双帝，率三界联军决战星海古帝破九星轮！｜《凡尘断剑录》【第14集】4K",
@@ -2437,7 +2444,7 @@
               "likes": 1
             }
           ],
-          "views": 13,
+          "views": 14,
           "likes": 0
         },
         {
@@ -3427,7 +3434,7 @@
             "label": "Short",
             "url": "https://youtube.com/shorts/CI83P32fvTM",
             "thumb": "https://i.ytimg.com/vi/CI83P32fvTM/hqdefault.jpg",
-            "views": 39,
+            "views": 40,
             "likes": 0
           }
         ],
@@ -3451,7 +3458,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/CI83P32fvTM",
               "thumb": "https://i.ytimg.com/vi/CI83P32fvTM/hqdefault.jpg",
-              "views": 39,
+              "views": 40,
               "likes": 0
             }
           ],
@@ -3474,11 +3481,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/X7W0awsK7zg",
               "thumb": "https://i.ytimg.com/vi/X7W0awsK7zg/hqdefault.jpg",
-              "views": 95,
+              "views": 94,
               "likes": 1
             }
           ],
-          "views": 2,
+          "views": 1,
           "likes": 0
         },
         {
@@ -3497,7 +3504,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/FcmUWEQ-Svg",
               "thumb": "https://i.ytimg.com/vi/FcmUWEQ-Svg/hqdefault.jpg",
-              "views": 197,
+              "views": 202,
               "likes": 0
             }
           ],
@@ -4805,7 +4812,7 @@
       "pitch_zh": "連載原創 4K 東方修仙史詩《凡塵斷劍錄》，每五集推出 40+ 分鐘無縫大電影合輯。",
       "cadence_en": "Mon–Fri · 11:00 CT · Daily 4K Episode + 5-Ep Mega-Movies",
       "cadence_zh": "週一至週五 11:00 CT 日更 · 4K 仙俠正片 + 五集大電影",
-      "total_releases": 60,
+      "total_releases": 62,
       "channel_views": 5853,
       "subscribers": 7,
       "top_video": {
@@ -4974,7 +4981,7 @@
           "likes": 2
         }
       ],
-      "views": 407,
+      "views": 406,
       "likes": 4,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -5040,7 +5047,7 @@
           "label": "Short B",
           "url": "https://youtube.com/shorts/YuJh2XGDSn4",
           "thumb": "https://i.ytimg.com/vi/YuJh2XGDSn4/hqdefault.jpg",
-          "views": 58,
+          "views": 59,
           "likes": 0
         },
         {
@@ -5222,7 +5229,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/CI83P32fvTM",
           "thumb": "https://i.ytimg.com/vi/CI83P32fvTM/hqdefault.jpg",
-          "views": 39,
+          "views": 40,
           "likes": 0
         }
       ],
@@ -5234,6 +5241,36 @@
       "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
       "channel_accent": "#f59e0b",
       "universe": "music",
+      "language": "ZH"
+    },
+    {
+      "id": "X1nVKhkG5Qo",
+      "title": "【第15集·卷三终章】道源护法嘲笑四印剑修？林玄助双女帝破晓登阶，率四界万舟决战道源古剑主！｜《凡尘断剑录》【第15集】4K",
+      "kind": "long",
+      "url": "https://youtu.be/X1nVKhkG5Qo",
+      "thumb": "https://i.ytimg.com/vi/X1nVKhkG5Qo/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/X1nVKhkG5Qo/hqdefault.jpg",
+      "date": "2026-12-11",
+      "duration": "11:24",
+      "badge": "第15集 · 4K 仙俠",
+      "shorts": [
+        {
+          "id": "GBhmaHET7BI",
+          "label": "Short A",
+          "url": "https://youtube.com/shorts/GBhmaHET7BI",
+          "thumb": "https://i.ytimg.com/vi/GBhmaHET7BI/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "immortal_cinema",
+      "channel_handle": "@ImmortalCinema4K",
+      "channel_name": "万剑仙侠剧场 · Immortal Cinema 4K",
+      "channel_url": "https://www.youtube.com/@ImmortalCinema4K",
+      "channel_accent": "#c084fc",
+      "universe": "cinema",
       "language": "ZH"
     },
     {
@@ -5312,11 +5349,11 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/X7W0awsK7zg",
           "thumb": "https://i.ytimg.com/vi/X7W0awsK7zg/hqdefault.jpg",
-          "views": 95,
+          "views": 94,
           "likes": 1
         }
       ],
-      "views": 2,
+      "views": 1,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -5402,7 +5439,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/FcmUWEQ-Svg",
           "thumb": "https://i.ytimg.com/vi/FcmUWEQ-Svg/hqdefault.jpg",
-          "views": 197,
+          "views": 202,
           "likes": 0
         }
       ],
@@ -5607,7 +5644,7 @@
           "likes": 1
         }
       ],
-      "views": 13,
+      "views": 14,
       "likes": 0,
       "channel_slug": "localstack_ai",
       "channel_handle": "@LocalStackAI",
@@ -5893,36 +5930,6 @@
       "channel_accent": "#22c55e",
       "universe": "finance",
       "language": "ZH"
-    },
-    {
-      "id": "9g_ImYKTmfQ",
-      "title": "馬斯克壓上 80% 特斯拉營收豪賭：揭開 Fremont 百萬人形機器人產線、5 秒造車與減速器瓶頸算帳",
-      "kind": "long",
-      "url": "https://youtu.be/9g_ImYKTmfQ",
-      "thumb": "https://i.ytimg.com/vi/9g_ImYKTmfQ/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/9g_ImYKTmfQ/hqdefault.jpg",
-      "date": "2026-12-07",
-      "duration": "13:27",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "w6XtommVFLM",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/w6XtommVFLM",
-          "thumb": "https://i.ytimg.com/vi/w6XtommVFLM/hqdefault.jpg",
-          "views": 0,
-          "likes": 0
-        }
-      ],
-      "views": 0,
-      "likes": 0,
-      "channel_slug": "silicon_alpha_zh",
-      "channel_handle": "@SiliconAlpha4K",
-      "channel_name": "矽谷美股算帳 SiliconAlpha 4K",
-      "channel_url": "https://www.youtube.com/@SiliconAlpha4K",
-      "channel_accent": "#22c55e",
-      "universe": "finance",
-      "language": "ZH"
     }
   ],
   "featured_megas": [
@@ -5942,7 +5949,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/CI83P32fvTM",
           "thumb": "https://i.ytimg.com/vi/CI83P32fvTM/hqdefault.jpg",
-          "views": 39,
+          "views": 40,
           "likes": 0
         }
       ],
@@ -6379,6 +6386,22 @@
   ],
   "featured_shorts": [
     {
+      "id": "GBhmaHET7BI",
+      "label": "Short A",
+      "url": "https://youtube.com/shorts/GBhmaHET7BI",
+      "thumb": "https://i.ytimg.com/vi/GBhmaHET7BI/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "【第15集·卷三终章】道源护法嘲笑四印剑修？林玄助双女帝破晓登阶，率四界万舟决战道源古剑主！｜《凡尘断剑录》【第15集】4K",
+      "date": "2026-12-11",
+      "channel_handle": "@ImmortalCinema4K",
+      "channel_name": "万剑仙侠剧场 · Immortal Cinema 4K",
+      "channel_url": "https://www.youtube.com/@ImmortalCinema4K",
+      "channel_accent": "#c084fc",
+      "universe": "cinema",
+      "language": "ZH"
+    },
+    {
       "id": "6F8Ja_-xN5k",
       "label": "4K Short",
       "url": "https://youtube.com/shorts/6F8Ja_-xN5k",
@@ -6415,7 +6438,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/CI83P32fvTM",
       "thumb": "https://i.ytimg.com/vi/CI83P32fvTM/hqdefault.jpg",
-      "views": 39,
+      "views": 40,
       "likes": 0,
       "parent_title": "【深夜港風粵語歌單 Vol.3 · 4K無損連播】前奏一響夢回90年代香港雨夜🌧️ 《雨夜重逢》《月色同行》8首獨唱×對唱｜讀書工作深夜陪伴BGM",
       "date": "2026-12-11",
@@ -6431,7 +6454,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/X7W0awsK7zg",
       "thumb": "https://i.ytimg.com/vi/X7W0awsK7zg/hqdefault.jpg",
-      "views": 95,
+      "views": 94,
       "likes": 1,
       "parent_title": "深宵銅鑼灣細雨燈光下獨自徘徊的破碎感 《寂寞告白》 蘇晚 Su Wan",
       "date": "2026-12-11",
@@ -6479,7 +6502,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/FcmUWEQ-Svg",
       "thumb": "https://i.ytimg.com/vi/FcmUWEQ-Svg/hqdefault.jpg",
-      "views": 197,
+      "views": 202,
       "likes": 0,
       "parent_title": "深夜維港燈火下的雨中告別 《星光舊愛》 蘇晚 × 陸辰",
       "date": "2026-12-10",
@@ -6647,22 +6670,6 @@
       "channel_accent": "#14b8a6",
       "universe": "science",
       "language": "EN"
-    },
-    {
-      "id": "HAs7smd8OAM",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/HAs7smd8OAM",
-      "thumb": "https://i.ytimg.com/vi/HAs7smd8OAM/hqdefault.jpg",
-      "views": 0,
-      "likes": 0,
-      "parent_title": "韋伯望遠鏡拍到「不該存在」的怪物星系？宇宙誕生2.8億年竟藏神祕黑洞繭",
-      "date": "2026-12-08",
-      "channel_handle": "@SingularityFiles4K",
-      "channel_name": "奇點檔案 4K",
-      "channel_url": "https://www.youtube.com/@SingularityFiles4K",
-      "channel_accent": "#06b6d4",
-      "universe": "science",
-      "language": "ZH"
     }
   ]
 }
