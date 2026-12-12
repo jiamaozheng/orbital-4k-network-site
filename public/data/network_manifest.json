@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T04:07:49Z",
+  "generated_at": "2026-12-12T04:36:19Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -11,9 +11,9 @@
   "stats": {
     "active_channels": 14,
     "long_videos": 226,
-    "shorts": 280,
+    "shorts": 281,
     "mega_movies_and_mixes": 16,
-    "total_public_releases": 506,
+    "total_public_releases": 507,
     "universes": 5,
     "languages": [
       "English",
@@ -285,7 +285,7 @@
               "likes": 2
             }
           ],
-          "views": 416,
+          "views": 417,
           "likes": 4
         },
         {
@@ -342,9 +342,9 @@
         "中文原聲"
       ],
       "long_count": 18,
-      "shorts_count": 46,
+      "shorts_count": 47,
       "mega_count": 3,
-      "total_releases": 64,
+      "total_releases": 65,
       "channel_views": 5853,
       "subscribers": 7,
       "hero_video": {
@@ -410,7 +410,15 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/GBhmaHET7BI",
               "thumb": "https://i.ytimg.com/vi/GBhmaHET7BI/hqdefault.jpg",
-              "views": 14,
+              "views": 12,
+              "likes": 0
+            },
+            {
+              "id": "K_5FBHI3rSU",
+              "label": "Short B",
+              "url": "https://youtube.com/shorts/K_5FBHI3rSU",
+              "thumb": "https://i.ytimg.com/vi/K_5FBHI3rSU/hqdefault.jpg",
+              "views": 0,
               "likes": 0
             }
           ],
@@ -488,7 +496,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/aPSqZ_XUYY0",
               "thumb": "https://i.ytimg.com/vi/aPSqZ_XUYY0/hqdefault.jpg",
-              "views": 51,
+              "views": 52,
               "likes": 0
             }
           ],
@@ -1208,7 +1216,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/ah4fY5zntno",
               "thumb": "https://i.ytimg.com/vi/ah4fY5zntno/hqdefault.jpg",
-              "views": 0,
+              "views": 2,
               "likes": 0
             }
           ],
@@ -2900,7 +2908,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/RwxXutyf_Z8",
             "thumb": "https://i.ytimg.com/vi/RwxXutyf_Z8/hqdefault.jpg",
-            "views": 40,
+            "views": 39,
             "likes": 1
           }
         ],
@@ -2924,7 +2932,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/RwxXutyf_Z8",
               "thumb": "https://i.ytimg.com/vi/RwxXutyf_Z8/hqdefault.jpg",
-              "views": 40,
+              "views": 39,
               "likes": 1
             }
           ],
@@ -3480,7 +3488,7 @@
             "label": "Short",
             "url": "https://youtube.com/shorts/CI83P32fvTM",
             "thumb": "https://i.ytimg.com/vi/CI83P32fvTM/hqdefault.jpg",
-            "views": 46,
+            "views": 47,
             "likes": 0
           }
         ],
@@ -3504,7 +3512,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/CI83P32fvTM",
               "thumb": "https://i.ytimg.com/vi/CI83P32fvTM/hqdefault.jpg",
-              "views": 46,
+              "views": 47,
               "likes": 0
             }
           ],
@@ -3527,7 +3535,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/X7W0awsK7zg",
               "thumb": "https://i.ytimg.com/vi/X7W0awsK7zg/hqdefault.jpg",
-              "views": 100,
+              "views": 98,
               "likes": 1
             }
           ],
@@ -3550,7 +3558,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/FcmUWEQ-Svg",
               "thumb": "https://i.ytimg.com/vi/FcmUWEQ-Svg/hqdefault.jpg",
-              "views": 215,
+              "views": 213,
               "likes": 0
             }
           ],
@@ -3688,7 +3696,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/Cs-VvQuMPWs",
               "thumb": "https://i.ytimg.com/vi/Cs-VvQuMPWs/hqdefault.jpg",
-              "views": 97,
+              "views": 98,
               "likes": 1
             }
           ],
@@ -4858,7 +4866,7 @@
       "pitch_zh": "連載原創 4K 東方修仙史詩《凡塵斷劍錄》，每五集推出 40+ 分鐘無縫大電影合輯。",
       "cadence_en": "Mon–Fri · 11:00 CT · Daily 4K Episode + 5-Ep Mega-Movies",
       "cadence_zh": "週一至週五 11:00 CT 日更 · 4K 仙俠正片 + 五集大電影",
-      "total_releases": 64,
+      "total_releases": 65,
       "channel_views": 5853,
       "subscribers": 7,
       "top_video": {
@@ -5027,7 +5035,7 @@
           "likes": 2
         }
       ],
-      "views": 416,
+      "views": 417,
       "likes": 4,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -5275,7 +5283,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/RwxXutyf_Z8",
           "thumb": "https://i.ytimg.com/vi/RwxXutyf_Z8/hqdefault.jpg",
-          "views": 40,
+          "views": 39,
           "likes": 1
         }
       ],
@@ -5335,7 +5343,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/CI83P32fvTM",
           "thumb": "https://i.ytimg.com/vi/CI83P32fvTM/hqdefault.jpg",
-          "views": 46,
+          "views": 47,
           "likes": 0
         }
       ],
@@ -5365,7 +5373,15 @@
           "label": "Short A",
           "url": "https://youtube.com/shorts/GBhmaHET7BI",
           "thumb": "https://i.ytimg.com/vi/GBhmaHET7BI/hqdefault.jpg",
-          "views": 14,
+          "views": 12,
+          "likes": 0
+        },
+        {
+          "id": "K_5FBHI3rSU",
+          "label": "Short B",
+          "url": "https://youtube.com/shorts/K_5FBHI3rSU",
+          "thumb": "https://i.ytimg.com/vi/K_5FBHI3rSU/hqdefault.jpg",
+          "views": 0,
           "likes": 0
         }
       ],
@@ -5455,7 +5471,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/X7W0awsK7zg",
           "thumb": "https://i.ytimg.com/vi/X7W0awsK7zg/hqdefault.jpg",
-          "views": 100,
+          "views": 98,
           "likes": 1
         }
       ],
@@ -5545,7 +5561,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/FcmUWEQ-Svg",
           "thumb": "https://i.ytimg.com/vi/FcmUWEQ-Svg/hqdefault.jpg",
-          "views": 215,
+          "views": 213,
           "likes": 0
         }
       ],
@@ -5995,7 +6011,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/CI83P32fvTM",
           "thumb": "https://i.ytimg.com/vi/CI83P32fvTM/hqdefault.jpg",
-          "views": 46,
+          "views": 47,
           "likes": 0
         }
       ],
@@ -6466,7 +6482,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/RwxXutyf_Z8",
       "thumb": "https://i.ytimg.com/vi/RwxXutyf_Z8/hqdefault.jpg",
-      "views": 40,
+      "views": 39,
       "likes": 1,
       "parent_title": "連年降價竟還淨賺33億歐元？IKEA扁平包裝、3%抽成與49萬公頃森林帝國",
       "date": "2026-12-12",
@@ -6498,7 +6514,23 @@
       "label": "Short A",
       "url": "https://youtube.com/shorts/GBhmaHET7BI",
       "thumb": "https://i.ytimg.com/vi/GBhmaHET7BI/hqdefault.jpg",
-      "views": 14,
+      "views": 12,
+      "likes": 0,
+      "parent_title": "【第15集·卷三终章】道源护法嘲笑四印剑修？林玄助双女帝破晓登阶，率四界万舟决战道源古剑主！｜《凡尘断剑录》【第15集】4K",
+      "date": "2026-12-11",
+      "channel_handle": "@ImmortalCinema4K",
+      "channel_name": "万剑仙侠剧场 · Immortal Cinema 4K",
+      "channel_url": "https://www.youtube.com/@ImmortalCinema4K",
+      "channel_accent": "#c084fc",
+      "universe": "cinema",
+      "language": "ZH"
+    },
+    {
+      "id": "K_5FBHI3rSU",
+      "label": "Short B",
+      "url": "https://youtube.com/shorts/K_5FBHI3rSU",
+      "thumb": "https://i.ytimg.com/vi/K_5FBHI3rSU/hqdefault.jpg",
+      "views": 0,
       "likes": 0,
       "parent_title": "【第15集·卷三终章】道源护法嘲笑四印剑修？林玄助双女帝破晓登阶，率四界万舟决战道源古剑主！｜《凡尘断剑录》【第15集】4K",
       "date": "2026-12-11",
@@ -6546,7 +6578,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/CI83P32fvTM",
       "thumb": "https://i.ytimg.com/vi/CI83P32fvTM/hqdefault.jpg",
-      "views": 46,
+      "views": 47,
       "likes": 0,
       "parent_title": "【深夜港風粵語歌單 Vol.3 · 4K無損連播】前奏一響夢回90年代香港雨夜🌧️ 《雨夜重逢》《月色同行》8首獨唱×對唱｜讀書工作深夜陪伴BGM",
       "date": "2026-12-11",
@@ -6562,7 +6594,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/X7W0awsK7zg",
       "thumb": "https://i.ytimg.com/vi/X7W0awsK7zg/hqdefault.jpg",
-      "views": 100,
+      "views": 98,
       "likes": 1,
       "parent_title": "深宵銅鑼灣細雨燈光下獨自徘徊的破碎感 《寂寞告白》 蘇晚 Su Wan",
       "date": "2026-12-11",
@@ -6610,7 +6642,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/FcmUWEQ-Svg",
       "thumb": "https://i.ytimg.com/vi/FcmUWEQ-Svg/hqdefault.jpg",
-      "views": 215,
+      "views": 213,
       "likes": 0,
       "parent_title": "深夜維港燈火下的雨中告別 《星光舊愛》 蘇晚 × 陸辰",
       "date": "2026-12-10",
@@ -6728,22 +6760,6 @@
       "channel_name": "Cyber & Orbit",
       "channel_url": "https://www.youtube.com/@CyberAndOrbit",
       "channel_accent": "#38bdf8",
-      "universe": "tech",
-      "language": "EN"
-    },
-    {
-      "id": "IMJam6LV9D0",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/IMJam6LV9D0",
-      "thumb": "https://i.ytimg.com/vi/IMJam6LV9D0/hqdefault.jpg",
-      "views": 27,
-      "likes": 1,
-      "parent_title": "GGUF Q4_K_M vs Q6_K vs Q8_0 vs FP8: Stop Ruining Local LLMs",
-      "date": "2026-12-08",
-      "channel_handle": "@LocalStackAI",
-      "channel_name": "LocalStack AI",
-      "channel_url": "https://www.youtube.com/@LocalStackAI",
-      "channel_accent": "#6366f1",
       "universe": "tech",
       "language": "EN"
     }
