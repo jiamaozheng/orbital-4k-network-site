@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T14:35:09Z",
+  "generated_at": "2026-12-12T14:50:08Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -418,7 +418,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/K_5FBHI3rSU",
               "thumb": "https://i.ytimg.com/vi/K_5FBHI3rSU/hqdefault.jpg",
-              "views": 193,
+              "views": 177,
               "likes": 2
             },
             {
@@ -426,7 +426,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/H6lStbLKLsc",
               "thumb": "https://i.ytimg.com/vi/H6lStbLKLsc/hqdefault.jpg",
-              "views": 6,
+              "views": 4,
               "likes": 0
             }
           ],
@@ -905,7 +905,7 @@
               "likes": 5
             }
           ],
-          "views": 75,
+          "views": 74,
           "likes": 1
         },
         {
@@ -1002,7 +1002,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/KOsW_gyD-uc",
               "thumb": "https://i.ytimg.com/vi/KOsW_gyD-uc/hqdefault.jpg",
-              "views": 52,
+              "views": 53,
               "likes": 3
             },
             {
@@ -2836,7 +2836,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/WnQ9xVoIG80",
               "thumb": "https://i.ytimg.com/vi/WnQ9xVoIG80/hqdefault.jpg",
-              "views": 11,
+              "views": 12,
               "likes": 0
             }
           ],
@@ -3519,7 +3519,7 @@
             "label": "Short",
             "url": "https://youtube.com/shorts/A7AVQj_gomY",
             "thumb": "https://i.ytimg.com/vi/A7AVQj_gomY/hqdefault.jpg",
-            "views": 283,
+            "views": 295,
             "likes": 5
           }
         ],
@@ -3543,7 +3543,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/A7AVQj_gomY",
               "thumb": "https://i.ytimg.com/vi/A7AVQj_gomY/hqdefault.jpg",
-              "views": 283,
+              "views": 295,
               "likes": 5
             }
           ],
@@ -3566,7 +3566,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/CI83P32fvTM",
               "thumb": "https://i.ytimg.com/vi/CI83P32fvTM/hqdefault.jpg",
-              "views": 57,
+              "views": 60,
               "likes": 0
             }
           ],
@@ -3612,7 +3612,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/FcmUWEQ-Svg",
               "thumb": "https://i.ytimg.com/vi/FcmUWEQ-Svg/hqdefault.jpg",
-              "views": 238,
+              "views": 239,
               "likes": 0
             }
           ],
@@ -4249,7 +4249,7 @@
               "likes": 0
             }
           ],
-          "views": 4,
+          "views": 3,
           "likes": 0
         },
         {
@@ -4417,7 +4417,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/xoxW2JW50xc",
             "thumb": "https://i.ytimg.com/vi/xoxW2JW50xc/hqdefault.jpg",
-            "views": 19,
+            "views": 28,
             "likes": 1
           }
         ],
@@ -4441,7 +4441,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/xoxW2JW50xc",
               "thumb": "https://i.ytimg.com/vi/xoxW2JW50xc/hqdefault.jpg",
-              "views": 19,
+              "views": 28,
               "likes": 1
             }
           ],
@@ -4674,7 +4674,7 @@
         "thumb": "https://i.ytimg.com/vi/4WuHan8cGWM/maxresdefault.jpg",
         "thumb_fallback": "https://i.ytimg.com/vi/4WuHan8cGWM/hqdefault.jpg",
         "date": "2026-12-12",
-        "duration": "",
+        "duration": "11:07",
         "badge": "4K Deep Dive",
         "shorts": [
           {
@@ -4682,7 +4682,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/krFR2t-Jj6s",
             "thumb": "https://i.ytimg.com/vi/krFR2t-Jj6s/hqdefault.jpg",
-            "views": 0,
+            "views": 1,
             "likes": 0
           }
         ],
@@ -4698,7 +4698,7 @@
           "thumb": "https://i.ytimg.com/vi/4WuHan8cGWM/maxresdefault.jpg",
           "thumb_fallback": "https://i.ytimg.com/vi/4WuHan8cGWM/hqdefault.jpg",
           "date": "2026-12-12",
-          "duration": "",
+          "duration": "11:07",
           "badge": "4K Deep Dive",
           "shorts": [
             {
@@ -4706,7 +4706,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/krFR2t-Jj6s",
               "thumb": "https://i.ytimg.com/vi/krFR2t-Jj6s/hqdefault.jpg",
-              "views": 0,
+              "views": 1,
               "likes": 0
             }
           ],
@@ -4985,7 +4985,7 @@
             "label": "Short A",
             "url": "https://youtube.com/shorts/KOsW_gyD-uc",
             "thumb": "https://i.ytimg.com/vi/KOsW_gyD-uc/hqdefault.jpg",
-            "views": 52,
+            "views": 53,
             "likes": 3
           },
           {
@@ -5383,7 +5383,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/A7AVQj_gomY",
           "thumb": "https://i.ytimg.com/vi/A7AVQj_gomY/hqdefault.jpg",
-          "views": 283,
+          "views": 295,
           "likes": 5
         }
       ],
@@ -5503,7 +5503,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/xoxW2JW50xc",
           "thumb": "https://i.ytimg.com/vi/xoxW2JW50xc/hqdefault.jpg",
-          "views": 19,
+          "views": 28,
           "likes": 1
         }
       ],
@@ -5525,7 +5525,7 @@
       "thumb": "https://i.ytimg.com/vi/4WuHan8cGWM/maxresdefault.jpg",
       "thumb_fallback": "https://i.ytimg.com/vi/4WuHan8cGWM/hqdefault.jpg",
       "date": "2026-12-12",
-      "duration": "",
+      "duration": "11:07",
       "badge": "4K Deep Dive",
       "shorts": [
         {
@@ -5533,7 +5533,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/krFR2t-Jj6s",
           "thumb": "https://i.ytimg.com/vi/krFR2t-Jj6s/hqdefault.jpg",
-          "views": 0,
+          "views": 1,
           "likes": 0
         }
       ],
@@ -5593,7 +5593,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/CI83P32fvTM",
           "thumb": "https://i.ytimg.com/vi/CI83P32fvTM/hqdefault.jpg",
-          "views": 57,
+          "views": 60,
           "likes": 0
         }
       ],
@@ -5631,7 +5631,7 @@
           "label": "Short B",
           "url": "https://youtube.com/shorts/K_5FBHI3rSU",
           "thumb": "https://i.ytimg.com/vi/K_5FBHI3rSU/hqdefault.jpg",
-          "views": 193,
+          "views": 177,
           "likes": 2
         },
         {
@@ -5639,7 +5639,7 @@
           "label": "Short C",
           "url": "https://youtube.com/shorts/H6lStbLKLsc",
           "thumb": "https://i.ytimg.com/vi/H6lStbLKLsc/hqdefault.jpg",
-          "views": 6,
+          "views": 4,
           "likes": 0
         }
       ],
@@ -6112,7 +6112,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/A7AVQj_gomY",
           "thumb": "https://i.ytimg.com/vi/A7AVQj_gomY/hqdefault.jpg",
-          "views": 283,
+          "views": 295,
           "likes": 5
         }
       ],
@@ -6142,7 +6142,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/CI83P32fvTM",
           "thumb": "https://i.ytimg.com/vi/CI83P32fvTM/hqdefault.jpg",
-          "views": 57,
+          "views": 60,
           "likes": 0
         }
       ],
@@ -6645,7 +6645,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/A7AVQj_gomY",
       "thumb": "https://i.ytimg.com/vi/A7AVQj_gomY/hqdefault.jpg",
-      "views": 283,
+      "views": 295,
       "likes": 5,
       "parent_title": "【深夜粵語歌單 · 1小時無損循環】前奏一響瞬間回到90年代香港雨夜🌧️ 當背景音樂聽到第一首直接淪陷｜《錯過晚鐘》《維港初雪》港風獨唱×對唱｜讀書工作開車BGM",
       "date": "2026-12-12",
@@ -6677,7 +6677,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/xoxW2JW50xc",
       "thumb": "https://i.ytimg.com/vi/xoxW2JW50xc/hqdefault.jpg",
-      "views": 19,
+      "views": 28,
       "likes": 1,
       "parent_title": "磅數當公斤算錯三遍：四萬呎斷油熄火，波音767滑翔闖進滿場賽道",
       "date": "2026-12-12",
@@ -6693,7 +6693,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/krFR2t-Jj6s",
       "thumb": "https://i.ytimg.com/vi/krFR2t-Jj6s/hqdefault.jpg",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "parent_title": "6EQUJ5: The 1977 Wow! Signal Just Got 4x Stronger in Raw Data",
       "date": "2026-12-12",
@@ -6741,7 +6741,7 @@
       "label": "Short B",
       "url": "https://youtube.com/shorts/K_5FBHI3rSU",
       "thumb": "https://i.ytimg.com/vi/K_5FBHI3rSU/hqdefault.jpg",
-      "views": 193,
+      "views": 177,
       "likes": 2,
       "parent_title": "【第15集·卷三终章】道源护法嘲笑四印剑修？林玄助双女帝破晓登阶，率四界万舟决战道源古剑主！｜《凡尘断剑录》【第15集】4K",
       "date": "2026-12-11",
@@ -6757,7 +6757,7 @@
       "label": "Short C",
       "url": "https://youtube.com/shorts/H6lStbLKLsc",
       "thumb": "https://i.ytimg.com/vi/H6lStbLKLsc/hqdefault.jpg",
-      "views": 6,
+      "views": 4,
       "likes": 0,
       "parent_title": "【第15集·卷三终章】道源护法嘲笑四印剑修？林玄助双女帝破晓登阶，率四界万舟决战道源古剑主！｜《凡尘断剑录》【第15集】4K",
       "date": "2026-12-11",
@@ -6805,7 +6805,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/CI83P32fvTM",
       "thumb": "https://i.ytimg.com/vi/CI83P32fvTM/hqdefault.jpg",
-      "views": 57,
+      "views": 60,
       "likes": 0,
       "parent_title": "【深夜港風粵語歌單 Vol.3 · 4K無損連播】前奏一響夢回90年代香港雨夜🌧️ 《雨夜重逢》《月色同行》8首獨唱×對唱｜讀書工作深夜陪伴BGM",
       "date": "2026-12-11",
@@ -6869,7 +6869,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/FcmUWEQ-Svg",
       "thumb": "https://i.ytimg.com/vi/FcmUWEQ-Svg/hqdefault.jpg",
-      "views": 238,
+      "views": 239,
       "likes": 0,
       "parent_title": "深夜維港燈火下的雨中告別 《星光舊愛》 蘇晚 × 陸辰",
       "date": "2026-12-10",
