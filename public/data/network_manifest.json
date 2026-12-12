@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T00:06:42Z",
+  "generated_at": "2026-12-12T00:51:44Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 225,
-    "shorts": 279,
+    "long_videos": 226,
+    "shorts": 280,
     "mega_movies_and_mixes": 16,
-    "total_public_releases": 504,
+    "total_public_releases": 506,
     "universes": 5,
     "languages": [
       "English",
@@ -121,7 +121,7 @@
             "likes": 0
           }
         ],
-        "views": 16,
+        "views": 17,
         "likes": 0
       },
       "videos": [
@@ -145,7 +145,7 @@
               "likes": 0
             }
           ],
-          "views": 16,
+          "views": 17,
           "likes": 0
         },
         {
@@ -223,7 +223,7 @@
               "likes": 0
             }
           ],
-          "views": 199,
+          "views": 198,
           "likes": 0
         },
         {
@@ -285,7 +285,7 @@
               "likes": 2
             }
           ],
-          "views": 407,
+          "views": 415,
           "likes": 4
         },
         {
@@ -363,7 +363,7 @@
             "label": "Mega Short",
             "url": "https://youtube.com/shorts/H10jGa0vebc",
             "thumb": "https://i.ytimg.com/vi/H10jGa0vebc/hqdefault.jpg",
-            "views": 0,
+            "views": 4,
             "likes": 0
           }
         ],
@@ -387,7 +387,7 @@
               "label": "Mega Short",
               "url": "https://youtube.com/shorts/H10jGa0vebc",
               "thumb": "https://i.ytimg.com/vi/H10jGa0vebc/hqdefault.jpg",
-              "views": 0,
+              "views": 4,
               "likes": 0
             }
           ],
@@ -2467,7 +2467,7 @@
               "likes": 1
             }
           ],
-          "views": 17,
+          "views": 14,
           "likes": 0
         },
         {
@@ -2878,36 +2878,59 @@
         "暴利真相",
         "深度紀錄片"
       ],
-      "long_count": 8,
-      "shorts_count": 8,
+      "long_count": 9,
+      "shorts_count": 9,
       "mega_count": 0,
-      "total_releases": 16,
+      "total_releases": 18,
       "channel_views": 1036,
       "subscribers": 2,
       "hero_video": {
-        "id": "AxGW7_VCy6E",
-        "title": "五百元發熱衣淨利率竟逼平LV？Uniqlo、Zara與LVMH供應鏈速度對決",
+        "id": "z9BoJFr2Cnk",
+        "title": "連年降價竟還淨賺33億歐元？IKEA扁平包裝、3%抽成與49萬公頃森林帝國",
         "kind": "long",
-        "url": "https://youtu.be/AxGW7_VCy6E",
-        "thumb": "https://i.ytimg.com/vi/AxGW7_VCy6E/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/AxGW7_VCy6E/hqdefault.jpg",
-        "date": "2026-12-08",
-        "duration": "11:10",
+        "url": "https://youtu.be/z9BoJFr2Cnk",
+        "thumb": "https://i.ytimg.com/vi/z9BoJFr2Cnk/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/z9BoJFr2Cnk/hqdefault.jpg",
+        "date": "2026-12-12",
+        "duration": "11:35",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "02aBVorfY_8",
+            "id": "RwxXutyf_Z8",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/02aBVorfY_8",
-            "thumb": "https://i.ytimg.com/vi/02aBVorfY_8/hqdefault.jpg",
-            "views": 6,
+            "url": "https://youtube.com/shorts/RwxXutyf_Z8",
+            "thumb": "https://i.ytimg.com/vi/RwxXutyf_Z8/hqdefault.jpg",
+            "views": 0,
             "likes": 0
           }
         ],
-        "views": 14,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "z9BoJFr2Cnk",
+          "title": "連年降價竟還淨賺33億歐元？IKEA扁平包裝、3%抽成與49萬公頃森林帝國",
+          "kind": "long",
+          "url": "https://youtu.be/z9BoJFr2Cnk",
+          "thumb": "https://i.ytimg.com/vi/z9BoJFr2Cnk/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/z9BoJFr2Cnk/hqdefault.jpg",
+          "date": "2026-12-12",
+          "duration": "11:35",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "RwxXutyf_Z8",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/RwxXutyf_Z8",
+              "thumb": "https://i.ytimg.com/vi/RwxXutyf_Z8/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "AxGW7_VCy6E",
           "title": "五百元發熱衣淨利率竟逼平LV？Uniqlo、Zara與LVMH供應鏈速度對決",
@@ -3457,7 +3480,7 @@
             "label": "Short",
             "url": "https://youtube.com/shorts/CI83P32fvTM",
             "thumb": "https://i.ytimg.com/vi/CI83P32fvTM/hqdefault.jpg",
-            "views": 44,
+            "views": 42,
             "likes": 0
           }
         ],
@@ -3481,7 +3504,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/CI83P32fvTM",
               "thumb": "https://i.ytimg.com/vi/CI83P32fvTM/hqdefault.jpg",
-              "views": 44,
+              "views": 42,
               "likes": 0
             }
           ],
@@ -3504,7 +3527,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/X7W0awsK7zg",
               "thumb": "https://i.ytimg.com/vi/X7W0awsK7zg/hqdefault.jpg",
-              "views": 94,
+              "views": 95,
               "likes": 1
             }
           ],
@@ -3527,7 +3550,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/FcmUWEQ-Svg",
               "thumb": "https://i.ytimg.com/vi/FcmUWEQ-Svg/hqdefault.jpg",
-              "views": 203,
+              "views": 209,
               "likes": 0
             }
           ],
@@ -3550,7 +3573,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/XqMBeSrA0PE",
               "thumb": "https://i.ytimg.com/vi/XqMBeSrA0PE/hqdefault.jpg",
-              "views": 317,
+              "views": 318,
               "likes": 5
             }
           ],
@@ -3715,7 +3738,7 @@
               "likes": 0
             }
           ],
-          "views": 26,
+          "views": 27,
           "likes": 0
         },
         {
@@ -3968,7 +3991,7 @@
               "likes": 0
             }
           ],
-          "views": 3,
+          "views": 2,
           "likes": 0
         },
         {
@@ -5004,7 +5027,7 @@
           "likes": 2
         }
       ],
-      "views": 407,
+      "views": 415,
       "likes": 4,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -5237,6 +5260,36 @@
   ],
   "featured_videos": [
     {
+      "id": "z9BoJFr2Cnk",
+      "title": "連年降價竟還淨賺33億歐元？IKEA扁平包裝、3%抽成與49萬公頃森林帝國",
+      "kind": "long",
+      "url": "https://youtu.be/z9BoJFr2Cnk",
+      "thumb": "https://i.ytimg.com/vi/z9BoJFr2Cnk/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/z9BoJFr2Cnk/hqdefault.jpg",
+      "date": "2026-12-12",
+      "duration": "11:35",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "RwxXutyf_Z8",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/RwxXutyf_Z8",
+          "thumb": "https://i.ytimg.com/vi/RwxXutyf_Z8/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "biz_autopsy_zh",
+      "channel_handle": "@BizAutopsy4K",
+      "channel_name": "商業解剖室 BizAutopsy 4K",
+      "channel_url": "https://www.youtube.com/@BizAutopsy4K",
+      "channel_accent": "#f97316",
+      "universe": "finance",
+      "language": "ZH"
+    },
+    {
       "id": "XZZYapnImVo",
       "title": "《凡尘断剑录》【Vol.3 第11-15集超长合集·无缝纯享版】一口气看完！从决战双星时序剑主到决战道源古剑主！52分钟4K中文原声修仙爽剧大电影",
       "kind": "mega",
@@ -5252,7 +5305,7 @@
           "label": "Mega Short",
           "url": "https://youtube.com/shorts/H10jGa0vebc",
           "thumb": "https://i.ytimg.com/vi/H10jGa0vebc/hqdefault.jpg",
-          "views": 0,
+          "views": 4,
           "likes": 0
         }
       ],
@@ -5282,7 +5335,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/CI83P32fvTM",
           "thumb": "https://i.ytimg.com/vi/CI83P32fvTM/hqdefault.jpg",
-          "views": 44,
+          "views": 42,
           "likes": 0
         }
       ],
@@ -5402,7 +5455,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/X7W0awsK7zg",
           "thumb": "https://i.ytimg.com/vi/X7W0awsK7zg/hqdefault.jpg",
-          "views": 94,
+          "views": 95,
           "likes": 1
         }
       ],
@@ -5492,7 +5545,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/FcmUWEQ-Svg",
           "thumb": "https://i.ytimg.com/vi/FcmUWEQ-Svg/hqdefault.jpg",
-          "views": 203,
+          "views": 209,
           "likes": 0
         }
       ],
@@ -5697,7 +5750,7 @@
           "likes": 1
         }
       ],
-      "views": 17,
+      "views": 14,
       "likes": 0,
       "channel_slug": "localstack_ai",
       "channel_handle": "@LocalStackAI",
@@ -5923,36 +5976,6 @@
       "channel_accent": "#38bdf8",
       "universe": "tech",
       "language": "EN"
-    },
-    {
-      "id": "HsKkzcRnMKY",
-      "title": "$146,400 at 0% Tax? SCHD, DGRO, JEPQ Withdrawal Order",
-      "kind": "long",
-      "url": "https://youtu.be/HsKkzcRnMKY",
-      "thumb": "https://i.ytimg.com/vi/HsKkzcRnMKY/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/HsKkzcRnMKY/hqdefault.jpg",
-      "date": "2026-12-07",
-      "duration": "13:14",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "2UbL6RrRjs4",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/2UbL6RrRjs4",
-          "thumb": "https://i.ytimg.com/vi/2UbL6RrRjs4/hqdefault.jpg",
-          "views": 5,
-          "likes": 0
-        }
-      ],
-      "views": 1,
-      "likes": 0,
-      "channel_slug": "clearyield_math",
-      "channel_handle": "@ClearYieldMath",
-      "channel_name": "ClearYield Retirement",
-      "channel_url": "https://www.youtube.com/@ClearYieldMath",
-      "channel_accent": "#10b981",
-      "universe": "finance",
-      "language": "EN"
     }
   ],
   "featured_megas": [
@@ -5972,7 +5995,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/CI83P32fvTM",
           "thumb": "https://i.ytimg.com/vi/CI83P32fvTM/hqdefault.jpg",
-          "views": 44,
+          "views": 42,
           "likes": 0
         }
       ],
@@ -6002,7 +6025,7 @@
           "label": "Mega Short",
           "url": "https://youtube.com/shorts/H10jGa0vebc",
           "thumb": "https://i.ytimg.com/vi/H10jGa0vebc/hqdefault.jpg",
-          "views": 0,
+          "views": 4,
           "likes": 0
         }
       ],
@@ -6036,7 +6059,7 @@
           "likes": 0
         }
       ],
-      "views": 16,
+      "views": 17,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -6096,7 +6119,7 @@
           "likes": 0
         }
       ],
-      "views": 26,
+      "views": 27,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6439,11 +6462,27 @@
   ],
   "featured_shorts": [
     {
+      "id": "RwxXutyf_Z8",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/RwxXutyf_Z8",
+      "thumb": "https://i.ytimg.com/vi/RwxXutyf_Z8/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "連年降價竟還淨賺33億歐元？IKEA扁平包裝、3%抽成與49萬公頃森林帝國",
+      "date": "2026-12-12",
+      "channel_handle": "@BizAutopsy4K",
+      "channel_name": "商業解剖室 BizAutopsy 4K",
+      "channel_url": "https://www.youtube.com/@BizAutopsy4K",
+      "channel_accent": "#f97316",
+      "universe": "finance",
+      "language": "ZH"
+    },
+    {
       "id": "H10jGa0vebc",
       "label": "Mega Short",
       "url": "https://youtube.com/shorts/H10jGa0vebc",
       "thumb": "https://i.ytimg.com/vi/H10jGa0vebc/hqdefault.jpg",
-      "views": 0,
+      "views": 4,
       "likes": 0,
       "parent_title": "《凡尘断剑录》【Vol.3 第11-15集超长合集·无缝纯享版】一口气看完！从决战双星时序剑主到决战道源古剑主！52分钟4K中文原声修仙爽剧大电影",
       "date": "2026-12-11",
@@ -6507,7 +6546,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/CI83P32fvTM",
       "thumb": "https://i.ytimg.com/vi/CI83P32fvTM/hqdefault.jpg",
-      "views": 44,
+      "views": 42,
       "likes": 0,
       "parent_title": "【深夜港風粵語歌單 Vol.3 · 4K無損連播】前奏一響夢回90年代香港雨夜🌧️ 《雨夜重逢》《月色同行》8首獨唱×對唱｜讀書工作深夜陪伴BGM",
       "date": "2026-12-11",
@@ -6523,7 +6562,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/X7W0awsK7zg",
       "thumb": "https://i.ytimg.com/vi/X7W0awsK7zg/hqdefault.jpg",
-      "views": 94,
+      "views": 95,
       "likes": 1,
       "parent_title": "深宵銅鑼灣細雨燈光下獨自徘徊的破碎感 《寂寞告白》 蘇晚 Su Wan",
       "date": "2026-12-11",
@@ -6571,7 +6610,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/FcmUWEQ-Svg",
       "thumb": "https://i.ytimg.com/vi/FcmUWEQ-Svg/hqdefault.jpg",
-      "views": 203,
+      "views": 209,
       "likes": 0,
       "parent_title": "深夜維港燈火下的雨中告別 《星光舊愛》 蘇晚 × 陸辰",
       "date": "2026-12-10",
@@ -6651,7 +6690,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/XqMBeSrA0PE",
       "thumb": "https://i.ytimg.com/vi/XqMBeSrA0PE/hqdefault.jpg",
-      "views": 317,
+      "views": 318,
       "likes": 5,
       "parent_title": "戲腔一開頭皮發麻！青鸞《梵音斷》孤燈雨夜琵琶斷腸｜國風戲腔",
       "date": "2026-12-09",
@@ -6707,22 +6746,6 @@
       "channel_accent": "#6366f1",
       "universe": "tech",
       "language": "EN"
-    },
-    {
-      "id": "02aBVorfY_8",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/02aBVorfY_8",
-      "thumb": "https://i.ytimg.com/vi/02aBVorfY_8/hqdefault.jpg",
-      "views": 6,
-      "likes": 0,
-      "parent_title": "五百元發熱衣淨利率竟逼平LV？Uniqlo、Zara與LVMH供應鏈速度對決",
-      "date": "2026-12-08",
-      "channel_handle": "@BizAutopsy4K",
-      "channel_name": "商業解剖室 BizAutopsy 4K",
-      "channel_url": "https://www.youtube.com/@BizAutopsy4K",
-      "channel_accent": "#f97316",
-      "universe": "finance",
-      "language": "ZH"
     }
   ]
 }
