@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T13:50:17Z",
+  "generated_at": "2026-12-12T14:14:33Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 229,
-    "shorts": 285,
+    "long_videos": 230,
+    "shorts": 286,
     "mega_movies_and_mixes": 17,
-    "total_public_releases": 514,
+    "total_public_releases": 516,
     "universes": 5,
     "languages": [
       "English",
@@ -862,7 +862,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/R09gm98_tLs",
               "thumb": "https://i.ytimg.com/vi/R09gm98_tLs/hqdefault.jpg",
-              "views": 101,
+              "views": 102,
               "likes": 4
             }
           ],
@@ -2410,36 +2410,59 @@
         "LLMs",
         "Self-Hosting"
       ],
-      "long_count": 9,
-      "shorts_count": 9,
+      "long_count": 10,
+      "shorts_count": 10,
       "mega_count": 0,
-      "total_releases": 18,
+      "total_releases": 20,
       "channel_views": 1017,
       "subscribers": 2,
       "hero_video": {
-        "id": "O4lE-ionl0E",
-        "title": "Sparse MoE vs Dense Local LLMs: 4x Faster, One Catch",
+        "id": "hcMeDrPcs6g",
+        "title": "Local Voice AI Benchmarks: Parakeet, Kokoro & Orpheus vs Cloud",
         "kind": "long",
-        "url": "https://youtu.be/O4lE-ionl0E",
-        "thumb": "https://i.ytimg.com/vi/O4lE-ionl0E/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/O4lE-ionl0E/hqdefault.jpg",
-        "date": "2026-12-10",
-        "duration": "14:13",
+        "url": "https://youtu.be/hcMeDrPcs6g",
+        "thumb": "https://i.ytimg.com/vi/hcMeDrPcs6g/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/hcMeDrPcs6g/hqdefault.jpg",
+        "date": "2026-12-12",
+        "duration": "10:38",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "ag2VL_iMVdI",
+            "id": "qd20n8H-Wp8",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/ag2VL_iMVdI",
-            "thumb": "https://i.ytimg.com/vi/ag2VL_iMVdI/hqdefault.jpg",
-            "views": 27,
+            "url": "https://youtube.com/shorts/qd20n8H-Wp8",
+            "thumb": "https://i.ytimg.com/vi/qd20n8H-Wp8/hqdefault.jpg",
+            "views": 0,
             "likes": 0
           }
         ],
-        "views": 7,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "hcMeDrPcs6g",
+          "title": "Local Voice AI Benchmarks: Parakeet, Kokoro & Orpheus vs Cloud",
+          "kind": "long",
+          "url": "https://youtu.be/hcMeDrPcs6g",
+          "thumb": "https://i.ytimg.com/vi/hcMeDrPcs6g/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/hcMeDrPcs6g/hqdefault.jpg",
+          "date": "2026-12-12",
+          "duration": "10:38",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "qd20n8H-Wp8",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/qd20n8H-Wp8",
+              "thumb": "https://i.ytimg.com/vi/qd20n8H-Wp8/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "O4lE-ionl0E",
           "title": "Sparse MoE vs Dense Local LLMs: 4x Faster, One Catch",
@@ -2916,7 +2939,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/RwxXutyf_Z8",
             "thumb": "https://i.ytimg.com/vi/RwxXutyf_Z8/hqdefault.jpg",
-            "views": 87,
+            "views": 83,
             "likes": 1
           }
         ],
@@ -2940,7 +2963,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/RwxXutyf_Z8",
               "thumb": "https://i.ytimg.com/vi/RwxXutyf_Z8/hqdefault.jpg",
-              "views": 87,
+              "views": 83,
               "likes": 1
             }
           ],
@@ -3496,7 +3519,7 @@
             "label": "Short",
             "url": "https://youtube.com/shorts/A7AVQj_gomY",
             "thumb": "https://i.ytimg.com/vi/A7AVQj_gomY/hqdefault.jpg",
-            "views": 162,
+            "views": 224,
             "likes": 4
           }
         ],
@@ -3520,7 +3543,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/A7AVQj_gomY",
               "thumb": "https://i.ytimg.com/vi/A7AVQj_gomY/hqdefault.jpg",
-              "views": 162,
+              "views": 224,
               "likes": 4
             }
           ],
@@ -4394,7 +4417,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/xoxW2JW50xc",
             "thumb": "https://i.ytimg.com/vi/xoxW2JW50xc/hqdefault.jpg",
-            "views": 6,
+            "views": 7,
             "likes": 0
           }
         ],
@@ -4418,7 +4441,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/xoxW2JW50xc",
               "thumb": "https://i.ytimg.com/vi/xoxW2JW50xc/hqdefault.jpg",
-              "views": 6,
+              "views": 7,
               "likes": 0
             }
           ],
@@ -5337,7 +5360,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/A7AVQj_gomY",
           "thumb": "https://i.ytimg.com/vi/A7AVQj_gomY/hqdefault.jpg",
-          "views": 162,
+          "views": 224,
           "likes": 4
         }
       ],
@@ -5350,6 +5373,36 @@
       "channel_accent": "#f59e0b",
       "universe": "music",
       "language": "ZH"
+    },
+    {
+      "id": "hcMeDrPcs6g",
+      "title": "Local Voice AI Benchmarks: Parakeet, Kokoro & Orpheus vs Cloud",
+      "kind": "long",
+      "url": "https://youtu.be/hcMeDrPcs6g",
+      "thumb": "https://i.ytimg.com/vi/hcMeDrPcs6g/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/hcMeDrPcs6g/hqdefault.jpg",
+      "date": "2026-12-12",
+      "duration": "10:38",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "qd20n8H-Wp8",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/qd20n8H-Wp8",
+          "thumb": "https://i.ytimg.com/vi/qd20n8H-Wp8/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "localstack_ai",
+      "channel_handle": "@LocalStackAI",
+      "channel_name": "LocalStack AI",
+      "channel_url": "https://www.youtube.com/@LocalStackAI",
+      "channel_accent": "#6366f1",
+      "universe": "tech",
+      "language": "EN"
     },
     {
       "id": "z9BoJFr2Cnk",
@@ -5367,7 +5420,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/RwxXutyf_Z8",
           "thumb": "https://i.ytimg.com/vi/RwxXutyf_Z8/hqdefault.jpg",
-          "views": 87,
+          "views": 83,
           "likes": 1
         }
       ],
@@ -5427,7 +5480,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/xoxW2JW50xc",
           "thumb": "https://i.ytimg.com/vi/xoxW2JW50xc/hqdefault.jpg",
-          "views": 6,
+          "views": 7,
           "likes": 0
         }
       ],
@@ -6017,52 +6070,6 @@
       "channel_accent": "#f59e0b",
       "universe": "science",
       "language": "EN"
-    },
-    {
-      "id": "yBMdCskvgaA",
-      "title": "紫金帝桥护法嘲笑三印剑修？林玄助清寒小雪晋升九星双帝，率三界联军决战星海古帝破九星轮！｜《凡尘断剑录》【第14集】4K",
-      "kind": "long",
-      "url": "https://youtu.be/yBMdCskvgaA",
-      "thumb": "https://i.ytimg.com/vi/yBMdCskvgaA/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/yBMdCskvgaA/hqdefault.jpg",
-      "date": "2026-12-07",
-      "duration": "10:59",
-      "badge": "第14集 · 4K 仙俠",
-      "shorts": [
-        {
-          "id": "S0PTHVnYLMM",
-          "label": "Short A",
-          "url": "https://youtube.com/shorts/S0PTHVnYLMM",
-          "thumb": "https://i.ytimg.com/vi/S0PTHVnYLMM/hqdefault.jpg",
-          "views": 42,
-          "likes": 1
-        },
-        {
-          "id": "cfyS9mFA7yI",
-          "label": "Short B",
-          "url": "https://youtube.com/shorts/cfyS9mFA7yI",
-          "thumb": "https://i.ytimg.com/vi/cfyS9mFA7yI/hqdefault.jpg",
-          "views": 210,
-          "likes": 2
-        },
-        {
-          "id": "ORN_36e683Q",
-          "label": "Short C",
-          "url": "https://youtube.com/shorts/ORN_36e683Q",
-          "thumb": "https://i.ytimg.com/vi/ORN_36e683Q/hqdefault.jpg",
-          "views": 29,
-          "likes": 0
-        }
-      ],
-      "views": 4,
-      "likes": 0,
-      "channel_slug": "immortal_cinema",
-      "channel_handle": "@ImmortalCinema4K",
-      "channel_name": "万剑仙侠剧场 · Immortal Cinema 4K",
-      "channel_url": "https://www.youtube.com/@ImmortalCinema4K",
-      "channel_accent": "#c084fc",
-      "universe": "cinema",
-      "language": "ZH"
     }
   ],
   "featured_megas": [
@@ -6082,7 +6089,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/A7AVQj_gomY",
           "thumb": "https://i.ytimg.com/vi/A7AVQj_gomY/hqdefault.jpg",
-          "views": 162,
+          "views": 224,
           "likes": 4
         }
       ],
@@ -6579,11 +6586,27 @@
   ],
   "featured_shorts": [
     {
+      "id": "qd20n8H-Wp8",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/qd20n8H-Wp8",
+      "thumb": "https://i.ytimg.com/vi/qd20n8H-Wp8/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "Local Voice AI Benchmarks: Parakeet, Kokoro & Orpheus vs Cloud",
+      "date": "2026-12-12",
+      "channel_handle": "@LocalStackAI",
+      "channel_name": "LocalStack AI",
+      "channel_url": "https://www.youtube.com/@LocalStackAI",
+      "channel_accent": "#6366f1",
+      "universe": "tech",
+      "language": "EN"
+    },
+    {
       "id": "RwxXutyf_Z8",
       "label": "4K Short",
       "url": "https://youtube.com/shorts/RwxXutyf_Z8",
       "thumb": "https://i.ytimg.com/vi/RwxXutyf_Z8/hqdefault.jpg",
-      "views": 87,
+      "views": 83,
       "likes": 1,
       "parent_title": "連年降價竟還淨賺33億歐元？IKEA扁平包裝、3%抽成與49萬公頃森林帝國",
       "date": "2026-12-12",
@@ -6599,7 +6622,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/A7AVQj_gomY",
       "thumb": "https://i.ytimg.com/vi/A7AVQj_gomY/hqdefault.jpg",
-      "views": 162,
+      "views": 224,
       "likes": 4,
       "parent_title": "【深夜粵語歌單 · 1小時無損循環】前奏一響瞬間回到90年代香港雨夜🌧️ 當背景音樂聽到第一首直接淪陷｜《錯過晚鐘》《維港初雪》港風獨唱×對唱｜讀書工作開車BGM",
       "date": "2026-12-12",
@@ -6631,7 +6654,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/xoxW2JW50xc",
       "thumb": "https://i.ytimg.com/vi/xoxW2JW50xc/hqdefault.jpg",
-      "views": 6,
+      "views": 7,
       "likes": 0,
       "parent_title": "磅數當公斤算錯三遍：四萬呎斷油熄火，波音767滑翔闖進滿場賽道",
       "date": "2026-12-12",
@@ -6848,22 +6871,6 @@
       "channel_url": "https://www.youtube.com/@QuietCosmos4K",
       "channel_accent": "#6366f1",
       "universe": "science",
-      "language": "EN"
-    },
-    {
-      "id": "XAAjeSjdn_g",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/XAAjeSjdn_g",
-      "thumb": "https://i.ytimg.com/vi/XAAjeSjdn_g/hqdefault.jpg",
-      "views": 0,
-      "likes": 0,
-      "parent_title": "Your Car Is Spying on You: Inside America's $370B Auto Insurance Trap",
-      "date": "2026-12-09",
-      "channel_handle": "@MarginAutopsy4K",
-      "channel_name": "Margin Autopsy",
-      "channel_url": "https://www.youtube.com/@MarginAutopsy4K",
-      "channel_accent": "#ef4444",
-      "universe": "finance",
       "language": "EN"
     }
   ]
