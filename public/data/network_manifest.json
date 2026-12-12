@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T09:34:44Z",
+  "generated_at": "2026-12-12T10:34:45Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -285,7 +285,7 @@
               "likes": 2
             }
           ],
-          "views": 421,
+          "views": 420,
           "likes": 4
         },
         {
@@ -410,16 +410,16 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/GBhmaHET7BI",
               "thumb": "https://i.ytimg.com/vi/GBhmaHET7BI/hqdefault.jpg",
-              "views": 18,
-              "likes": 0
+              "views": 19,
+              "likes": 1
             },
             {
               "id": "K_5FBHI3rSU",
               "label": "Short B",
               "url": "https://youtube.com/shorts/K_5FBHI3rSU",
               "thumb": "https://i.ytimg.com/vi/K_5FBHI3rSU/hqdefault.jpg",
-              "views": 122,
-              "likes": 3
+              "views": 149,
+              "likes": 2
             }
           ],
           "views": 0,
@@ -566,7 +566,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/kH3e1GTWXpM",
               "thumb": "https://i.ytimg.com/vi/kH3e1GTWXpM/hqdefault.jpg",
-              "views": 196,
+              "views": 197,
               "likes": 1
             },
             {
@@ -897,7 +897,7 @@
               "likes": 5
             }
           ],
-          "views": 73,
+          "views": 74,
           "likes": 1
         },
         {
@@ -971,7 +971,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/MDWpygScYr4",
               "thumb": "https://i.ytimg.com/vi/MDWpygScYr4/hqdefault.jpg",
-              "views": 258,
+              "views": 259,
               "likes": 7
             }
           ],
@@ -3177,7 +3177,7 @@
             "likes": 0
           }
         ],
-        "views": 0,
+        "views": 4,
         "likes": 0
       },
       "videos": [
@@ -3201,7 +3201,7 @@
               "likes": 0
             }
           ],
-          "views": 0,
+          "views": 4,
           "likes": 0
         },
         {
@@ -3243,7 +3243,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/cA2ySr0RcUU",
               "thumb": "https://i.ytimg.com/vi/cA2ySr0RcUU/hqdefault.jpg",
-              "views": 19,
+              "views": 23,
               "likes": 0
             }
           ],
@@ -3535,7 +3535,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/X7W0awsK7zg",
               "thumb": "https://i.ytimg.com/vi/X7W0awsK7zg/hqdefault.jpg",
-              "views": 106,
+              "views": 105,
               "likes": 1
             }
           ],
@@ -3930,7 +3930,7 @@
               "likes": 3
             }
           ],
-          "views": 40,
+          "views": 41,
           "likes": 0
         },
         {
@@ -4410,7 +4410,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/HBzPhXpRbAA",
               "thumb": "https://i.ytimg.com/vi/HBzPhXpRbAA/hqdefault.jpg",
-              "views": 699,
+              "views": 700,
               "likes": 6
             }
           ],
@@ -5035,7 +5035,7 @@
           "likes": 2
         }
       ],
-      "views": 421,
+      "views": 420,
       "likes": 4,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -5252,7 +5252,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/HBzPhXpRbAA",
       "thumb": "https://i.ytimg.com/vi/HBzPhXpRbAA/hqdefault.jpg",
-      "views": 699,
+      "views": 700,
       "likes": 6,
       "parent_title": "蘇-15戰機夜空開火擊落波音747：偏航500公里闖進蘇聯核禁區，被克里姆林宮藏匿十年的黑匣子藏著什麼真相？",
       "date": "2026-12-07",
@@ -5373,16 +5373,16 @@
           "label": "Short A",
           "url": "https://youtube.com/shorts/GBhmaHET7BI",
           "thumb": "https://i.ytimg.com/vi/GBhmaHET7BI/hqdefault.jpg",
-          "views": 18,
-          "likes": 0
+          "views": 19,
+          "likes": 1
         },
         {
           "id": "K_5FBHI3rSU",
           "label": "Short B",
           "url": "https://youtube.com/shorts/K_5FBHI3rSU",
           "thumb": "https://i.ytimg.com/vi/K_5FBHI3rSU/hqdefault.jpg",
-          "views": 122,
-          "likes": 3
+          "views": 149,
+          "likes": 2
         }
       ],
       "views": 0,
@@ -5471,7 +5471,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/X7W0awsK7zg",
           "thumb": "https://i.ytimg.com/vi/X7W0awsK7zg/hqdefault.jpg",
-          "views": 106,
+          "views": 105,
           "likes": 1
         }
       ],
@@ -5535,7 +5535,7 @@
           "likes": 0
         }
       ],
-      "views": 0,
+      "views": 4,
       "likes": 0,
       "channel_slug": "clearspan_longevity",
       "channel_handle": "@ClearSpanLongevity",
@@ -6285,7 +6285,7 @@
           "likes": 0
         }
       ],
-      "views": 68,
+      "views": 69,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6514,8 +6514,8 @@
       "label": "Short A",
       "url": "https://youtube.com/shorts/GBhmaHET7BI",
       "thumb": "https://i.ytimg.com/vi/GBhmaHET7BI/hqdefault.jpg",
-      "views": 18,
-      "likes": 0,
+      "views": 19,
+      "likes": 1,
       "parent_title": "【第15集·卷三终章】道源护法嘲笑四印剑修？林玄助双女帝破晓登阶，率四界万舟决战道源古剑主！｜《凡尘断剑录》【第15集】4K",
       "date": "2026-12-11",
       "channel_handle": "@ImmortalCinema4K",
@@ -6530,8 +6530,8 @@
       "label": "Short B",
       "url": "https://youtube.com/shorts/K_5FBHI3rSU",
       "thumb": "https://i.ytimg.com/vi/K_5FBHI3rSU/hqdefault.jpg",
-      "views": 122,
-      "likes": 3,
+      "views": 149,
+      "likes": 2,
       "parent_title": "【第15集·卷三终章】道源护法嘲笑四印剑修？林玄助双女帝破晓登阶，率四界万舟决战道源古剑主！｜《凡尘断剑录》【第15集】4K",
       "date": "2026-12-11",
       "channel_handle": "@ImmortalCinema4K",
@@ -6594,7 +6594,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/X7W0awsK7zg",
       "thumb": "https://i.ytimg.com/vi/X7W0awsK7zg/hqdefault.jpg",
-      "views": 106,
+      "views": 105,
       "likes": 1,
       "parent_title": "深宵銅鑼灣細雨燈光下獨自徘徊的破碎感 《寂寞告白》 蘇晚 Su Wan",
       "date": "2026-12-11",
