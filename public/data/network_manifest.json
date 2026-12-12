@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T14:29:33Z",
+  "generated_at": "2026-12-12T14:35:09Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 230,
-    "shorts": 286,
+    "long_videos": 231,
+    "shorts": 287,
     "mega_movies_and_mixes": 17,
-    "total_public_releases": 516,
+    "total_public_releases": 518,
     "universes": 5,
     "languages": [
       "English",
@@ -418,7 +418,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/K_5FBHI3rSU",
               "thumb": "https://i.ytimg.com/vi/K_5FBHI3rSU/hqdefault.jpg",
-              "views": 149,
+              "views": 193,
               "likes": 2
             },
             {
@@ -426,7 +426,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/H6lStbLKLsc",
               "thumb": "https://i.ytimg.com/vi/H6lStbLKLsc/hqdefault.jpg",
-              "views": 4,
+              "views": 6,
               "likes": 0
             }
           ],
@@ -905,7 +905,7 @@
               "likes": 5
             }
           ],
-          "views": 74,
+          "views": 75,
           "likes": 1
         },
         {
@@ -2939,7 +2939,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/RwxXutyf_Z8",
             "thumb": "https://i.ytimg.com/vi/RwxXutyf_Z8/hqdefault.jpg",
-            "views": 81,
+            "views": 83,
             "likes": 1
           }
         ],
@@ -2963,7 +2963,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/RwxXutyf_Z8",
               "thumb": "https://i.ytimg.com/vi/RwxXutyf_Z8/hqdefault.jpg",
-              "views": 81,
+              "views": 83,
               "likes": 1
             }
           ],
@@ -3124,7 +3124,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/xXFQuj2L4C8",
               "thumb": "https://i.ytimg.com/vi/xXFQuj2L4C8/hqdefault.jpg",
-              "views": 191,
+              "views": 199,
               "likes": 0
             }
           ],
@@ -3502,7 +3502,7 @@
       "mega_count": 13,
       "total_releases": 122,
       "channel_views": 12646,
-      "subscribers": 12,
+      "subscribers": 13,
       "hero_video": {
         "id": "z9PkQcjp9y0",
         "title": "【深夜粵語歌單 · 1小時無損循環】前奏一響瞬間回到90年代香港雨夜🌧️ 當背景音樂聽到第一首直接淪陷｜《錯過晚鐘》《維港初雪》港風獨唱×對唱｜讀書工作開車BGM",
@@ -3519,11 +3519,11 @@
             "label": "Short",
             "url": "https://youtube.com/shorts/A7AVQj_gomY",
             "thumb": "https://i.ytimg.com/vi/A7AVQj_gomY/hqdefault.jpg",
-            "views": 262,
-            "likes": 4
+            "views": 283,
+            "likes": 5
           }
         ],
-        "views": 2,
+        "views": 3,
         "likes": 0
       },
       "videos": [
@@ -3543,11 +3543,11 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/A7AVQj_gomY",
               "thumb": "https://i.ytimg.com/vi/A7AVQj_gomY/hqdefault.jpg",
-              "views": 262,
-              "likes": 4
+              "views": 283,
+              "likes": 5
             }
           ],
-          "views": 2,
+          "views": 3,
           "likes": 0
         },
         {
@@ -3865,7 +3865,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/AXqoEQGV2H4",
               "thumb": "https://i.ytimg.com/vi/AXqoEQGV2H4/hqdefault.jpg",
-              "views": 109,
+              "views": 110,
               "likes": 1
             }
           ],
@@ -4417,8 +4417,8 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/xoxW2JW50xc",
             "thumb": "https://i.ytimg.com/vi/xoxW2JW50xc/hqdefault.jpg",
-            "views": 6,
-            "likes": 0
+            "views": 19,
+            "likes": 1
           }
         ],
         "views": 0,
@@ -4441,8 +4441,8 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/xoxW2JW50xc",
               "thumb": "https://i.ytimg.com/vi/xoxW2JW50xc/hqdefault.jpg",
-              "views": 6,
-              "likes": 0
+              "views": 19,
+              "likes": 1
             }
           ],
           "views": 0,
@@ -4660,36 +4660,59 @@
         "Science Anomalies",
         "Forensics"
       ],
-      "long_count": 2,
-      "shorts_count": 2,
+      "long_count": 3,
+      "shorts_count": 3,
       "mega_count": 0,
-      "total_releases": 4,
+      "total_releases": 6,
       "channel_views": 233,
       "subscribers": 1,
       "hero_video": {
-        "id": "LWxt9Q747p8",
-        "title": "Air France 447: The Stall Alarm That Went Silent in Freefall",
+        "id": "4WuHan8cGWM",
+        "title": "6EQUJ5: The 1977 Wow! Signal Just Got 4x Stronger in Raw Data",
         "kind": "long",
-        "url": "https://youtu.be/LWxt9Q747p8",
-        "thumb": "https://i.ytimg.com/vi/LWxt9Q747p8/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/LWxt9Q747p8/hqdefault.jpg",
-        "date": "2026-12-08",
-        "duration": "12:23",
+        "url": "https://youtu.be/4WuHan8cGWM",
+        "thumb": "https://i.ytimg.com/vi/4WuHan8cGWM/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/4WuHan8cGWM/hqdefault.jpg",
+        "date": "2026-12-12",
+        "duration": "",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "Hv-si-mgFyA",
+            "id": "krFR2t-Jj6s",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/Hv-si-mgFyA",
-            "thumb": "https://i.ytimg.com/vi/Hv-si-mgFyA/hqdefault.jpg",
-            "views": 2,
+            "url": "https://youtube.com/shorts/krFR2t-Jj6s",
+            "thumb": "https://i.ytimg.com/vi/krFR2t-Jj6s/hqdefault.jpg",
+            "views": 0,
             "likes": 0
           }
         ],
-        "views": 1,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "4WuHan8cGWM",
+          "title": "6EQUJ5: The 1977 Wow! Signal Just Got 4x Stronger in Raw Data",
+          "kind": "long",
+          "url": "https://youtu.be/4WuHan8cGWM",
+          "thumb": "https://i.ytimg.com/vi/4WuHan8cGWM/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/4WuHan8cGWM/hqdefault.jpg",
+          "date": "2026-12-12",
+          "duration": "",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "krFR2t-Jj6s",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/krFR2t-Jj6s",
+              "thumb": "https://i.ytimg.com/vi/krFR2t-Jj6s/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "LWxt9Q747p8",
           "title": "Air France 447: The Stall Alarm That Went Silent in Freefall",
@@ -4903,7 +4926,7 @@
       "cadence_zh": "週一至五每日 1 支輪播 4K MV · 週六粵語 1 小時 · 週日國風 1 小時",
       "total_releases": 122,
       "channel_views": 12646,
-      "subscribers": 12,
+      "subscribers": 13,
       "top_video": {
         "id": "2F1lAphB5oo",
         "title": "【國風戲腔×古詩搖滾 Vol.2 · 4K無損連播】戲腔一開頭皮發麻🔥 《定風波》《蘭舟夜》8首千古名篇超燃串燒｜開車讀書高燃BGM",
@@ -5360,11 +5383,11 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/A7AVQj_gomY",
           "thumb": "https://i.ytimg.com/vi/A7AVQj_gomY/hqdefault.jpg",
-          "views": 262,
-          "likes": 4
+          "views": 283,
+          "likes": 5
         }
       ],
-      "views": 2,
+      "views": 3,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -5420,7 +5443,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/RwxXutyf_Z8",
           "thumb": "https://i.ytimg.com/vi/RwxXutyf_Z8/hqdefault.jpg",
-          "views": 81,
+          "views": 83,
           "likes": 1
         }
       ],
@@ -5480,8 +5503,8 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/xoxW2JW50xc",
           "thumb": "https://i.ytimg.com/vi/xoxW2JW50xc/hqdefault.jpg",
-          "views": 6,
-          "likes": 0
+          "views": 19,
+          "likes": 1
         }
       ],
       "views": 0,
@@ -5493,6 +5516,36 @@
       "channel_accent": "#64748b",
       "universe": "science",
       "language": "ZH"
+    },
+    {
+      "id": "4WuHan8cGWM",
+      "title": "6EQUJ5: The 1977 Wow! Signal Just Got 4x Stronger in Raw Data",
+      "kind": "long",
+      "url": "https://youtu.be/4WuHan8cGWM",
+      "thumb": "https://i.ytimg.com/vi/4WuHan8cGWM/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/4WuHan8cGWM/hqdefault.jpg",
+      "date": "2026-12-12",
+      "duration": "",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "krFR2t-Jj6s",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/krFR2t-Jj6s",
+          "thumb": "https://i.ytimg.com/vi/krFR2t-Jj6s/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "signal_zero",
+      "channel_handle": "@SignalZero4K",
+      "channel_name": "Signal Zero 4K",
+      "channel_url": "https://www.youtube.com/@SignalZero4K",
+      "channel_accent": "#f59e0b",
+      "universe": "science",
+      "language": "EN"
     },
     {
       "id": "XZZYapnImVo",
@@ -5578,7 +5631,7 @@
           "label": "Short B",
           "url": "https://youtube.com/shorts/K_5FBHI3rSU",
           "thumb": "https://i.ytimg.com/vi/K_5FBHI3rSU/hqdefault.jpg",
-          "views": 149,
+          "views": 193,
           "likes": 2
         },
         {
@@ -5586,7 +5639,7 @@
           "label": "Short C",
           "url": "https://youtube.com/shorts/H6lStbLKLsc",
           "thumb": "https://i.ytimg.com/vi/H6lStbLKLsc/hqdefault.jpg",
-          "views": 4,
+          "views": 6,
           "likes": 0
         }
       ],
@@ -6040,36 +6093,6 @@
       "channel_accent": "#06b6d4",
       "universe": "science",
       "language": "ZH"
-    },
-    {
-      "id": "LWxt9Q747p8",
-      "title": "Air France 447: The Stall Alarm That Went Silent in Freefall",
-      "kind": "long",
-      "url": "https://youtu.be/LWxt9Q747p8",
-      "thumb": "https://i.ytimg.com/vi/LWxt9Q747p8/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/LWxt9Q747p8/hqdefault.jpg",
-      "date": "2026-12-08",
-      "duration": "12:23",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "Hv-si-mgFyA",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/Hv-si-mgFyA",
-          "thumb": "https://i.ytimg.com/vi/Hv-si-mgFyA/hqdefault.jpg",
-          "views": 2,
-          "likes": 0
-        }
-      ],
-      "views": 1,
-      "likes": 0,
-      "channel_slug": "signal_zero",
-      "channel_handle": "@SignalZero4K",
-      "channel_name": "Signal Zero 4K",
-      "channel_url": "https://www.youtube.com/@SignalZero4K",
-      "channel_accent": "#f59e0b",
-      "universe": "science",
-      "language": "EN"
     }
   ],
   "featured_megas": [
@@ -6089,11 +6112,11 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/A7AVQj_gomY",
           "thumb": "https://i.ytimg.com/vi/A7AVQj_gomY/hqdefault.jpg",
-          "views": 262,
-          "likes": 4
+          "views": 283,
+          "likes": 5
         }
       ],
-      "views": 2,
+      "views": 3,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6606,7 +6629,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/RwxXutyf_Z8",
       "thumb": "https://i.ytimg.com/vi/RwxXutyf_Z8/hqdefault.jpg",
-      "views": 81,
+      "views": 83,
       "likes": 1,
       "parent_title": "連年降價竟還淨賺33億歐元？IKEA扁平包裝、3%抽成與49萬公頃森林帝國",
       "date": "2026-12-12",
@@ -6622,8 +6645,8 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/A7AVQj_gomY",
       "thumb": "https://i.ytimg.com/vi/A7AVQj_gomY/hqdefault.jpg",
-      "views": 262,
-      "likes": 4,
+      "views": 283,
+      "likes": 5,
       "parent_title": "【深夜粵語歌單 · 1小時無損循環】前奏一響瞬間回到90年代香港雨夜🌧️ 當背景音樂聽到第一首直接淪陷｜《錯過晚鐘》《維港初雪》港風獨唱×對唱｜讀書工作開車BGM",
       "date": "2026-12-12",
       "channel_handle": "@StarIsleMusic4K",
@@ -6654,8 +6677,8 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/xoxW2JW50xc",
       "thumb": "https://i.ytimg.com/vi/xoxW2JW50xc/hqdefault.jpg",
-      "views": 6,
-      "likes": 0,
+      "views": 19,
+      "likes": 1,
       "parent_title": "磅數當公斤算錯三遍：四萬呎斷油熄火，波音767滑翔闖進滿場賽道",
       "date": "2026-12-12",
       "channel_handle": "@BlackBoxFiles4K",
@@ -6664,6 +6687,22 @@
       "channel_accent": "#64748b",
       "universe": "science",
       "language": "ZH"
+    },
+    {
+      "id": "krFR2t-Jj6s",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/krFR2t-Jj6s",
+      "thumb": "https://i.ytimg.com/vi/krFR2t-Jj6s/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "6EQUJ5: The 1977 Wow! Signal Just Got 4x Stronger in Raw Data",
+      "date": "2026-12-12",
+      "channel_handle": "@SignalZero4K",
+      "channel_name": "Signal Zero 4K",
+      "channel_url": "https://www.youtube.com/@SignalZero4K",
+      "channel_accent": "#f59e0b",
+      "universe": "science",
+      "language": "EN"
     },
     {
       "id": "H10jGa0vebc",
@@ -6702,7 +6741,7 @@
       "label": "Short B",
       "url": "https://youtube.com/shorts/K_5FBHI3rSU",
       "thumb": "https://i.ytimg.com/vi/K_5FBHI3rSU/hqdefault.jpg",
-      "views": 149,
+      "views": 193,
       "likes": 2,
       "parent_title": "【第15集·卷三终章】道源护法嘲笑四印剑修？林玄助双女帝破晓登阶，率四界万舟决战道源古剑主！｜《凡尘断剑录》【第15集】4K",
       "date": "2026-12-11",
@@ -6718,7 +6757,7 @@
       "label": "Short C",
       "url": "https://youtube.com/shorts/H6lStbLKLsc",
       "thumb": "https://i.ytimg.com/vi/H6lStbLKLsc/hqdefault.jpg",
-      "views": 4,
+      "views": 6,
       "likes": 0,
       "parent_title": "【第15集·卷三终章】道源护法嘲笑四印剑修？林玄助双女帝破晓登阶，率四界万舟决战道源古剑主！｜《凡尘断剑录》【第15集】4K",
       "date": "2026-12-11",
@@ -6856,22 +6895,6 @@
       "channel_accent": "#06b6d4",
       "universe": "science",
       "language": "ZH"
-    },
-    {
-      "id": "vjW9bu3_GH4",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/vjW9bu3_GH4",
-      "thumb": "https://i.ytimg.com/vi/vjW9bu3_GH4/hqdefault.jpg",
-      "views": 1,
-      "likes": 0,
-      "parent_title": "Drifting Past Voyager 1 Into Interstellar Night — Sleep Story (4K)",
-      "date": "2026-12-10",
-      "channel_handle": "@QuietCosmos4K",
-      "channel_name": "Quiet Cosmos 4K",
-      "channel_url": "https://www.youtube.com/@QuietCosmos4K",
-      "channel_accent": "#6366f1",
-      "universe": "science",
-      "language": "EN"
     }
   ]
 }
