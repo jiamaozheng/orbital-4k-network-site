@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T11:51:02Z",
+  "generated_at": "2026-12-12T12:06:02Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 226,
-    "shorts": 282,
-    "mega_movies_and_mixes": 16,
-    "total_public_releases": 508,
+    "long_videos": 227,
+    "shorts": 283,
+    "mega_movies_and_mixes": 17,
+    "total_public_releases": 510,
     "universes": 5,
     "languages": [
       "English",
@@ -285,7 +285,7 @@
               "likes": 2
             }
           ],
-          "views": 421,
+          "views": 424,
           "likes": 4
         },
         {
@@ -418,7 +418,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/K_5FBHI3rSU",
               "thumb": "https://i.ytimg.com/vi/K_5FBHI3rSU/hqdefault.jpg",
-              "views": 149,
+              "views": 150,
               "likes": 2
             },
             {
@@ -3474,29 +3474,29 @@
         "古詩搖滾",
         "1小時歌單"
       ],
-      "long_count": 60,
-      "shorts_count": 60,
-      "mega_count": 12,
-      "total_releases": 120,
+      "long_count": 61,
+      "shorts_count": 61,
+      "mega_count": 13,
+      "total_releases": 122,
       "channel_views": 12646,
       "subscribers": 12,
       "hero_video": {
-        "id": "Tk9onqvDRqs",
-        "title": "【深夜港風粵語歌單 Vol.3 · 4K無損連播】前奏一響夢回90年代香港雨夜🌧️ 《雨夜重逢》《月色同行》8首獨唱×對唱｜讀書工作深夜陪伴BGM",
+        "id": "z9PkQcjp9y0",
+        "title": "【深夜粵語歌單 · 1小時無損循環】前奏一響瞬間回到90年代香港雨夜🌧️ 當背景音樂聽到第一首直接淪陷｜《錯過晚鐘》《維港初雪》港風獨唱×對唱｜讀書工作開車BGM",
         "kind": "mega",
-        "url": "https://youtu.be/Tk9onqvDRqs",
-        "thumb": "https://i.ytimg.com/vi/Tk9onqvDRqs/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/Tk9onqvDRqs/hqdefault.jpg",
-        "date": "2026-12-11",
-        "duration": "8 Tracks",
-        "badge": "8-Track Album",
+        "url": "https://youtu.be/z9PkQcjp9y0",
+        "thumb": "https://i.ytimg.com/vi/z9PkQcjp9y0/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/z9PkQcjp9y0/hqdefault.jpg",
+        "date": "2026-12-12",
+        "duration": "~60 min",
+        "badge": "1-Hr Mix",
         "shorts": [
           {
-            "id": "CI83P32fvTM",
+            "id": "A7AVQj_gomY",
             "label": "Short",
-            "url": "https://youtube.com/shorts/CI83P32fvTM",
-            "thumb": "https://i.ytimg.com/vi/CI83P32fvTM/hqdefault.jpg",
-            "views": 56,
+            "url": "https://youtube.com/shorts/A7AVQj_gomY",
+            "thumb": "https://i.ytimg.com/vi/A7AVQj_gomY/hqdefault.jpg",
+            "views": 0,
             "likes": 0
           }
         ],
@@ -3504,6 +3504,29 @@
         "likes": 0
       },
       "videos": [
+        {
+          "id": "z9PkQcjp9y0",
+          "title": "【深夜粵語歌單 · 1小時無損循環】前奏一響瞬間回到90年代香港雨夜🌧️ 當背景音樂聽到第一首直接淪陷｜《錯過晚鐘》《維港初雪》港風獨唱×對唱｜讀書工作開車BGM",
+          "kind": "mega",
+          "url": "https://youtu.be/z9PkQcjp9y0",
+          "thumb": "https://i.ytimg.com/vi/z9PkQcjp9y0/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/z9PkQcjp9y0/hqdefault.jpg",
+          "date": "2026-12-12",
+          "duration": "~60 min",
+          "badge": "1-Hr Mix",
+          "shorts": [
+            {
+              "id": "A7AVQj_gomY",
+              "label": "Short",
+              "url": "https://youtube.com/shorts/A7AVQj_gomY",
+              "thumb": "https://i.ytimg.com/vi/A7AVQj_gomY/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 1,
+          "likes": 0
+        },
         {
           "id": "Tk9onqvDRqs",
           "title": "【深夜港風粵語歌單 Vol.3 · 4K無損連播】前奏一響夢回90年代香港雨夜🌧️ 《雨夜重逢》《月色同行》8首獨唱×對唱｜讀書工作深夜陪伴BGM",
@@ -3520,7 +3543,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/CI83P32fvTM",
               "thumb": "https://i.ytimg.com/vi/CI83P32fvTM/hqdefault.jpg",
-              "views": 56,
+              "views": 57,
               "likes": 0
             }
           ],
@@ -3543,7 +3566,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/X7W0awsK7zg",
               "thumb": "https://i.ytimg.com/vi/X7W0awsK7zg/hqdefault.jpg",
-              "views": 106,
+              "views": 105,
               "likes": 1
             }
           ],
@@ -3681,7 +3704,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/SZi_6J-PNlw",
               "thumb": "https://i.ytimg.com/vi/SZi_6J-PNlw/hqdefault.jpg",
-              "views": 200,
+              "views": 201,
               "likes": 2
             }
           ],
@@ -4031,29 +4054,6 @@
             }
           ],
           "views": 15,
-          "likes": 0
-        },
-        {
-          "id": "ZMZgBwV5dCk",
-          "title": "令人窒息的絕美國風心碎悲歌！【青鸞 Qingluan】《紅豆詞》『落花有意隨流水 流水無情戀落花』【4K動態歌詞MV】",
-          "kind": "long",
-          "url": "https://youtu.be/ZMZgBwV5dCk",
-          "thumb": "https://i.ytimg.com/vi/ZMZgBwV5dCk/maxresdefault.jpg",
-          "thumb_fallback": "https://i.ytimg.com/vi/ZMZgBwV5dCk/hqdefault.jpg",
-          "date": "2026-12-02",
-          "duration": "3:03",
-          "badge": "青鸞 Qingluan",
-          "shorts": [
-            {
-              "id": "jjFj3mNbv_U",
-              "label": "Chorus Short",
-              "url": "https://youtube.com/shorts/jjFj3mNbv_U",
-              "thumb": "https://i.ytimg.com/vi/jjFj3mNbv_U/hqdefault.jpg",
-              "views": 169,
-              "likes": 3
-            }
-          ],
-          "views": 7,
           "likes": 0
         }
       ]
@@ -4832,7 +4832,7 @@
       "pitch_zh": "固定歌手宇宙打造 90 年代港風粵語、絕美國風戲腔與古詩搖滾 4K 動態歌詞 MV，週末推出 1 小時無間斷金曲。",
       "cadence_en": "Mon–Fri 1 Rotating 4K MV/Day · Sat Cantonese 1-Hr · Sun Guofeng 1-Hr",
       "cadence_zh": "週一至五每日 1 支輪播 4K MV · 週六粵語 1 小時 · 週日國風 1 小時",
-      "total_releases": 120,
+      "total_releases": 122,
       "channel_views": 12646,
       "subscribers": 12,
       "top_video": {
@@ -5043,7 +5043,7 @@
           "likes": 2
         }
       ],
-      "views": 421,
+      "views": 424,
       "likes": 4,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -5276,6 +5276,36 @@
   ],
   "featured_videos": [
     {
+      "id": "z9PkQcjp9y0",
+      "title": "【深夜粵語歌單 · 1小時無損循環】前奏一響瞬間回到90年代香港雨夜🌧️ 當背景音樂聽到第一首直接淪陷｜《錯過晚鐘》《維港初雪》港風獨唱×對唱｜讀書工作開車BGM",
+      "kind": "mega",
+      "url": "https://youtu.be/z9PkQcjp9y0",
+      "thumb": "https://i.ytimg.com/vi/z9PkQcjp9y0/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/z9PkQcjp9y0/hqdefault.jpg",
+      "date": "2026-12-12",
+      "duration": "~60 min",
+      "badge": "1-Hr Mix",
+      "shorts": [
+        {
+          "id": "A7AVQj_gomY",
+          "label": "Short",
+          "url": "https://youtube.com/shorts/A7AVQj_gomY",
+          "thumb": "https://i.ytimg.com/vi/A7AVQj_gomY/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 1,
+      "likes": 0,
+      "channel_slug": "star_isle_music",
+      "channel_handle": "@StarIsleMusic4K",
+      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
+      "channel_accent": "#f59e0b",
+      "universe": "music",
+      "language": "ZH"
+    },
+    {
       "id": "z9BoJFr2Cnk",
       "title": "連年降價竟還淨賺33億歐元？IKEA扁平包裝、3%抽成與49萬公頃森林帝國",
       "kind": "long",
@@ -5351,7 +5381,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/CI83P32fvTM",
           "thumb": "https://i.ytimg.com/vi/CI83P32fvTM/hqdefault.jpg",
-          "views": 56,
+          "views": 57,
           "likes": 0
         }
       ],
@@ -5389,7 +5419,7 @@
           "label": "Short B",
           "url": "https://youtube.com/shorts/K_5FBHI3rSU",
           "thumb": "https://i.ytimg.com/vi/K_5FBHI3rSU/hqdefault.jpg",
-          "views": 149,
+          "views": 150,
           "likes": 2
         },
         {
@@ -5487,7 +5517,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/X7W0awsK7zg",
           "thumb": "https://i.ytimg.com/vi/X7W0awsK7zg/hqdefault.jpg",
-          "views": 106,
+          "views": 105,
           "likes": 1
         }
       ],
@@ -5560,36 +5590,6 @@
       "channel_accent": "#14b8a6",
       "universe": "science",
       "language": "EN"
-    },
-    {
-      "id": "IAOkf31OeKk",
-      "title": "深夜維港燈火下的雨中告別 《星光舊愛》 蘇晚 × 陸辰",
-      "kind": "long",
-      "url": "https://youtu.be/IAOkf31OeKk",
-      "thumb": "https://i.ytimg.com/vi/IAOkf31OeKk/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/IAOkf31OeKk/hqdefault.jpg",
-      "date": "2026-12-10",
-      "duration": "3:02",
-      "badge": "蘇晚 × 陸辰",
-      "shorts": [
-        {
-          "id": "FcmUWEQ-Svg",
-          "label": "Chorus Short",
-          "url": "https://youtube.com/shorts/FcmUWEQ-Svg",
-          "thumb": "https://i.ytimg.com/vi/FcmUWEQ-Svg/hqdefault.jpg",
-          "views": 238,
-          "likes": 0
-        }
-      ],
-      "views": 1,
-      "likes": 0,
-      "channel_slug": "star_isle_music",
-      "channel_handle": "@StarIsleMusic4K",
-      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
-      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
-      "channel_accent": "#f59e0b",
-      "universe": "music",
-      "language": "ZH"
     },
     {
       "id": "kMHpS2QWsWA",
@@ -6012,6 +6012,36 @@
   ],
   "featured_megas": [
     {
+      "id": "z9PkQcjp9y0",
+      "title": "【深夜粵語歌單 · 1小時無損循環】前奏一響瞬間回到90年代香港雨夜🌧️ 當背景音樂聽到第一首直接淪陷｜《錯過晚鐘》《維港初雪》港風獨唱×對唱｜讀書工作開車BGM",
+      "kind": "mega",
+      "url": "https://youtu.be/z9PkQcjp9y0",
+      "thumb": "https://i.ytimg.com/vi/z9PkQcjp9y0/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/z9PkQcjp9y0/hqdefault.jpg",
+      "date": "2026-12-12",
+      "duration": "~60 min",
+      "badge": "1-Hr Mix",
+      "shorts": [
+        {
+          "id": "A7AVQj_gomY",
+          "label": "Short",
+          "url": "https://youtube.com/shorts/A7AVQj_gomY",
+          "thumb": "https://i.ytimg.com/vi/A7AVQj_gomY/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 1,
+      "likes": 0,
+      "channel_slug": "star_isle_music",
+      "channel_handle": "@StarIsleMusic4K",
+      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
+      "channel_accent": "#f59e0b",
+      "universe": "music",
+      "language": "ZH"
+    },
+    {
       "id": "Tk9onqvDRqs",
       "title": "【深夜港風粵語歌單 Vol.3 · 4K無損連播】前奏一響夢回90年代香港雨夜🌧️ 《雨夜重逢》《月色同行》8首獨唱×對唱｜讀書工作深夜陪伴BGM",
       "kind": "mega",
@@ -6027,7 +6057,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/CI83P32fvTM",
           "thumb": "https://i.ytimg.com/vi/CI83P32fvTM/hqdefault.jpg",
-          "views": 56,
+          "views": 57,
           "likes": 0
         }
       ],
@@ -6301,7 +6331,7 @@
           "likes": 0
         }
       ],
-      "views": 69,
+      "views": 68,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6510,6 +6540,22 @@
       "language": "ZH"
     },
     {
+      "id": "A7AVQj_gomY",
+      "label": "Short",
+      "url": "https://youtube.com/shorts/A7AVQj_gomY",
+      "thumb": "https://i.ytimg.com/vi/A7AVQj_gomY/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "【深夜粵語歌單 · 1小時無損循環】前奏一響瞬間回到90年代香港雨夜🌧️ 當背景音樂聽到第一首直接淪陷｜《錯過晚鐘》《維港初雪》港風獨唱×對唱｜讀書工作開車BGM",
+      "date": "2026-12-12",
+      "channel_handle": "@StarIsleMusic4K",
+      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
+      "channel_accent": "#f59e0b",
+      "universe": "music",
+      "language": "ZH"
+    },
+    {
       "id": "H10jGa0vebc",
       "label": "Mega Short",
       "url": "https://youtube.com/shorts/H10jGa0vebc",
@@ -6546,7 +6592,7 @@
       "label": "Short B",
       "url": "https://youtube.com/shorts/K_5FBHI3rSU",
       "thumb": "https://i.ytimg.com/vi/K_5FBHI3rSU/hqdefault.jpg",
-      "views": 149,
+      "views": 150,
       "likes": 2,
       "parent_title": "【第15集·卷三终章】道源护法嘲笑四印剑修？林玄助双女帝破晓登阶，率四界万舟决战道源古剑主！｜《凡尘断剑录》【第15集】4K",
       "date": "2026-12-11",
@@ -6610,7 +6656,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/CI83P32fvTM",
       "thumb": "https://i.ytimg.com/vi/CI83P32fvTM/hqdefault.jpg",
-      "views": 56,
+      "views": 57,
       "likes": 0,
       "parent_title": "【深夜港風粵語歌單 Vol.3 · 4K無損連播】前奏一響夢回90年代香港雨夜🌧️ 《雨夜重逢》《月色同行》8首獨唱×對唱｜讀書工作深夜陪伴BGM",
       "date": "2026-12-11",
@@ -6626,7 +6672,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/X7W0awsK7zg",
       "thumb": "https://i.ytimg.com/vi/X7W0awsK7zg/hqdefault.jpg",
-      "views": 106,
+      "views": 105,
       "likes": 1,
       "parent_title": "深宵銅鑼灣細雨燈光下獨自徘徊的破碎感 《寂寞告白》 蘇晚 Su Wan",
       "date": "2026-12-11",
@@ -6748,22 +6794,6 @@
       "channel_accent": "#10b981",
       "universe": "finance",
       "language": "EN"
-    },
-    {
-      "id": "XqMBeSrA0PE",
-      "label": "Chorus Short",
-      "url": "https://youtube.com/shorts/XqMBeSrA0PE",
-      "thumb": "https://i.ytimg.com/vi/XqMBeSrA0PE/hqdefault.jpg",
-      "views": 318,
-      "likes": 5,
-      "parent_title": "戲腔一開頭皮發麻！青鸞《梵音斷》孤燈雨夜琵琶斷腸｜國風戲腔",
-      "date": "2026-12-09",
-      "channel_handle": "@StarIsleMusic4K",
-      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
-      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
-      "channel_accent": "#f59e0b",
-      "universe": "music",
-      "language": "ZH"
     },
     {
       "id": "WCAPy9UkriM",
