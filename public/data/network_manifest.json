@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T04:37:19Z",
+  "generated_at": "2026-12-13T05:37:19Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -172,7 +172,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/YuJh2XGDSn4",
               "thumb": "https://i.ytimg.com/vi/YuJh2XGDSn4/hqdefault.jpg",
-              "views": 65,
+              "views": 66,
               "likes": 0
             },
             {
@@ -184,7 +184,7 @@
               "likes": 0
             }
           ],
-          "views": 284,
+          "views": 287,
           "likes": 0
         },
         {
@@ -308,7 +308,7 @@
               "likes": 2
             }
           ],
-          "views": 128,
+          "views": 129,
           "likes": 0
         }
       ]
@@ -426,7 +426,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/H6lStbLKLsc",
               "thumb": "https://i.ytimg.com/vi/H6lStbLKLsc/hqdefault.jpg",
-              "views": 40,
+              "views": 49,
               "likes": 1
             }
           ],
@@ -469,7 +469,7 @@
               "likes": 0
             }
           ],
-          "views": 6,
+          "views": 5,
           "likes": 0
         },
         {
@@ -496,7 +496,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/2PoEB6IJy_U",
               "thumb": "https://i.ytimg.com/vi/2PoEB6IJy_U/hqdefault.jpg",
-              "views": 235,
+              "views": 234,
               "likes": 0
             },
             {
@@ -714,7 +714,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/7kndNAPYlRo",
               "thumb": "https://i.ytimg.com/vi/7kndNAPYlRo/hqdefault.jpg",
-              "views": 83,
+              "views": 84,
               "likes": 3
             },
             {
@@ -726,7 +726,7 @@
               "likes": 5
             }
           ],
-          "views": 73,
+          "views": 70,
           "likes": 2
         },
         {
@@ -2432,7 +2432,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/qd20n8H-Wp8",
             "thumb": "https://i.ytimg.com/vi/qd20n8H-Wp8/hqdefault.jpg",
-            "views": 54,
+            "views": 57,
             "likes": 1
           }
         ],
@@ -2456,7 +2456,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/qd20n8H-Wp8",
               "thumb": "https://i.ytimg.com/vi/qd20n8H-Wp8/hqdefault.jpg",
-              "views": 54,
+              "views": 57,
               "likes": 1
             }
           ],
@@ -2939,7 +2939,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/RwxXutyf_Z8",
             "thumb": "https://i.ytimg.com/vi/RwxXutyf_Z8/hqdefault.jpg",
-            "views": 132,
+            "views": 124,
             "likes": 1
           }
         ],
@@ -2963,7 +2963,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/RwxXutyf_Z8",
               "thumb": "https://i.ytimg.com/vi/RwxXutyf_Z8/hqdefault.jpg",
-              "views": 132,
+              "views": 124,
               "likes": 1
             }
           ],
@@ -4030,8 +4030,8 @@
               "likes": 0
             }
           ],
-          "views": 39,
-          "likes": 0
+          "views": 40,
+          "likes": 1
         },
         {
           "id": "KNoYwyVvYbc",
@@ -4418,7 +4418,7 @@
             "url": "https://youtube.com/shorts/xoxW2JW50xc",
             "thumb": "https://i.ytimg.com/vi/xoxW2JW50xc/hqdefault.jpg",
             "views": 215,
-            "likes": 4
+            "likes": 5
           }
         ],
         "views": 0,
@@ -4442,7 +4442,7 @@
               "url": "https://youtube.com/shorts/xoxW2JW50xc",
               "thumb": "https://i.ytimg.com/vi/xoxW2JW50xc/hqdefault.jpg",
               "views": 215,
-              "likes": 4
+              "likes": 5
             }
           ],
           "views": 0,
@@ -5201,7 +5201,7 @@
           "label": "Short B",
           "url": "https://youtube.com/shorts/YuJh2XGDSn4",
           "thumb": "https://i.ytimg.com/vi/YuJh2XGDSn4/hqdefault.jpg",
-          "views": 65,
+          "views": 66,
           "likes": 0
         },
         {
@@ -5213,7 +5213,7 @@
           "likes": 0
         }
       ],
-      "views": 284,
+      "views": 287,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -5413,7 +5413,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/qd20n8H-Wp8",
           "thumb": "https://i.ytimg.com/vi/qd20n8H-Wp8/hqdefault.jpg",
-          "views": 54,
+          "views": 57,
           "likes": 1
         }
       ],
@@ -5443,7 +5443,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/RwxXutyf_Z8",
           "thumb": "https://i.ytimg.com/vi/RwxXutyf_Z8/hqdefault.jpg",
-          "views": 132,
+          "views": 124,
           "likes": 1
         }
       ],
@@ -5504,7 +5504,7 @@
           "url": "https://youtube.com/shorts/xoxW2JW50xc",
           "thumb": "https://i.ytimg.com/vi/xoxW2JW50xc/hqdefault.jpg",
           "views": 215,
-          "likes": 4
+          "likes": 5
         }
       ],
       "views": 0,
@@ -5639,7 +5639,7 @@
           "label": "Short C",
           "url": "https://youtube.com/shorts/H6lStbLKLsc",
           "thumb": "https://i.ytimg.com/vi/H6lStbLKLsc/hqdefault.jpg",
-          "views": 40,
+          "views": 49,
           "likes": 1
         }
       ],
@@ -6326,8 +6326,8 @@
           "likes": 0
         }
       ],
-      "views": 39,
-      "likes": 0,
+      "views": 40,
+      "likes": 1,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
       "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
@@ -6613,7 +6613,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/qd20n8H-Wp8",
       "thumb": "https://i.ytimg.com/vi/qd20n8H-Wp8/hqdefault.jpg",
-      "views": 54,
+      "views": 57,
       "likes": 1,
       "parent_title": "Local Voice AI Benchmarks: Parakeet, Kokoro & Orpheus vs Cloud",
       "date": "2026-12-12",
@@ -6629,7 +6629,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/RwxXutyf_Z8",
       "thumb": "https://i.ytimg.com/vi/RwxXutyf_Z8/hqdefault.jpg",
-      "views": 132,
+      "views": 124,
       "likes": 1,
       "parent_title": "連年降價竟還淨賺33億歐元？IKEA扁平包裝、3%抽成與49萬公頃森林帝國",
       "date": "2026-12-12",
@@ -6678,7 +6678,7 @@
       "url": "https://youtube.com/shorts/xoxW2JW50xc",
       "thumb": "https://i.ytimg.com/vi/xoxW2JW50xc/hqdefault.jpg",
       "views": 215,
-      "likes": 4,
+      "likes": 5,
       "parent_title": "磅數當公斤算錯三遍：四萬呎斷油熄火，波音767滑翔闖進滿場賽道",
       "date": "2026-12-12",
       "channel_handle": "@BlackBoxFiles4K",
@@ -6757,7 +6757,7 @@
       "label": "Short C",
       "url": "https://youtube.com/shorts/H6lStbLKLsc",
       "thumb": "https://i.ytimg.com/vi/H6lStbLKLsc/hqdefault.jpg",
-      "views": 40,
+      "views": 49,
       "likes": 1,
       "parent_title": "【第15集·卷三终章】道源护法嘲笑四印剑修？林玄助双女帝破晓登阶，率四界万舟决战道源古剑主！｜《凡尘断剑录》【第15集】4K",
       "date": "2026-12-11",
