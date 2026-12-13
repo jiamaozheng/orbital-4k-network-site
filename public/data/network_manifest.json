@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T12:04:29Z",
+  "generated_at": "2026-12-13T12:34:29Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -11,9 +11,9 @@
   "stats": {
     "active_channels": 14,
     "long_videos": 232,
-    "shorts": 287,
+    "shorts": 288,
     "mega_movies_and_mixes": 18,
-    "total_public_releases": 519,
+    "total_public_releases": 520,
     "universes": 5,
     "languages": [
       "English",
@@ -172,7 +172,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/YuJh2XGDSn4",
               "thumb": "https://i.ytimg.com/vi/YuJh2XGDSn4/hqdefault.jpg",
-              "views": 74,
+              "views": 79,
               "likes": 0
             },
             {
@@ -285,7 +285,7 @@
               "likes": 2
             }
           ],
-          "views": 440,
+          "views": 441,
           "likes": 4
         },
         {
@@ -535,7 +535,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/TJ_sBblFfj4",
               "thumb": "https://i.ytimg.com/vi/TJ_sBblFfj4/hqdefault.jpg",
-              "views": 217,
+              "views": 218,
               "likes": 1
             },
             {
@@ -1058,7 +1058,7 @@
       "mega_count": 0,
       "total_releases": 132,
       "channel_views": 24852,
-      "subscribers": 40,
+      "subscribers": 41,
       "hero_video": {
         "id": "KJNIJjiLTx0",
         "title": "3 Bottlenecks That Could Stall Musk's 2027 Empire",
@@ -3498,9 +3498,9 @@
         "1小時歌單"
       ],
       "long_count": 62,
-      "shorts_count": 61,
+      "shorts_count": 62,
       "mega_count": 14,
-      "total_releases": 123,
+      "total_releases": 124,
       "channel_views": 13384,
       "subscribers": 13,
       "hero_video": {
@@ -3513,7 +3513,16 @@
         "date": "2026-12-13",
         "duration": "~60 min",
         "badge": "1-Hr Mix",
-        "shorts": [],
+        "shorts": [
+          {
+            "id": "R3VMRcb02e8",
+            "label": "Short",
+            "url": "https://youtube.com/shorts/R3VMRcb02e8",
+            "thumb": "https://i.ytimg.com/vi/R3VMRcb02e8/hqdefault.jpg",
+            "views": 4,
+            "likes": 0
+          }
+        ],
         "views": 0,
         "likes": 0
       },
@@ -3528,7 +3537,16 @@
           "date": "2026-12-13",
           "duration": "~60 min",
           "badge": "1-Hr Mix",
-          "shorts": [],
+          "shorts": [
+            {
+              "id": "R3VMRcb02e8",
+              "label": "Short",
+              "url": "https://youtube.com/shorts/R3VMRcb02e8",
+              "thumb": "https://i.ytimg.com/vi/R3VMRcb02e8/hqdefault.jpg",
+              "views": 4,
+              "likes": 0
+            }
+          ],
           "views": 0,
           "likes": 0
         },
@@ -3571,7 +3589,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/CI83P32fvTM",
               "thumb": "https://i.ytimg.com/vi/CI83P32fvTM/hqdefault.jpg",
-              "views": 63,
+              "views": 66,
               "likes": 0
             }
           ],
@@ -4342,7 +4360,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/WQ41RKVXdNc",
               "thumb": "https://i.ytimg.com/vi/WQ41RKVXdNc/hqdefault.jpg",
-              "views": 1242,
+              "views": 1245,
               "likes": 17
             }
           ],
@@ -4866,7 +4884,7 @@
       "cadence_zh": "每週一 / 三 08:02 CT 深度簡報 + 週六 08:35 CT 16–22分研報 + 月度30分紀錄片",
       "total_releases": 132,
       "channel_views": 24852,
-      "subscribers": 40,
+      "subscribers": 41,
       "top_video": {
         "id": "Brm-zfjSBBw",
         "title": "Tesla + SpaceX $10.7T Merger Math (2027–2030)",
@@ -4906,7 +4924,7 @@
       "pitch_zh": "固定歌手宇宙打造 90 年代港風粵語、絕美國風戲腔與古詩搖滾 4K 動態歌詞 MV，週末推出 1 小時無間斷金曲。",
       "cadence_en": "Mon–Fri 1 Rotating 4K MV/Day · Sat Cantonese 1-Hr · Sun Guofeng 1-Hr",
       "cadence_zh": "週一至五每日 1 支輪播 4K MV · 週六粵語 1 小時 · 週日國風 1 小時",
-      "total_releases": 123,
+      "total_releases": 124,
       "channel_views": 13384,
       "subscribers": 13,
       "top_video": {
@@ -5025,7 +5043,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/WQ41RKVXdNc",
             "thumb": "https://i.ytimg.com/vi/WQ41RKVXdNc/hqdefault.jpg",
-            "views": 1242,
+            "views": 1245,
             "likes": 17
           }
         ],
@@ -5117,7 +5135,7 @@
           "likes": 2
         }
       ],
-      "views": 440,
+      "views": 441,
       "likes": 4,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -5144,7 +5162,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/WQ41RKVXdNc",
           "thumb": "https://i.ytimg.com/vi/WQ41RKVXdNc/hqdefault.jpg",
-          "views": 1242,
+          "views": 1245,
           "likes": 17
         }
       ],
@@ -5183,7 +5201,7 @@
           "label": "Short B",
           "url": "https://youtube.com/shorts/YuJh2XGDSn4",
           "thumb": "https://i.ytimg.com/vi/YuJh2XGDSn4/hqdefault.jpg",
-          "views": 74,
+          "views": 79,
           "likes": 0
         },
         {
@@ -5244,7 +5262,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/WQ41RKVXdNc",
       "thumb": "https://i.ytimg.com/vi/WQ41RKVXdNc/hqdefault.jpg",
-      "views": 1242,
+      "views": 1245,
       "likes": 17,
       "parent_title": "太陽系邊緣驚現「五萬度火牆」？航海家號飛出245億公里傳回詭異數據，揭開費米悖論與地球被保護真相！",
       "date": "2026-11-23",
@@ -5359,7 +5377,16 @@
       "date": "2026-12-13",
       "duration": "~60 min",
       "badge": "1-Hr Mix",
-      "shorts": [],
+      "shorts": [
+        {
+          "id": "R3VMRcb02e8",
+          "label": "Short",
+          "url": "https://youtube.com/shorts/R3VMRcb02e8",
+          "thumb": "https://i.ytimg.com/vi/R3VMRcb02e8/hqdefault.jpg",
+          "views": 4,
+          "likes": 0
+        }
+      ],
       "views": 0,
       "likes": 0,
       "channel_slug": "star_isle_music",
@@ -5596,7 +5623,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/CI83P32fvTM",
           "thumb": "https://i.ytimg.com/vi/CI83P32fvTM/hqdefault.jpg",
-          "views": 63,
+          "views": 66,
           "likes": 0
         }
       ],
@@ -6079,7 +6106,16 @@
       "date": "2026-12-13",
       "duration": "~60 min",
       "badge": "1-Hr Mix",
-      "shorts": [],
+      "shorts": [
+        {
+          "id": "R3VMRcb02e8",
+          "label": "Short",
+          "url": "https://youtube.com/shorts/R3VMRcb02e8",
+          "thumb": "https://i.ytimg.com/vi/R3VMRcb02e8/hqdefault.jpg",
+          "views": 4,
+          "likes": 0
+        }
+      ],
       "views": 0,
       "likes": 0,
       "channel_slug": "star_isle_music",
@@ -6166,7 +6202,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/CI83P32fvTM",
           "thumb": "https://i.ytimg.com/vi/CI83P32fvTM/hqdefault.jpg",
-          "views": 63,
+          "views": 66,
           "likes": 0
         }
       ],
@@ -6603,6 +6639,22 @@
   ],
   "featured_shorts": [
     {
+      "id": "R3VMRcb02e8",
+      "label": "Short",
+      "url": "https://youtube.com/shorts/R3VMRcb02e8",
+      "thumb": "https://i.ytimg.com/vi/R3VMRcb02e8/hqdefault.jpg",
+      "views": 4,
+      "likes": 0,
+      "parent_title": "【國風戲腔×古詩搖滾 · 1小時無損歌單】戲腔一開頭皮發麻🔥 千古名篇《霜月孤燈》《行路難》不間斷循環｜讀書工作開車超燃BGM【4K動態MV】",
+      "date": "2026-12-13",
+      "channel_handle": "@StarIsleMusic4K",
+      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
+      "channel_accent": "#f59e0b",
+      "universe": "music",
+      "language": "ZH"
+    },
+    {
       "id": "qd20n8H-Wp8",
       "label": "4K Short",
       "url": "https://youtube.com/shorts/qd20n8H-Wp8",
@@ -6799,7 +6851,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/CI83P32fvTM",
       "thumb": "https://i.ytimg.com/vi/CI83P32fvTM/hqdefault.jpg",
-      "views": 63,
+      "views": 66,
       "likes": 0,
       "parent_title": "【深夜港風粵語歌單 Vol.3 · 4K無損連播】前奏一響夢回90年代香港雨夜🌧️ 《雨夜重逢》《月色同行》8首獨唱×對唱｜讀書工作深夜陪伴BGM",
       "date": "2026-12-11",
@@ -6873,22 +6925,6 @@
       "channel_accent": "#06b6d4",
       "universe": "science",
       "language": "ZH"
-    },
-    {
-      "id": "vjW9bu3_GH4",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/vjW9bu3_GH4",
-      "thumb": "https://i.ytimg.com/vi/vjW9bu3_GH4/hqdefault.jpg",
-      "views": 1,
-      "likes": 0,
-      "parent_title": "Drifting Past Voyager 1 Into Interstellar Night — Sleep Story (4K)",
-      "date": "2026-12-10",
-      "channel_handle": "@QuietCosmos4K",
-      "channel_name": "Quiet Cosmos 4K",
-      "channel_url": "https://www.youtube.com/@QuietCosmos4K",
-      "channel_accent": "#6366f1",
-      "universe": "science",
-      "language": "EN"
     }
   ]
 }
