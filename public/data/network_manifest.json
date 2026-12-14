@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T09:20:48Z",
+  "generated_at": "2026-12-14T10:20:50Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -184,7 +184,7 @@
               "likes": 0
             }
           ],
-          "views": 291,
+          "views": 294,
           "likes": 0
         },
         {
@@ -285,7 +285,7 @@
               "likes": 1
             }
           ],
-          "views": 442,
+          "views": 443,
           "likes": 3
         },
         {
@@ -827,7 +827,7 @@
               "likes": 3
             }
           ],
-          "views": 42,
+          "views": 44,
           "likes": 2
         },
         {
@@ -3565,11 +3565,11 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/X44xLRyfa1U",
             "thumb": "https://i.ytimg.com/vi/X44xLRyfa1U/hqdefault.jpg",
-            "views": 269,
+            "views": 323,
             "likes": 7
           }
         ],
-        "views": 3,
+        "views": 6,
         "likes": 0
       },
       "videos": [
@@ -3589,11 +3589,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/X44xLRyfa1U",
               "thumb": "https://i.ytimg.com/vi/X44xLRyfa1U/hqdefault.jpg",
-              "views": 269,
+              "views": 323,
               "likes": 7
             }
           ],
-          "views": 3,
+          "views": 6,
           "likes": 0
         },
         {
@@ -3612,11 +3612,11 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/R3VMRcb02e8",
               "thumb": "https://i.ytimg.com/vi/R3VMRcb02e8/hqdefault.jpg",
-              "views": 347,
+              "views": 351,
               "likes": 2
             }
           ],
-          "views": 20,
+          "views": 17,
           "likes": 0
         },
         {
@@ -3635,8 +3635,8 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/A7AVQj_gomY",
               "thumb": "https://i.ytimg.com/vi/A7AVQj_gomY/hqdefault.jpg",
-              "views": 867,
-              "likes": 4
+              "views": 870,
+              "likes": 5
             }
           ],
           "views": 9,
@@ -5181,7 +5181,7 @@
           "likes": 1
         }
       ],
-      "views": 442,
+      "views": 443,
       "likes": 3,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -5259,7 +5259,7 @@
           "likes": 0
         }
       ],
-      "views": 291,
+      "views": 294,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -5376,6 +5376,24 @@
       "rank": 4
     },
     {
+      "id": "A7AVQj_gomY",
+      "label": "Short",
+      "url": "https://youtube.com/shorts/A7AVQj_gomY",
+      "thumb": "https://i.ytimg.com/vi/A7AVQj_gomY/hqdefault.jpg",
+      "views": 870,
+      "likes": 5,
+      "parent_title": "【深夜粵語歌單 · 1小時無損循環】前奏一響瞬間回到90年代香港雨夜🌧️ 當背景音樂聽到第一首直接淪陷｜《錯過晚鐘》《維港初雪》港風獨唱×對唱｜讀書工作開車BGM",
+      "date": "2026-12-12",
+      "channel_slug": "star_isle_music",
+      "channel_handle": "@StarIsleMusic4K",
+      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
+      "channel_accent": "#f59e0b",
+      "universe": "music",
+      "language": "ZH",
+      "rank": 5
+    },
+    {
       "id": "dOLF7GqsmE0",
       "label": "Short 1",
       "url": "https://youtube.com/shorts/dOLF7GqsmE0",
@@ -5391,24 +5409,6 @@
       "channel_accent": "#38bdf8",
       "universe": "tech",
       "language": "EN",
-      "rank": 5
-    },
-    {
-      "id": "A7AVQj_gomY",
-      "label": "Short",
-      "url": "https://youtube.com/shorts/A7AVQj_gomY",
-      "thumb": "https://i.ytimg.com/vi/A7AVQj_gomY/hqdefault.jpg",
-      "views": 867,
-      "likes": 4,
-      "parent_title": "【深夜粵語歌單 · 1小時無損循環】前奏一響瞬間回到90年代香港雨夜🌧️ 當背景音樂聽到第一首直接淪陷｜《錯過晚鐘》《維港初雪》港風獨唱×對唱｜讀書工作開車BGM",
-      "date": "2026-12-12",
-      "channel_slug": "star_isle_music",
-      "channel_handle": "@StarIsleMusic4K",
-      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
-      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
-      "channel_accent": "#f59e0b",
-      "universe": "music",
-      "language": "ZH",
       "rank": 6
     }
   ],
@@ -5429,11 +5429,11 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/X44xLRyfa1U",
           "thumb": "https://i.ytimg.com/vi/X44xLRyfa1U/hqdefault.jpg",
-          "views": 269,
+          "views": 323,
           "likes": 7
         }
       ],
-      "views": 3,
+      "views": 6,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -5459,11 +5459,11 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/R3VMRcb02e8",
           "thumb": "https://i.ytimg.com/vi/R3VMRcb02e8/hqdefault.jpg",
-          "views": 347,
+          "views": 351,
           "likes": 2
         }
       ],
-      "views": 20,
+      "views": 17,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -5549,8 +5549,8 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/A7AVQj_gomY",
           "thumb": "https://i.ytimg.com/vi/A7AVQj_gomY/hqdefault.jpg",
-          "views": 867,
-          "likes": 4
+          "views": 870,
+          "likes": 5
         }
       ],
       "views": 9,
@@ -6158,11 +6158,11 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/R3VMRcb02e8",
           "thumb": "https://i.ytimg.com/vi/R3VMRcb02e8/hqdefault.jpg",
-          "views": 347,
+          "views": 351,
           "likes": 2
         }
       ],
-      "views": 20,
+      "views": 17,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6188,8 +6188,8 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/A7AVQj_gomY",
           "thumb": "https://i.ytimg.com/vi/A7AVQj_gomY/hqdefault.jpg",
-          "views": 867,
-          "likes": 4
+          "views": 870,
+          "likes": 5
         }
       ],
       "views": 9,
@@ -6689,7 +6689,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/X44xLRyfa1U",
       "thumb": "https://i.ytimg.com/vi/X44xLRyfa1U/hqdefault.jpg",
-      "views": 269,
+      "views": 323,
       "likes": 7,
       "parent_title": "怒濤卷月照千古孤江《春江花月夜》沈墨 Shen Mo 煙嗓國風搖滾極限破音震撼演繹",
       "date": "2026-12-14",
@@ -6737,7 +6737,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/R3VMRcb02e8",
       "thumb": "https://i.ytimg.com/vi/R3VMRcb02e8/hqdefault.jpg",
-      "views": 347,
+      "views": 351,
       "likes": 2,
       "parent_title": "【國風戲腔×古詩搖滾 · 1小時無損歌單】戲腔一開頭皮發麻🔥 千古名篇《霜月孤燈》《行路難》不間斷循環｜讀書工作開車超燃BGM【4K動態MV】",
       "date": "2026-12-13",
@@ -6785,8 +6785,8 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/A7AVQj_gomY",
       "thumb": "https://i.ytimg.com/vi/A7AVQj_gomY/hqdefault.jpg",
-      "views": 867,
-      "likes": 4,
+      "views": 870,
+      "likes": 5,
       "parent_title": "【深夜粵語歌單 · 1小時無損循環】前奏一響瞬間回到90年代香港雨夜🌧️ 當背景音樂聽到第一首直接淪陷｜《錯過晚鐘》《維港初雪》港風獨唱×對唱｜讀書工作開車BGM",
       "date": "2026-12-12",
       "channel_handle": "@StarIsleMusic4K",
