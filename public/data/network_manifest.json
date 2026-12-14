@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T13:33:08Z",
+  "generated_at": "2026-12-14T13:41:16Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 236,
-    "shorts": 292,
+    "long_videos": 237,
+    "shorts": 293,
     "mega_movies_and_mixes": 18,
-    "total_public_releases": 528,
+    "total_public_releases": 530,
     "universes": 5,
     "languages": [
       "English",
@@ -285,7 +285,7 @@
               "likes": 1
             }
           ],
-          "views": 443,
+          "views": 444,
           "likes": 3
         },
         {
@@ -722,7 +722,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/zJGYkBncP9s",
               "thumb": "https://i.ytimg.com/vi/zJGYkBncP9s/hqdefault.jpg",
-              "views": 126,
+              "views": 125,
               "likes": 4
             }
           ],
@@ -885,7 +885,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/hxJg4gKS1cI",
               "thumb": "https://i.ytimg.com/vi/hxJg4gKS1cI/hqdefault.jpg",
-              "views": 178,
+              "views": 177,
               "likes": 3
             },
             {
@@ -1653,7 +1653,7 @@
             "likes": 0
           }
         ],
-        "views": 0,
+        "views": 1,
         "likes": 0
       },
       "videos": [
@@ -1677,7 +1677,7 @@
               "likes": 0
             }
           ],
-          "views": 0,
+          "views": 1,
           "likes": 0
         },
         {
@@ -2145,36 +2145,59 @@
         "4% Rule",
         "Personal Finance"
       ],
-      "long_count": 10,
-      "shorts_count": 10,
+      "long_count": 11,
+      "shorts_count": 11,
       "mega_count": 0,
-      "total_releases": 20,
+      "total_releases": 22,
       "channel_views": 217,
       "subscribers": 3,
       "hero_video": {
-        "id": "rFmf0c2UXfs",
-        "title": "Living on $300,000 + Social Security? SCHD, SPYI & JEPQ Math",
+        "id": "bwq4J6e8r0U",
+        "title": "Take Social Security at 62 & Invest in SCHD vs Wait to 70",
         "kind": "long",
-        "url": "https://youtu.be/rFmf0c2UXfs",
-        "thumb": "https://i.ytimg.com/vi/rFmf0c2UXfs/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/rFmf0c2UXfs/hqdefault.jpg",
-        "date": "2026-12-11",
-        "duration": "11:18",
+        "url": "https://youtu.be/bwq4J6e8r0U",
+        "thumb": "https://i.ytimg.com/vi/bwq4J6e8r0U/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/bwq4J6e8r0U/hqdefault.jpg",
+        "date": "2026-12-14",
+        "duration": "10:52",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "exeeC5nCjpc",
+            "id": "USWUH1zQIPQ",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/exeeC5nCjpc",
-            "thumb": "https://i.ytimg.com/vi/exeeC5nCjpc/hqdefault.jpg",
-            "views": 25,
-            "likes": 1
+            "url": "https://youtube.com/shorts/USWUH1zQIPQ",
+            "thumb": "https://i.ytimg.com/vi/USWUH1zQIPQ/hqdefault.jpg",
+            "views": 0,
+            "likes": 0
           }
         ],
-        "views": 1,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "bwq4J6e8r0U",
+          "title": "Take Social Security at 62 & Invest in SCHD vs Wait to 70",
+          "kind": "long",
+          "url": "https://youtu.be/bwq4J6e8r0U",
+          "thumb": "https://i.ytimg.com/vi/bwq4J6e8r0U/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/bwq4J6e8r0U/hqdefault.jpg",
+          "date": "2026-12-14",
+          "duration": "10:52",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "USWUH1zQIPQ",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/USWUH1zQIPQ",
+              "thumb": "https://i.ytimg.com/vi/USWUH1zQIPQ/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "rFmf0c2UXfs",
           "title": "Living on $300,000 + Social Security? SCHD, SPYI & JEPQ Math",
@@ -3565,7 +3588,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/X44xLRyfa1U",
             "thumb": "https://i.ytimg.com/vi/X44xLRyfa1U/hqdefault.jpg",
-            "views": 323,
+            "views": 343,
             "likes": 7
           }
         ],
@@ -3589,7 +3612,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/X44xLRyfa1U",
               "thumb": "https://i.ytimg.com/vi/X44xLRyfa1U/hqdefault.jpg",
-              "views": 323,
+              "views": 343,
               "likes": 7
             }
           ],
@@ -3616,7 +3639,7 @@
               "likes": 2
             }
           ],
-          "views": 29,
+          "views": 25,
           "likes": 0
         },
         {
@@ -3635,7 +3658,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/A7AVQj_gomY",
               "thumb": "https://i.ytimg.com/vi/A7AVQj_gomY/hqdefault.jpg",
-              "views": 870,
+              "views": 904,
               "likes": 5
             }
           ],
@@ -4463,7 +4486,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/a-wAENV7xaA",
             "thumb": "https://i.ytimg.com/vi/a-wAENV7xaA/hqdefault.jpg",
-            "views": 2,
+            "views": 6,
             "likes": 0
           }
         ],
@@ -4487,7 +4510,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/a-wAENV7xaA",
               "thumb": "https://i.ytimg.com/vi/a-wAENV7xaA/hqdefault.jpg",
-              "views": 2,
+              "views": 6,
               "likes": 0
             }
           ],
@@ -5204,7 +5227,7 @@
           "likes": 1
         }
       ],
-      "views": 443,
+      "views": 444,
       "likes": 3,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -5403,7 +5426,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/A7AVQj_gomY",
       "thumb": "https://i.ytimg.com/vi/A7AVQj_gomY/hqdefault.jpg",
-      "views": 870,
+      "views": 904,
       "likes": 5,
       "parent_title": "【深夜粵語歌單 · 1小時無損循環】前奏一響瞬間回到90年代香港雨夜🌧️ 當背景音樂聽到第一首直接淪陷｜《錯過晚鐘》《維港初雪》港風獨唱×對唱｜讀書工作開車BGM",
       "date": "2026-12-12",
@@ -5437,6 +5460,36 @@
   ],
   "featured_videos": [
     {
+      "id": "bwq4J6e8r0U",
+      "title": "Take Social Security at 62 & Invest in SCHD vs Wait to 70",
+      "kind": "long",
+      "url": "https://youtu.be/bwq4J6e8r0U",
+      "thumb": "https://i.ytimg.com/vi/bwq4J6e8r0U/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/bwq4J6e8r0U/hqdefault.jpg",
+      "date": "2026-12-14",
+      "duration": "10:52",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "USWUH1zQIPQ",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/USWUH1zQIPQ",
+          "thumb": "https://i.ytimg.com/vi/USWUH1zQIPQ/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "clearyield_math",
+      "channel_handle": "@ClearYieldMath",
+      "channel_name": "ClearYield Retirement",
+      "channel_url": "https://www.youtube.com/@ClearYieldMath",
+      "channel_accent": "#10b981",
+      "universe": "finance",
+      "language": "EN"
+    },
+    {
       "id": "xLXdJe9qc28",
       "title": "怒濤卷月照千古孤江《春江花月夜》沈墨 Shen Mo 煙嗓國風搖滾極限破音震撼演繹",
       "kind": "long",
@@ -5452,7 +5505,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/X44xLRyfa1U",
           "thumb": "https://i.ytimg.com/vi/X44xLRyfa1U/hqdefault.jpg",
-          "views": 323,
+          "views": 343,
           "likes": 7
         }
       ],
@@ -5482,7 +5535,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/a-wAENV7xaA",
           "thumb": "https://i.ytimg.com/vi/a-wAENV7xaA/hqdefault.jpg",
-          "views": 2,
+          "views": 6,
           "likes": 0
         }
       ],
@@ -5516,7 +5569,7 @@
           "likes": 2
         }
       ],
-      "views": 29,
+      "views": 25,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -5546,7 +5599,7 @@
           "likes": 0
         }
       ],
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "channel_slug": "margin_autopsy",
       "channel_handle": "@MarginAutopsy4K",
@@ -5602,7 +5655,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/A7AVQj_gomY",
           "thumb": "https://i.ytimg.com/vi/A7AVQj_gomY/hqdefault.jpg",
-          "views": 870,
+          "views": 904,
           "likes": 5
         }
       ],
@@ -6132,36 +6185,6 @@
       "channel_accent": "#38bdf8",
       "universe": "tech",
       "language": "EN"
-    },
-    {
-      "id": "aA8blZ8RIdE",
-      "title": "GGUF Q4_K_M vs Q6_K vs Q8_0 vs FP8: Stop Ruining Local LLMs",
-      "kind": "long",
-      "url": "https://youtu.be/aA8blZ8RIdE",
-      "thumb": "https://i.ytimg.com/vi/aA8blZ8RIdE/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/aA8blZ8RIdE/hqdefault.jpg",
-      "date": "2026-12-08",
-      "duration": "12:42",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "IMJam6LV9D0",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/IMJam6LV9D0",
-          "thumb": "https://i.ytimg.com/vi/IMJam6LV9D0/hqdefault.jpg",
-          "views": 28,
-          "likes": 1
-        }
-      ],
-      "views": 19,
-      "likes": 0,
-      "channel_slug": "localstack_ai",
-      "channel_handle": "@LocalStackAI",
-      "channel_name": "LocalStack AI",
-      "channel_url": "https://www.youtube.com/@LocalStackAI",
-      "channel_accent": "#6366f1",
-      "universe": "tech",
-      "language": "EN"
     }
   ],
   "featured_megas": [
@@ -6185,7 +6208,7 @@
           "likes": 2
         }
       ],
-      "views": 29,
+      "views": 25,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6211,7 +6234,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/A7AVQj_gomY",
           "thumb": "https://i.ytimg.com/vi/A7AVQj_gomY/hqdefault.jpg",
-          "views": 870,
+          "views": 904,
           "likes": 5
         }
       ],
@@ -6708,11 +6731,27 @@
   ],
   "featured_shorts": [
     {
+      "id": "USWUH1zQIPQ",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/USWUH1zQIPQ",
+      "thumb": "https://i.ytimg.com/vi/USWUH1zQIPQ/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "Take Social Security at 62 & Invest in SCHD vs Wait to 70",
+      "date": "2026-12-14",
+      "channel_handle": "@ClearYieldMath",
+      "channel_name": "ClearYield Retirement",
+      "channel_url": "https://www.youtube.com/@ClearYieldMath",
+      "channel_accent": "#10b981",
+      "universe": "finance",
+      "language": "EN"
+    },
+    {
       "id": "X44xLRyfa1U",
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/X44xLRyfa1U",
       "thumb": "https://i.ytimg.com/vi/X44xLRyfa1U/hqdefault.jpg",
-      "views": 323,
+      "views": 343,
       "likes": 7,
       "parent_title": "怒濤卷月照千古孤江《春江花月夜》沈墨 Shen Mo 煙嗓國風搖滾極限破音震撼演繹",
       "date": "2026-12-14",
@@ -6728,7 +6767,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/a-wAENV7xaA",
       "thumb": "https://i.ytimg.com/vi/a-wAENV7xaA/hqdefault.jpg",
-      "views": 2,
+      "views": 6,
       "likes": 0,
       "parent_title": "螺絲細了0.66毫米：萬呎擋風玻璃爆飛，機長半身掛窗外22分鐘",
       "date": "2026-12-14",
@@ -6824,7 +6863,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/A7AVQj_gomY",
       "thumb": "https://i.ytimg.com/vi/A7AVQj_gomY/hqdefault.jpg",
-      "views": 870,
+      "views": 904,
       "likes": 5,
       "parent_title": "【深夜粵語歌單 · 1小時無損循環】前奏一響瞬間回到90年代香港雨夜🌧️ 當背景音樂聽到第一首直接淪陷｜《錯過晚鐘》《維港初雪》港風獨唱×對唱｜讀書工作開車BGM",
       "date": "2026-12-12",
@@ -6978,22 +7017,6 @@
       "channel_accent": "#10b981",
       "universe": "finance",
       "language": "EN"
-    },
-    {
-      "id": "CI83P32fvTM",
-      "label": "Short",
-      "url": "https://youtube.com/shorts/CI83P32fvTM",
-      "thumb": "https://i.ytimg.com/vi/CI83P32fvTM/hqdefault.jpg",
-      "views": 67,
-      "likes": 0,
-      "parent_title": "【深夜港風粵語歌單 Vol.3 · 4K無損連播】前奏一響夢回90年代香港雨夜🌧️ 《雨夜重逢》《月色同行》8首獨唱×對唱｜讀書工作深夜陪伴BGM",
-      "date": "2026-12-11",
-      "channel_handle": "@StarIsleMusic4K",
-      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
-      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
-      "channel_accent": "#f59e0b",
-      "universe": "music",
-      "language": "ZH"
     }
   ]
 }
