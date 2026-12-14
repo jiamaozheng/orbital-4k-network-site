@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T12:20:50Z",
+  "generated_at": "2026-12-14T13:18:09Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 235,
-    "shorts": 291,
+    "long_videos": 236,
+    "shorts": 292,
     "mega_movies_and_mixes": 18,
-    "total_public_releases": 526,
+    "total_public_releases": 528,
     "universes": 5,
     "languages": [
       "English",
@@ -363,7 +363,7 @@
             "label": "Mega Short",
             "url": "https://youtube.com/shorts/H10jGa0vebc",
             "thumb": "https://i.ytimg.com/vi/H10jGa0vebc/hqdefault.jpg",
-            "views": 31,
+            "views": 32,
             "likes": 0
           }
         ],
@@ -387,7 +387,7 @@
               "label": "Mega Short",
               "url": "https://youtube.com/shorts/H10jGa0vebc",
               "thumb": "https://i.ytimg.com/vi/H10jGa0vebc/hqdefault.jpg",
-              "views": 31,
+              "views": 32,
               "likes": 0
             }
           ],
@@ -426,7 +426,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/H6lStbLKLsc",
               "thumb": "https://i.ytimg.com/vi/H6lStbLKLsc/hqdefault.jpg",
-              "views": 69,
+              "views": 70,
               "likes": 1
             }
           ],
@@ -1002,7 +1002,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/KOsW_gyD-uc",
               "thumb": "https://i.ytimg.com/vi/KOsW_gyD-uc/hqdefault.jpg",
-              "views": 53,
+              "views": 54,
               "likes": 2
             },
             {
@@ -1653,7 +1653,7 @@
             "likes": 0
           }
         ],
-        "views": 0,
+        "views": 1,
         "likes": 0
       },
       "videos": [
@@ -1677,7 +1677,7 @@
               "likes": 0
             }
           ],
-          "views": 0,
+          "views": 1,
           "likes": 0
         },
         {
@@ -2459,7 +2459,7 @@
             "likes": 1
           }
         ],
-        "views": 2,
+        "views": 4,
         "likes": 0
       },
       "videos": [
@@ -2483,7 +2483,7 @@
               "likes": 1
             }
           ],
-          "views": 2,
+          "views": 4,
           "likes": 0
         },
         {
@@ -2598,7 +2598,7 @@
               "likes": 1
             }
           ],
-          "views": 138,
+          "views": 139,
           "likes": 1
         },
         {
@@ -3036,7 +3036,7 @@
               "likes": 0
             }
           ],
-          "views": 14,
+          "views": 15,
           "likes": 0
         },
         {
@@ -3439,7 +3439,7 @@
               "likes": 0
             }
           ],
-          "views": 8,
+          "views": 7,
           "likes": 0
         },
         {
@@ -3565,7 +3565,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/X44xLRyfa1U",
             "thumb": "https://i.ytimg.com/vi/X44xLRyfa1U/hqdefault.jpg",
-            "views": 335,
+            "views": 323,
             "likes": 7
           }
         ],
@@ -3589,7 +3589,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/X44xLRyfa1U",
               "thumb": "https://i.ytimg.com/vi/X44xLRyfa1U/hqdefault.jpg",
-              "views": 335,
+              "views": 323,
               "likes": 7
             }
           ],
@@ -3635,7 +3635,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/A7AVQj_gomY",
               "thumb": "https://i.ytimg.com/vi/A7AVQj_gomY/hqdefault.jpg",
-              "views": 888,
+              "views": 870,
               "likes": 5
             }
           ],
@@ -4314,7 +4314,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/5Nw7kCiQ4C4",
               "thumb": "https://i.ytimg.com/vi/5Nw7kCiQ4C4/hqdefault.jpg",
-              "views": 216,
+              "views": 219,
               "likes": 6
             }
           ],
@@ -4441,36 +4441,59 @@
         "世紀懸案",
         "硬核調查"
       ],
-      "long_count": 9,
-      "shorts_count": 9,
+      "long_count": 10,
+      "shorts_count": 10,
       "mega_count": 0,
-      "total_releases": 18,
+      "total_releases": 20,
       "channel_views": 2626,
       "subscribers": 4,
       "hero_video": {
-        "id": "-PV9KWPqUxk",
-        "title": "磅數當公斤算錯三遍：四萬呎斷油熄火，波音767滑翔闖進滿場賽道",
+        "id": "knlLRV-dlCU",
+        "title": "螺絲細了0.66毫米：萬呎擋風玻璃爆飛，機長半身掛窗外22分鐘",
         "kind": "long",
-        "url": "https://youtu.be/-PV9KWPqUxk",
-        "thumb": "https://i.ytimg.com/vi/-PV9KWPqUxk/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/-PV9KWPqUxk/hqdefault.jpg",
-        "date": "2026-12-12",
-        "duration": "8:32",
+        "url": "https://youtu.be/knlLRV-dlCU",
+        "thumb": "https://i.ytimg.com/vi/knlLRV-dlCU/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/knlLRV-dlCU/hqdefault.jpg",
+        "date": "2026-12-14",
+        "duration": "10:47",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "xoxW2JW50xc",
+            "id": "a-wAENV7xaA",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/xoxW2JW50xc",
-            "thumb": "https://i.ytimg.com/vi/xoxW2JW50xc/hqdefault.jpg",
-            "views": 362,
-            "likes": 7
+            "url": "https://youtube.com/shorts/a-wAENV7xaA",
+            "thumb": "https://i.ytimg.com/vi/a-wAENV7xaA/hqdefault.jpg",
+            "views": 0,
+            "likes": 0
           }
         ],
         "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "knlLRV-dlCU",
+          "title": "螺絲細了0.66毫米：萬呎擋風玻璃爆飛，機長半身掛窗外22分鐘",
+          "kind": "long",
+          "url": "https://youtu.be/knlLRV-dlCU",
+          "thumb": "https://i.ytimg.com/vi/knlLRV-dlCU/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/knlLRV-dlCU/hqdefault.jpg",
+          "date": "2026-12-14",
+          "duration": "10:47",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "a-wAENV7xaA",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/a-wAENV7xaA",
+              "thumb": "https://i.ytimg.com/vi/a-wAENV7xaA/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "-PV9KWPqUxk",
           "title": "磅數當公斤算錯三遍：四萬呎斷油熄火，波音767滑翔闖進滿場賽道",
@@ -4487,7 +4510,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/xoxW2JW50xc",
               "thumb": "https://i.ytimg.com/vi/xoxW2JW50xc/hqdefault.jpg",
-              "views": 362,
+              "views": 373,
               "likes": 7
             }
           ],
@@ -5031,7 +5054,7 @@
             "label": "Short A",
             "url": "https://youtube.com/shorts/KOsW_gyD-uc",
             "thumb": "https://i.ytimg.com/vi/KOsW_gyD-uc/hqdefault.jpg",
-            "views": 53,
+            "views": 54,
             "likes": 2
           },
           {
@@ -5380,7 +5403,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/A7AVQj_gomY",
       "thumb": "https://i.ytimg.com/vi/A7AVQj_gomY/hqdefault.jpg",
-      "views": 888,
+      "views": 870,
       "likes": 5,
       "parent_title": "【深夜粵語歌單 · 1小時無損循環】前奏一響瞬間回到90年代香港雨夜🌧️ 當背景音樂聽到第一首直接淪陷｜《錯過晚鐘》《維港初雪》港風獨唱×對唱｜讀書工作開車BGM",
       "date": "2026-12-12",
@@ -5429,7 +5452,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/X44xLRyfa1U",
           "thumb": "https://i.ytimg.com/vi/X44xLRyfa1U/hqdefault.jpg",
-          "views": 335,
+          "views": 323,
           "likes": 7
         }
       ],
@@ -5441,6 +5464,36 @@
       "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
       "channel_accent": "#f59e0b",
       "universe": "music",
+      "language": "ZH"
+    },
+    {
+      "id": "knlLRV-dlCU",
+      "title": "螺絲細了0.66毫米：萬呎擋風玻璃爆飛，機長半身掛窗外22分鐘",
+      "kind": "long",
+      "url": "https://youtu.be/knlLRV-dlCU",
+      "thumb": "https://i.ytimg.com/vi/knlLRV-dlCU/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/knlLRV-dlCU/hqdefault.jpg",
+      "date": "2026-12-14",
+      "duration": "10:47",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "a-wAENV7xaA",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/a-wAENV7xaA",
+          "thumb": "https://i.ytimg.com/vi/a-wAENV7xaA/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "blackbox_files",
+      "channel_handle": "@BlackBoxFiles4K",
+      "channel_name": "黑匣檔案 4K",
+      "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
+      "channel_accent": "#64748b",
+      "universe": "science",
       "language": "ZH"
     },
     {
@@ -5493,7 +5546,7 @@
           "likes": 0
         }
       ],
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "channel_slug": "margin_autopsy",
       "channel_handle": "@MarginAutopsy4K",
@@ -5549,7 +5602,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/A7AVQj_gomY",
           "thumb": "https://i.ytimg.com/vi/A7AVQj_gomY/hqdefault.jpg",
-          "views": 888,
+          "views": 870,
           "likes": 5
         }
       ],
@@ -5583,7 +5636,7 @@
           "likes": 1
         }
       ],
-      "views": 2,
+      "views": 4,
       "likes": 0,
       "channel_slug": "localstack_ai",
       "channel_handle": "@LocalStackAI",
@@ -5669,7 +5722,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/xoxW2JW50xc",
           "thumb": "https://i.ytimg.com/vi/xoxW2JW50xc/hqdefault.jpg",
-          "views": 362,
+          "views": 373,
           "likes": 7
         }
       ],
@@ -5729,7 +5782,7 @@
           "label": "Mega Short",
           "url": "https://youtube.com/shorts/H10jGa0vebc",
           "thumb": "https://i.ytimg.com/vi/H10jGa0vebc/hqdefault.jpg",
-          "views": 31,
+          "views": 32,
           "likes": 0
         }
       ],
@@ -5775,7 +5828,7 @@
           "label": "Short C",
           "url": "https://youtube.com/shorts/H6lStbLKLsc",
           "thumb": "https://i.ytimg.com/vi/H6lStbLKLsc/hqdefault.jpg",
-          "views": 69,
+          "views": 70,
           "likes": 1
         }
       ],
@@ -6109,36 +6162,6 @@
       "channel_accent": "#6366f1",
       "universe": "tech",
       "language": "EN"
-    },
-    {
-      "id": "AxGW7_VCy6E",
-      "title": "五百元發熱衣淨利率竟逼平LV？Uniqlo、Zara與LVMH供應鏈速度對決",
-      "kind": "long",
-      "url": "https://youtu.be/AxGW7_VCy6E",
-      "thumb": "https://i.ytimg.com/vi/AxGW7_VCy6E/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/AxGW7_VCy6E/hqdefault.jpg",
-      "date": "2026-12-08",
-      "duration": "11:10",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "02aBVorfY_8",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/02aBVorfY_8",
-          "thumb": "https://i.ytimg.com/vi/02aBVorfY_8/hqdefault.jpg",
-          "views": 6,
-          "likes": 0
-        }
-      ],
-      "views": 14,
-      "likes": 0,
-      "channel_slug": "biz_autopsy_zh",
-      "channel_handle": "@BizAutopsy4K",
-      "channel_name": "商業解剖室 BizAutopsy 4K",
-      "channel_url": "https://www.youtube.com/@BizAutopsy4K",
-      "channel_accent": "#f97316",
-      "universe": "finance",
-      "language": "ZH"
     }
   ],
   "featured_megas": [
@@ -6188,7 +6211,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/A7AVQj_gomY",
           "thumb": "https://i.ytimg.com/vi/A7AVQj_gomY/hqdefault.jpg",
-          "views": 888,
+          "views": 870,
           "likes": 5
         }
       ],
@@ -6218,7 +6241,7 @@
           "label": "Mega Short",
           "url": "https://youtube.com/shorts/H10jGa0vebc",
           "thumb": "https://i.ytimg.com/vi/H10jGa0vebc/hqdefault.jpg",
-          "views": 31,
+          "views": 32,
           "likes": 0
         }
       ],
@@ -6689,7 +6712,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/X44xLRyfa1U",
       "thumb": "https://i.ytimg.com/vi/X44xLRyfa1U/hqdefault.jpg",
-      "views": 335,
+      "views": 323,
       "likes": 7,
       "parent_title": "怒濤卷月照千古孤江《春江花月夜》沈墨 Shen Mo 煙嗓國風搖滾極限破音震撼演繹",
       "date": "2026-12-14",
@@ -6698,6 +6721,22 @@
       "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
       "channel_accent": "#f59e0b",
       "universe": "music",
+      "language": "ZH"
+    },
+    {
+      "id": "a-wAENV7xaA",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/a-wAENV7xaA",
+      "thumb": "https://i.ytimg.com/vi/a-wAENV7xaA/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "螺絲細了0.66毫米：萬呎擋風玻璃爆飛，機長半身掛窗外22分鐘",
+      "date": "2026-12-14",
+      "channel_handle": "@BlackBoxFiles4K",
+      "channel_name": "黑匣檔案 4K",
+      "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
+      "channel_accent": "#64748b",
+      "universe": "science",
       "language": "ZH"
     },
     {
@@ -6785,7 +6824,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/A7AVQj_gomY",
       "thumb": "https://i.ytimg.com/vi/A7AVQj_gomY/hqdefault.jpg",
-      "views": 888,
+      "views": 870,
       "likes": 5,
       "parent_title": "【深夜粵語歌單 · 1小時無損循環】前奏一響瞬間回到90年代香港雨夜🌧️ 當背景音樂聽到第一首直接淪陷｜《錯過晚鐘》《維港初雪》港風獨唱×對唱｜讀書工作開車BGM",
       "date": "2026-12-12",
@@ -6817,7 +6856,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/xoxW2JW50xc",
       "thumb": "https://i.ytimg.com/vi/xoxW2JW50xc/hqdefault.jpg",
-      "views": 362,
+      "views": 373,
       "likes": 7,
       "parent_title": "磅數當公斤算錯三遍：四萬呎斷油熄火，波音767滑翔闖進滿場賽道",
       "date": "2026-12-12",
@@ -6849,7 +6888,7 @@
       "label": "Mega Short",
       "url": "https://youtube.com/shorts/H10jGa0vebc",
       "thumb": "https://i.ytimg.com/vi/H10jGa0vebc/hqdefault.jpg",
-      "views": 31,
+      "views": 32,
       "likes": 0,
       "parent_title": "《凡尘断剑录》【Vol.3 第11-15集超长合集·无缝纯享版】一口气看完！从决战双星时序剑主到决战道源古剑主！52分钟4K中文原声修仙爽剧大电影",
       "date": "2026-12-11",
@@ -6897,7 +6936,7 @@
       "label": "Short C",
       "url": "https://youtube.com/shorts/H6lStbLKLsc",
       "thumb": "https://i.ytimg.com/vi/H6lStbLKLsc/hqdefault.jpg",
-      "views": 69,
+      "views": 70,
       "likes": 1,
       "parent_title": "【第15集·卷三终章】道源护法嘲笑四印剑修？林玄助双女帝破晓登阶，率四界万舟决战道源古剑主！｜《凡尘断剑录》【第15集】4K",
       "date": "2026-12-11",
@@ -6955,22 +6994,6 @@
       "channel_accent": "#f59e0b",
       "universe": "music",
       "language": "ZH"
-    },
-    {
-      "id": "ag2VL_iMVdI",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/ag2VL_iMVdI",
-      "thumb": "https://i.ytimg.com/vi/ag2VL_iMVdI/hqdefault.jpg",
-      "views": 34,
-      "likes": 0,
-      "parent_title": "Sparse MoE vs Dense Local LLMs: 4x Faster, One Catch",
-      "date": "2026-12-10",
-      "channel_handle": "@LocalStackAI",
-      "channel_name": "LocalStack AI",
-      "channel_url": "https://www.youtube.com/@LocalStackAI",
-      "channel_accent": "#6366f1",
-      "universe": "tech",
-      "language": "EN"
     }
   ]
 }
