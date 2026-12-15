@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:37:05Z",
+  "generated_at": "2026-12-15T12:58:35Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 238,
-    "shorts": 294,
+    "long_videos": 239,
+    "shorts": 295,
     "mega_movies_and_mixes": 18,
-    "total_public_releases": 532,
+    "total_public_releases": 534,
     "universes": 5,
     "languages": [
       "English",
@@ -418,7 +418,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/K_5FBHI3rSU",
               "thumb": "https://i.ytimg.com/vi/K_5FBHI3rSU/hqdefault.jpg",
-              "views": 257,
+              "views": 259,
               "likes": 2
             },
             {
@@ -979,11 +979,11 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/MDWpygScYr4",
               "thumb": "https://i.ytimg.com/vi/MDWpygScYr4/hqdefault.jpg",
-              "views": 259,
+              "views": 260,
               "likes": 6
             }
           ],
-          "views": 73,
+          "views": 72,
           "likes": 1
         },
         {
@@ -2863,7 +2863,7 @@
               "likes": 1
             }
           ],
-          "views": 9,
+          "views": 8,
           "likes": 0
         },
         {
@@ -2963,36 +2963,59 @@
         "暴利真相",
         "深度紀錄片"
       ],
-      "long_count": 10,
-      "shorts_count": 10,
+      "long_count": 11,
+      "shorts_count": 11,
       "mega_count": 0,
-      "total_releases": 20,
+      "total_releases": 22,
       "channel_views": 1347,
       "subscribers": 4,
       "hero_video": {
-        "id": "P2DrkYQeNU8",
-        "title": "賣平價漢堡營業利潤率反超愛馬仕？麥當勞4.5萬店背後的百億收租棋局",
+        "id": "ley-Zz-9h9M",
+        "title": "主機不拚效能、遊戲十年不打折？任天堂零負債與2.3兆日圓財報密碼",
         "kind": "long",
-        "url": "https://youtu.be/P2DrkYQeNU8",
-        "thumb": "https://i.ytimg.com/vi/P2DrkYQeNU8/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/P2DrkYQeNU8/hqdefault.jpg",
-        "date": "2026-12-13",
-        "duration": "11:41",
+        "url": "https://youtu.be/ley-Zz-9h9M",
+        "thumb": "https://i.ytimg.com/vi/ley-Zz-9h9M/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/ley-Zz-9h9M/hqdefault.jpg",
+        "date": "2026-12-15",
+        "duration": "11:43",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "9e0PWgZlzp4",
+            "id": "PKW9tK8ZMcI",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/9e0PWgZlzp4",
-            "thumb": "https://i.ytimg.com/vi/9e0PWgZlzp4/hqdefault.jpg",
-            "views": 72,
-            "likes": 1
+            "url": "https://youtube.com/shorts/PKW9tK8ZMcI",
+            "thumb": "https://i.ytimg.com/vi/PKW9tK8ZMcI/hqdefault.jpg",
+            "views": 0,
+            "likes": 0
           }
         ],
-        "views": 29,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "ley-Zz-9h9M",
+          "title": "主機不拚效能、遊戲十年不打折？任天堂零負債與2.3兆日圓財報密碼",
+          "kind": "long",
+          "url": "https://youtu.be/ley-Zz-9h9M",
+          "thumb": "https://i.ytimg.com/vi/ley-Zz-9h9M/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/ley-Zz-9h9M/hqdefault.jpg",
+          "date": "2026-12-15",
+          "duration": "11:43",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "PKW9tK8ZMcI",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/PKW9tK8ZMcI",
+              "thumb": "https://i.ytimg.com/vi/PKW9tK8ZMcI/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "P2DrkYQeNU8",
           "title": "賣平價漢堡營業利潤率反超愛馬仕？麥當勞4.5萬店背後的百億收租棋局",
@@ -3009,11 +3032,11 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/9e0PWgZlzp4",
               "thumb": "https://i.ytimg.com/vi/9e0PWgZlzp4/hqdefault.jpg",
-              "views": 72,
+              "views": 73,
               "likes": 1
             }
           ],
-          "views": 29,
+          "views": 31,
           "likes": 0
         },
         {
@@ -3588,7 +3611,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/X44xLRyfa1U",
             "thumb": "https://i.ytimg.com/vi/X44xLRyfa1U/hqdefault.jpg",
-            "views": 682,
+            "views": 684,
             "likes": 9
           }
         ],
@@ -3612,7 +3635,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/X44xLRyfa1U",
               "thumb": "https://i.ytimg.com/vi/X44xLRyfa1U/hqdefault.jpg",
-              "views": 682,
+              "views": 684,
               "likes": 9
             }
           ],
@@ -3639,7 +3662,7 @@
               "likes": 2
             }
           ],
-          "views": 110,
+          "views": 113,
           "likes": 0
         },
         {
@@ -5062,7 +5085,7 @@
             "likes": 2
           }
         ],
-        "views": 110,
+        "views": 113,
         "likes": 0
       }
     },
@@ -5483,6 +5506,36 @@
   ],
   "featured_videos": [
     {
+      "id": "ley-Zz-9h9M",
+      "title": "主機不拚效能、遊戲十年不打折？任天堂零負債與2.3兆日圓財報密碼",
+      "kind": "long",
+      "url": "https://youtu.be/ley-Zz-9h9M",
+      "thumb": "https://i.ytimg.com/vi/ley-Zz-9h9M/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/ley-Zz-9h9M/hqdefault.jpg",
+      "date": "2026-12-15",
+      "duration": "11:43",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "PKW9tK8ZMcI",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/PKW9tK8ZMcI",
+          "thumb": "https://i.ytimg.com/vi/PKW9tK8ZMcI/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "biz_autopsy_zh",
+      "channel_handle": "@BizAutopsy4K",
+      "channel_name": "商業解剖室 BizAutopsy 4K",
+      "channel_url": "https://www.youtube.com/@BizAutopsy4K",
+      "channel_accent": "#f97316",
+      "universe": "finance",
+      "language": "ZH"
+    },
+    {
       "id": "qeZwS3MSPYQ",
       "title": "Rain Over Ancient Chang'an — Silk Road Night Walk for Sleep (4K)",
       "kind": "long",
@@ -5558,7 +5611,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/X44xLRyfa1U",
           "thumb": "https://i.ytimg.com/vi/X44xLRyfa1U/hqdefault.jpg",
-          "views": 682,
+          "views": 684,
           "likes": 9
         }
       ],
@@ -5622,7 +5675,7 @@
           "likes": 2
         }
       ],
-      "views": 110,
+      "views": 113,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -5678,11 +5731,11 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/9e0PWgZlzp4",
           "thumb": "https://i.ytimg.com/vi/9e0PWgZlzp4/hqdefault.jpg",
-          "views": 72,
+          "views": 73,
           "likes": 1
         }
       ],
-      "views": 29,
+      "views": 31,
       "likes": 0,
       "channel_slug": "biz_autopsy_zh",
       "channel_handle": "@BizAutopsy4K",
@@ -5926,7 +5979,7 @@
           "label": "Short B",
           "url": "https://youtube.com/shorts/K_5FBHI3rSU",
           "thumb": "https://i.ytimg.com/vi/K_5FBHI3rSU/hqdefault.jpg",
-          "views": 257,
+          "views": 259,
           "likes": 2
         },
         {
@@ -6187,36 +6240,6 @@
       "channel_accent": "#10b981",
       "universe": "finance",
       "language": "EN"
-    },
-    {
-      "id": "UY9Ct4teeNI",
-      "title": "電腦喊爬升、塔台喊下降：44秒釀烏伯林根高空相撞，600天後空管遇刺案",
-      "kind": "long",
-      "url": "https://youtu.be/UY9Ct4teeNI",
-      "thumb": "https://i.ytimg.com/vi/UY9Ct4teeNI/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/UY9Ct4teeNI/hqdefault.jpg",
-      "date": "2026-12-09",
-      "duration": "11:54",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "WCAPy9UkriM",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/WCAPy9UkriM",
-          "thumb": "https://i.ytimg.com/vi/WCAPy9UkriM/hqdefault.jpg",
-          "views": 127,
-          "likes": 1
-        }
-      ],
-      "views": 5,
-      "likes": 0,
-      "channel_slug": "blackbox_files",
-      "channel_handle": "@BlackBoxFiles4K",
-      "channel_name": "黑匣檔案 4K",
-      "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
-      "channel_accent": "#64748b",
-      "universe": "science",
-      "language": "ZH"
     }
   ],
   "featured_megas": [
@@ -6240,7 +6263,7 @@
           "likes": 2
         }
       ],
-      "views": 110,
+      "views": 113,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6763,6 +6786,22 @@
   ],
   "featured_shorts": [
     {
+      "id": "PKW9tK8ZMcI",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/PKW9tK8ZMcI",
+      "thumb": "https://i.ytimg.com/vi/PKW9tK8ZMcI/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "主機不拚效能、遊戲十年不打折？任天堂零負債與2.3兆日圓財報密碼",
+      "date": "2026-12-15",
+      "channel_handle": "@BizAutopsy4K",
+      "channel_name": "商業解剖室 BizAutopsy 4K",
+      "channel_url": "https://www.youtube.com/@BizAutopsy4K",
+      "channel_accent": "#f97316",
+      "universe": "finance",
+      "language": "ZH"
+    },
+    {
       "id": "ToRLz0veR5c",
       "label": "4K Short",
       "url": "https://youtube.com/shorts/ToRLz0veR5c",
@@ -6799,7 +6838,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/X44xLRyfa1U",
       "thumb": "https://i.ytimg.com/vi/X44xLRyfa1U/hqdefault.jpg",
-      "views": 682,
+      "views": 684,
       "likes": 9,
       "parent_title": "怒濤卷月照千古孤江《春江花月夜》沈墨 Shen Mo 煙嗓國風搖滾極限破音震撼演繹",
       "date": "2026-12-14",
@@ -6847,7 +6886,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/9e0PWgZlzp4",
       "thumb": "https://i.ytimg.com/vi/9e0PWgZlzp4/hqdefault.jpg",
-      "views": 72,
+      "views": 73,
       "likes": 1,
       "parent_title": "賣平價漢堡營業利潤率反超愛馬仕？麥當勞4.5萬店背後的百億收租棋局",
       "date": "2026-12-13",
@@ -7007,7 +7046,7 @@
       "label": "Short B",
       "url": "https://youtube.com/shorts/K_5FBHI3rSU",
       "thumb": "https://i.ytimg.com/vi/K_5FBHI3rSU/hqdefault.jpg",
-      "views": 257,
+      "views": 259,
       "likes": 2,
       "parent_title": "【第15集·卷三终章】道源护法嘲笑四印剑修？林玄助双女帝破晓登阶，率四界万舟决战道源古剑主！｜《凡尘断剑录》【第15集】4K",
       "date": "2026-12-11",
@@ -7033,22 +7072,6 @@
       "channel_accent": "#c084fc",
       "universe": "cinema",
       "language": "ZH"
-    },
-    {
-      "id": "6F8Ja_-xN5k",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/6F8Ja_-xN5k",
-      "thumb": "https://i.ytimg.com/vi/6F8Ja_-xN5k/hqdefault.jpg",
-      "views": 1,
-      "likes": 0,
-      "parent_title": "A $15 Burrito Now Costs $32: Inside DoorDash & Uber Eats' Math",
-      "date": "2026-12-11",
-      "channel_handle": "@MarginAutopsy4K",
-      "channel_name": "Margin Autopsy",
-      "channel_url": "https://www.youtube.com/@MarginAutopsy4K",
-      "channel_accent": "#ef4444",
-      "universe": "finance",
-      "language": "EN"
     }
   ]
 }
