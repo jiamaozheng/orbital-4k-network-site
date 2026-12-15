@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T00:22:51Z",
+  "generated_at": "2026-12-15T01:04:37Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 237,
-    "shorts": 293,
+    "long_videos": 238,
+    "shorts": 294,
     "mega_movies_and_mixes": 18,
-    "total_public_releases": 530,
+    "total_public_releases": 532,
     "universes": 5,
     "languages": [
       "English",
@@ -2525,7 +2525,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/ag2VL_iMVdI",
               "thumb": "https://i.ytimg.com/vi/ag2VL_iMVdI/hqdefault.jpg",
-              "views": 34,
+              "views": 35,
               "likes": 0
             }
           ],
@@ -2571,7 +2571,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/m9s0HdiyibU",
               "thumb": "https://i.ytimg.com/vi/m9s0HdiyibU/hqdefault.jpg",
-              "views": 26,
+              "views": 27,
               "likes": 0
             }
           ],
@@ -3658,7 +3658,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/A7AVQj_gomY",
               "thumb": "https://i.ytimg.com/vi/A7AVQj_gomY/hqdefault.jpg",
-              "views": 913,
+              "views": 914,
               "likes": 5
             }
           ],
@@ -4145,7 +4145,7 @@
               "likes": 0
             }
           ],
-          "views": 48,
+          "views": 49,
           "likes": 1
         }
       ]
@@ -4879,29 +4879,29 @@
         "Deep Space",
         "Astronomy"
       ],
-      "long_count": 2,
-      "shorts_count": 2,
+      "long_count": 3,
+      "shorts_count": 3,
       "mega_count": 0,
-      "total_releases": 4,
+      "total_releases": 6,
       "channel_views": 10,
       "subscribers": 0,
       "hero_video": {
-        "id": "mZMkIlT1gJc",
-        "title": "Drifting Past Voyager 1 Into Interstellar Night — Sleep Story (4K)",
+        "id": "qeZwS3MSPYQ",
+        "title": "Rain Over Ancient Chang'an — Silk Road Night Walk for Sleep (4K)",
         "kind": "long",
-        "url": "https://youtu.be/mZMkIlT1gJc",
-        "thumb": "https://i.ytimg.com/vi/mZMkIlT1gJc/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/mZMkIlT1gJc/hqdefault.jpg",
-        "date": "2026-12-10",
-        "duration": "12:04",
+        "url": "https://youtu.be/qeZwS3MSPYQ",
+        "thumb": "https://i.ytimg.com/vi/qeZwS3MSPYQ/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/qeZwS3MSPYQ/hqdefault.jpg",
+        "date": "2026-12-15",
+        "duration": "12:11",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "vjW9bu3_GH4",
+            "id": "ToRLz0veR5c",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/vjW9bu3_GH4",
-            "thumb": "https://i.ytimg.com/vi/vjW9bu3_GH4/hqdefault.jpg",
-            "views": 1,
+            "url": "https://youtube.com/shorts/ToRLz0veR5c",
+            "thumb": "https://i.ytimg.com/vi/ToRLz0veR5c/hqdefault.jpg",
+            "views": 0,
             "likes": 0
           }
         ],
@@ -4909,6 +4909,29 @@
         "likes": 0
       },
       "videos": [
+        {
+          "id": "qeZwS3MSPYQ",
+          "title": "Rain Over Ancient Chang'an — Silk Road Night Walk for Sleep (4K)",
+          "kind": "long",
+          "url": "https://youtu.be/qeZwS3MSPYQ",
+          "thumb": "https://i.ytimg.com/vi/qeZwS3MSPYQ/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/qeZwS3MSPYQ/hqdefault.jpg",
+          "date": "2026-12-15",
+          "duration": "12:11",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "ToRLz0veR5c",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/ToRLz0veR5c",
+              "thumb": "https://i.ytimg.com/vi/ToRLz0veR5c/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "mZMkIlT1gJc",
           "title": "Drifting Past Voyager 1 Into Interstellar Night — Sleep Story (4K)",
@@ -5408,7 +5431,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/A7AVQj_gomY",
       "thumb": "https://i.ytimg.com/vi/A7AVQj_gomY/hqdefault.jpg",
-      "views": 913,
+      "views": 914,
       "likes": 5,
       "parent_title": "【深夜粵語歌單 · 1小時無損循環】前奏一響瞬間回到90年代香港雨夜🌧️ 當背景音樂聽到第一首直接淪陷｜《錯過晚鐘》《維港初雪》港風獨唱×對唱｜讀書工作開車BGM",
       "date": "2026-12-12",
@@ -5459,6 +5482,36 @@
     }
   ],
   "featured_videos": [
+    {
+      "id": "qeZwS3MSPYQ",
+      "title": "Rain Over Ancient Chang'an — Silk Road Night Walk for Sleep (4K)",
+      "kind": "long",
+      "url": "https://youtu.be/qeZwS3MSPYQ",
+      "thumb": "https://i.ytimg.com/vi/qeZwS3MSPYQ/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/qeZwS3MSPYQ/hqdefault.jpg",
+      "date": "2026-12-15",
+      "duration": "12:11",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "ToRLz0veR5c",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/ToRLz0veR5c",
+          "thumb": "https://i.ytimg.com/vi/ToRLz0veR5c/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "quiet_cosmos",
+      "channel_handle": "@QuietCosmos4K",
+      "channel_name": "Quiet Cosmos 4K",
+      "channel_url": "https://www.youtube.com/@QuietCosmos4K",
+      "channel_accent": "#6366f1",
+      "universe": "science",
+      "language": "EN"
+    },
     {
       "id": "bwq4J6e8r0U",
       "title": "Take Social Security at 62 & Invest in SCHD vs Wait to 70",
@@ -5655,7 +5708,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/A7AVQj_gomY",
           "thumb": "https://i.ytimg.com/vi/A7AVQj_gomY/hqdefault.jpg",
-          "views": 913,
+          "views": 914,
           "likes": 5
         }
       ],
@@ -5971,7 +6024,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/ag2VL_iMVdI",
           "thumb": "https://i.ytimg.com/vi/ag2VL_iMVdI/hqdefault.jpg",
-          "views": 34,
+          "views": 35,
           "likes": 0
         }
       ],
@@ -6164,27 +6217,6 @@
       "channel_accent": "#64748b",
       "universe": "science",
       "language": "ZH"
-    },
-    {
-      "id": "KJNIJjiLTx0",
-      "title": "3 Bottlenecks That Could Stall Musk's 2027 Empire",
-      "kind": "long",
-      "url": "https://youtu.be/KJNIJjiLTx0",
-      "thumb": "https://i.ytimg.com/vi/KJNIJjiLTx0/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/KJNIJjiLTx0/hqdefault.jpg",
-      "date": "2026-12-08",
-      "duration": "14:14",
-      "badge": "4K Release",
-      "shorts": [],
-      "views": 14,
-      "likes": 0,
-      "channel_slug": "cyber_orbit",
-      "channel_handle": "@CyberAndOrbit",
-      "channel_name": "Cyber & Orbit",
-      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
-      "channel_accent": "#38bdf8",
-      "universe": "tech",
-      "language": "EN"
     }
   ],
   "featured_megas": [
@@ -6234,7 +6266,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/A7AVQj_gomY",
           "thumb": "https://i.ytimg.com/vi/A7AVQj_gomY/hqdefault.jpg",
-          "views": 913,
+          "views": 914,
           "likes": 5
         }
       ],
@@ -6448,7 +6480,7 @@
           "likes": 0
         }
       ],
-      "views": 48,
+      "views": 49,
       "likes": 1,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6731,6 +6763,22 @@
   ],
   "featured_shorts": [
     {
+      "id": "ToRLz0veR5c",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/ToRLz0veR5c",
+      "thumb": "https://i.ytimg.com/vi/ToRLz0veR5c/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "Rain Over Ancient Chang'an — Silk Road Night Walk for Sleep (4K)",
+      "date": "2026-12-15",
+      "channel_handle": "@QuietCosmos4K",
+      "channel_name": "Quiet Cosmos 4K",
+      "channel_url": "https://www.youtube.com/@QuietCosmos4K",
+      "channel_accent": "#6366f1",
+      "universe": "science",
+      "language": "EN"
+    },
+    {
       "id": "USWUH1zQIPQ",
       "label": "4K Short",
       "url": "https://youtube.com/shorts/USWUH1zQIPQ",
@@ -6863,7 +6911,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/A7AVQj_gomY",
       "thumb": "https://i.ytimg.com/vi/A7AVQj_gomY/hqdefault.jpg",
-      "views": 913,
+      "views": 914,
       "likes": 5,
       "parent_title": "【深夜粵語歌單 · 1小時無損循環】前奏一響瞬間回到90年代香港雨夜🌧️ 當背景音樂聽到第一首直接淪陷｜《錯過晚鐘》《維港初雪》港風獨唱×對唱｜讀書工作開車BGM",
       "date": "2026-12-12",
@@ -6999,22 +7047,6 @@
       "channel_name": "Margin Autopsy",
       "channel_url": "https://www.youtube.com/@MarginAutopsy4K",
       "channel_accent": "#ef4444",
-      "universe": "finance",
-      "language": "EN"
-    },
-    {
-      "id": "exeeC5nCjpc",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/exeeC5nCjpc",
-      "thumb": "https://i.ytimg.com/vi/exeeC5nCjpc/hqdefault.jpg",
-      "views": 25,
-      "likes": 1,
-      "parent_title": "Living on $300,000 + Social Security? SCHD, SPYI & JEPQ Math",
-      "date": "2026-12-11",
-      "channel_handle": "@ClearYieldMath",
-      "channel_name": "ClearYield Retirement",
-      "channel_url": "https://www.youtube.com/@ClearYieldMath",
-      "channel_accent": "#10b981",
       "universe": "finance",
       "language": "EN"
     }
