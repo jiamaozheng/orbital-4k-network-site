@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:40:15Z",
+  "generated_at": "2026-12-16T04:40:15Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 241,
+    "long_videos": 242,
     "shorts": 297,
     "mega_movies_and_mixes": 18,
-    "total_public_releases": 538,
+    "total_public_releases": 539,
     "universes": 5,
     "languages": [
       "English",
@@ -1057,7 +1057,7 @@
       "shorts_count": 76,
       "mega_count": 0,
       "total_releases": 132,
-      "channel_views": 24934,
+      "channel_views": 24942,
       "subscribers": 41,
       "hero_video": {
         "id": "KJNIJjiLTx0",
@@ -1569,7 +1569,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/y0s2aACtmvs",
               "thumb": "https://i.ytimg.com/vi/y0s2aACtmvs/hqdefault.jpg",
-              "views": 138,
+              "views": 139,
               "likes": 2
             }
           ],
@@ -1976,7 +1976,7 @@
               "likes": 0
             }
           ],
-          "views": 8,
+          "views": 9,
           "likes": 0
         },
         {
@@ -2149,7 +2149,7 @@
       "shorts_count": 11,
       "mega_count": 0,
       "total_releases": 22,
-      "channel_views": 249,
+      "channel_views": 250,
       "subscribers": 3,
       "hero_video": {
         "id": "bwq4J6e8r0U",
@@ -2460,7 +2460,7 @@
       "shorts_count": 10,
       "mega_count": 0,
       "total_releases": 20,
-      "channel_views": 1158,
+      "channel_views": 1167,
       "subscribers": 2,
       "hero_video": {
         "id": "hcMeDrPcs6g",
@@ -3531,7 +3531,7 @@
               "likes": 1
             }
           ],
-          "views": 6,
+          "views": 7,
           "likes": 0
         },
         {
@@ -3589,36 +3589,41 @@
         "古詩搖滾",
         "1小時歌單"
       ],
-      "long_count": 64,
+      "long_count": 65,
       "shorts_count": 64,
       "mega_count": 14,
-      "total_releases": 128,
-      "channel_views": 15025,
+      "total_releases": 129,
+      "channel_views": 15335,
       "subscribers": 15,
       "hero_video": {
-        "id": "acjPb5Qx4vM",
-        "title": "深夜銅鑼灣尾班車雨水倒映霓虹深宵地鐵 蘇晚 Su Wan",
+        "id": "O9X8GOmDtQg",
+        "title": "戲腔一開頭皮發麻🔥 深夜月下孤笛泣血落淚《月影孤笛》青鸞 Qingluan",
         "kind": "long",
-        "url": "https://youtu.be/acjPb5Qx4vM",
-        "thumb": "https://i.ytimg.com/vi/acjPb5Qx4vM/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/acjPb5Qx4vM/hqdefault.jpg",
-        "date": "2026-12-15",
-        "duration": "4:07",
-        "badge": "蘇晚 Su Wan",
-        "shorts": [
-          {
-            "id": "Qhc23a1dHqs",
-            "label": "Chorus Short",
-            "url": "https://youtube.com/shorts/Qhc23a1dHqs",
-            "thumb": "https://i.ytimg.com/vi/Qhc23a1dHqs/hqdefault.jpg",
-            "views": 266,
-            "likes": 5
-          }
-        ],
-        "views": 2,
+        "url": "https://youtu.be/O9X8GOmDtQg",
+        "thumb": "https://i.ytimg.com/vi/O9X8GOmDtQg/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/O9X8GOmDtQg/hqdefault.jpg",
+        "date": "2026-12-16",
+        "duration": "3:22",
+        "badge": "青鸞 Qingluan",
+        "shorts": [],
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "O9X8GOmDtQg",
+          "title": "戲腔一開頭皮發麻🔥 深夜月下孤笛泣血落淚《月影孤笛》青鸞 Qingluan",
+          "kind": "long",
+          "url": "https://youtu.be/O9X8GOmDtQg",
+          "thumb": "https://i.ytimg.com/vi/O9X8GOmDtQg/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/O9X8GOmDtQg/hqdefault.jpg",
+          "date": "2026-12-16",
+          "duration": "3:22",
+          "badge": "青鸞 Qingluan",
+          "shorts": [],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "acjPb5Qx4vM",
           "title": "深夜銅鑼灣尾班車雨水倒映霓虹深宵地鐵 蘇晚 Su Wan",
@@ -3635,11 +3640,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/Qhc23a1dHqs",
               "thumb": "https://i.ytimg.com/vi/Qhc23a1dHqs/hqdefault.jpg",
-              "views": 266,
+              "views": 331,
               "likes": 5
             }
           ],
-          "views": 2,
+          "views": 1,
           "likes": 0
         },
         {
@@ -3658,7 +3663,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/X44xLRyfa1U",
               "thumb": "https://i.ytimg.com/vi/X44xLRyfa1U/hqdefault.jpg",
-              "views": 743,
+              "views": 742,
               "likes": 11
             }
           ],
@@ -3685,7 +3690,7 @@
               "likes": 2
             }
           ],
-          "views": 136,
+          "views": 137,
           "likes": 0
         },
         {
@@ -4146,29 +4151,6 @@
             }
           ],
           "views": 41,
-          "likes": 0
-        },
-        {
-          "id": "2F1lAphB5oo",
-          "title": "【國風戲腔×古詩搖滾 Vol.2 · 4K無損連播】戲腔一開頭皮發麻🔥 《定風波》《蘭舟夜》8首千古名篇超燃串燒｜開車讀書高燃BGM",
-          "kind": "mega",
-          "url": "https://youtu.be/2F1lAphB5oo",
-          "thumb": "https://i.ytimg.com/vi/2F1lAphB5oo/maxresdefault.jpg",
-          "thumb_fallback": "https://i.ytimg.com/vi/2F1lAphB5oo/hqdefault.jpg",
-          "date": "2026-12-02",
-          "duration": "8 Tracks",
-          "badge": "8-Track Album",
-          "shorts": [
-            {
-              "id": "emGDg4LaSOY",
-              "label": "Short",
-              "url": "https://youtube.com/shorts/emGDg4LaSOY",
-              "thumb": "https://i.ytimg.com/vi/emGDg4LaSOY/hqdefault.jpg",
-              "views": 106,
-              "likes": 2
-            }
-          ],
-          "views": 103,
           "likes": 0
         }
       ]
@@ -5044,7 +5026,7 @@
       "cadence_en": "Mon / Wed 08:02 CT Deep News + Sat 08:35 CT 16–22m $TSLA / $SPCX + Monthly 30m Doc",
       "cadence_zh": "每週一 / 三 08:02 CT 深度簡報 + 週六 08:35 CT 16–22分研報 + 月度30分紀錄片",
       "total_releases": 132,
-      "channel_views": 24934,
+      "channel_views": 24942,
       "subscribers": 41,
       "top_video": {
         "id": "Brm-zfjSBBw",
@@ -5085,8 +5067,8 @@
       "pitch_zh": "固定歌手宇宙打造 90 年代港風粵語、絕美國風戲腔與古詩搖滾 4K 動態歌詞 MV，週末推出 1 小時無間斷金曲。",
       "cadence_en": "Mon–Fri 1 Rotating 4K MV/Day · Sat Cantonese 1-Hr · Sun Guofeng 1-Hr",
       "cadence_zh": "週一至五每日 1 支輪播 4K MV · 週六粵語 1 小時 · 週日國風 1 小時",
-      "total_releases": 128,
-      "channel_views": 15025,
+      "total_releases": 129,
+      "channel_views": 15335,
       "subscribers": 15,
       "top_video": {
         "id": "gdgg64Pj7V8",
@@ -5108,7 +5090,7 @@
             "likes": 2
           }
         ],
-        "views": 136,
+        "views": 137,
         "likes": 0
       }
     },
@@ -5529,6 +5511,27 @@
   ],
   "featured_videos": [
     {
+      "id": "O9X8GOmDtQg",
+      "title": "戲腔一開頭皮發麻🔥 深夜月下孤笛泣血落淚《月影孤笛》青鸞 Qingluan",
+      "kind": "long",
+      "url": "https://youtu.be/O9X8GOmDtQg",
+      "thumb": "https://i.ytimg.com/vi/O9X8GOmDtQg/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/O9X8GOmDtQg/hqdefault.jpg",
+      "date": "2026-12-16",
+      "duration": "3:22",
+      "badge": "青鸞 Qingluan",
+      "shorts": [],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "star_isle_music",
+      "channel_handle": "@StarIsleMusic4K",
+      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
+      "channel_accent": "#f59e0b",
+      "universe": "music",
+      "language": "ZH"
+    },
+    {
       "id": "ley-Zz-9h9M",
       "title": "主機不拚效能、遊戲十年不打折？任天堂零負債與2.3兆日圓財報密碼",
       "kind": "long",
@@ -5574,11 +5577,11 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/Qhc23a1dHqs",
           "thumb": "https://i.ytimg.com/vi/Qhc23a1dHqs/hqdefault.jpg",
-          "views": 266,
+          "views": 331,
           "likes": 5
         }
       ],
-      "views": 2,
+      "views": 1,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -5694,7 +5697,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/X44xLRyfa1U",
           "thumb": "https://i.ytimg.com/vi/X44xLRyfa1U/hqdefault.jpg",
-          "views": 743,
+          "views": 742,
           "likes": 11
         }
       ],
@@ -5736,36 +5739,6 @@
       "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
       "channel_accent": "#64748b",
       "universe": "science",
-      "language": "ZH"
-    },
-    {
-      "id": "gdgg64Pj7V8",
-      "title": "【國風戲腔×古詩搖滾 · 1小時無損歌單】戲腔一開頭皮發麻🔥 千古名篇《霜月孤燈》《行路難》不間斷循環｜讀書工作開車超燃BGM【4K動態MV】",
-      "kind": "mega",
-      "url": "https://youtu.be/gdgg64Pj7V8",
-      "thumb": "https://i.ytimg.com/vi/gdgg64Pj7V8/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/gdgg64Pj7V8/hqdefault.jpg",
-      "date": "2026-12-13",
-      "duration": "~60 min",
-      "badge": "1-Hr Mix",
-      "shorts": [
-        {
-          "id": "R3VMRcb02e8",
-          "label": "Short",
-          "url": "https://youtube.com/shorts/R3VMRcb02e8",
-          "thumb": "https://i.ytimg.com/vi/R3VMRcb02e8/hqdefault.jpg",
-          "views": 363,
-          "likes": 2
-        }
-      ],
-      "views": 136,
-      "likes": 0,
-      "channel_slug": "star_isle_music",
-      "channel_handle": "@StarIsleMusic4K",
-      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
-      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
-      "channel_accent": "#f59e0b",
-      "universe": "music",
       "language": "ZH"
     },
     {
@@ -6286,7 +6259,7 @@
           "likes": 2
         }
       ],
-      "views": 136,
+      "views": 137,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6829,7 +6802,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/Qhc23a1dHqs",
       "thumb": "https://i.ytimg.com/vi/Qhc23a1dHqs/hqdefault.jpg",
-      "views": 266,
+      "views": 331,
       "likes": 5,
       "parent_title": "深夜銅鑼灣尾班車雨水倒映霓虹深宵地鐵 蘇晚 Su Wan",
       "date": "2026-12-15",
@@ -6893,7 +6866,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/X44xLRyfa1U",
       "thumb": "https://i.ytimg.com/vi/X44xLRyfa1U/hqdefault.jpg",
-      "views": 743,
+      "views": 742,
       "likes": 11,
       "parent_title": "怒濤卷月照千古孤江《春江花月夜》沈墨 Shen Mo 煙嗓國風搖滾極限破音震撼演繹",
       "date": "2026-12-14",
@@ -7001,22 +6974,6 @@
       "language": "ZH"
     },
     {
-      "id": "A7AVQj_gomY",
-      "label": "Short",
-      "url": "https://youtube.com/shorts/A7AVQj_gomY",
-      "thumb": "https://i.ytimg.com/vi/A7AVQj_gomY/hqdefault.jpg",
-      "views": 915,
-      "likes": 5,
-      "parent_title": "【深夜粵語歌單 · 1小時無損循環】前奏一響瞬間回到90年代香港雨夜🌧️ 當背景音樂聽到第一首直接淪陷｜《錯過晚鐘》《維港初雪》港風獨唱×對唱｜讀書工作開車BGM",
-      "date": "2026-12-12",
-      "channel_handle": "@StarIsleMusic4K",
-      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
-      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
-      "channel_accent": "#f59e0b",
-      "universe": "music",
-      "language": "ZH"
-    },
-    {
       "id": "N9TPOANpfvU",
       "label": "4K Short",
       "url": "https://youtube.com/shorts/N9TPOANpfvU",
@@ -7087,6 +7044,22 @@
       "thumb": "https://i.ytimg.com/vi/GBhmaHET7BI/hqdefault.jpg",
       "views": 41,
       "likes": 0,
+      "parent_title": "【第15集·卷三终章】道源护法嘲笑四印剑修？林玄助双女帝破晓登阶，率四界万舟决战道源古剑主！｜《凡尘断剑录》【第15集】4K",
+      "date": "2026-12-11",
+      "channel_handle": "@ImmortalCinema4K",
+      "channel_name": "万剑仙侠剧场 · Immortal Cinema 4K",
+      "channel_url": "https://www.youtube.com/@ImmortalCinema4K",
+      "channel_accent": "#c084fc",
+      "universe": "cinema",
+      "language": "ZH"
+    },
+    {
+      "id": "K_5FBHI3rSU",
+      "label": "Short B",
+      "url": "https://youtube.com/shorts/K_5FBHI3rSU",
+      "thumb": "https://i.ytimg.com/vi/K_5FBHI3rSU/hqdefault.jpg",
+      "views": 262,
+      "likes": 2,
       "parent_title": "【第15集·卷三终章】道源护法嘲笑四印剑修？林玄助双女帝破晓登阶，率四界万舟决战道源古剑主！｜《凡尘断剑录》【第15集】4K",
       "date": "2026-12-11",
       "channel_handle": "@ImmortalCinema4K",
