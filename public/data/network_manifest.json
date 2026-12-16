@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T12:36:55Z",
+  "generated_at": "2026-12-16T13:21:43Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 243,
-    "shorts": 299,
+    "long_videos": 244,
+    "shorts": 300,
     "mega_movies_and_mixes": 19,
-    "total_public_releases": 542,
+    "total_public_releases": 544,
     "universes": 5,
     "languages": [
       "English",
@@ -363,7 +363,7 @@
             "label": "Mega Short",
             "url": "https://youtube.com/shorts/H10jGa0vebc",
             "thumb": "https://i.ytimg.com/vi/H10jGa0vebc/hqdefault.jpg",
-            "views": 32,
+            "views": 33,
             "likes": 0
           }
         ],
@@ -387,7 +387,7 @@
               "label": "Mega Short",
               "url": "https://youtube.com/shorts/H10jGa0vebc",
               "thumb": "https://i.ytimg.com/vi/H10jGa0vebc/hqdefault.jpg",
-              "views": 32,
+              "views": 33,
               "likes": 0
             }
           ],
@@ -449,7 +449,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/S0PTHVnYLMM",
               "thumb": "https://i.ytimg.com/vi/S0PTHVnYLMM/hqdefault.jpg",
-              "views": 44,
+              "views": 45,
               "likes": 1
             },
             {
@@ -940,7 +940,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/VKCjHUn9ZLQ",
               "thumb": "https://i.ytimg.com/vi/VKCjHUn9ZLQ/hqdefault.jpg",
-              "views": 112,
+              "views": 113,
               "likes": 3
             }
           ],
@@ -1022,7 +1022,7 @@
               "likes": 5
             }
           ],
-          "views": 123,
+          "views": 124,
           "likes": 1
         }
       ]
@@ -1815,7 +1815,7 @@
               "likes": 0
             }
           ],
-          "views": 13,
+          "views": 14,
           "likes": 0
         },
         {
@@ -2171,7 +2171,7 @@
             "likes": 1
           }
         ],
-        "views": 3,
+        "views": 2,
         "likes": 0
       },
       "videos": [
@@ -2195,7 +2195,7 @@
               "likes": 1
             }
           ],
-          "views": 3,
+          "views": 2,
           "likes": 0
         },
         {
@@ -2985,7 +2985,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/PKW9tK8ZMcI",
             "thumb": "https://i.ytimg.com/vi/PKW9tK8ZMcI/hqdefault.jpg",
-            "views": 17,
+            "views": 16,
             "likes": 1
           }
         ],
@@ -3009,7 +3009,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/PKW9tK8ZMcI",
               "thumb": "https://i.ytimg.com/vi/PKW9tK8ZMcI/hqdefault.jpg",
-              "views": 17,
+              "views": 16,
               "likes": 1
             }
           ],
@@ -3662,7 +3662,7 @@
               "likes": 2
             }
           ],
-          "views": 1,
+          "views": 34,
           "likes": 0
         },
         {
@@ -3777,7 +3777,7 @@
               "likes": 0
             }
           ],
-          "views": 6,
+          "views": 7,
           "likes": 0
         },
         {
@@ -4341,7 +4341,7 @@
               "likes": 0
             }
           ],
-          "views": 3,
+          "views": 5,
           "likes": 0
         },
         {
@@ -4510,36 +4510,59 @@
         "世紀懸案",
         "硬核調查"
       ],
-      "long_count": 10,
-      "shorts_count": 10,
+      "long_count": 11,
+      "shorts_count": 11,
       "mega_count": 0,
-      "total_releases": 20,
+      "total_releases": 22,
       "channel_views": 2705,
       "subscribers": 4,
       "hero_video": {
-        "id": "knlLRV-dlCU",
-        "title": "螺絲細了0.66毫米：萬呎擋風玻璃爆飛，機長半身掛窗外22分鐘",
+        "id": "D2B-IQ3423Y",
+        "title": "握桿30秒竟沒響一聲警報：15歲少年坐上機長座，飛香港俄航593最後四分鐘",
         "kind": "long",
-        "url": "https://youtu.be/knlLRV-dlCU",
-        "thumb": "https://i.ytimg.com/vi/knlLRV-dlCU/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/knlLRV-dlCU/hqdefault.jpg",
-        "date": "2026-12-14",
-        "duration": "10:47",
+        "url": "https://youtu.be/D2B-IQ3423Y",
+        "thumb": "https://i.ytimg.com/vi/D2B-IQ3423Y/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/D2B-IQ3423Y/hqdefault.jpg",
+        "date": "2026-12-16",
+        "duration": "10:28",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "a-wAENV7xaA",
+            "id": "fzlL5_APVS4",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/a-wAENV7xaA",
-            "thumb": "https://i.ytimg.com/vi/a-wAENV7xaA/hqdefault.jpg",
-            "views": 33,
-            "likes": 1
+            "url": "https://youtube.com/shorts/fzlL5_APVS4",
+            "thumb": "https://i.ytimg.com/vi/fzlL5_APVS4/hqdefault.jpg",
+            "views": 0,
+            "likes": 0
           }
         ],
-        "views": 2,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "D2B-IQ3423Y",
+          "title": "握桿30秒竟沒響一聲警報：15歲少年坐上機長座，飛香港俄航593最後四分鐘",
+          "kind": "long",
+          "url": "https://youtu.be/D2B-IQ3423Y",
+          "thumb": "https://i.ytimg.com/vi/D2B-IQ3423Y/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/D2B-IQ3423Y/hqdefault.jpg",
+          "date": "2026-12-16",
+          "duration": "10:28",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "fzlL5_APVS4",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/fzlL5_APVS4",
+              "thumb": "https://i.ytimg.com/vi/fzlL5_APVS4/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "knlLRV-dlCU",
           "title": "螺絲細了0.66毫米：萬呎擋風玻璃爆飛，機長半身掛窗外22分鐘",
@@ -4556,7 +4579,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/a-wAENV7xaA",
               "thumb": "https://i.ytimg.com/vi/a-wAENV7xaA/hqdefault.jpg",
-              "views": 33,
+              "views": 34,
               "likes": 1
             }
           ],
@@ -5166,7 +5189,7 @@
             "likes": 5
           }
         ],
-        "views": 123,
+        "views": 124,
         "likes": 1
       }
     },
@@ -5578,7 +5601,7 @@
           "likes": 2
         }
       ],
-      "views": 1,
+      "views": 34,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -5586,6 +5609,36 @@
       "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
       "channel_accent": "#f59e0b",
       "universe": "music",
+      "language": "ZH"
+    },
+    {
+      "id": "D2B-IQ3423Y",
+      "title": "握桿30秒竟沒響一聲警報：15歲少年坐上機長座，飛香港俄航593最後四分鐘",
+      "kind": "long",
+      "url": "https://youtu.be/D2B-IQ3423Y",
+      "thumb": "https://i.ytimg.com/vi/D2B-IQ3423Y/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/D2B-IQ3423Y/hqdefault.jpg",
+      "date": "2026-12-16",
+      "duration": "10:28",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "fzlL5_APVS4",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/fzlL5_APVS4",
+          "thumb": "https://i.ytimg.com/vi/fzlL5_APVS4/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "blackbox_files",
+      "channel_handle": "@BlackBoxFiles4K",
+      "channel_name": "黑匣檔案 4K",
+      "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
+      "channel_accent": "#64748b",
+      "universe": "science",
       "language": "ZH"
     },
     {
@@ -5604,7 +5657,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/PKW9tK8ZMcI",
           "thumb": "https://i.ytimg.com/vi/PKW9tK8ZMcI/hqdefault.jpg",
-          "views": 17,
+          "views": 16,
           "likes": 1
         }
       ],
@@ -5728,7 +5781,7 @@
           "likes": 1
         }
       ],
-      "views": 3,
+      "views": 2,
       "likes": 0,
       "channel_slug": "clearyield_math",
       "channel_handle": "@ClearYieldMath",
@@ -5754,7 +5807,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/a-wAENV7xaA",
           "thumb": "https://i.ytimg.com/vi/a-wAENV7xaA/hqdefault.jpg",
-          "views": 33,
+          "views": 34,
           "likes": 1
         }
       ],
@@ -5994,7 +6047,7 @@
           "label": "Mega Short",
           "url": "https://youtube.com/shorts/H10jGa0vebc",
           "thumb": "https://i.ytimg.com/vi/H10jGa0vebc/hqdefault.jpg",
-          "views": 32,
+          "views": 33,
           "likes": 0
         }
       ],
@@ -6233,36 +6286,6 @@
       "channel_accent": "#6366f1",
       "universe": "science",
       "language": "EN"
-    },
-    {
-      "id": "bXc1kJh_dkg",
-      "title": "Your Car Is Spying on You: Inside America's $370B Auto Insurance Trap",
-      "kind": "long",
-      "url": "https://youtu.be/bXc1kJh_dkg",
-      "thumb": "https://i.ytimg.com/vi/bXc1kJh_dkg/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/bXc1kJh_dkg/hqdefault.jpg",
-      "date": "2026-12-09",
-      "duration": "12:48",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "XAAjeSjdn_g",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/XAAjeSjdn_g",
-          "thumb": "https://i.ytimg.com/vi/XAAjeSjdn_g/hqdefault.jpg",
-          "views": 0,
-          "likes": 0
-        }
-      ],
-      "views": 1,
-      "likes": 0,
-      "channel_slug": "margin_autopsy",
-      "channel_handle": "@MarginAutopsy4K",
-      "channel_name": "Margin Autopsy",
-      "channel_url": "https://www.youtube.com/@MarginAutopsy4K",
-      "channel_accent": "#ef4444",
-      "universe": "finance",
-      "language": "EN"
     }
   ],
   "featured_megas": [
@@ -6376,7 +6399,7 @@
           "likes": 0
         }
       ],
-      "views": 6,
+      "views": 7,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6402,7 +6425,7 @@
           "label": "Mega Short",
           "url": "https://youtube.com/shorts/H10jGa0vebc",
           "thumb": "https://i.ytimg.com/vi/H10jGa0vebc/hqdefault.jpg",
-          "views": 32,
+          "views": 33,
           "likes": 0
         }
       ],
@@ -6871,11 +6894,27 @@
       "language": "ZH"
     },
     {
+      "id": "fzlL5_APVS4",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/fzlL5_APVS4",
+      "thumb": "https://i.ytimg.com/vi/fzlL5_APVS4/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "握桿30秒竟沒響一聲警報：15歲少年坐上機長座，飛香港俄航593最後四分鐘",
+      "date": "2026-12-16",
+      "channel_handle": "@BlackBoxFiles4K",
+      "channel_name": "黑匣檔案 4K",
+      "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
+      "channel_accent": "#64748b",
+      "universe": "science",
+      "language": "ZH"
+    },
+    {
       "id": "PKW9tK8ZMcI",
       "label": "4K Short",
       "url": "https://youtube.com/shorts/PKW9tK8ZMcI",
       "thumb": "https://i.ytimg.com/vi/PKW9tK8ZMcI/hqdefault.jpg",
-      "views": 17,
+      "views": 16,
       "likes": 1,
       "parent_title": "主機不拚效能、遊戲十年不打折？任天堂零負債與2.3兆日圓財報密碼",
       "date": "2026-12-15",
@@ -6971,7 +7010,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/a-wAENV7xaA",
       "thumb": "https://i.ytimg.com/vi/a-wAENV7xaA/hqdefault.jpg",
-      "views": 33,
+      "views": 34,
       "likes": 1,
       "parent_title": "螺絲細了0.66毫米：萬呎擋風玻璃爆飛，機長半身掛窗外22分鐘",
       "date": "2026-12-14",
@@ -7099,25 +7138,9 @@
       "label": "Mega Short",
       "url": "https://youtube.com/shorts/H10jGa0vebc",
       "thumb": "https://i.ytimg.com/vi/H10jGa0vebc/hqdefault.jpg",
-      "views": 32,
+      "views": 33,
       "likes": 0,
       "parent_title": "《凡尘断剑录》【Vol.3 第11-15集超长合集·无缝纯享版】一口气看完！从决战双星时序剑主到决战道源古剑主！52分钟4K中文原声修仙爽剧大电影",
-      "date": "2026-12-11",
-      "channel_handle": "@ImmortalCinema4K",
-      "channel_name": "万剑仙侠剧场 · Immortal Cinema 4K",
-      "channel_url": "https://www.youtube.com/@ImmortalCinema4K",
-      "channel_accent": "#c084fc",
-      "universe": "cinema",
-      "language": "ZH"
-    },
-    {
-      "id": "GBhmaHET7BI",
-      "label": "Short A",
-      "url": "https://youtube.com/shorts/GBhmaHET7BI",
-      "thumb": "https://i.ytimg.com/vi/GBhmaHET7BI/hqdefault.jpg",
-      "views": 41,
-      "likes": 0,
-      "parent_title": "【第15集·卷三终章】道源护法嘲笑四印剑修？林玄助双女帝破晓登阶，率四界万舟决战道源古剑主！｜《凡尘断剑录》【第15集】4K",
       "date": "2026-12-11",
       "channel_handle": "@ImmortalCinema4K",
       "channel_name": "万剑仙侠剧场 · Immortal Cinema 4K",
