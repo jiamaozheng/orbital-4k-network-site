@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:09:16Z",
+  "generated_at": "2026-12-17T12:22:12Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 248,
-    "shorts": 304,
+    "long_videos": 249,
+    "shorts": 305,
     "mega_movies_and_mixes": 19,
-    "total_public_releases": 552,
+    "total_public_releases": 554,
     "universes": 5,
     "languages": [
       "English",
@@ -2713,7 +2713,7 @@
               "likes": 0
             }
           ],
-          "views": 89,
+          "views": 90,
           "likes": 0
         },
         {
@@ -2767,29 +2767,29 @@
         "ETF",
         "長期複利"
       ],
-      "long_count": 7,
-      "shorts_count": 7,
+      "long_count": 8,
+      "shorts_count": 8,
       "mega_count": 0,
-      "total_releases": 14,
+      "total_releases": 16,
       "channel_views": 344,
       "subscribers": 2,
       "hero_video": {
-        "id": "8VivWQIL4Q8",
-        "title": "SpaceX 悄悄變身 AI 算力巨頭：單季 75 億「超級智慧」營收超車 Starlink、Anthropic 租空 Colossus 算帳",
+        "id": "q8ekLiJnq6o",
+        "title": "馬斯克帝國 2027 三道硬體死穴：諧波減速器、400億晶圓廠與24.4%反對票",
         "kind": "long",
-        "url": "https://youtu.be/8VivWQIL4Q8",
-        "thumb": "https://i.ytimg.com/vi/8VivWQIL4Q8/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/8VivWQIL4Q8/hqdefault.jpg",
-        "date": "2026-12-07",
-        "duration": "12:34",
+        "url": "https://youtu.be/q8ekLiJnq6o",
+        "thumb": "https://i.ytimg.com/vi/q8ekLiJnq6o/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/q8ekLiJnq6o/hqdefault.jpg",
+        "date": "2026-12-17",
+        "duration": "",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "SUzH-BXRNcg",
+            "id": "MnBt_OShlq8",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/SUzH-BXRNcg",
-            "thumb": "https://i.ytimg.com/vi/SUzH-BXRNcg/hqdefault.jpg",
-            "views": 2,
+            "url": "https://youtube.com/shorts/MnBt_OShlq8",
+            "thumb": "https://i.ytimg.com/vi/MnBt_OShlq8/hqdefault.jpg",
+            "views": 0,
             "likes": 0
           }
         ],
@@ -2797,6 +2797,29 @@
         "likes": 0
       },
       "videos": [
+        {
+          "id": "q8ekLiJnq6o",
+          "title": "馬斯克帝國 2027 三道硬體死穴：諧波減速器、400億晶圓廠與24.4%反對票",
+          "kind": "long",
+          "url": "https://youtu.be/q8ekLiJnq6o",
+          "thumb": "https://i.ytimg.com/vi/q8ekLiJnq6o/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/q8ekLiJnq6o/hqdefault.jpg",
+          "date": "2026-12-17",
+          "duration": "",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "MnBt_OShlq8",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/MnBt_OShlq8",
+              "thumb": "https://i.ytimg.com/vi/MnBt_OShlq8/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "8VivWQIL4Q8",
           "title": "SpaceX 悄悄變身 AI 算力巨頭：單季 75 億「超級智慧」營收超車 Starlink、Anthropic 租空 Colossus 算帳",
@@ -3008,7 +3031,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/PKW9tK8ZMcI",
             "thumb": "https://i.ytimg.com/vi/PKW9tK8ZMcI/hqdefault.jpg",
-            "views": 24,
+            "views": 26,
             "likes": 1
           }
         ],
@@ -3032,7 +3055,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/PKW9tK8ZMcI",
               "thumb": "https://i.ytimg.com/vi/PKW9tK8ZMcI/hqdefault.jpg",
-              "views": 24,
+              "views": 26,
               "likes": 1
             }
           ],
@@ -3634,7 +3657,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/etMKiNG2qWQ",
             "thumb": "https://i.ytimg.com/vi/etMKiNG2qWQ/hqdefault.jpg",
-            "views": 63,
+            "views": 76,
             "likes": 1
           }
         ],
@@ -3658,7 +3681,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/etMKiNG2qWQ",
               "thumb": "https://i.ytimg.com/vi/etMKiNG2qWQ/hqdefault.jpg",
-              "views": 63,
+              "views": 76,
               "likes": 1
             }
           ],
@@ -3681,7 +3704,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/O0kO9Q-DU-s",
               "thumb": "https://i.ytimg.com/vi/O0kO9Q-DU-s/hqdefault.jpg",
-              "views": 171,
+              "views": 173,
               "likes": 1
             }
           ],
@@ -3704,7 +3727,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/YK9H9pbMTQk",
               "thumb": "https://i.ytimg.com/vi/YK9H9pbMTQk/hqdefault.jpg",
-              "views": 543,
+              "views": 564,
               "likes": 5
             }
           ],
@@ -3727,7 +3750,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/Qhc23a1dHqs",
               "thumb": "https://i.ytimg.com/vi/Qhc23a1dHqs/hqdefault.jpg",
-              "views": 445,
+              "views": 446,
               "likes": 6
             }
           ],
@@ -3842,7 +3865,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/X7W0awsK7zg",
               "thumb": "https://i.ytimg.com/vi/X7W0awsK7zg/hqdefault.jpg",
-              "views": 118,
+              "views": 119,
               "likes": 1
             }
           ],
@@ -4559,7 +4582,7 @@
             "likes": 0
           }
         ],
-        "views": 1,
+        "views": 0,
         "likes": 0
       },
       "videos": [
@@ -4583,7 +4606,7 @@
               "likes": 0
             }
           ],
-          "views": 1,
+          "views": 0,
           "likes": 0
         },
         {
@@ -5196,7 +5219,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/YK9H9pbMTQk",
             "thumb": "https://i.ytimg.com/vi/YK9H9pbMTQk/hqdefault.jpg",
-            "views": 543,
+            "views": 564,
             "likes": 5
           }
         ],
@@ -5621,6 +5644,36 @@
   ],
   "featured_videos": [
     {
+      "id": "q8ekLiJnq6o",
+      "title": "馬斯克帝國 2027 三道硬體死穴：諧波減速器、400億晶圓廠與24.4%反對票",
+      "kind": "long",
+      "url": "https://youtu.be/q8ekLiJnq6o",
+      "thumb": "https://i.ytimg.com/vi/q8ekLiJnq6o/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/q8ekLiJnq6o/hqdefault.jpg",
+      "date": "2026-12-17",
+      "duration": "",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "MnBt_OShlq8",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/MnBt_OShlq8",
+          "thumb": "https://i.ytimg.com/vi/MnBt_OShlq8/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "silicon_alpha_zh",
+      "channel_handle": "@SiliconAlpha4K",
+      "channel_name": "矽谷美股算帳 SiliconAlpha 4K",
+      "channel_url": "https://www.youtube.com/@SiliconAlpha4K",
+      "channel_accent": "#22c55e",
+      "universe": "finance",
+      "language": "ZH"
+    },
+    {
       "id": "pn_MGoge_P0",
       "title": "維港燈火熄滅前緊握彼此的手溫：細聽90年代港風男女深情對唱《歲月無聲》蘇晚 × 陸辰",
       "kind": "long",
@@ -5636,7 +5689,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/etMKiNG2qWQ",
           "thumb": "https://i.ytimg.com/vi/etMKiNG2qWQ/hqdefault.jpg",
-          "views": 63,
+          "views": 76,
           "likes": 1
         }
       ],
@@ -5696,7 +5749,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/O0kO9Q-DU-s",
           "thumb": "https://i.ytimg.com/vi/O0kO9Q-DU-s/hqdefault.jpg",
-          "views": 171,
+          "views": 173,
           "likes": 1
         }
       ],
@@ -5756,7 +5809,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/YK9H9pbMTQk",
           "thumb": "https://i.ytimg.com/vi/YK9H9pbMTQk/hqdefault.jpg",
-          "views": 543,
+          "views": 564,
           "likes": 5
         }
       ],
@@ -5790,7 +5843,7 @@
           "likes": 0
         }
       ],
-      "views": 1,
+      "views": 0,
       "likes": 0,
       "channel_slug": "blackbox_files",
       "channel_handle": "@BlackBoxFiles4K",
@@ -5846,7 +5899,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/PKW9tK8ZMcI",
           "thumb": "https://i.ytimg.com/vi/PKW9tK8ZMcI/hqdefault.jpg",
-          "views": 24,
+          "views": 26,
           "likes": 1
         }
       ],
@@ -6325,36 +6378,6 @@
       "channel_accent": "#10b981",
       "universe": "finance",
       "language": "EN"
-    },
-    {
-      "id": "O4lE-ionl0E",
-      "title": "Sparse MoE vs Dense Local LLMs: 4x Faster, One Catch",
-      "kind": "long",
-      "url": "https://youtu.be/O4lE-ionl0E",
-      "thumb": "https://i.ytimg.com/vi/O4lE-ionl0E/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/O4lE-ionl0E/hqdefault.jpg",
-      "date": "2026-12-10",
-      "duration": "14:13",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "ag2VL_iMVdI",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/ag2VL_iMVdI",
-          "thumb": "https://i.ytimg.com/vi/ag2VL_iMVdI/hqdefault.jpg",
-          "views": 37,
-          "likes": 0
-        }
-      ],
-      "views": 24,
-      "likes": 0,
-      "channel_slug": "localstack_ai",
-      "channel_handle": "@LocalStackAI",
-      "channel_name": "LocalStack AI",
-      "channel_url": "https://www.youtube.com/@LocalStackAI",
-      "channel_accent": "#6366f1",
-      "universe": "tech",
-      "language": "EN"
     }
   ],
   "featured_megas": [
@@ -6374,7 +6397,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/O0kO9Q-DU-s",
           "thumb": "https://i.ytimg.com/vi/O0kO9Q-DU-s/hqdefault.jpg",
-          "views": 171,
+          "views": 173,
           "likes": 1
         }
       ],
@@ -6931,11 +6954,27 @@
   ],
   "featured_shorts": [
     {
+      "id": "MnBt_OShlq8",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/MnBt_OShlq8",
+      "thumb": "https://i.ytimg.com/vi/MnBt_OShlq8/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "馬斯克帝國 2027 三道硬體死穴：諧波減速器、400億晶圓廠與24.4%反對票",
+      "date": "2026-12-17",
+      "channel_handle": "@SiliconAlpha4K",
+      "channel_name": "矽谷美股算帳 SiliconAlpha 4K",
+      "channel_url": "https://www.youtube.com/@SiliconAlpha4K",
+      "channel_accent": "#22c55e",
+      "universe": "finance",
+      "language": "ZH"
+    },
+    {
       "id": "etMKiNG2qWQ",
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/etMKiNG2qWQ",
       "thumb": "https://i.ytimg.com/vi/etMKiNG2qWQ/hqdefault.jpg",
-      "views": 63,
+      "views": 76,
       "likes": 1,
       "parent_title": "維港燈火熄滅前緊握彼此的手溫：細聽90年代港風男女深情對唱《歲月無聲》蘇晚 × 陸辰",
       "date": "2026-12-17",
@@ -6983,7 +7022,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/O0kO9Q-DU-s",
       "thumb": "https://i.ytimg.com/vi/O0kO9Q-DU-s/hqdefault.jpg",
-      "views": 171,
+      "views": 173,
       "likes": 1,
       "parent_title": "【國風戲腔×古詩搖滾 Vol.3 · 4K無損連播】戲腔一開頭皮發麻🔥 《錦江春》《出塞》8首千古名篇超燃串燒｜開車讀書高燃BGM",
       "date": "2026-12-16",
@@ -6999,7 +7038,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/YK9H9pbMTQk",
       "thumb": "https://i.ytimg.com/vi/YK9H9pbMTQk/hqdefault.jpg",
-      "views": 543,
+      "views": 564,
       "likes": 5,
       "parent_title": "戲腔一開頭皮發麻🔥 深夜月下孤笛泣血落淚《月影孤笛》青鸞 Qingluan",
       "date": "2026-12-16",
@@ -7047,7 +7086,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/PKW9tK8ZMcI",
       "thumb": "https://i.ytimg.com/vi/PKW9tK8ZMcI/hqdefault.jpg",
-      "views": 24,
+      "views": 26,
       "likes": 1,
       "parent_title": "主機不拚效能、遊戲十年不打折？任天堂零負債與2.3兆日圓財報密碼",
       "date": "2026-12-15",
@@ -7063,7 +7102,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/Qhc23a1dHqs",
       "thumb": "https://i.ytimg.com/vi/Qhc23a1dHqs/hqdefault.jpg",
-      "views": 445,
+      "views": 446,
       "likes": 6,
       "parent_title": "深夜銅鑼灣尾班車雨水倒映霓虹深宵地鐵 蘇晚 Su Wan",
       "date": "2026-12-15",
@@ -7200,22 +7239,6 @@
       "channel_url": "https://www.youtube.com/@BizAutopsy4K",
       "channel_accent": "#f97316",
       "universe": "finance",
-      "language": "ZH"
-    },
-    {
-      "id": "N9TPOANpfvU",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/N9TPOANpfvU",
-      "thumb": "https://i.ytimg.com/vi/N9TPOANpfvU/hqdefault.jpg",
-      "views": 0,
-      "likes": 0,
-      "parent_title": "直徑3.3億光年竟幾乎空無一物？牧夫座空洞背後的宇宙網，連銀河系都在全速逃離",
-      "date": "2026-12-12",
-      "channel_handle": "@SingularityFiles4K",
-      "channel_name": "奇點檔案 4K",
-      "channel_url": "https://www.youtube.com/@SingularityFiles4K",
-      "channel_accent": "#06b6d4",
-      "universe": "science",
       "language": "ZH"
     }
   ]
