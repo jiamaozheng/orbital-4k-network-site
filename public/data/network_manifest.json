@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T13:20:37Z",
+  "generated_at": "2026-12-17T13:35:37Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -11,9 +11,9 @@
   "stats": {
     "active_channels": 14,
     "long_videos": 250,
-    "shorts": 306,
+    "shorts": 307,
     "mega_movies_and_mixes": 19,
-    "total_public_releases": 556,
+    "total_public_releases": 557,
     "universes": 5,
     "languages": [
       "English",
@@ -121,7 +121,7 @@
             "likes": 0
           }
         ],
-        "views": 30,
+        "views": 31,
         "likes": 0
       },
       "videos": [
@@ -145,7 +145,7 @@
               "likes": 0
             }
           ],
-          "views": 30,
+          "views": 31,
           "likes": 0
         },
         {
@@ -1075,8 +1075,8 @@
             "label": "Short 1",
             "url": "https://youtube.com/shorts/UmF70wMmF0w",
             "thumb": "https://i.ytimg.com/vi/UmF70wMmF0w/hqdefault.jpg",
-            "views": 0,
-            "likes": 0
+            "views": 35,
+            "likes": 1
           }
         ],
         "views": 0,
@@ -1099,8 +1099,8 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/UmF70wMmF0w",
               "thumb": "https://i.ytimg.com/vi/UmF70wMmF0w/hqdefault.jpg",
-              "views": 0,
-              "likes": 0
+              "views": 35,
+              "likes": 1
             }
           ],
           "views": 0,
@@ -2895,7 +2895,7 @@
               "likes": 0
             }
           ],
-          "views": 4,
+          "views": 3,
           "likes": 0
         },
         {
@@ -3110,7 +3110,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/RwxXutyf_Z8",
               "thumb": "https://i.ytimg.com/vi/RwxXutyf_Z8/hqdefault.jpg",
-              "views": 189,
+              "views": 190,
               "likes": 2
             }
           ],
@@ -3666,7 +3666,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/etMKiNG2qWQ",
             "thumb": "https://i.ytimg.com/vi/etMKiNG2qWQ/hqdefault.jpg",
-            "views": 144,
+            "views": 165,
             "likes": 1
           }
         ],
@@ -3690,7 +3690,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/etMKiNG2qWQ",
               "thumb": "https://i.ytimg.com/vi/etMKiNG2qWQ/hqdefault.jpg",
-              "views": 144,
+              "views": 165,
               "likes": 1
             }
           ],
@@ -3782,7 +3782,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/X44xLRyfa1U",
               "thumb": "https://i.ytimg.com/vi/X44xLRyfa1U/hqdefault.jpg",
-              "views": 747,
+              "views": 748,
               "likes": 11
             }
           ],
@@ -4255,9 +4255,9 @@
         "科學說書"
       ],
       "long_count": 11,
-      "shorts_count": 11,
+      "shorts_count": 12,
       "mega_count": 0,
-      "total_releases": 22,
+      "total_releases": 23,
       "channel_views": 4272,
       "subscribers": 5,
       "hero_video": {
@@ -5309,7 +5309,7 @@
       "pitch_zh": "結合 NASA 與頂刊考古解密，沉浸式拆解宇宙奇點、地外文明線索與遠古失落黑科技。",
       "cadence_en": "Tue / Thu / Sat · 07:15 CT (21:15 CST / 20:15 CDT HKT)",
       "cadence_zh": "每週二 / 四 / 六 · 21:15/20:15 HKT (07:15 CT)",
-      "total_releases": 22,
+      "total_releases": 23,
       "channel_views": 4272,
       "subscribers": 5,
       "top_video": {
@@ -5668,8 +5668,8 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/UmF70wMmF0w",
           "thumb": "https://i.ytimg.com/vi/UmF70wMmF0w/hqdefault.jpg",
-          "views": 0,
-          "likes": 0
+          "views": 35,
+          "likes": 1
         }
       ],
       "views": 0,
@@ -5728,7 +5728,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/etMKiNG2qWQ",
           "thumb": "https://i.ytimg.com/vi/etMKiNG2qWQ/hqdefault.jpg",
-          "views": 144,
+          "views": 165,
           "likes": 1
         }
       ],
@@ -6178,7 +6178,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/RwxXutyf_Z8",
           "thumb": "https://i.ytimg.com/vi/RwxXutyf_Z8/hqdefault.jpg",
-          "views": 189,
+          "views": 190,
           "likes": 2
         }
       ],
@@ -6560,7 +6560,7 @@
           "likes": 0
         }
       ],
-      "views": 30,
+      "views": 31,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -6967,8 +6967,8 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/UmF70wMmF0w",
       "thumb": "https://i.ytimg.com/vi/UmF70wMmF0w/hqdefault.jpg",
-      "views": 0,
-      "likes": 0,
+      "views": 35,
+      "likes": 1,
       "parent_title": "SpaceX Cut 2 Satellites for Starship's Double Catch",
       "date": "2026-12-17",
       "channel_handle": "@CyberAndOrbit",
@@ -6999,7 +6999,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/etMKiNG2qWQ",
       "thumb": "https://i.ytimg.com/vi/etMKiNG2qWQ/hqdefault.jpg",
-      "views": 144,
+      "views": 165,
       "likes": 1,
       "parent_title": "維港燈火熄滅前緊握彼此的手溫：細聽90年代港風男女深情對唱《歲月無聲》蘇晚 × 陸辰",
       "date": "2026-12-17",
@@ -7008,6 +7008,20 @@
       "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
       "channel_accent": "#f59e0b",
       "universe": "music",
+      "language": "ZH"
+    },
+    {
+      "id": "riFfb0Yz3dI",
+      "label": "漆黑4000米海底竟在狂吐氧氣？神秘黑石自帶0.95伏電壓改寫生命起源 #short",
+      "url": "https://youtube.com/shorts/riFfb0Yz3dI",
+      "thumb": "https://i.ytimg.com/vi/riFfb0Yz3dI/hqdefault.jpg",
+      "parent_title": "漆黑4000米海底竟在狂吐氧氣？神秘黑石自帶0.95伏電壓改寫生命起源 #shorts",
+      "date": "2026-12-17",
+      "channel_handle": "@SingularityFiles4K",
+      "channel_name": "奇點檔案 4K",
+      "channel_url": "https://www.youtube.com/@SingularityFiles4K",
+      "channel_accent": "#06b6d4",
+      "universe": "science",
       "language": "ZH"
     },
     {
@@ -7233,22 +7247,6 @@
       "channel_accent": "#f97316",
       "universe": "finance",
       "language": "ZH"
-    },
-    {
-      "id": "qd20n8H-Wp8",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/qd20n8H-Wp8",
-      "thumb": "https://i.ytimg.com/vi/qd20n8H-Wp8/hqdefault.jpg",
-      "views": 76,
-      "likes": 1,
-      "parent_title": "Local Voice AI Benchmarks: Parakeet, Kokoro & Orpheus vs Cloud",
-      "date": "2026-12-12",
-      "channel_handle": "@LocalStackAI",
-      "channel_name": "LocalStack AI",
-      "channel_url": "https://www.youtube.com/@LocalStackAI",
-      "channel_accent": "#6366f1",
-      "universe": "tech",
-      "language": "EN"
     }
   ]
 }
