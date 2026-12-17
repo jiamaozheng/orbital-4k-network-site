@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:37:12Z",
+  "generated_at": "2026-12-17T13:20:37Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 249,
-    "shorts": 305,
+    "long_videos": 250,
+    "shorts": 306,
     "mega_movies_and_mixes": 19,
-    "total_public_releases": 554,
+    "total_public_releases": 556,
     "universes": 5,
     "languages": [
       "English",
@@ -687,7 +687,7 @@
               "likes": 1
             }
           ],
-          "views": 39,
+          "views": 40,
           "likes": 0
         },
         {
@@ -726,7 +726,7 @@
               "likes": 4
             }
           ],
-          "views": 88,
+          "views": 89,
           "likes": 2
         },
         {
@@ -1053,27 +1053,59 @@
         "Starship",
         "Deep Dive"
       ],
-      "long_count": 56,
-      "shorts_count": 76,
+      "long_count": 57,
+      "shorts_count": 77,
       "mega_count": 0,
-      "total_releases": 132,
+      "total_releases": 134,
       "channel_views": 24975,
       "subscribers": 41,
       "hero_video": {
-        "id": "KJNIJjiLTx0",
-        "title": "3 Bottlenecks That Could Stall Musk's 2027 Empire",
+        "id": "zpGXlhSm4iQ",
+        "title": "SpaceX Cut 2 Satellites for Starship's Double Catch",
         "kind": "long",
-        "url": "https://youtu.be/KJNIJjiLTx0",
-        "thumb": "https://i.ytimg.com/vi/KJNIJjiLTx0/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/KJNIJjiLTx0/hqdefault.jpg",
-        "date": "2026-12-08",
-        "duration": "14:14",
-        "badge": "4K Release",
-        "shorts": [],
-        "views": 14,
+        "url": "https://youtu.be/zpGXlhSm4iQ",
+        "thumb": "https://i.ytimg.com/vi/zpGXlhSm4iQ/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/zpGXlhSm4iQ/hqdefault.jpg",
+        "date": "2026-12-17",
+        "duration": "14:31",
+        "badge": "4K Deep Briefing",
+        "shorts": [
+          {
+            "id": "UmF70wMmF0w",
+            "label": "Short 1",
+            "url": "https://youtube.com/shorts/UmF70wMmF0w",
+            "thumb": "https://i.ytimg.com/vi/UmF70wMmF0w/hqdefault.jpg",
+            "views": 0,
+            "likes": 0
+          }
+        ],
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "zpGXlhSm4iQ",
+          "title": "SpaceX Cut 2 Satellites for Starship's Double Catch",
+          "kind": "long",
+          "url": "https://youtu.be/zpGXlhSm4iQ",
+          "thumb": "https://i.ytimg.com/vi/zpGXlhSm4iQ/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/zpGXlhSm4iQ/hqdefault.jpg",
+          "date": "2026-12-17",
+          "duration": "14:31",
+          "badge": "4K Deep Briefing",
+          "shorts": [
+            {
+              "id": "UmF70wMmF0w",
+              "label": "Short 1",
+              "url": "https://youtube.com/shorts/UmF70wMmF0w",
+              "thumb": "https://i.ytimg.com/vi/UmF70wMmF0w/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "KJNIJjiLTx0",
           "title": "3 Bottlenecks That Could Stall Musk's 2027 Empire",
@@ -1575,29 +1607,6 @@
           ],
           "views": 480,
           "likes": 6
-        },
-        {
-          "id": "XClTPRWHgOk",
-          "title": "Why Bond Whales Bought What TSLA and SPCX Bears Sold",
-          "kind": "long",
-          "url": "https://youtu.be/XClTPRWHgOk",
-          "thumb": "https://i.ytimg.com/vi/XClTPRWHgOk/maxresdefault.jpg",
-          "thumb_fallback": "https://i.ytimg.com/vi/XClTPRWHgOk/hqdefault.jpg",
-          "date": "2026-11-21",
-          "duration": "13:23",
-          "badge": "Weekly Stock Deep Dive",
-          "shorts": [
-            {
-              "id": "-CIaeohtw-4",
-              "label": "Short 1",
-              "url": "https://youtube.com/shorts/-CIaeohtw-4",
-              "thumb": "https://i.ytimg.com/vi/-CIaeohtw-4/hqdefault.jpg",
-              "views": 78,
-              "likes": 1
-            }
-          ],
-          "views": 10,
-          "likes": 1
         }
       ]
     },
@@ -2571,7 +2580,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/IMJam6LV9D0",
               "thumb": "https://i.ytimg.com/vi/IMJam6LV9D0/hqdefault.jpg",
-              "views": 33,
+              "views": 34,
               "likes": 1
             }
           ],
@@ -3101,7 +3110,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/RwxXutyf_Z8",
               "thumb": "https://i.ytimg.com/vi/RwxXutyf_Z8/hqdefault.jpg",
-              "views": 190,
+              "views": 189,
               "likes": 2
             }
           ],
@@ -3657,7 +3666,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/etMKiNG2qWQ",
             "thumb": "https://i.ytimg.com/vi/etMKiNG2qWQ/hqdefault.jpg",
-            "views": 96,
+            "views": 144,
             "likes": 1
           }
         ],
@@ -3681,7 +3690,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/etMKiNG2qWQ",
               "thumb": "https://i.ytimg.com/vi/etMKiNG2qWQ/hqdefault.jpg",
-              "views": 96,
+              "views": 144,
               "likes": 1
             }
           ],
@@ -4582,7 +4591,7 @@
             "likes": 0
           }
         ],
-        "views": 0,
+        "views": 1,
         "likes": 0
       },
       "videos": [
@@ -4606,7 +4615,7 @@
               "likes": 0
             }
           ],
-          "views": 0,
+          "views": 1,
           "likes": 0
         },
         {
@@ -5158,7 +5167,7 @@
       "pitch_zh": "每週一／三機構級 Tesla、SpaceX 與星鏈工程深度簡報，週六 16–22 分鐘量化研報，搭配每月 30+ 分鐘 4K 完整紀錄片。",
       "cadence_en": "Mon / Wed 08:02 CT Deep News + Sat 08:35 CT 16–22m $TSLA / $SPCX + Monthly 30m Doc",
       "cadence_zh": "每週一 / 三 08:02 CT 深度簡報 + 週六 08:35 CT 16–22分研報 + 月度30分紀錄片",
-      "total_releases": 132,
+      "total_releases": 134,
       "channel_views": 24975,
       "subscribers": 41,
       "top_video": {
@@ -5644,6 +5653,36 @@
   ],
   "featured_videos": [
     {
+      "id": "zpGXlhSm4iQ",
+      "title": "SpaceX Cut 2 Satellites for Starship's Double Catch",
+      "kind": "long",
+      "url": "https://youtu.be/zpGXlhSm4iQ",
+      "thumb": "https://i.ytimg.com/vi/zpGXlhSm4iQ/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/zpGXlhSm4iQ/hqdefault.jpg",
+      "date": "2026-12-17",
+      "duration": "14:31",
+      "badge": "4K Deep Briefing",
+      "shorts": [
+        {
+          "id": "UmF70wMmF0w",
+          "label": "Short 1",
+          "url": "https://youtube.com/shorts/UmF70wMmF0w",
+          "thumb": "https://i.ytimg.com/vi/UmF70wMmF0w/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "cyber_orbit",
+      "channel_handle": "@CyberAndOrbit",
+      "channel_name": "Cyber & Orbit",
+      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
+      "channel_accent": "#38bdf8",
+      "universe": "tech",
+      "language": "EN"
+    },
+    {
       "id": "q8ekLiJnq6o",
       "title": "馬斯克帝國 2027 三道硬體死穴：諧波減速器、400億晶圓廠與24.4%反對票",
       "kind": "long",
@@ -5689,7 +5728,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/etMKiNG2qWQ",
           "thumb": "https://i.ytimg.com/vi/etMKiNG2qWQ/hqdefault.jpg",
-          "views": 96,
+          "views": 144,
           "likes": 1
         }
       ],
@@ -5843,7 +5882,7 @@
           "likes": 0
         }
       ],
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "channel_slug": "blackbox_files",
       "channel_handle": "@BlackBoxFiles4K",
@@ -6139,7 +6178,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/RwxXutyf_Z8",
           "thumb": "https://i.ytimg.com/vi/RwxXutyf_Z8/hqdefault.jpg",
-          "views": 190,
+          "views": 189,
           "likes": 2
         }
       ],
@@ -6346,36 +6385,6 @@
       "channel_name": "Margin Autopsy",
       "channel_url": "https://www.youtube.com/@MarginAutopsy4K",
       "channel_accent": "#ef4444",
-      "universe": "finance",
-      "language": "EN"
-    },
-    {
-      "id": "rFmf0c2UXfs",
-      "title": "Living on $300,000 + Social Security? SCHD, SPYI & JEPQ Math",
-      "kind": "long",
-      "url": "https://youtu.be/rFmf0c2UXfs",
-      "thumb": "https://i.ytimg.com/vi/rFmf0c2UXfs/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/rFmf0c2UXfs/hqdefault.jpg",
-      "date": "2026-12-11",
-      "duration": "11:18",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "exeeC5nCjpc",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/exeeC5nCjpc",
-          "thumb": "https://i.ytimg.com/vi/exeeC5nCjpc/hqdefault.jpg",
-          "views": 30,
-          "likes": 1
-        }
-      ],
-      "views": 1,
-      "likes": 0,
-      "channel_slug": "clearyield_math",
-      "channel_handle": "@ClearYieldMath",
-      "channel_name": "ClearYield Retirement",
-      "channel_url": "https://www.youtube.com/@ClearYieldMath",
-      "channel_accent": "#10b981",
       "universe": "finance",
       "language": "EN"
     }
@@ -6954,6 +6963,22 @@
   ],
   "featured_shorts": [
     {
+      "id": "UmF70wMmF0w",
+      "label": "Short 1",
+      "url": "https://youtube.com/shorts/UmF70wMmF0w",
+      "thumb": "https://i.ytimg.com/vi/UmF70wMmF0w/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "SpaceX Cut 2 Satellites for Starship's Double Catch",
+      "date": "2026-12-17",
+      "channel_handle": "@CyberAndOrbit",
+      "channel_name": "Cyber & Orbit",
+      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
+      "channel_accent": "#38bdf8",
+      "universe": "tech",
+      "language": "EN"
+    },
+    {
       "id": "MnBt_OShlq8",
       "label": "4K Short",
       "url": "https://youtube.com/shorts/MnBt_OShlq8",
@@ -6974,7 +6999,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/etMKiNG2qWQ",
       "thumb": "https://i.ytimg.com/vi/etMKiNG2qWQ/hqdefault.jpg",
-      "views": 96,
+      "views": 144,
       "likes": 1,
       "parent_title": "維港燈火熄滅前緊握彼此的手溫：細聽90年代港風男女深情對唱《歲月無聲》蘇晚 × 陸辰",
       "date": "2026-12-17",
@@ -7224,22 +7249,6 @@
       "channel_accent": "#6366f1",
       "universe": "tech",
       "language": "EN"
-    },
-    {
-      "id": "RwxXutyf_Z8",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/RwxXutyf_Z8",
-      "thumb": "https://i.ytimg.com/vi/RwxXutyf_Z8/hqdefault.jpg",
-      "views": 190,
-      "likes": 2,
-      "parent_title": "連年降價竟還淨賺33億歐元？IKEA扁平包裝、3%抽成與49萬公頃森林帝國",
-      "date": "2026-12-12",
-      "channel_handle": "@BizAutopsy4K",
-      "channel_name": "商業解剖室 BizAutopsy 4K",
-      "channel_url": "https://www.youtube.com/@BizAutopsy4K",
-      "channel_accent": "#f97316",
-      "universe": "finance",
-      "language": "ZH"
     }
   ]
 }
