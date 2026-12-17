@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:36:46Z",
+  "generated_at": "2026-12-17T21:51:46Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -426,7 +426,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/H6lStbLKLsc",
               "thumb": "https://i.ytimg.com/vi/H6lStbLKLsc/hqdefault.jpg",
-              "views": 76,
+              "views": 77,
               "likes": 1
             }
           ],
@@ -3716,7 +3716,7 @@
             "likes": 2
           }
         ],
-        "views": 37,
+        "views": 32,
         "likes": 1
       },
       "videos": [
@@ -3740,7 +3740,7 @@
               "likes": 2
             }
           ],
-          "views": 37,
+          "views": 32,
           "likes": 1
         },
         {
@@ -3763,7 +3763,7 @@
               "likes": 1
             }
           ],
-          "views": 51,
+          "views": 53,
           "likes": 0
         },
         {
@@ -5861,7 +5861,7 @@
           "likes": 2
         }
       ],
-      "views": 37,
+      "views": 32,
       "likes": 1,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -5951,7 +5951,7 @@
           "likes": 1
         }
       ],
-      "views": 51,
+      "views": 53,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6463,7 +6463,7 @@
           "likes": 1
         }
       ],
-      "views": 51,
+      "views": 53,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
