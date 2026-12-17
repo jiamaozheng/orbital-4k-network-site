@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T09:39:15Z",
+  "generated_at": "2026-12-17T10:39:16Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 247,
-    "shorts": 303,
+    "long_videos": 248,
+    "shorts": 304,
     "mega_movies_and_mixes": 19,
-    "total_public_releases": 550,
+    "total_public_releases": 552,
     "universes": 5,
     "languages": [
       "English",
@@ -121,7 +121,7 @@
             "likes": 0
           }
         ],
-        "views": 28,
+        "views": 27,
         "likes": 0
       },
       "videos": [
@@ -145,7 +145,7 @@
               "likes": 0
             }
           ],
-          "views": 28,
+          "views": 27,
           "likes": 0
         },
         {
@@ -504,7 +504,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/aPSqZ_XUYY0",
               "thumb": "https://i.ytimg.com/vi/aPSqZ_XUYY0/hqdefault.jpg",
-              "views": 53,
+              "views": 55,
               "likes": 0
             }
           ],
@@ -815,7 +815,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/eJlQHsiaC7U",
               "thumb": "https://i.ytimg.com/vi/eJlQHsiaC7U/hqdefault.jpg",
-              "views": 49,
+              "views": 50,
               "likes": 1
             },
             {
@@ -2237,7 +2237,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/exeeC5nCjpc",
               "thumb": "https://i.ytimg.com/vi/exeeC5nCjpc/hqdefault.jpg",
-              "views": 29,
+              "views": 30,
               "likes": 1
             }
           ],
@@ -3612,36 +3612,59 @@
         "古詩搖滾",
         "1小時歌單"
       ],
-      "long_count": 66,
-      "shorts_count": 66,
+      "long_count": 67,
+      "shorts_count": 67,
       "mega_count": 15,
-      "total_releases": 132,
+      "total_releases": 134,
       "channel_views": 16490,
       "subscribers": 17,
       "hero_video": {
-        "id": "T3VWnta287g",
-        "title": "【國風戲腔×古詩搖滾 Vol.3 · 4K無損連播】戲腔一開頭皮發麻🔥 《錦江春》《出塞》8首千古名篇超燃串燒｜開車讀書高燃BGM",
-        "kind": "mega",
-        "url": "https://youtu.be/T3VWnta287g",
-        "thumb": "https://i.ytimg.com/vi/T3VWnta287g/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/T3VWnta287g/hqdefault.jpg",
-        "date": "2026-12-16",
-        "duration": "8 Tracks",
-        "badge": "8-Track Album",
+        "id": "pn_MGoge_P0",
+        "title": "維港燈火熄滅前緊握彼此的手溫：細聽90年代港風男女深情對唱《歲月無聲》蘇晚 × 陸辰",
+        "kind": "long",
+        "url": "https://youtu.be/pn_MGoge_P0",
+        "thumb": "https://i.ytimg.com/vi/pn_MGoge_P0/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/pn_MGoge_P0/hqdefault.jpg",
+        "date": "2026-12-17",
+        "duration": "3:49",
+        "badge": "蘇晚 × 陸辰",
         "shorts": [
           {
-            "id": "O0kO9Q-DU-s",
-            "label": "Short",
-            "url": "https://youtube.com/shorts/O0kO9Q-DU-s",
-            "thumb": "https://i.ytimg.com/vi/O0kO9Q-DU-s/hqdefault.jpg",
-            "views": 165,
-            "likes": 1
+            "id": "etMKiNG2qWQ",
+            "label": "Chorus Short",
+            "url": "https://youtube.com/shorts/etMKiNG2qWQ",
+            "thumb": "https://i.ytimg.com/vi/etMKiNG2qWQ/hqdefault.jpg",
+            "views": 1,
+            "likes": 0
           }
         ],
-        "views": 29,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "pn_MGoge_P0",
+          "title": "維港燈火熄滅前緊握彼此的手溫：細聽90年代港風男女深情對唱《歲月無聲》蘇晚 × 陸辰",
+          "kind": "long",
+          "url": "https://youtu.be/pn_MGoge_P0",
+          "thumb": "https://i.ytimg.com/vi/pn_MGoge_P0/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/pn_MGoge_P0/hqdefault.jpg",
+          "date": "2026-12-17",
+          "duration": "3:49",
+          "badge": "蘇晚 × 陸辰",
+          "shorts": [
+            {
+              "id": "etMKiNG2qWQ",
+              "label": "Chorus Short",
+              "url": "https://youtube.com/shorts/etMKiNG2qWQ",
+              "thumb": "https://i.ytimg.com/vi/etMKiNG2qWQ/hqdefault.jpg",
+              "views": 1,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "T3VWnta287g",
           "title": "【國風戲腔×古詩搖滾 Vol.3 · 4K無損連播】戲腔一開頭皮發麻🔥 《錦江春》《出塞》8首千古名篇超燃串燒｜開車讀書高燃BGM",
@@ -3658,11 +3681,11 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/O0kO9Q-DU-s",
               "thumb": "https://i.ytimg.com/vi/O0kO9Q-DU-s/hqdefault.jpg",
-              "views": 165,
+              "views": 166,
               "likes": 1
             }
           ],
-          "views": 29,
+          "views": 35,
           "likes": 0
         },
         {
@@ -3681,11 +3704,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/YK9H9pbMTQk",
               "thumb": "https://i.ytimg.com/vi/YK9H9pbMTQk/hqdefault.jpg",
-              "views": 544,
+              "views": 543,
               "likes": 5
             }
           ],
-          "views": 200,
+          "views": 199,
           "likes": 0
         },
         {
@@ -3704,7 +3727,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/Qhc23a1dHqs",
               "thumb": "https://i.ytimg.com/vi/Qhc23a1dHqs/hqdefault.jpg",
-              "views": 440,
+              "views": 439,
               "likes": 6
             }
           ],
@@ -3819,7 +3842,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/X7W0awsK7zg",
               "thumb": "https://i.ytimg.com/vi/X7W0awsK7zg/hqdefault.jpg",
-              "views": 119,
+              "views": 118,
               "likes": 1
             }
           ],
@@ -3980,7 +4003,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/Cs-VvQuMPWs",
               "thumb": "https://i.ytimg.com/vi/Cs-VvQuMPWs/hqdefault.jpg",
-              "views": 102,
+              "views": 101,
               "likes": 1
             }
           ],
@@ -4169,29 +4192,6 @@
             }
           ],
           "views": 2,
-          "likes": 0
-        },
-        {
-          "id": "dFOb2p_mSpg",
-          "title": "最痛徹心扉的宿命國風戀曲 💔【青鸞 Qingluan】《錦江春》『紅豆殘紅落滿階，琵琶聲斷入雲際』【4K動態歌詞MV】",
-          "kind": "long",
-          "url": "https://youtu.be/dFOb2p_mSpg",
-          "thumb": "https://i.ytimg.com/vi/dFOb2p_mSpg/maxresdefault.jpg",
-          "thumb_fallback": "https://i.ytimg.com/vi/dFOb2p_mSpg/hqdefault.jpg",
-          "date": "2026-12-03",
-          "duration": "2:42",
-          "badge": "青鸞 Qingluan",
-          "shorts": [
-            {
-              "id": "CF0EMEU-Sw0",
-              "label": "Chorus Short",
-              "url": "https://youtube.com/shorts/CF0EMEU-Sw0",
-              "thumb": "https://i.ytimg.com/vi/CF0EMEU-Sw0/hqdefault.jpg",
-              "views": 188,
-              "likes": 1
-            }
-          ],
-          "views": 35,
           "likes": 0
         }
       ]
@@ -5177,7 +5177,7 @@
       "pitch_zh": "固定歌手宇宙打造 90 年代港風粵語、絕美國風戲腔與古詩搖滾 4K 動態歌詞 MV，週末推出 1 小時無間斷金曲。",
       "cadence_en": "Mon–Fri 1 Rotating 4K MV/Day · Sat Cantonese 1-Hr · Sun Guofeng 1-Hr",
       "cadence_zh": "週一至五每日 1 支輪播 4K MV · 週六粵語 1 小時 · 週日國風 1 小時",
-      "total_releases": 132,
+      "total_releases": 134,
       "channel_views": 16490,
       "subscribers": 17,
       "top_video": {
@@ -5196,11 +5196,11 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/YK9H9pbMTQk",
             "thumb": "https://i.ytimg.com/vi/YK9H9pbMTQk/hqdefault.jpg",
-            "views": 544,
+            "views": 543,
             "likes": 5
           }
         ],
-        "views": 200,
+        "views": 199,
         "likes": 0
       }
     },
@@ -5621,6 +5621,36 @@
   ],
   "featured_videos": [
     {
+      "id": "pn_MGoge_P0",
+      "title": "維港燈火熄滅前緊握彼此的手溫：細聽90年代港風男女深情對唱《歲月無聲》蘇晚 × 陸辰",
+      "kind": "long",
+      "url": "https://youtu.be/pn_MGoge_P0",
+      "thumb": "https://i.ytimg.com/vi/pn_MGoge_P0/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/pn_MGoge_P0/hqdefault.jpg",
+      "date": "2026-12-17",
+      "duration": "3:49",
+      "badge": "蘇晚 × 陸辰",
+      "shorts": [
+        {
+          "id": "etMKiNG2qWQ",
+          "label": "Chorus Short",
+          "url": "https://youtube.com/shorts/etMKiNG2qWQ",
+          "thumb": "https://i.ytimg.com/vi/etMKiNG2qWQ/hqdefault.jpg",
+          "views": 1,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "star_isle_music",
+      "channel_handle": "@StarIsleMusic4K",
+      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
+      "channel_accent": "#f59e0b",
+      "universe": "music",
+      "language": "ZH"
+    },
+    {
       "id": "ITiccXsyDK4",
       "title": "Beneath Saturn's Amber Haze — Titan Deep Space Sleep Story (4K)",
       "kind": "long",
@@ -5666,11 +5696,11 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/O0kO9Q-DU-s",
           "thumb": "https://i.ytimg.com/vi/O0kO9Q-DU-s/hqdefault.jpg",
-          "views": 165,
+          "views": 166,
           "likes": 1
         }
       ],
-      "views": 29,
+      "views": 35,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -5726,11 +5756,11 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/YK9H9pbMTQk",
           "thumb": "https://i.ytimg.com/vi/YK9H9pbMTQk/hqdefault.jpg",
-          "views": 544,
+          "views": 543,
           "likes": 5
         }
       ],
-      "views": 200,
+      "views": 199,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -5828,36 +5858,6 @@
       "channel_url": "https://www.youtube.com/@BizAutopsy4K",
       "channel_accent": "#f97316",
       "universe": "finance",
-      "language": "ZH"
-    },
-    {
-      "id": "acjPb5Qx4vM",
-      "title": "深夜銅鑼灣尾班車雨水倒映霓虹深宵地鐵 蘇晚 Su Wan",
-      "kind": "long",
-      "url": "https://youtu.be/acjPb5Qx4vM",
-      "thumb": "https://i.ytimg.com/vi/acjPb5Qx4vM/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/acjPb5Qx4vM/hqdefault.jpg",
-      "date": "2026-12-15",
-      "duration": "4:07",
-      "badge": "蘇晚 Su Wan",
-      "shorts": [
-        {
-          "id": "Qhc23a1dHqs",
-          "label": "Chorus Short",
-          "url": "https://youtube.com/shorts/Qhc23a1dHqs",
-          "thumb": "https://i.ytimg.com/vi/Qhc23a1dHqs/hqdefault.jpg",
-          "views": 440,
-          "likes": 6
-        }
-      ],
-      "views": 21,
-      "likes": 0,
-      "channel_slug": "star_isle_music",
-      "channel_handle": "@StarIsleMusic4K",
-      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
-      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
-      "channel_accent": "#f59e0b",
-      "universe": "music",
       "language": "ZH"
     },
     {
@@ -6312,7 +6312,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/exeeC5nCjpc",
           "thumb": "https://i.ytimg.com/vi/exeeC5nCjpc/hqdefault.jpg",
-          "views": 29,
+          "views": 30,
           "likes": 1
         }
       ],
@@ -6374,11 +6374,11 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/O0kO9Q-DU-s",
           "thumb": "https://i.ytimg.com/vi/O0kO9Q-DU-s/hqdefault.jpg",
-          "views": 165,
+          "views": 166,
           "likes": 1
         }
       ],
-      "views": 29,
+      "views": 35,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6528,7 +6528,7 @@
           "likes": 0
         }
       ],
-      "views": 28,
+      "views": 27,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -6931,6 +6931,22 @@
   ],
   "featured_shorts": [
     {
+      "id": "etMKiNG2qWQ",
+      "label": "Chorus Short",
+      "url": "https://youtube.com/shorts/etMKiNG2qWQ",
+      "thumb": "https://i.ytimg.com/vi/etMKiNG2qWQ/hqdefault.jpg",
+      "views": 1,
+      "likes": 0,
+      "parent_title": "維港燈火熄滅前緊握彼此的手溫：細聽90年代港風男女深情對唱《歲月無聲》蘇晚 × 陸辰",
+      "date": "2026-12-17",
+      "channel_handle": "@StarIsleMusic4K",
+      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
+      "channel_accent": "#f59e0b",
+      "universe": "music",
+      "language": "ZH"
+    },
+    {
       "id": "MfPlroY96lM",
       "label": "4K Short",
       "url": "https://youtube.com/shorts/MfPlroY96lM",
@@ -6967,7 +6983,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/O0kO9Q-DU-s",
       "thumb": "https://i.ytimg.com/vi/O0kO9Q-DU-s/hqdefault.jpg",
-      "views": 165,
+      "views": 166,
       "likes": 1,
       "parent_title": "【國風戲腔×古詩搖滾 Vol.3 · 4K無損連播】戲腔一開頭皮發麻🔥 《錦江春》《出塞》8首千古名篇超燃串燒｜開車讀書高燃BGM",
       "date": "2026-12-16",
@@ -6983,7 +6999,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/YK9H9pbMTQk",
       "thumb": "https://i.ytimg.com/vi/YK9H9pbMTQk/hqdefault.jpg",
-      "views": 544,
+      "views": 543,
       "likes": 5,
       "parent_title": "戲腔一開頭皮發麻🔥 深夜月下孤笛泣血落淚《月影孤笛》青鸞 Qingluan",
       "date": "2026-12-16",
@@ -7047,7 +7063,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/Qhc23a1dHqs",
       "thumb": "https://i.ytimg.com/vi/Qhc23a1dHqs/hqdefault.jpg",
-      "views": 440,
+      "views": 439,
       "likes": 6,
       "parent_title": "深夜銅鑼灣尾班車雨水倒映霓虹深宵地鐵 蘇晚 Su Wan",
       "date": "2026-12-15",
@@ -7105,22 +7121,6 @@
       "channel_accent": "#10b981",
       "universe": "finance",
       "language": "EN"
-    },
-    {
-      "id": "X44xLRyfa1U",
-      "label": "Chorus Short",
-      "url": "https://youtube.com/shorts/X44xLRyfa1U",
-      "thumb": "https://i.ytimg.com/vi/X44xLRyfa1U/hqdefault.jpg",
-      "views": 747,
-      "likes": 11,
-      "parent_title": "怒濤卷月照千古孤江《春江花月夜》沈墨 Shen Mo 煙嗓國風搖滾極限破音震撼演繹",
-      "date": "2026-12-14",
-      "channel_handle": "@StarIsleMusic4K",
-      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
-      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
-      "channel_accent": "#f59e0b",
-      "universe": "music",
-      "language": "ZH"
     },
     {
       "id": "a-wAENV7xaA",
