@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T00:28:10Z",
+  "generated_at": "2026-12-17T01:04:23Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 246,
-    "shorts": 302,
+    "long_videos": 247,
+    "shorts": 303,
     "mega_movies_and_mixes": 19,
-    "total_public_releases": 548,
+    "total_public_releases": 550,
     "universes": 5,
     "languages": [
       "English",
@@ -3147,7 +3147,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/OwJa5IJBkhg",
               "thumb": "https://i.ytimg.com/vi/OwJa5IJBkhg/hqdefault.jpg",
-              "views": 36,
+              "views": 37,
               "likes": 1
             }
           ],
@@ -3638,7 +3638,7 @@
             "likes": 1
           }
         ],
-        "views": 10,
+        "views": 18,
         "likes": 0
       },
       "videos": [
@@ -3662,7 +3662,7 @@
               "likes": 1
             }
           ],
-          "views": 10,
+          "views": 18,
           "likes": 0
         },
         {
@@ -3681,7 +3681,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/YK9H9pbMTQk",
               "thumb": "https://i.ytimg.com/vi/YK9H9pbMTQk/hqdefault.jpg",
-              "views": 471,
+              "views": 470,
               "likes": 5
             }
           ],
@@ -4555,7 +4555,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/fzlL5_APVS4",
             "thumb": "https://i.ytimg.com/vi/fzlL5_APVS4/hqdefault.jpg",
-            "views": 47,
+            "views": 49,
             "likes": 0
           }
         ],
@@ -4579,7 +4579,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/fzlL5_APVS4",
               "thumb": "https://i.ytimg.com/vi/fzlL5_APVS4/hqdefault.jpg",
-              "views": 47,
+              "views": 49,
               "likes": 0
             }
           ],
@@ -4994,29 +4994,29 @@
         "Deep Space",
         "Astronomy"
       ],
-      "long_count": 3,
-      "shorts_count": 3,
+      "long_count": 4,
+      "shorts_count": 4,
       "mega_count": 0,
-      "total_releases": 6,
+      "total_releases": 8,
       "channel_views": 11,
       "subscribers": 0,
       "hero_video": {
-        "id": "qeZwS3MSPYQ",
-        "title": "Rain Over Ancient Chang'an — Silk Road Night Walk for Sleep (4K)",
+        "id": "ITiccXsyDK4",
+        "title": "Beneath Saturn's Amber Haze — Titan Deep Space Sleep Story (4K)",
         "kind": "long",
-        "url": "https://youtu.be/qeZwS3MSPYQ",
-        "thumb": "https://i.ytimg.com/vi/qeZwS3MSPYQ/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/qeZwS3MSPYQ/hqdefault.jpg",
-        "date": "2026-12-15",
-        "duration": "12:11",
+        "url": "https://youtu.be/ITiccXsyDK4",
+        "thumb": "https://i.ytimg.com/vi/ITiccXsyDK4/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/ITiccXsyDK4/hqdefault.jpg",
+        "date": "2026-12-17",
+        "duration": "",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "ToRLz0veR5c",
+            "id": "MfPlroY96lM",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/ToRLz0veR5c",
-            "thumb": "https://i.ytimg.com/vi/ToRLz0veR5c/hqdefault.jpg",
-            "views": 1,
+            "url": "https://youtube.com/shorts/MfPlroY96lM",
+            "thumb": "https://i.ytimg.com/vi/MfPlroY96lM/hqdefault.jpg",
+            "views": 0,
             "likes": 0
           }
         ],
@@ -5024,6 +5024,29 @@
         "likes": 0
       },
       "videos": [
+        {
+          "id": "ITiccXsyDK4",
+          "title": "Beneath Saturn's Amber Haze — Titan Deep Space Sleep Story (4K)",
+          "kind": "long",
+          "url": "https://youtu.be/ITiccXsyDK4",
+          "thumb": "https://i.ytimg.com/vi/ITiccXsyDK4/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/ITiccXsyDK4/hqdefault.jpg",
+          "date": "2026-12-17",
+          "duration": "",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "MfPlroY96lM",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/MfPlroY96lM",
+              "thumb": "https://i.ytimg.com/vi/MfPlroY96lM/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "qeZwS3MSPYQ",
           "title": "Rain Over Ancient Chang'an — Silk Road Night Walk for Sleep (4K)",
@@ -5173,7 +5196,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/YK9H9pbMTQk",
             "thumb": "https://i.ytimg.com/vi/YK9H9pbMTQk/hqdefault.jpg",
-            "views": 471,
+            "views": 470,
             "likes": 5
           }
         ],
@@ -5598,6 +5621,36 @@
   ],
   "featured_videos": [
     {
+      "id": "ITiccXsyDK4",
+      "title": "Beneath Saturn's Amber Haze — Titan Deep Space Sleep Story (4K)",
+      "kind": "long",
+      "url": "https://youtu.be/ITiccXsyDK4",
+      "thumb": "https://i.ytimg.com/vi/ITiccXsyDK4/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/ITiccXsyDK4/hqdefault.jpg",
+      "date": "2026-12-17",
+      "duration": "",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "MfPlroY96lM",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/MfPlroY96lM",
+          "thumb": "https://i.ytimg.com/vi/MfPlroY96lM/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "quiet_cosmos",
+      "channel_handle": "@QuietCosmos4K",
+      "channel_name": "Quiet Cosmos 4K",
+      "channel_url": "https://www.youtube.com/@QuietCosmos4K",
+      "channel_accent": "#6366f1",
+      "universe": "science",
+      "language": "EN"
+    },
+    {
       "id": "T3VWnta287g",
       "title": "【國風戲腔×古詩搖滾 Vol.3 · 4K無損連播】戲腔一開頭皮發麻🔥 《錦江春》《出塞》8首千古名篇超燃串燒｜開車讀書高燃BGM",
       "kind": "mega",
@@ -5617,7 +5670,7 @@
           "likes": 1
         }
       ],
-      "views": 10,
+      "views": 18,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -5673,7 +5726,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/YK9H9pbMTQk",
           "thumb": "https://i.ytimg.com/vi/YK9H9pbMTQk/hqdefault.jpg",
-          "views": 471,
+          "views": 470,
           "likes": 5
         }
       ],
@@ -5703,7 +5756,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/fzlL5_APVS4",
           "thumb": "https://i.ytimg.com/vi/fzlL5_APVS4/hqdefault.jpg",
-          "views": 47,
+          "views": 49,
           "likes": 0
         }
       ],
@@ -6302,36 +6355,6 @@
       "channel_accent": "#6366f1",
       "universe": "tech",
       "language": "EN"
-    },
-    {
-      "id": "FdPWOwkTdsE",
-      "title": "Lowering This \"Normal\" Lab Cut Brain Shrinkage 53% (VITACOG MRI Math)",
-      "kind": "long",
-      "url": "https://youtu.be/FdPWOwkTdsE",
-      "thumb": "https://i.ytimg.com/vi/FdPWOwkTdsE/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/FdPWOwkTdsE/hqdefault.jpg",
-      "date": "2026-12-10",
-      "duration": "12:28",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "g6GC34eUaws",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/g6GC34eUaws",
-          "thumb": "https://i.ytimg.com/vi/g6GC34eUaws/hqdefault.jpg",
-          "views": 0,
-          "likes": 0
-        }
-      ],
-      "views": 12,
-      "likes": 0,
-      "channel_slug": "clearspan_longevity",
-      "channel_handle": "@ClearSpanLongevity",
-      "channel_name": "ClearSpan Longevity",
-      "channel_url": "https://www.youtube.com/@ClearSpanLongevity",
-      "channel_accent": "#14b8a6",
-      "universe": "science",
-      "language": "EN"
     }
   ],
   "featured_megas": [
@@ -6355,7 +6378,7 @@
           "likes": 1
         }
       ],
-      "views": 10,
+      "views": 18,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6908,6 +6931,22 @@
   ],
   "featured_shorts": [
     {
+      "id": "MfPlroY96lM",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/MfPlroY96lM",
+      "thumb": "https://i.ytimg.com/vi/MfPlroY96lM/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "Beneath Saturn's Amber Haze — Titan Deep Space Sleep Story (4K)",
+      "date": "2026-12-17",
+      "channel_handle": "@QuietCosmos4K",
+      "channel_name": "Quiet Cosmos 4K",
+      "channel_url": "https://www.youtube.com/@QuietCosmos4K",
+      "channel_accent": "#6366f1",
+      "universe": "science",
+      "language": "EN"
+    },
+    {
       "id": "JTBkDE6N1oM",
       "label": "4K Short",
       "url": "https://youtube.com/shorts/JTBkDE6N1oM",
@@ -6944,7 +6983,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/YK9H9pbMTQk",
       "thumb": "https://i.ytimg.com/vi/YK9H9pbMTQk/hqdefault.jpg",
-      "views": 471,
+      "views": 470,
       "likes": 5,
       "parent_title": "戲腔一開頭皮發麻🔥 深夜月下孤笛泣血落淚《月影孤笛》青鸞 Qingluan",
       "date": "2026-12-16",
@@ -6960,7 +6999,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/fzlL5_APVS4",
       "thumb": "https://i.ytimg.com/vi/fzlL5_APVS4/hqdefault.jpg",
-      "views": 47,
+      "views": 49,
       "likes": 0,
       "parent_title": "握桿30秒竟沒響一聲警報：15歲少年坐上機長座，飛香港俄航593最後四分鐘",
       "date": "2026-12-16",
@@ -7176,22 +7215,6 @@
       "channel_name": "奇點檔案 4K",
       "channel_url": "https://www.youtube.com/@SingularityFiles4K",
       "channel_accent": "#06b6d4",
-      "universe": "science",
-      "language": "ZH"
-    },
-    {
-      "id": "xoxW2JW50xc",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/xoxW2JW50xc",
-      "thumb": "https://i.ytimg.com/vi/xoxW2JW50xc/hqdefault.jpg",
-      "views": 382,
-      "likes": 7,
-      "parent_title": "磅數當公斤算錯三遍：四萬呎斷油熄火，波音767滑翔闖進滿場賽道",
-      "date": "2026-12-12",
-      "channel_handle": "@BlackBoxFiles4K",
-      "channel_name": "黑匣檔案 4K",
-      "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
-      "channel_accent": "#64748b",
       "universe": "science",
       "language": "ZH"
     }
