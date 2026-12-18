@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:48:59Z",
+  "generated_at": "2026-12-18T17:59:22Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 257,
-    "shorts": 313,
+    "long_videos": 258,
+    "shorts": 314,
     "mega_movies_and_mixes": 19,
-    "total_public_releases": 570,
+    "total_public_releases": 572,
     "universes": 5,
     "languages": [
       "English",
@@ -183,7 +183,7 @@
               "likes": 0
             }
           ],
-          "views": 300,
+          "views": 302,
           "likes": 1
         },
         {
@@ -471,7 +471,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/S0PTHVnYLMM",
               "thumb": "https://i.ytimg.com/vi/S0PTHVnYLMM/hqdefault.jpg",
-              "views": 48,
+              "views": 49,
               "likes": 1
             },
             {
@@ -518,7 +518,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/2PoEB6IJy_U",
               "thumb": "https://i.ytimg.com/vi/2PoEB6IJy_U/hqdefault.jpg",
-              "views": 239,
+              "views": 238,
               "likes": 0
             },
             {
@@ -1097,7 +1097,7 @@
             "label": "Short 1",
             "url": "https://youtube.com/shorts/UmF70wMmF0w",
             "thumb": "https://i.ytimg.com/vi/UmF70wMmF0w/hqdefault.jpg",
-            "views": 156,
+            "views": 153,
             "likes": 3
           }
         ],
@@ -1121,7 +1121,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/UmF70wMmF0w",
               "thumb": "https://i.ytimg.com/vi/UmF70wMmF0w/hqdefault.jpg",
-              "views": 156,
+              "views": 153,
               "likes": 3
             }
           ],
@@ -2199,36 +2199,59 @@
         "4% Rule",
         "Personal Finance"
       ],
-      "long_count": 12,
-      "shorts_count": 12,
+      "long_count": 13,
+      "shorts_count": 13,
       "mega_count": 0,
-      "total_releases": 24,
+      "total_releases": 26,
       "channel_views": 272,
       "subscribers": 3,
       "hero_video": {
-        "id": "nJIMaIltCQE",
-        "title": "Dividends vs Selling Shares: $750K SCHD & JEPQ Test",
+        "id": "KBtxSKT5MXo",
+        "title": "What Is $1,000,000 in a 401(k) Really Worth in 2027?",
         "kind": "long",
-        "url": "https://youtu.be/nJIMaIltCQE",
-        "thumb": "https://i.ytimg.com/vi/nJIMaIltCQE/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/nJIMaIltCQE/hqdefault.jpg",
-        "date": "2026-12-16",
-        "duration": "13:06",
+        "url": "https://youtu.be/KBtxSKT5MXo",
+        "thumb": "https://i.ytimg.com/vi/KBtxSKT5MXo/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/KBtxSKT5MXo/hqdefault.jpg",
+        "date": "2026-12-18",
+        "duration": "14:17",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "JTBkDE6N1oM",
+            "id": "JrsM5-BTeY0",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/JTBkDE6N1oM",
-            "thumb": "https://i.ytimg.com/vi/JTBkDE6N1oM/hqdefault.jpg",
-            "views": 13,
-            "likes": 1
+            "url": "https://youtube.com/shorts/JrsM5-BTeY0",
+            "thumb": "https://i.ytimg.com/vi/JrsM5-BTeY0/hqdefault.jpg",
+            "views": 0,
+            "likes": 0
           }
         ],
-        "views": 1,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "KBtxSKT5MXo",
+          "title": "What Is $1,000,000 in a 401(k) Really Worth in 2027?",
+          "kind": "long",
+          "url": "https://youtu.be/KBtxSKT5MXo",
+          "thumb": "https://i.ytimg.com/vi/KBtxSKT5MXo/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/KBtxSKT5MXo/hqdefault.jpg",
+          "date": "2026-12-18",
+          "duration": "14:17",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "JrsM5-BTeY0",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/JrsM5-BTeY0",
+              "thumb": "https://i.ytimg.com/vi/JrsM5-BTeY0/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "nJIMaIltCQE",
           "title": "Dividends vs Selling Shares: $750K SCHD & JEPQ Test",
@@ -3762,7 +3785,7 @@
       "shorts_count": 68,
       "mega_count": 15,
       "total_releases": 136,
-      "channel_views": 17476,
+      "channel_views": 17216,
       "subscribers": 18,
       "hero_video": {
         "id": "Le_zHE4_v2Q",
@@ -3780,7 +3803,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/qYhcHj61y7g",
             "thumb": "https://i.ytimg.com/vi/qYhcHj61y7g/hqdefault.jpg",
-            "views": 161,
+            "views": 176,
             "likes": 1
           }
         ],
@@ -3804,7 +3827,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/qYhcHj61y7g",
               "thumb": "https://i.ytimg.com/vi/qYhcHj61y7g/hqdefault.jpg",
-              "views": 161,
+              "views": 176,
               "likes": 1
             }
           ],
@@ -3827,11 +3850,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/etMKiNG2qWQ",
               "thumb": "https://i.ytimg.com/vi/etMKiNG2qWQ/hqdefault.jpg",
-              "views": 515,
-              "likes": 3
+              "views": 500,
+              "likes": 2
             }
           ],
-          "views": 136,
+          "views": 150,
           "likes": 1
         },
         {
@@ -4487,7 +4510,7 @@
               "likes": 0
             }
           ],
-          "views": 7,
+          "views": 5,
           "likes": 0
         },
         {
@@ -5347,7 +5370,7 @@
       "cadence_en": "Mon–Fri 1 Rotating 4K MV/Day · Sat Cantonese 1-Hr · Sun Guofeng 1-Hr",
       "cadence_zh": "週一至五每日 1 支輪播 4K MV · 週六粵語 1 小時 · 週日國風 1 小時",
       "total_releases": 136,
-      "channel_views": 17476,
+      "channel_views": 17216,
       "subscribers": 18,
       "top_video": {
         "id": "O9X8GOmDtQg",
@@ -5635,7 +5658,7 @@
           "likes": 0
         }
       ],
-      "views": 300,
+      "views": 302,
       "likes": 1,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -5850,6 +5873,36 @@
       "language": "EN"
     },
     {
+      "id": "KBtxSKT5MXo",
+      "title": "What Is $1,000,000 in a 401(k) Really Worth in 2027?",
+      "kind": "long",
+      "url": "https://youtu.be/KBtxSKT5MXo",
+      "thumb": "https://i.ytimg.com/vi/KBtxSKT5MXo/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/KBtxSKT5MXo/hqdefault.jpg",
+      "date": "2026-12-18",
+      "duration": "14:17",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "JrsM5-BTeY0",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/JrsM5-BTeY0",
+          "thumb": "https://i.ytimg.com/vi/JrsM5-BTeY0/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "clearyield_math",
+      "channel_handle": "@ClearYieldMath",
+      "channel_name": "ClearYield Retirement",
+      "channel_url": "https://www.youtube.com/@ClearYieldMath",
+      "channel_accent": "#10b981",
+      "universe": "finance",
+      "language": "EN"
+    },
+    {
       "id": "ZXSiURs-_QA",
       "title": "一杯4元檸檬水開出全球最多門市？蜜雪冰城6.4萬店與59億利潤的工廠生意",
       "kind": "long",
@@ -5895,7 +5948,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/qYhcHj61y7g",
           "thumb": "https://i.ytimg.com/vi/qYhcHj61y7g/hqdefault.jpg",
-          "views": 161,
+          "views": 176,
           "likes": 1
         }
       ],
@@ -5925,7 +5978,7 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/UmF70wMmF0w",
           "thumb": "https://i.ytimg.com/vi/UmF70wMmF0w/hqdefault.jpg",
-          "views": 156,
+          "views": 153,
           "likes": 3
         }
       ],
@@ -6045,11 +6098,11 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/etMKiNG2qWQ",
           "thumb": "https://i.ytimg.com/vi/etMKiNG2qWQ/hqdefault.jpg",
-          "views": 515,
-          "likes": 3
+          "views": 500,
+          "likes": 2
         }
       ],
-      "views": 136,
+      "views": 150,
       "likes": 1,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6478,36 +6531,6 @@
       "channel_accent": "#6366f1",
       "universe": "tech",
       "language": "EN"
-    },
-    {
-      "id": "uxI4fKL03wA",
-      "title": "直徑3.3億光年竟幾乎空無一物？牧夫座空洞背後的宇宙網，連銀河系都在全速逃離",
-      "kind": "long",
-      "url": "https://youtu.be/uxI4fKL03wA",
-      "thumb": "https://i.ytimg.com/vi/uxI4fKL03wA/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/uxI4fKL03wA/hqdefault.jpg",
-      "date": "2026-12-12",
-      "duration": "9:08",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "N9TPOANpfvU",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/N9TPOANpfvU",
-          "thumb": "https://i.ytimg.com/vi/N9TPOANpfvU/hqdefault.jpg",
-          "views": 1,
-          "likes": 0
-        }
-      ],
-      "views": 1,
-      "likes": 0,
-      "channel_slug": "mystery_files",
-      "channel_handle": "@SingularityFiles4K",
-      "channel_name": "奇點檔案 4K",
-      "channel_url": "https://www.youtube.com/@SingularityFiles4K",
-      "channel_accent": "#06b6d4",
-      "universe": "science",
-      "language": "ZH"
     }
   ],
   "featured_megas": [
@@ -7116,6 +7139,22 @@
       "language": "EN"
     },
     {
+      "id": "JrsM5-BTeY0",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/JrsM5-BTeY0",
+      "thumb": "https://i.ytimg.com/vi/JrsM5-BTeY0/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "What Is $1,000,000 in a 401(k) Really Worth in 2027?",
+      "date": "2026-12-18",
+      "channel_handle": "@ClearYieldMath",
+      "channel_name": "ClearYield Retirement",
+      "channel_url": "https://www.youtube.com/@ClearYieldMath",
+      "channel_accent": "#10b981",
+      "universe": "finance",
+      "language": "EN"
+    },
+    {
       "id": "8nyEz3pSHh4",
       "label": "4K Short",
       "url": "https://youtube.com/shorts/8nyEz3pSHh4",
@@ -7136,7 +7175,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/qYhcHj61y7g",
       "thumb": "https://i.ytimg.com/vi/qYhcHj61y7g/hqdefault.jpg",
-      "views": 161,
+      "views": 176,
       "likes": 1,
       "parent_title": "午夜銅鑼灣微雨街頭霓虹倒影中無奈回眸轉身離去 《銅鑼灣雨》 蘇晚 Su Wan",
       "date": "2026-12-18",
@@ -7152,7 +7191,7 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/UmF70wMmF0w",
       "thumb": "https://i.ytimg.com/vi/UmF70wMmF0w/hqdefault.jpg",
-      "views": 156,
+      "views": 153,
       "likes": 3,
       "parent_title": "SpaceX Cut 2 Satellites for Starship's Double Catch",
       "date": "2026-12-17",
@@ -7216,8 +7255,8 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/etMKiNG2qWQ",
       "thumb": "https://i.ytimg.com/vi/etMKiNG2qWQ/hqdefault.jpg",
-      "views": 515,
-      "likes": 3,
+      "views": 500,
+      "likes": 2,
       "parent_title": "維港燈火熄滅前緊握彼此的手溫：細聽90年代港風男女深情對唱《歲月無聲》蘇晚 × 陸辰",
       "date": "2026-12-17",
       "channel_handle": "@StarIsleMusic4K",
@@ -7353,22 +7392,6 @@
       "channel_url": "https://www.youtube.com/@BizAutopsy4K",
       "channel_accent": "#f97316",
       "universe": "finance",
-      "language": "ZH"
-    },
-    {
-      "id": "SSgGvzi2K0c",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/SSgGvzi2K0c",
-      "thumb": "https://i.ytimg.com/vi/SSgGvzi2K0c/hqdefault.jpg",
-      "views": 0,
-      "likes": 0,
-      "parent_title": "72秒「Wow!」外星訊號竟強了4倍？塵封七萬頁手稿重算，48年宇宙懸案大翻轉",
-      "date": "2026-12-15",
-      "channel_handle": "@SingularityFiles4K",
-      "channel_name": "奇點檔案 4K",
-      "channel_url": "https://www.youtube.com/@SingularityFiles4K",
-      "channel_accent": "#06b6d4",
-      "universe": "science",
       "language": "ZH"
     }
   ]
