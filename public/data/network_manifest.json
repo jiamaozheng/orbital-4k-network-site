@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T15:06:33Z",
+  "generated_at": "2026-12-18T17:42:53Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 255,
-    "shorts": 311,
+    "long_videos": 256,
+    "shorts": 312,
     "mega_movies_and_mixes": 19,
-    "total_public_releases": 566,
+    "total_public_releases": 568,
     "universes": 5,
     "languages": [
       "English",
@@ -98,7 +98,7 @@
       "shorts_count": 12,
       "mega_count": 1,
       "total_releases": 18,
-      "channel_views": 1962,
+      "channel_views": 1981,
       "subscribers": 4,
       "hero_video": {
         "id": "C99MBFkuqe0",
@@ -184,7 +184,7 @@
             }
           ],
           "views": 300,
-          "likes": 0
+          "likes": 1
         },
         {
           "id": "sJY-tFJloLg",
@@ -344,7 +344,7 @@
       "shorts_count": 49,
       "mega_count": 3,
       "total_releases": 68,
-      "channel_views": 6455,
+      "channel_views": 6490,
       "subscribers": 7,
       "hero_video": {
         "id": "bhbPunwcBvg",
@@ -409,7 +409,7 @@
               "label": "Mega Short",
               "url": "https://youtube.com/shorts/H10jGa0vebc",
               "thumb": "https://i.ytimg.com/vi/H10jGa0vebc/hqdefault.jpg",
-              "views": 36,
+              "views": 37,
               "likes": 0
             }
           ],
@@ -440,7 +440,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/K_5FBHI3rSU",
               "thumb": "https://i.ytimg.com/vi/K_5FBHI3rSU/hqdefault.jpg",
-              "views": 262,
+              "views": 263,
               "likes": 2
             },
             {
@@ -479,7 +479,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/cfyS9mFA7yI",
               "thumb": "https://i.ytimg.com/vi/cfyS9mFA7yI/hqdefault.jpg",
-              "views": 217,
+              "views": 218,
               "likes": 2
             },
             {
@@ -518,7 +518,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/2PoEB6IJy_U",
               "thumb": "https://i.ytimg.com/vi/2PoEB6IJy_U/hqdefault.jpg",
-              "views": 238,
+              "views": 239,
               "likes": 0
             },
             {
@@ -549,7 +549,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/JrNibrQk2cg",
               "thumb": "https://i.ytimg.com/vi/JrNibrQk2cg/hqdefault.jpg",
-              "views": 40,
+              "views": 41,
               "likes": 2
             },
             {
@@ -596,7 +596,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/kH3e1GTWXpM",
               "thumb": "https://i.ytimg.com/vi/kH3e1GTWXpM/hqdefault.jpg",
-              "views": 203,
+              "views": 204,
               "likes": 1
             },
             {
@@ -650,7 +650,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/H5H48pgGfss",
               "thumb": "https://i.ytimg.com/vi/H5H48pgGfss/hqdefault.jpg",
-              "views": 88,
+              "views": 90,
               "likes": 1
             },
             {
@@ -670,7 +670,7 @@
               "likes": 0
             }
           ],
-          "views": 7,
+          "views": 8,
           "likes": 0
         },
         {
@@ -697,7 +697,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/K3TiIgI0GfA",
               "thumb": "https://i.ytimg.com/vi/K3TiIgI0GfA/hqdefault.jpg",
-              "views": 31,
+              "views": 32,
               "likes": 1
             },
             {
@@ -728,7 +728,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/r7M8KHOlMKM",
               "thumb": "https://i.ytimg.com/vi/r7M8KHOlMKM/hqdefault.jpg",
-              "views": 111,
+              "views": 112,
               "likes": 1
             },
             {
@@ -1079,7 +1079,7 @@
       "shorts_count": 77,
       "mega_count": 0,
       "total_releases": 134,
-      "channel_views": 25133,
+      "channel_views": 25202,
       "subscribers": 41,
       "hero_video": {
         "id": "zpGXlhSm4iQ",
@@ -1658,36 +1658,59 @@
         "Private Equity",
         "Economics"
       ],
-      "long_count": 20,
-      "shorts_count": 20,
+      "long_count": 21,
+      "shorts_count": 21,
       "mega_count": 0,
-      "total_releases": 40,
-      "channel_views": 462,
+      "total_releases": 42,
+      "channel_views": 463,
       "subscribers": 0,
       "hero_video": {
-        "id": "jIehhIB7PuU",
-        "title": "From $0.60 to $10: FICO's 90%-Margin Mortgage Monopoly",
+        "id": "1p5L4MVeWmA",
+        "title": "$499 Just to Skip a Line? Disney's $11.2B Theme Park Profit Engine",
         "kind": "long",
-        "url": "https://youtu.be/jIehhIB7PuU",
-        "thumb": "https://i.ytimg.com/vi/jIehhIB7PuU/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/jIehhIB7PuU/hqdefault.jpg",
-        "date": "2026-12-13",
-        "duration": "11:28",
+        "url": "https://youtu.be/1p5L4MVeWmA",
+        "thumb": "https://i.ytimg.com/vi/1p5L4MVeWmA/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/1p5L4MVeWmA/hqdefault.jpg",
+        "date": "2026-12-18",
+        "duration": "",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "hHDxs67m03Y",
+            "id": "bjclVI7u2WU",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/hHDxs67m03Y",
-            "thumb": "https://i.ytimg.com/vi/hHDxs67m03Y/hqdefault.jpg",
+            "url": "https://youtube.com/shorts/bjclVI7u2WU",
+            "thumb": "https://i.ytimg.com/vi/bjclVI7u2WU/hqdefault.jpg",
             "views": 0,
             "likes": 0
           }
         ],
-        "views": 1,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "1p5L4MVeWmA",
+          "title": "$499 Just to Skip a Line? Disney's $11.2B Theme Park Profit Engine",
+          "kind": "long",
+          "url": "https://youtu.be/1p5L4MVeWmA",
+          "thumb": "https://i.ytimg.com/vi/1p5L4MVeWmA/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/1p5L4MVeWmA/hqdefault.jpg",
+          "date": "2026-12-18",
+          "duration": "",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "bjclVI7u2WU",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/bjclVI7u2WU",
+              "thumb": "https://i.ytimg.com/vi/bjclVI7u2WU/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "jIehhIB7PuU",
           "title": "From $0.60 to $10: FICO's 90%-Margin Mortgage Monopoly",
@@ -2180,7 +2203,7 @@
       "shorts_count": 12,
       "mega_count": 0,
       "total_releases": 24,
-      "channel_views": 271,
+      "channel_views": 272,
       "subscribers": 3,
       "hero_video": {
         "id": "nJIMaIltCQE",
@@ -2514,7 +2537,7 @@
       "shorts_count": 11,
       "mega_count": 0,
       "total_releases": 22,
-      "channel_views": 1208,
+      "channel_views": 1222,
       "subscribers": 3,
       "hero_video": {
         "id": "mMNkUerbXSk",
@@ -2825,7 +2848,7 @@
       "shorts_count": 8,
       "mega_count": 0,
       "total_releases": 16,
-      "channel_views": 345,
+      "channel_views": 346,
       "subscribers": 2,
       "hero_video": {
         "id": "q8ekLiJnq6o",
@@ -3067,7 +3090,7 @@
       "shorts_count": 11,
       "mega_count": 0,
       "total_releases": 22,
-      "channel_views": 1406,
+      "channel_views": 1407,
       "subscribers": 4,
       "hero_video": {
         "id": "ley-Zz-9h9M",
@@ -3343,7 +3366,7 @@
               "likes": 5
             }
           ],
-          "views": 18,
+          "views": 19,
           "likes": 0
         }
       ]
@@ -3396,7 +3419,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/sMQUM0bU1hE",
             "thumb": "https://i.ytimg.com/vi/sMQUM0bU1hE/hqdefault.jpg",
-            "views": 53,
+            "views": 51,
             "likes": 1
           }
         ],
@@ -3420,7 +3443,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/sMQUM0bU1hE",
               "thumb": "https://i.ytimg.com/vi/sMQUM0bU1hE/hqdefault.jpg",
-              "views": 53,
+              "views": 51,
               "likes": 1
             }
           ],
@@ -3650,7 +3673,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/JnKpLgN4stY",
               "thumb": "https://i.ytimg.com/vi/JnKpLgN4stY/hqdefault.jpg",
-              "views": 16,
+              "views": 17,
               "likes": 1
             }
           ],
@@ -3716,7 +3739,7 @@
       "shorts_count": 68,
       "mega_count": 15,
       "total_releases": 136,
-      "channel_views": 17216,
+      "channel_views": 17476,
       "subscribers": 18,
       "hero_video": {
         "id": "Le_zHE4_v2Q",
@@ -3734,8 +3757,8 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/qYhcHj61y7g",
             "thumb": "https://i.ytimg.com/vi/qYhcHj61y7g/hqdefault.jpg",
-            "views": 0,
-            "likes": 0
+            "views": 155,
+            "likes": 1
           }
         ],
         "views": 1,
@@ -3758,8 +3781,8 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/qYhcHj61y7g",
               "thumb": "https://i.ytimg.com/vi/qYhcHj61y7g/hqdefault.jpg",
-              "views": 0,
-              "likes": 0
+              "views": 155,
+              "likes": 1
             }
           ],
           "views": 1,
@@ -3781,11 +3804,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/etMKiNG2qWQ",
               "thumb": "https://i.ytimg.com/vi/etMKiNG2qWQ/hqdefault.jpg",
-              "views": 458,
-              "likes": 2
+              "views": 515,
+              "likes": 3
             }
           ],
-          "views": 127,
+          "views": 150,
           "likes": 1
         },
         {
@@ -3808,7 +3831,7 @@
               "likes": 1
             }
           ],
-          "views": 81,
+          "views": 95,
           "likes": 0
         },
         {
@@ -3831,7 +3854,7 @@
               "likes": 6
             }
           ],
-          "views": 220,
+          "views": 227,
           "likes": 0
         },
         {
@@ -3896,7 +3919,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/R3VMRcb02e8",
               "thumb": "https://i.ytimg.com/vi/R3VMRcb02e8/hqdefault.jpg",
-              "views": 363,
+              "views": 364,
               "likes": 2
             }
           ],
@@ -3965,7 +3988,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/X7W0awsK7zg",
               "thumb": "https://i.ytimg.com/vi/X7W0awsK7zg/hqdefault.jpg",
-              "views": 119,
+              "views": 120,
               "likes": 1
             }
           ],
@@ -4038,7 +4061,7 @@
               "likes": 2
             }
           ],
-          "views": 6,
+          "views": 7,
           "likes": 0
         },
         {
@@ -4326,7 +4349,7 @@
       "shorts_count": 12,
       "mega_count": 0,
       "total_releases": 24,
-      "channel_views": 4279,
+      "channel_views": 4280,
       "subscribers": 5,
       "hero_video": {
         "id": "h75wZD7L7Ew",
@@ -4441,7 +4464,7 @@
               "likes": 0
             }
           ],
-          "views": 5,
+          "views": 7,
           "likes": 0
         },
         {
@@ -4678,7 +4701,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/fzlL5_APVS4",
             "thumb": "https://i.ytimg.com/vi/fzlL5_APVS4/hqdefault.jpg",
-            "views": 54,
+            "views": 55,
             "likes": 0
           }
         ],
@@ -4702,7 +4725,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/fzlL5_APVS4",
               "thumb": "https://i.ytimg.com/vi/fzlL5_APVS4/hqdefault.jpg",
-              "views": 54,
+              "views": 55,
               "likes": 0
             }
           ],
@@ -4909,7 +4932,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/bLbU3doy-dA",
               "thumb": "https://i.ytimg.com/vi/bLbU3doy-dA/hqdefault.jpg",
-              "views": 86,
+              "views": 87,
               "likes": 5
             }
           ],
@@ -5259,7 +5282,7 @@
       "cadence_en": "Mon / Wed 08:02 CT Deep News + Sat 08:35 CT 16–22m $TSLA / $SPCX + Monthly 30m Doc",
       "cadence_zh": "每週一 / 三 08:02 CT 深度簡報 + 週六 08:35 CT 16–22分研報 + 月度30分紀錄片",
       "total_releases": 134,
-      "channel_views": 25133,
+      "channel_views": 25202,
       "subscribers": 41,
       "top_video": {
         "id": "Brm-zfjSBBw",
@@ -5301,7 +5324,7 @@
       "cadence_en": "Mon–Fri 1 Rotating 4K MV/Day · Sat Cantonese 1-Hr · Sun Guofeng 1-Hr",
       "cadence_zh": "週一至五每日 1 支輪播 4K MV · 週六粵語 1 小時 · 週日國風 1 小時",
       "total_releases": 136,
-      "channel_views": 17216,
+      "channel_views": 17476,
       "subscribers": 18,
       "top_video": {
         "id": "O9X8GOmDtQg",
@@ -5323,7 +5346,7 @@
             "likes": 6
           }
         ],
-        "views": 220,
+        "views": 227,
         "likes": 0
       }
     },
@@ -5343,7 +5366,7 @@
       "cadence_en": "Mon–Fri · 11:00 CT · Daily 4K Episode + 5-Ep Mega-Movies",
       "cadence_zh": "週一至週五 11:00 CT 日更 · 4K 仙俠正片 + 五集大電影",
       "total_releases": 68,
-      "channel_views": 6455,
+      "channel_views": 6490,
       "subscribers": 7,
       "top_video": {
         "id": "O-YQvmVYpFs",
@@ -5401,7 +5424,7 @@
       "cadence_en": "Tue / Thu / Sat · 07:15 CT (21:15 CST / 20:15 CDT HKT)",
       "cadence_zh": "每週二 / 四 / 六 · 21:15/20:15 HKT (07:15 CT)",
       "total_releases": 24,
-      "channel_views": 4279,
+      "channel_views": 4280,
       "subscribers": 5,
       "top_video": {
         "id": "NTryfNxmB6A",
@@ -5590,7 +5613,7 @@
         }
       ],
       "views": 300,
-      "likes": 0,
+      "likes": 1,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
       "channel_name": "Cyber & Orbit Cinema",
@@ -5774,6 +5797,36 @@
       "language": "ZH"
     },
     {
+      "id": "1p5L4MVeWmA",
+      "title": "$499 Just to Skip a Line? Disney's $11.2B Theme Park Profit Engine",
+      "kind": "long",
+      "url": "https://youtu.be/1p5L4MVeWmA",
+      "thumb": "https://i.ytimg.com/vi/1p5L4MVeWmA/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/1p5L4MVeWmA/hqdefault.jpg",
+      "date": "2026-12-18",
+      "duration": "",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "bjclVI7u2WU",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/bjclVI7u2WU",
+          "thumb": "https://i.ytimg.com/vi/bjclVI7u2WU/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "margin_autopsy",
+      "channel_handle": "@MarginAutopsy4K",
+      "channel_name": "Margin Autopsy",
+      "channel_url": "https://www.youtube.com/@MarginAutopsy4K",
+      "channel_accent": "#ef4444",
+      "universe": "finance",
+      "language": "EN"
+    },
+    {
       "id": "Le_zHE4_v2Q",
       "title": "午夜銅鑼灣微雨街頭霓虹倒影中無奈回眸轉身離去 《銅鑼灣雨》 蘇晚 Su Wan",
       "kind": "long",
@@ -5789,8 +5842,8 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/qYhcHj61y7g",
           "thumb": "https://i.ytimg.com/vi/qYhcHj61y7g/hqdefault.jpg",
-          "views": 0,
-          "likes": 0
+          "views": 155,
+          "likes": 1
         }
       ],
       "views": 1,
@@ -5909,7 +5962,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/sMQUM0bU1hE",
           "thumb": "https://i.ytimg.com/vi/sMQUM0bU1hE/hqdefault.jpg",
-          "views": 53,
+          "views": 51,
           "likes": 1
         }
       ],
@@ -5939,11 +5992,11 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/etMKiNG2qWQ",
           "thumb": "https://i.ytimg.com/vi/etMKiNG2qWQ/hqdefault.jpg",
-          "views": 458,
-          "likes": 2
+          "views": 515,
+          "likes": 3
         }
       ],
-      "views": 127,
+      "views": 150,
       "likes": 1,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6033,7 +6086,7 @@
           "likes": 1
         }
       ],
-      "views": 81,
+      "views": 95,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6089,7 +6142,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/fzlL5_APVS4",
           "thumb": "https://i.ytimg.com/vi/fzlL5_APVS4/hqdefault.jpg",
-          "views": 54,
+          "views": 55,
           "likes": 0
         }
       ],
@@ -6432,36 +6485,6 @@
       "channel_accent": "#06b6d4",
       "universe": "science",
       "language": "ZH"
-    },
-    {
-      "id": "-PV9KWPqUxk",
-      "title": "磅數當公斤算錯三遍：四萬呎斷油熄火，波音767滑翔闖進滿場賽道",
-      "kind": "long",
-      "url": "https://youtu.be/-PV9KWPqUxk",
-      "thumb": "https://i.ytimg.com/vi/-PV9KWPqUxk/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/-PV9KWPqUxk/hqdefault.jpg",
-      "date": "2026-12-12",
-      "duration": "8:32",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "xoxW2JW50xc",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/xoxW2JW50xc",
-          "thumb": "https://i.ytimg.com/vi/xoxW2JW50xc/hqdefault.jpg",
-          "views": 382,
-          "likes": 7
-        }
-      ],
-      "views": 0,
-      "likes": 0,
-      "channel_slug": "blackbox_files",
-      "channel_handle": "@BlackBoxFiles4K",
-      "channel_name": "黑匣檔案 4K",
-      "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
-      "channel_accent": "#64748b",
-      "universe": "science",
-      "language": "ZH"
     }
   ],
   "featured_megas": [
@@ -6485,7 +6508,7 @@
           "likes": 1
         }
       ],
-      "views": 81,
+      "views": 95,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6511,7 +6534,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/R3VMRcb02e8",
           "thumb": "https://i.ytimg.com/vi/R3VMRcb02e8/hqdefault.jpg",
-          "views": 363,
+          "views": 364,
           "likes": 2
         }
       ],
@@ -6601,7 +6624,7 @@
           "label": "Mega Short",
           "url": "https://youtube.com/shorts/H10jGa0vebc",
           "thumb": "https://i.ytimg.com/vi/H10jGa0vebc/hqdefault.jpg",
-          "views": 36,
+          "views": 37,
           "likes": 0
         }
       ],
@@ -6725,7 +6748,7 @@
           "likes": 2
         }
       ],
-      "views": 103,
+      "views": 104,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -7054,12 +7077,28 @@
       "language": "ZH"
     },
     {
+      "id": "bjclVI7u2WU",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/bjclVI7u2WU",
+      "thumb": "https://i.ytimg.com/vi/bjclVI7u2WU/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "$499 Just to Skip a Line? Disney's $11.2B Theme Park Profit Engine",
+      "date": "2026-12-18",
+      "channel_handle": "@MarginAutopsy4K",
+      "channel_name": "Margin Autopsy",
+      "channel_url": "https://www.youtube.com/@MarginAutopsy4K",
+      "channel_accent": "#ef4444",
+      "universe": "finance",
+      "language": "EN"
+    },
+    {
       "id": "qYhcHj61y7g",
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/qYhcHj61y7g",
       "thumb": "https://i.ytimg.com/vi/qYhcHj61y7g/hqdefault.jpg",
-      "views": 0,
-      "likes": 0,
+      "views": 155,
+      "likes": 1,
       "parent_title": "午夜銅鑼灣微雨街頭霓虹倒影中無奈回眸轉身離去 《銅鑼灣雨》 蘇晚 Su Wan",
       "date": "2026-12-18",
       "channel_handle": "@StarIsleMusic4K",
@@ -7122,7 +7161,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/sMQUM0bU1hE",
       "thumb": "https://i.ytimg.com/vi/sMQUM0bU1hE/hqdefault.jpg",
-      "views": 53,
+      "views": 51,
       "likes": 1,
       "parent_title": "Heart Risk Climbs At 5.6 Uric Acid — Labs Wait Until 7.0 (URRAH Math)",
       "date": "2026-12-17",
@@ -7138,8 +7177,8 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/etMKiNG2qWQ",
       "thumb": "https://i.ytimg.com/vi/etMKiNG2qWQ/hqdefault.jpg",
-      "views": 458,
-      "likes": 2,
+      "views": 515,
+      "likes": 3,
       "parent_title": "維港燈火熄滅前緊握彼此的手溫：細聽90年代港風男女深情對唱《歲月無聲》蘇晚 × 陸辰",
       "date": "2026-12-17",
       "channel_handle": "@StarIsleMusic4K",
@@ -7234,7 +7273,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/fzlL5_APVS4",
       "thumb": "https://i.ytimg.com/vi/fzlL5_APVS4/hqdefault.jpg",
-      "views": 54,
+      "views": 55,
       "likes": 0,
       "parent_title": "握桿30秒竟沒響一聲警報：15歲少年坐上機長座，飛香港俄航593最後四分鐘",
       "date": "2026-12-16",
@@ -7307,22 +7346,6 @@
       "channel_url": "https://www.youtube.com/@QuietCosmos4K",
       "channel_accent": "#6366f1",
       "universe": "science",
-      "language": "EN"
-    },
-    {
-      "id": "USWUH1zQIPQ",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/USWUH1zQIPQ",
-      "thumb": "https://i.ytimg.com/vi/USWUH1zQIPQ/hqdefault.jpg",
-      "views": 22,
-      "likes": 1,
-      "parent_title": "Take Social Security at 62 & Invest in SCHD vs Wait to 70",
-      "date": "2026-12-14",
-      "channel_handle": "@ClearYieldMath",
-      "channel_name": "ClearYield Retirement",
-      "channel_url": "https://www.youtube.com/@ClearYieldMath",
-      "channel_accent": "#10b981",
-      "universe": "finance",
       "language": "EN"
     }
   ]
