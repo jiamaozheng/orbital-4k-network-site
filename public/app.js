@@ -202,7 +202,7 @@
       <div class="stat-pill"><strong>${Number(s.active_channels != null ? s.active_channels : 0)}</strong><span>${esc(t("stat_channels"))}</span></div>
       <div class="stat-pill"><strong>${Number(s.total_public_releases != null ? s.total_public_releases : 0)}+</strong><span>${esc(t("stat_releases"))}</span></div>
       <div class="stat-pill"><strong>${Number(s.universes != null ? s.universes : 0)}</strong><span>${esc(t("stat_universes"))}</span></div>
-      <div class="stat-pill"><strong>${(s.languages || []).length || 4}</strong><span>${esc(t("stat_languages"))}</span></div>
+      <div class="stat-pill"><strong>${(s.languages || []).length || 3}</strong><span>${esc(t("stat_languages"))}</span></div>
     `;
 
     const featSlug = (d.network && d.network.hero_featured_channel) || "";
