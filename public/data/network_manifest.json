@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T23:11:27Z",
+  "generated_at": "2026-12-18T23:26:23Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -3761,12 +3761,14 @@
       "language_label_en": "Cantonese & Mandarin · 4K Music Studio",
       "language_label_zh": "粵語 / 國語 · 4K 音樂現場",
       "accent": "#f59e0b",
-      "cadence_en": "Mon / Wed / Thu 1 Rotating 4K MV/Day · Sat Cantonese 1-Hr · Sun Guofeng 1-Hr",
-      "cadence_zh": "每週一 / 三 / 四每日 1 支輪播 4K MV · 週六粵語 1 小時 · 週日國風 1 小時",
+      "cadence_en": "Mon / Wed / Thu 1 Rotating 4K MV/Day · Tue / Fri / Sat / Sun 1-Hr Use-Case BGM Playlists",
+      "cadence_zh": "每週一 / 三 / 四每日 1 支輪播 4K MV · 每週二 / 五 / 六 / 日 1 小時情境 BGM 歌單",
       "schedule_dows": [
         1,
+        2,
         3,
         4,
+        5,
         6,
         7
       ],
@@ -3956,7 +3958,7 @@
           "thumb_fallback": "https://i.ytimg.com/vi/gdgg64Pj7V8/hqdefault.jpg",
           "date": "2026-12-13",
           "duration": "~60 min",
-          "badge": "1-Hr Mix",
+          "badge": "1-Hr BGM",
           "shorts": [
             {
               "id": "R3VMRcb02e8",
@@ -3979,7 +3981,7 @@
           "thumb_fallback": "https://i.ytimg.com/vi/z9PkQcjp9y0/hqdefault.jpg",
           "date": "2026-12-12",
           "duration": "~60 min",
-          "badge": "1-Hr Mix",
+          "badge": "1-Hr BGM",
           "shorts": [
             {
               "id": "A7AVQj_gomY",
@@ -4209,7 +4211,7 @@
           "thumb_fallback": "https://i.ytimg.com/vi/V7prfG_r1jU/hqdefault.jpg",
           "date": "2026-12-06",
           "duration": "~60 min",
-          "badge": "1-Hr Mix",
+          "badge": "1-Hr BGM",
           "shorts": [
             {
               "id": "uOspTN1Wi3M",
@@ -4232,7 +4234,7 @@
           "thumb_fallback": "https://i.ytimg.com/vi/YJ6_jPo8gK0/hqdefault.jpg",
           "date": "2026-12-05",
           "duration": "~60 min",
-          "badge": "1-Hr Mix",
+          "badge": "1-Hr BGM",
           "shorts": [
             {
               "id": "EPfE4W6V4nE",
@@ -5365,8 +5367,8 @@
       "language_label_zh": "粵語 / 國語 · 4K 音樂現場",
       "pitch_en": "Cinematic 4K moving music videos with recurring vocalists across 90s Hong Kong Cantopop, Guofeng Opera ballads & Tang-Poetry Rock.",
       "pitch_zh": "固定歌手宇宙打造 90 年代港風粵語、絕美國風戲腔與古詩搖滾 4K 動態歌詞 MV，週末推出 1 小時無間斷金曲。",
-      "cadence_en": "Mon / Wed / Thu 1 Rotating 4K MV/Day · Sat Cantonese 1-Hr · Sun Guofeng 1-Hr",
-      "cadence_zh": "每週一 / 三 / 四每日 1 支輪播 4K MV · 週六粵語 1 小時 · 週日國風 1 小時",
+      "cadence_en": "Mon / Wed / Thu 1 Rotating 4K MV/Day · Tue / Fri / Sat / Sun 1-Hr Use-Case BGM Playlists",
+      "cadence_zh": "每週一 / 三 / 四每日 1 支輪播 4K MV · 每週二 / 五 / 六 / 日 1 小時情境 BGM 歌單",
       "total_releases": 136,
       "channel_views": 17476,
       "subscribers": 18,
@@ -6571,7 +6573,7 @@
       "thumb_fallback": "https://i.ytimg.com/vi/gdgg64Pj7V8/hqdefault.jpg",
       "date": "2026-12-13",
       "duration": "~60 min",
-      "badge": "1-Hr Mix",
+      "badge": "1-Hr BGM",
       "shorts": [
         {
           "id": "R3VMRcb02e8",
@@ -6601,7 +6603,7 @@
       "thumb_fallback": "https://i.ytimg.com/vi/z9PkQcjp9y0/hqdefault.jpg",
       "date": "2026-12-12",
       "duration": "~60 min",
-      "badge": "1-Hr Mix",
+      "badge": "1-Hr BGM",
       "shorts": [
         {
           "id": "A7AVQj_gomY",
@@ -6721,7 +6723,7 @@
       "thumb_fallback": "https://i.ytimg.com/vi/V7prfG_r1jU/hqdefault.jpg",
       "date": "2026-12-06",
       "duration": "~60 min",
-      "badge": "1-Hr Mix",
+      "badge": "1-Hr BGM",
       "shorts": [
         {
           "id": "uOspTN1Wi3M",
@@ -6751,7 +6753,7 @@
       "thumb_fallback": "https://i.ytimg.com/vi/YJ6_jPo8gK0/hqdefault.jpg",
       "date": "2026-12-05",
       "duration": "~60 min",
-      "badge": "1-Hr Mix",
+      "badge": "1-Hr BGM",
       "shorts": [
         {
           "id": "EPfE4W6V4nE",
@@ -6841,7 +6843,7 @@
       "thumb_fallback": "https://i.ytimg.com/vi/ML_U-ga8L1I/hqdefault.jpg",
       "date": "2026-11-29",
       "duration": "~60 min",
-      "badge": "1-Hr Mix",
+      "badge": "1-Hr BGM",
       "shorts": [
         {
           "id": "Pxiiby4aDQw",
@@ -6871,7 +6873,7 @@
       "thumb_fallback": "https://i.ytimg.com/vi/-IJnLRgw1jg/hqdefault.jpg",
       "date": "2026-11-28",
       "duration": "~60 min",
-      "badge": "1-Hr Mix",
+      "badge": "1-Hr BGM",
       "shorts": [
         {
           "id": "Smenfps5kUw",
@@ -7021,7 +7023,7 @@
       "thumb_fallback": "https://i.ytimg.com/vi/U_eFw3v31F8/hqdefault.jpg",
       "date": "2026-11-22",
       "duration": "~60 min",
-      "badge": "1-Hr Mix",
+      "badge": "1-Hr BGM",
       "shorts": [
         {
           "id": "wu0g2S0GPr4",
@@ -7051,7 +7053,7 @@
       "thumb_fallback": "https://i.ytimg.com/vi/gzLGfdU_K3c/hqdefault.jpg",
       "date": "2026-11-21",
       "duration": "~60 min",
-      "badge": "1-Hr Mix",
+      "badge": "1-Hr BGM",
       "shorts": [
         {
           "id": "eafkg5BGsDI",
