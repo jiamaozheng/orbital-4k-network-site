@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T22:41:28Z",
+  "generated_at": "2026-12-18T23:11:27Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -518,7 +518,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/2PoEB6IJy_U",
               "thumb": "https://i.ytimg.com/vi/2PoEB6IJy_U/hqdefault.jpg",
-              "views": 240,
+              "views": 239,
               "likes": 0
             },
             {
@@ -689,7 +689,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/c_MjWZWcu-s",
               "thumb": "https://i.ytimg.com/vi/c_MjWZWcu-s/hqdefault.jpg",
-              "views": 34,
+              "views": 33,
               "likes": 1
             },
             {
@@ -1439,7 +1439,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/bd56wQWRDgY",
               "thumb": "https://i.ytimg.com/vi/bd56wQWRDgY/hqdefault.jpg",
-              "views": 18,
+              "views": 17,
               "likes": 0
             }
           ],
@@ -2145,7 +2145,7 @@
               "likes": 1
             }
           ],
-          "views": 8,
+          "views": 9,
           "likes": 0
         },
         {
@@ -2521,7 +2521,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/G7QAKBZJNuA",
               "thumb": "https://i.ytimg.com/vi/G7QAKBZJNuA/hqdefault.jpg",
-              "views": 12,
+              "views": 13,
               "likes": 1
             }
           ],
@@ -2652,7 +2652,7 @@
               "likes": 0
             }
           ],
-          "views": 29,
+          "views": 30,
           "likes": 0
         },
         {
@@ -2675,7 +2675,7 @@
               "likes": 1
             }
           ],
-          "views": 26,
+          "views": 25,
           "likes": 0
         },
         {
@@ -3131,7 +3131,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/8nyEz3pSHh4",
             "thumb": "https://i.ytimg.com/vi/8nyEz3pSHh4/hqdefault.jpg",
-            "views": 9,
+            "views": 18,
             "likes": 0
           }
         ],
@@ -3155,7 +3155,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/8nyEz3pSHh4",
               "thumb": "https://i.ytimg.com/vi/8nyEz3pSHh4/hqdefault.jpg",
-              "views": 9,
+              "views": 18,
               "likes": 0
             }
           ],
@@ -3465,7 +3465,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/sMQUM0bU1hE",
             "thumb": "https://i.ytimg.com/vi/sMQUM0bU1hE/hqdefault.jpg",
-            "views": 55,
+            "views": 54,
             "likes": 1
           }
         ],
@@ -3489,7 +3489,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/sMQUM0bU1hE",
               "thumb": "https://i.ytimg.com/vi/sMQUM0bU1hE/hqdefault.jpg",
-              "views": 55,
+              "views": 54,
               "likes": 1
             }
           ],
@@ -3761,14 +3761,12 @@
       "language_label_en": "Cantonese & Mandarin · 4K Music Studio",
       "language_label_zh": "粵語 / 國語 · 4K 音樂現場",
       "accent": "#f59e0b",
-      "cadence_en": "Mon–Fri 1 Rotating 4K MV/Day · Sat Cantonese 1-Hr · Sun Guofeng 1-Hr",
-      "cadence_zh": "週一至五每日 1 支輪播 4K MV · 週六粵語 1 小時 · 週日國風 1 小時",
+      "cadence_en": "Mon / Wed / Thu 1 Rotating 4K MV/Day · Sat Cantonese 1-Hr · Sun Guofeng 1-Hr",
+      "cadence_zh": "每週一 / 三 / 四每日 1 支輪播 4K MV · 週六粵語 1 小時 · 週日國風 1 小時",
       "schedule_dows": [
         1,
-        2,
         3,
         4,
-        5,
         6,
         7
       ],
@@ -3803,7 +3801,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/qYhcHj61y7g",
             "thumb": "https://i.ytimg.com/vi/qYhcHj61y7g/hqdefault.jpg",
-            "views": 249,
+            "views": 250,
             "likes": 1
           }
         ],
@@ -3827,7 +3825,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/qYhcHj61y7g",
               "thumb": "https://i.ytimg.com/vi/qYhcHj61y7g/hqdefault.jpg",
-              "views": 249,
+              "views": 250,
               "likes": 1
             }
           ],
@@ -3900,7 +3898,7 @@
               "likes": 6
             }
           ],
-          "views": 230,
+          "views": 231,
           "likes": 0
         },
         {
@@ -5367,8 +5365,8 @@
       "language_label_zh": "粵語 / 國語 · 4K 音樂現場",
       "pitch_en": "Cinematic 4K moving music videos with recurring vocalists across 90s Hong Kong Cantopop, Guofeng Opera ballads & Tang-Poetry Rock.",
       "pitch_zh": "固定歌手宇宙打造 90 年代港風粵語、絕美國風戲腔與古詩搖滾 4K 動態歌詞 MV，週末推出 1 小時無間斷金曲。",
-      "cadence_en": "Mon–Fri 1 Rotating 4K MV/Day · Sat Cantonese 1-Hr · Sun Guofeng 1-Hr",
-      "cadence_zh": "週一至五每日 1 支輪播 4K MV · 週六粵語 1 小時 · 週日國風 1 小時",
+      "cadence_en": "Mon / Wed / Thu 1 Rotating 4K MV/Day · Sat Cantonese 1-Hr · Sun Guofeng 1-Hr",
+      "cadence_zh": "每週一 / 三 / 四每日 1 支輪播 4K MV · 週六粵語 1 小時 · 週日國風 1 小時",
       "total_releases": 136,
       "channel_views": 17476,
       "subscribers": 18,
@@ -5392,7 +5390,7 @@
             "likes": 6
           }
         ],
-        "views": 230,
+        "views": 231,
         "likes": 0
       }
     },
@@ -5918,7 +5916,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/8nyEz3pSHh4",
           "thumb": "https://i.ytimg.com/vi/8nyEz3pSHh4/hqdefault.jpg",
-          "views": 9,
+          "views": 18,
           "likes": 0
         }
       ],
@@ -5948,7 +5946,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/qYhcHj61y7g",
           "thumb": "https://i.ytimg.com/vi/qYhcHj61y7g/hqdefault.jpg",
-          "views": 249,
+          "views": 250,
           "likes": 1
         }
       ],
@@ -6068,7 +6066,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/sMQUM0bU1hE",
           "thumb": "https://i.ytimg.com/vi/sMQUM0bU1hE/hqdefault.jpg",
-          "views": 55,
+          "views": 54,
           "likes": 1
         }
       ],
@@ -7159,7 +7157,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/8nyEz3pSHh4",
       "thumb": "https://i.ytimg.com/vi/8nyEz3pSHh4/hqdefault.jpg",
-      "views": 9,
+      "views": 18,
       "likes": 0,
       "parent_title": "一杯4元檸檬水開出全球最多門市？蜜雪冰城6.4萬店與59億利潤的工廠生意",
       "date": "2026-12-18",
@@ -7175,7 +7173,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/qYhcHj61y7g",
       "thumb": "https://i.ytimg.com/vi/qYhcHj61y7g/hqdefault.jpg",
-      "views": 249,
+      "views": 250,
       "likes": 1,
       "parent_title": "午夜銅鑼灣微雨街頭霓虹倒影中無奈回眸轉身離去 《銅鑼灣雨》 蘇晚 Su Wan",
       "date": "2026-12-18",
@@ -7239,7 +7237,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/sMQUM0bU1hE",
       "thumb": "https://i.ytimg.com/vi/sMQUM0bU1hE/hqdefault.jpg",
-      "views": 55,
+      "views": 54,
       "likes": 1,
       "parent_title": "Heart Risk Climbs At 5.6 Uric Acid — Labs Wait Until 7.0 (URRAH Math)",
       "date": "2026-12-17",
