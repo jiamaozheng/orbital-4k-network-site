@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T07:53:09Z",
+  "generated_at": "2026-12-18T08:53:09Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -99,7 +99,7 @@
       "mega_count": 1,
       "total_releases": 18,
       "channel_views": 1962,
-      "subscribers": 3,
+      "subscribers": 4,
       "hero_video": {
         "id": "C99MBFkuqe0",
         "title": "Vol.1 Full 121-Min 4K Sci-Fi Anthology",
@@ -120,8 +120,8 @@
             "likes": 0
           }
         ],
-        "views": 35,
-        "likes": 0
+        "views": 42,
+        "likes": 1
       },
       "videos": [
         {
@@ -144,8 +144,8 @@
               "likes": 0
             }
           ],
-          "views": 35,
-          "likes": 0
+          "views": 42,
+          "likes": 1
         },
         {
           "id": "uJGPRPH7pM8",
@@ -534,7 +534,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/TJ_sBblFfj4",
               "thumb": "https://i.ytimg.com/vi/TJ_sBblFfj4/hqdefault.jpg",
-              "views": 221,
+              "views": 220,
               "likes": 1
             },
             {
@@ -744,7 +744,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/lxJEQfaqFrc",
               "thumb": "https://i.ytimg.com/vi/lxJEQfaqFrc/hqdefault.jpg",
-              "views": 162,
+              "views": 163,
               "likes": 5
             },
             {
@@ -760,7 +760,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/3iQpGvPGCwU",
               "thumb": "https://i.ytimg.com/vi/3iQpGvPGCwU/hqdefault.jpg",
-              "views": 104,
+              "views": 103,
               "likes": 1
             }
           ],
@@ -1074,7 +1074,7 @@
             "label": "Short 1",
             "url": "https://youtube.com/shorts/UmF70wMmF0w",
             "thumb": "https://i.ytimg.com/vi/UmF70wMmF0w/hqdefault.jpg",
-            "views": 145,
+            "views": 147,
             "likes": 3
           }
         ],
@@ -1098,7 +1098,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/UmF70wMmF0w",
               "thumb": "https://i.ytimg.com/vi/UmF70wMmF0w/hqdefault.jpg",
-              "views": 145,
+              "views": 147,
               "likes": 3
             }
           ],
@@ -3373,7 +3373,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/sMQUM0bU1hE",
             "thumb": "https://i.ytimg.com/vi/sMQUM0bU1hE/hqdefault.jpg",
-            "views": 37,
+            "views": 30,
             "likes": 1
           }
         ],
@@ -3397,7 +3397,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/sMQUM0bU1hE",
               "thumb": "https://i.ytimg.com/vi/sMQUM0bU1hE/hqdefault.jpg",
-              "views": 37,
+              "views": 30,
               "likes": 1
             }
           ],
@@ -3711,7 +3711,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/etMKiNG2qWQ",
             "thumb": "https://i.ytimg.com/vi/etMKiNG2qWQ/hqdefault.jpg",
-            "views": 430,
+            "views": 435,
             "likes": 2
           }
         ],
@@ -3735,7 +3735,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/etMKiNG2qWQ",
               "thumb": "https://i.ytimg.com/vi/etMKiNG2qWQ/hqdefault.jpg",
-              "views": 430,
+              "views": 435,
               "likes": 2
             }
           ],
@@ -3758,11 +3758,11 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/O0kO9Q-DU-s",
               "thumb": "https://i.ytimg.com/vi/O0kO9Q-DU-s/hqdefault.jpg",
-              "views": 195,
+              "views": 197,
               "likes": 1
             }
           ],
-          "views": 56,
+          "views": 66,
           "likes": 0
         },
         {
@@ -3785,7 +3785,7 @@
               "likes": 6
             }
           ],
-          "views": 213,
+          "views": 215,
           "likes": 0
         },
         {
@@ -4130,7 +4130,7 @@
               "likes": 0
             }
           ],
-          "views": 38,
+          "views": 39,
           "likes": 0
         },
         {
@@ -5300,7 +5300,7 @@
             "likes": 6
           }
         ],
-        "views": 213,
+        "views": 215,
         "likes": 0
       }
     },
@@ -5736,7 +5736,7 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/UmF70wMmF0w",
           "thumb": "https://i.ytimg.com/vi/UmF70wMmF0w/hqdefault.jpg",
-          "views": 145,
+          "views": 147,
           "likes": 3
         }
       ],
@@ -5826,7 +5826,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/sMQUM0bU1hE",
           "thumb": "https://i.ytimg.com/vi/sMQUM0bU1hE/hqdefault.jpg",
-          "views": 37,
+          "views": 30,
           "likes": 1
         }
       ],
@@ -5856,7 +5856,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/etMKiNG2qWQ",
           "thumb": "https://i.ytimg.com/vi/etMKiNG2qWQ/hqdefault.jpg",
-          "views": 430,
+          "views": 435,
           "likes": 2
         }
       ],
@@ -5946,11 +5946,11 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/O0kO9Q-DU-s",
           "thumb": "https://i.ytimg.com/vi/O0kO9Q-DU-s/hqdefault.jpg",
-          "views": 195,
+          "views": 197,
           "likes": 1
         }
       ],
-      "views": 56,
+      "views": 66,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6010,7 +6010,7 @@
           "likes": 6
         }
       ],
-      "views": 213,
+      "views": 215,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6458,11 +6458,11 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/O0kO9Q-DU-s",
           "thumb": "https://i.ytimg.com/vi/O0kO9Q-DU-s/hqdefault.jpg",
-          "views": 195,
+          "views": 197,
           "likes": 1
         }
       ],
-      "views": 56,
+      "views": 66,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6612,8 +6612,8 @@
           "likes": 0
         }
       ],
-      "views": 35,
-      "likes": 0,
+      "views": 42,
+      "likes": 1,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
       "channel_name": "Cyber & Orbit Cinema",
@@ -6672,7 +6672,7 @@
           "likes": 0
         }
       ],
-      "views": 38,
+      "views": 39,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -7019,7 +7019,7 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/UmF70wMmF0w",
       "thumb": "https://i.ytimg.com/vi/UmF70wMmF0w/hqdefault.jpg",
-      "views": 145,
+      "views": 147,
       "likes": 3,
       "parent_title": "SpaceX Cut 2 Satellites for Starship's Double Catch",
       "date": "2026-12-17",
@@ -7067,7 +7067,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/sMQUM0bU1hE",
       "thumb": "https://i.ytimg.com/vi/sMQUM0bU1hE/hqdefault.jpg",
-      "views": 37,
+      "views": 30,
       "likes": 1,
       "parent_title": "Heart Risk Climbs At 5.6 Uric Acid — Labs Wait Until 7.0 (URRAH Math)",
       "date": "2026-12-17",
@@ -7083,7 +7083,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/etMKiNG2qWQ",
       "thumb": "https://i.ytimg.com/vi/etMKiNG2qWQ/hqdefault.jpg",
-      "views": 430,
+      "views": 435,
       "likes": 2,
       "parent_title": "維港燈火熄滅前緊握彼此的手溫：細聽90年代港風男女深情對唱《歲月無聲》蘇晚 × 陸辰",
       "date": "2026-12-17",
@@ -7147,7 +7147,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/O0kO9Q-DU-s",
       "thumb": "https://i.ytimg.com/vi/O0kO9Q-DU-s/hqdefault.jpg",
-      "views": 195,
+      "views": 197,
       "likes": 1,
       "parent_title": "【國風戲腔×古詩搖滾 Vol.3 · 4K無損連播】戲腔一開頭皮發麻🔥 《錦江春》《出塞》8首千古名篇超燃串燒｜開車讀書高燃BGM",
       "date": "2026-12-16",
