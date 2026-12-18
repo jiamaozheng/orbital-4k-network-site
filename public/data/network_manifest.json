@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T09:19:14Z",
+  "generated_at": "2026-12-18T09:34:14Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -674,7 +674,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/K3TiIgI0GfA",
               "thumb": "https://i.ytimg.com/vi/K3TiIgI0GfA/hqdefault.jpg",
-              "views": 30,
+              "views": 28,
               "likes": 1
             },
             {
@@ -2802,7 +2802,7 @@
       "shorts_count": 8,
       "mega_count": 0,
       "total_releases": 16,
-      "channel_views": 345,
+      "channel_views": 344,
       "subscribers": 2,
       "hero_video": {
         "id": "q8ekLiJnq6o",
@@ -3854,7 +3854,7 @@
               "likes": 2
             }
           ],
-          "views": 181,
+          "views": 180,
           "likes": 0
         },
         {
@@ -6492,7 +6492,7 @@
           "likes": 2
         }
       ],
-      "views": 181,
+      "views": 180,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
