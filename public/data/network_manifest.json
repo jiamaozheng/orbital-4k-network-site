@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T13:03:51Z",
+  "generated_at": "2026-12-19T13:27:10Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 260,
-    "shorts": 318,
+    "long_videos": 261,
+    "shorts": 319,
     "mega_movies_and_mixes": 20,
-    "total_public_releases": 578,
+    "total_public_releases": 580,
     "universes": 5,
     "languages": [
       "English",
@@ -183,7 +183,7 @@
               "likes": 0
             }
           ],
-          "views": 307,
+          "views": 313,
           "likes": 1
         },
         {
@@ -284,7 +284,7 @@
               "likes": 1
             }
           ],
-          "views": 447,
+          "views": 448,
           "likes": 3
         },
         {
@@ -378,7 +378,7 @@
             "label": "Short C",
             "url": "https://youtube.com/shorts/sw_-HpNkCds",
             "thumb": "https://i.ytimg.com/vi/sw_-HpNkCds/hqdefault.jpg",
-            "views": 0,
+            "views": 1,
             "likes": 0
           }
         ],
@@ -418,7 +418,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/sw_-HpNkCds",
               "thumb": "https://i.ytimg.com/vi/sw_-HpNkCds/hqdefault.jpg",
-              "views": 0,
+              "views": 1,
               "likes": 0
             }
           ],
@@ -3167,7 +3167,7 @@
             "likes": 0
           }
         ],
-        "views": 10,
+        "views": 9,
         "likes": 0
       },
       "videos": [
@@ -3191,7 +3191,7 @@
               "likes": 0
             }
           ],
-          "views": 10,
+          "views": 9,
           "likes": 0
         },
         {
@@ -3835,8 +3835,8 @@
             "label": "Short",
             "url": "https://youtube.com/shorts/wEeYE00dXM4",
             "thumb": "https://i.ytimg.com/vi/wEeYE00dXM4/hqdefault.jpg",
-            "views": 9,
-            "likes": 1
+            "views": 64,
+            "likes": 3
           }
         ],
         "views": 0,
@@ -3859,8 +3859,8 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/wEeYE00dXM4",
               "thumb": "https://i.ytimg.com/vi/wEeYE00dXM4/hqdefault.jpg",
-              "views": 9,
-              "likes": 1
+              "views": 64,
+              "likes": 3
             }
           ],
           "views": 0,
@@ -3882,7 +3882,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/qYhcHj61y7g",
               "thumb": "https://i.ytimg.com/vi/qYhcHj61y7g/hqdefault.jpg",
-              "views": 337,
+              "views": 345,
               "likes": 2
             }
           ],
@@ -3951,7 +3951,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/YK9H9pbMTQk",
               "thumb": "https://i.ytimg.com/vi/YK9H9pbMTQk/hqdefault.jpg",
-              "views": 680,
+              "views": 681,
               "likes": 6
             }
           ],
@@ -4757,36 +4757,59 @@
         "世紀懸案",
         "硬核調查"
       ],
-      "long_count": 11,
-      "shorts_count": 11,
+      "long_count": 12,
+      "shorts_count": 12,
       "mega_count": 0,
-      "total_releases": 22,
+      "total_releases": 24,
       "channel_views": 2773,
       "subscribers": 4,
       "hero_video": {
-        "id": "D2B-IQ3423Y",
-        "title": "握桿30秒竟沒響一聲警報：15歲少年坐上機長座，飛香港俄航593最後四分鐘",
+        "id": "YZqK3qBbAFs",
+        "title": "聯航232號全液壓斷裂怎麼轉彎？機組純靠油門迫降蘇城實錄",
         "kind": "long",
-        "url": "https://youtu.be/D2B-IQ3423Y",
-        "thumb": "https://i.ytimg.com/vi/D2B-IQ3423Y/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/D2B-IQ3423Y/hqdefault.jpg",
-        "date": "2026-12-16",
-        "duration": "10:28",
+        "url": "https://youtu.be/YZqK3qBbAFs",
+        "thumb": "https://i.ytimg.com/vi/YZqK3qBbAFs/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/YZqK3qBbAFs/hqdefault.jpg",
+        "date": "2026-12-19",
+        "duration": "10:51",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "fzlL5_APVS4",
+            "id": "H_4jUN374Ao",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/fzlL5_APVS4",
-            "thumb": "https://i.ytimg.com/vi/fzlL5_APVS4/hqdefault.jpg",
-            "views": 55,
+            "url": "https://youtube.com/shorts/H_4jUN374Ao",
+            "thumb": "https://i.ytimg.com/vi/H_4jUN374Ao/hqdefault.jpg",
+            "views": 0,
             "likes": 0
           }
         ],
-        "views": 3,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "YZqK3qBbAFs",
+          "title": "聯航232號全液壓斷裂怎麼轉彎？機組純靠油門迫降蘇城實錄",
+          "kind": "long",
+          "url": "https://youtu.be/YZqK3qBbAFs",
+          "thumb": "https://i.ytimg.com/vi/YZqK3qBbAFs/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/YZqK3qBbAFs/hqdefault.jpg",
+          "date": "2026-12-19",
+          "duration": "10:51",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "H_4jUN374Ao",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/H_4jUN374Ao",
+              "thumb": "https://i.ytimg.com/vi/H_4jUN374Ao/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "D2B-IQ3423Y",
           "title": "握桿30秒竟沒響一聲警報：15歲少年坐上機長座，飛香港俄航593最後四分鐘",
@@ -4826,7 +4849,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/a-wAENV7xaA",
               "thumb": "https://i.ytimg.com/vi/a-wAENV7xaA/hqdefault.jpg",
-              "views": 37,
+              "views": 36,
               "likes": 1
             }
           ],
@@ -5443,7 +5466,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/YK9H9pbMTQk",
             "thumb": "https://i.ytimg.com/vi/YK9H9pbMTQk/hqdefault.jpg",
-            "views": 680,
+            "views": 681,
             "likes": 6
           }
         ],
@@ -5635,7 +5658,7 @@
           "likes": 1
         }
       ],
-      "views": 447,
+      "views": 448,
       "likes": 3,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -5713,7 +5736,7 @@
           "likes": 0
         }
       ],
-      "views": 307,
+      "views": 313,
       "likes": 1,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -5883,8 +5906,8 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/wEeYE00dXM4",
           "thumb": "https://i.ytimg.com/vi/wEeYE00dXM4/hqdefault.jpg",
-          "views": 9,
-          "likes": 1
+          "views": 64,
+          "likes": 3
         }
       ],
       "views": 0,
@@ -5895,6 +5918,36 @@
       "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
       "channel_accent": "#f59e0b",
       "universe": "music",
+      "language": "ZH"
+    },
+    {
+      "id": "YZqK3qBbAFs",
+      "title": "聯航232號全液壓斷裂怎麼轉彎？機組純靠油門迫降蘇城實錄",
+      "kind": "long",
+      "url": "https://youtu.be/YZqK3qBbAFs",
+      "thumb": "https://i.ytimg.com/vi/YZqK3qBbAFs/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/YZqK3qBbAFs/hqdefault.jpg",
+      "date": "2026-12-19",
+      "duration": "10:51",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "H_4jUN374Ao",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/H_4jUN374Ao",
+          "thumb": "https://i.ytimg.com/vi/H_4jUN374Ao/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "blackbox_files",
+      "channel_handle": "@BlackBoxFiles4K",
+      "channel_name": "黑匣檔案 4K",
+      "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
+      "channel_accent": "#64748b",
+      "universe": "science",
       "language": "ZH"
     },
     {
@@ -5959,7 +6012,7 @@
           "label": "Short C",
           "url": "https://youtube.com/shorts/sw_-HpNkCds",
           "thumb": "https://i.ytimg.com/vi/sw_-HpNkCds/hqdefault.jpg",
-          "views": 0,
+          "views": 1,
           "likes": 0
         }
       ],
@@ -6053,7 +6106,7 @@
           "likes": 0
         }
       ],
-      "views": 10,
+      "views": 9,
       "likes": 0,
       "channel_slug": "biz_autopsy_zh",
       "channel_handle": "@BizAutopsy4K",
@@ -6079,7 +6132,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/qYhcHj61y7g",
           "thumb": "https://i.ytimg.com/vi/qYhcHj61y7g/hqdefault.jpg",
-          "views": 337,
+          "views": 345,
           "likes": 2
         }
       ],
@@ -6529,7 +6582,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/a-wAENV7xaA",
           "thumb": "https://i.ytimg.com/vi/a-wAENV7xaA/hqdefault.jpg",
-          "views": 37,
+          "views": 36,
           "likes": 1
         }
       ],
@@ -6572,36 +6625,6 @@
       "channel_accent": "#ef4444",
       "universe": "finance",
       "language": "EN"
-    },
-    {
-      "id": "P2DrkYQeNU8",
-      "title": "賣平價漢堡營業利潤率反超愛馬仕？麥當勞4.5萬店背後的百億收租棋局",
-      "kind": "long",
-      "url": "https://youtu.be/P2DrkYQeNU8",
-      "thumb": "https://i.ytimg.com/vi/P2DrkYQeNU8/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/P2DrkYQeNU8/hqdefault.jpg",
-      "date": "2026-12-13",
-      "duration": "11:41",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "9e0PWgZlzp4",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/9e0PWgZlzp4",
-          "thumb": "https://i.ytimg.com/vi/9e0PWgZlzp4/hqdefault.jpg",
-          "views": 75,
-          "likes": 1
-        }
-      ],
-      "views": 37,
-      "likes": 0,
-      "channel_slug": "biz_autopsy_zh",
-      "channel_handle": "@BizAutopsy4K",
-      "channel_name": "商業解剖室 BizAutopsy 4K",
-      "channel_url": "https://www.youtube.com/@BizAutopsy4K",
-      "channel_accent": "#f97316",
-      "universe": "finance",
-      "language": "ZH"
     }
   ],
   "featured_megas": [
@@ -6621,8 +6644,8 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/wEeYE00dXM4",
           "thumb": "https://i.ytimg.com/vi/wEeYE00dXM4/hqdefault.jpg",
-          "views": 9,
-          "likes": 1
+          "views": 64,
+          "likes": 3
         }
       ],
       "views": 0,
@@ -7212,8 +7235,8 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/wEeYE00dXM4",
       "thumb": "https://i.ytimg.com/vi/wEeYE00dXM4/hqdefault.jpg",
-      "views": 9,
-      "likes": 1,
+      "views": 64,
+      "likes": 3,
       "parent_title": "前奏一響回到90年代香港雨夜🌧️ 港風粵語1小時BGM｜《銅鑼灣雨》",
       "date": "2026-12-19",
       "channel_handle": "@StarIsleMusic4K",
@@ -7221,6 +7244,22 @@
       "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
       "channel_accent": "#f59e0b",
       "universe": "music",
+      "language": "ZH"
+    },
+    {
+      "id": "H_4jUN374Ao",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/H_4jUN374Ao",
+      "thumb": "https://i.ytimg.com/vi/H_4jUN374Ao/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "聯航232號全液壓斷裂怎麼轉彎？機組純靠油門迫降蘇城實錄",
+      "date": "2026-12-19",
+      "channel_handle": "@BlackBoxFiles4K",
+      "channel_name": "黑匣檔案 4K",
+      "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
+      "channel_accent": "#64748b",
+      "universe": "science",
       "language": "ZH"
     },
     {
@@ -7276,7 +7315,7 @@
       "label": "Short C",
       "url": "https://youtube.com/shorts/sw_-HpNkCds",
       "thumb": "https://i.ytimg.com/vi/sw_-HpNkCds/hqdefault.jpg",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "parent_title": "星穹统领嘲笑五印剑修？｜凡尘断剑录【第16集】",
       "date": "2026-12-18",
@@ -7340,7 +7379,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/qYhcHj61y7g",
       "thumb": "https://i.ytimg.com/vi/qYhcHj61y7g/hqdefault.jpg",
-      "views": 337,
+      "views": 345,
       "likes": 2,
       "parent_title": "午夜銅鑼灣微雨街頭霓虹倒影中無奈回眸轉身離去 《銅鑼灣雨》 蘇晚 Su Wan",
       "date": "2026-12-18",
@@ -7478,22 +7517,6 @@
       "channel_accent": "#10b981",
       "universe": "finance",
       "language": "EN"
-    },
-    {
-      "id": "O0kO9Q-DU-s",
-      "label": "Short",
-      "url": "https://youtube.com/shorts/O0kO9Q-DU-s",
-      "thumb": "https://i.ytimg.com/vi/O0kO9Q-DU-s/hqdefault.jpg",
-      "views": 203,
-      "likes": 1,
-      "parent_title": "【國風戲腔×古詩搖滾 Vol.3 · 4K無損連播】戲腔一開頭皮發麻🔥 《錦江春》《出塞》8首千古名篇超燃串燒｜開車讀書高燃BGM",
-      "date": "2026-12-16",
-      "channel_handle": "@StarIsleMusic4K",
-      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
-      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
-      "channel_accent": "#f59e0b",
-      "universe": "music",
-      "language": "ZH"
     }
   ]
 }
