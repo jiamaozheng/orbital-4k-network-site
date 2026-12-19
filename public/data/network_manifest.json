@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T03:06:58Z",
+  "generated_at": "2026-12-19T03:08:27Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -2578,7 +2578,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/9Z4uH6KgNWY",
             "thumb": "https://i.ytimg.com/vi/9Z4uH6KgNWY/hqdefault.jpg",
-            "views": 24,
+            "views": 25,
             "likes": 1
           }
         ],
@@ -2602,7 +2602,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/9Z4uH6KgNWY",
               "thumb": "https://i.ytimg.com/vi/9Z4uH6KgNWY/hqdefault.jpg",
-              "views": 24,
+              "views": 25,
               "likes": 1
             }
           ],
@@ -3807,7 +3807,7 @@
             "likes": 2
           }
         ],
-        "views": 5,
+        "views": 7,
         "likes": 0
       },
       "videos": [
@@ -3831,7 +3831,7 @@
               "likes": 2
             }
           ],
-          "views": 5,
+          "views": 7,
           "likes": 0
         },
         {
@@ -6005,7 +6005,7 @@
           "likes": 2
         }
       ],
-      "views": 5,
+      "views": 7,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6061,7 +6061,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/9Z4uH6KgNWY",
           "thumb": "https://i.ytimg.com/vi/9Z4uH6KgNWY/hqdefault.jpg",
-          "views": 24,
+          "views": 25,
           "likes": 1
         }
       ],
@@ -7246,7 +7246,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/9Z4uH6KgNWY",
       "thumb": "https://i.ytimg.com/vi/9Z4uH6KgNWY/hqdefault.jpg",
-      "views": 24,
+      "views": 25,
       "likes": 1,
       "parent_title": "Playwright MCP + Local VLMs vs Cloud Computer Use: Real Math",
       "date": "2026-12-17",
