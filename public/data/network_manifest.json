@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:24:18Z",
+  "generated_at": "2026-12-19T01:43:38Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 258,
-    "shorts": 314,
+    "long_videos": 259,
+    "shorts": 315,
     "mega_movies_and_mixes": 19,
-    "total_public_releases": 572,
+    "total_public_releases": 574,
     "universes": 5,
     "languages": [
       "English",
@@ -409,7 +409,7 @@
               "label": "Mega Short",
               "url": "https://youtube.com/shorts/H10jGa0vebc",
               "thumb": "https://i.ytimg.com/vi/H10jGa0vebc/hqdefault.jpg",
-              "views": 37,
+              "views": 38,
               "likes": 0
             }
           ],
@@ -2221,7 +2221,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/JrsM5-BTeY0",
             "thumb": "https://i.ytimg.com/vi/JrsM5-BTeY0/hqdefault.jpg",
-            "views": 10,
+            "views": 18,
             "likes": 0
           }
         ],
@@ -2245,7 +2245,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/JrsM5-BTeY0",
               "thumb": "https://i.ytimg.com/vi/JrsM5-BTeY0/hqdefault.jpg",
-              "views": 10,
+              "views": 18,
               "likes": 0
             }
           ],
@@ -2314,7 +2314,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/exeeC5nCjpc",
               "thumb": "https://i.ytimg.com/vi/exeeC5nCjpc/hqdefault.jpg",
-              "views": 30,
+              "views": 31,
               "likes": 1
             }
           ],
@@ -2652,7 +2652,7 @@
               "likes": 0
             }
           ],
-          "views": 30,
+          "views": 31,
           "likes": 0
         },
         {
@@ -3803,7 +3803,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/qYhcHj61y7g",
             "thumb": "https://i.ytimg.com/vi/qYhcHj61y7g/hqdefault.jpg",
-            "views": 295,
+            "views": 301,
             "likes": 2
           }
         ],
@@ -3827,7 +3827,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/qYhcHj61y7g",
               "thumb": "https://i.ytimg.com/vi/qYhcHj61y7g/hqdefault.jpg",
-              "views": 295,
+              "views": 301,
               "likes": 2
             }
           ],
@@ -5186,29 +5186,29 @@
         "Deep Space",
         "Astronomy"
       ],
-      "long_count": 4,
-      "shorts_count": 4,
+      "long_count": 5,
+      "shorts_count": 5,
       "mega_count": 0,
-      "total_releases": 8,
+      "total_releases": 10,
       "channel_views": 12,
       "subscribers": 0,
       "hero_video": {
-        "id": "ITiccXsyDK4",
-        "title": "Beneath Saturn's Amber Haze: Drifting Across Titan at Night",
+        "id": "lS_Yg1isj3M",
+        "title": "Europa's Frozen Horizon: A Quiet Night Above Jupiter",
         "kind": "long",
-        "url": "https://youtu.be/ITiccXsyDK4",
-        "thumb": "https://i.ytimg.com/vi/ITiccXsyDK4/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/ITiccXsyDK4/hqdefault.jpg",
-        "date": "2026-12-17",
-        "duration": "13:24",
+        "url": "https://youtu.be/lS_Yg1isj3M",
+        "thumb": "https://i.ytimg.com/vi/lS_Yg1isj3M/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/lS_Yg1isj3M/hqdefault.jpg",
+        "date": "2026-12-19",
+        "duration": "13:21",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "MfPlroY96lM",
+            "id": "VSYiUOqOLDQ",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/MfPlroY96lM",
-            "thumb": "https://i.ytimg.com/vi/MfPlroY96lM/hqdefault.jpg",
-            "views": 1,
+            "url": "https://youtube.com/shorts/VSYiUOqOLDQ",
+            "thumb": "https://i.ytimg.com/vi/VSYiUOqOLDQ/hqdefault.jpg",
+            "views": 0,
             "likes": 0
           }
         ],
@@ -5216,6 +5216,29 @@
         "likes": 0
       },
       "videos": [
+        {
+          "id": "lS_Yg1isj3M",
+          "title": "Europa's Frozen Horizon: A Quiet Night Above Jupiter",
+          "kind": "long",
+          "url": "https://youtu.be/lS_Yg1isj3M",
+          "thumb": "https://i.ytimg.com/vi/lS_Yg1isj3M/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/lS_Yg1isj3M/hqdefault.jpg",
+          "date": "2026-12-19",
+          "duration": "13:21",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "VSYiUOqOLDQ",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/VSYiUOqOLDQ",
+              "thumb": "https://i.ytimg.com/vi/VSYiUOqOLDQ/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "ITiccXsyDK4",
           "title": "Beneath Saturn's Amber Haze: Drifting Across Titan at Night",
@@ -5813,6 +5836,36 @@
   ],
   "featured_videos": [
     {
+      "id": "lS_Yg1isj3M",
+      "title": "Europa's Frozen Horizon: A Quiet Night Above Jupiter",
+      "kind": "long",
+      "url": "https://youtu.be/lS_Yg1isj3M",
+      "thumb": "https://i.ytimg.com/vi/lS_Yg1isj3M/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/lS_Yg1isj3M/hqdefault.jpg",
+      "date": "2026-12-19",
+      "duration": "13:21",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "VSYiUOqOLDQ",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/VSYiUOqOLDQ",
+          "thumb": "https://i.ytimg.com/vi/VSYiUOqOLDQ/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "quiet_cosmos",
+      "channel_handle": "@QuietCosmos4K",
+      "channel_name": "Quiet Cosmos 4K",
+      "channel_url": "https://www.youtube.com/@QuietCosmos4K",
+      "channel_accent": "#6366f1",
+      "universe": "science",
+      "language": "EN"
+    },
+    {
       "id": "bhbPunwcBvg",
       "title": "星穹统领嘲笑五印剑修？｜凡尘断剑录【第16集】",
       "kind": "long",
@@ -5888,7 +5941,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/JrsM5-BTeY0",
           "thumb": "https://i.ytimg.com/vi/JrsM5-BTeY0/hqdefault.jpg",
-          "views": 10,
+          "views": 18,
           "likes": 0
         }
       ],
@@ -5948,7 +6001,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/qYhcHj61y7g",
           "thumb": "https://i.ytimg.com/vi/qYhcHj61y7g/hqdefault.jpg",
-          "views": 295,
+          "views": 301,
           "likes": 2
         }
       ],
@@ -6501,36 +6554,6 @@
       "channel_accent": "#f97316",
       "universe": "finance",
       "language": "ZH"
-    },
-    {
-      "id": "hcMeDrPcs6g",
-      "title": "Local Voice AI Benchmarks: Parakeet, Kokoro & Orpheus vs Cloud",
-      "kind": "long",
-      "url": "https://youtu.be/hcMeDrPcs6g",
-      "thumb": "https://i.ytimg.com/vi/hcMeDrPcs6g/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/hcMeDrPcs6g/hqdefault.jpg",
-      "date": "2026-12-12",
-      "duration": "10:38",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "qd20n8H-Wp8",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/qd20n8H-Wp8",
-          "thumb": "https://i.ytimg.com/vi/qd20n8H-Wp8/hqdefault.jpg",
-          "views": 76,
-          "likes": 1
-        }
-      ],
-      "views": 16,
-      "likes": 0,
-      "channel_slug": "localstack_ai",
-      "channel_handle": "@LocalStackAI",
-      "channel_name": "LocalStack AI",
-      "channel_url": "https://www.youtube.com/@LocalStackAI",
-      "channel_accent": "#6366f1",
-      "universe": "tech",
-      "language": "EN"
     }
   ],
   "featured_megas": [
@@ -6670,7 +6693,7 @@
           "label": "Mega Short",
           "url": "https://youtube.com/shorts/H10jGa0vebc",
           "thumb": "https://i.ytimg.com/vi/H10jGa0vebc/hqdefault.jpg",
-          "views": 37,
+          "views": 38,
           "likes": 0
         }
       ],
@@ -7107,6 +7130,22 @@
   ],
   "featured_shorts": [
     {
+      "id": "VSYiUOqOLDQ",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/VSYiUOqOLDQ",
+      "thumb": "https://i.ytimg.com/vi/VSYiUOqOLDQ/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "Europa's Frozen Horizon: A Quiet Night Above Jupiter",
+      "date": "2026-12-19",
+      "channel_handle": "@QuietCosmos4K",
+      "channel_name": "Quiet Cosmos 4K",
+      "channel_url": "https://www.youtube.com/@QuietCosmos4K",
+      "channel_accent": "#6366f1",
+      "universe": "science",
+      "language": "EN"
+    },
+    {
       "id": "Bzdo0FrY2nM",
       "label": "Short A",
       "url": "https://youtube.com/shorts/Bzdo0FrY2nM",
@@ -7143,7 +7182,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/JrsM5-BTeY0",
       "thumb": "https://i.ytimg.com/vi/JrsM5-BTeY0/hqdefault.jpg",
-      "views": 10,
+      "views": 18,
       "likes": 0,
       "parent_title": "What Is $1,000,000 in a 401(k) Really Worth in 2027?",
       "date": "2026-12-18",
@@ -7175,7 +7214,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/qYhcHj61y7g",
       "thumb": "https://i.ytimg.com/vi/qYhcHj61y7g/hqdefault.jpg",
-      "views": 295,
+      "views": 301,
       "likes": 2,
       "parent_title": "午夜銅鑼灣微雨街頭霓虹倒影中無奈回眸轉身離去 《銅鑼灣雨》 蘇晚 Su Wan",
       "date": "2026-12-18",
@@ -7377,22 +7416,6 @@
       "channel_accent": "#f59e0b",
       "universe": "science",
       "language": "EN"
-    },
-    {
-      "id": "PKW9tK8ZMcI",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/PKW9tK8ZMcI",
-      "thumb": "https://i.ytimg.com/vi/PKW9tK8ZMcI/hqdefault.jpg",
-      "views": 26,
-      "likes": 1,
-      "parent_title": "主機不拚效能、遊戲十年不打折？任天堂零負債與2.3兆日圓財報密碼",
-      "date": "2026-12-15",
-      "channel_handle": "@BizAutopsy4K",
-      "channel_name": "商業解剖室 BizAutopsy 4K",
-      "channel_url": "https://www.youtube.com/@BizAutopsy4K",
-      "channel_accent": "#f97316",
-      "universe": "finance",
-      "language": "ZH"
     }
   ]
 }
