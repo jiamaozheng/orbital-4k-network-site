@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T13:42:21Z",
+  "generated_at": "2026-12-19T14:03:25Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 262,
-    "shorts": 320,
+    "long_videos": 263,
+    "shorts": 321,
     "mega_movies_and_mixes": 20,
-    "total_public_releases": 582,
+    "total_public_releases": 584,
     "universes": 5,
     "languages": [
       "English",
@@ -183,7 +183,7 @@
               "likes": 0
             }
           ],
-          "views": 309,
+          "views": 313,
           "likes": 1
         },
         {
@@ -472,7 +472,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/K_5FBHI3rSU",
               "thumb": "https://i.ytimg.com/vi/K_5FBHI3rSU/hqdefault.jpg",
-              "views": 263,
+              "views": 264,
               "likes": 2
             },
             {
@@ -729,7 +729,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/K3TiIgI0GfA",
               "thumb": "https://i.ytimg.com/vi/K3TiIgI0GfA/hqdefault.jpg",
-              "views": 35,
+              "views": 36,
               "likes": 1
             },
             {
@@ -2588,36 +2588,59 @@
         "LLMs",
         "Self-Hosting"
       ],
-      "long_count": 11,
-      "shorts_count": 11,
+      "long_count": 12,
+      "shorts_count": 12,
       "mega_count": 0,
-      "total_releases": 22,
+      "total_releases": 24,
       "channel_views": 1229,
       "subscribers": 3,
       "hero_video": {
-        "id": "mMNkUerbXSk",
-        "title": "Local Vision Agents With Playwright MCP: Real Speed & Token Cost",
+        "id": "urZnRkkOuis",
+        "title": "KV Cache Quantization Explained: How FP8 Cuts Local VRAM?",
         "kind": "long",
-        "url": "https://youtu.be/mMNkUerbXSk",
-        "thumb": "https://i.ytimg.com/vi/mMNkUerbXSk/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/mMNkUerbXSk/hqdefault.jpg",
-        "date": "2026-12-17",
-        "duration": "10:23",
+        "url": "https://youtu.be/urZnRkkOuis",
+        "thumb": "https://i.ytimg.com/vi/urZnRkkOuis/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/urZnRkkOuis/hqdefault.jpg",
+        "date": "2026-12-19",
+        "duration": "12:35",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "9Z4uH6KgNWY",
+            "id": "AwiP1MN-n8A",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/9Z4uH6KgNWY",
-            "thumb": "https://i.ytimg.com/vi/9Z4uH6KgNWY/hqdefault.jpg",
-            "views": 27,
-            "likes": 1
+            "url": "https://youtube.com/shorts/AwiP1MN-n8A",
+            "thumb": "https://i.ytimg.com/vi/AwiP1MN-n8A/hqdefault.jpg",
+            "views": 0,
+            "likes": 0
           }
         ],
         "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "urZnRkkOuis",
+          "title": "KV Cache Quantization Explained: How FP8 Cuts Local VRAM?",
+          "kind": "long",
+          "url": "https://youtu.be/urZnRkkOuis",
+          "thumb": "https://i.ytimg.com/vi/urZnRkkOuis/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/urZnRkkOuis/hqdefault.jpg",
+          "date": "2026-12-19",
+          "duration": "12:35",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "AwiP1MN-n8A",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/AwiP1MN-n8A",
+              "thumb": "https://i.ytimg.com/vi/AwiP1MN-n8A/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "mMNkUerbXSk",
           "title": "Local Vision Agents With Playwright MCP: Real Speed & Token Cost",
@@ -3571,7 +3594,7 @@
               "likes": 0
             }
           ],
-          "views": 2,
+          "views": 1,
           "likes": 0
         },
         {
@@ -3835,7 +3858,7 @@
             "label": "Short",
             "url": "https://youtube.com/shorts/wEeYE00dXM4",
             "thumb": "https://i.ytimg.com/vi/wEeYE00dXM4/hqdefault.jpg",
-            "views": 86,
+            "views": 117,
             "likes": 3
           }
         ],
@@ -3859,7 +3882,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/wEeYE00dXM4",
               "thumb": "https://i.ytimg.com/vi/wEeYE00dXM4/hqdefault.jpg",
-              "views": 86,
+              "views": 117,
               "likes": 3
             }
           ],
@@ -3882,7 +3905,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/qYhcHj61y7g",
               "thumb": "https://i.ytimg.com/vi/qYhcHj61y7g/hqdefault.jpg",
-              "views": 339,
+              "views": 337,
               "likes": 2
             }
           ],
@@ -3932,7 +3955,7 @@
               "likes": 1
             }
           ],
-          "views": 125,
+          "views": 119,
           "likes": 0
         },
         {
@@ -4437,7 +4460,7 @@
         "thumb": "https://i.ytimg.com/vi/-03qOXb-ENk/maxresdefault.jpg",
         "thumb_fallback": "https://i.ytimg.com/vi/-03qOXb-ENk/hqdefault.jpg",
         "date": "2026-12-19",
-        "duration": "",
+        "duration": "8:07",
         "badge": "4K Deep Dive",
         "shorts": [
           {
@@ -4461,7 +4484,7 @@
           "thumb": "https://i.ytimg.com/vi/-03qOXb-ENk/maxresdefault.jpg",
           "thumb_fallback": "https://i.ytimg.com/vi/-03qOXb-ENk/hqdefault.jpg",
           "date": "2026-12-19",
-          "duration": "",
+          "duration": "8:07",
           "badge": "4K Deep Dive",
           "shorts": [
             {
@@ -5759,7 +5782,7 @@
           "likes": 0
         }
       ],
-      "views": 309,
+      "views": 313,
       "likes": 1,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -5929,7 +5952,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/wEeYE00dXM4",
           "thumb": "https://i.ytimg.com/vi/wEeYE00dXM4/hqdefault.jpg",
-          "views": 86,
+          "views": 117,
           "likes": 3
         }
       ],
@@ -5944,6 +5967,36 @@
       "language": "ZH"
     },
     {
+      "id": "urZnRkkOuis",
+      "title": "KV Cache Quantization Explained: How FP8 Cuts Local VRAM?",
+      "kind": "long",
+      "url": "https://youtu.be/urZnRkkOuis",
+      "thumb": "https://i.ytimg.com/vi/urZnRkkOuis/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/urZnRkkOuis/hqdefault.jpg",
+      "date": "2026-12-19",
+      "duration": "12:35",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "AwiP1MN-n8A",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/AwiP1MN-n8A",
+          "thumb": "https://i.ytimg.com/vi/AwiP1MN-n8A/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "localstack_ai",
+      "channel_handle": "@LocalStackAI",
+      "channel_name": "LocalStack AI",
+      "channel_url": "https://www.youtube.com/@LocalStackAI",
+      "channel_accent": "#6366f1",
+      "universe": "tech",
+      "language": "EN"
+    },
+    {
       "id": "-03qOXb-ENk",
       "title": "希克蘇魯伯撞擊最初24小時？130米海底岩芯還原大滅絕現場",
       "kind": "long",
@@ -5951,7 +6004,7 @@
       "thumb": "https://i.ytimg.com/vi/-03qOXb-ENk/maxresdefault.jpg",
       "thumb_fallback": "https://i.ytimg.com/vi/-03qOXb-ENk/hqdefault.jpg",
       "date": "2026-12-19",
-      "duration": "",
+      "duration": "8:07",
       "badge": "4K Deep Dive",
       "shorts": [
         {
@@ -6185,7 +6238,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/qYhcHj61y7g",
           "thumb": "https://i.ytimg.com/vi/qYhcHj61y7g/hqdefault.jpg",
-          "views": 339,
+          "views": 337,
           "likes": 2
         }
       ],
@@ -6618,36 +6671,6 @@
       "channel_accent": "#10b981",
       "universe": "finance",
       "language": "EN"
-    },
-    {
-      "id": "knlLRV-dlCU",
-      "title": "螺絲細了0.66毫米：萬呎擋風玻璃爆飛，機長半身掛窗外22分鐘",
-      "kind": "long",
-      "url": "https://youtu.be/knlLRV-dlCU",
-      "thumb": "https://i.ytimg.com/vi/knlLRV-dlCU/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/knlLRV-dlCU/hqdefault.jpg",
-      "date": "2026-12-14",
-      "duration": "10:47",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "a-wAENV7xaA",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/a-wAENV7xaA",
-          "thumb": "https://i.ytimg.com/vi/a-wAENV7xaA/hqdefault.jpg",
-          "views": 37,
-          "likes": 1
-        }
-      ],
-      "views": 2,
-      "likes": 0,
-      "channel_slug": "blackbox_files",
-      "channel_handle": "@BlackBoxFiles4K",
-      "channel_name": "黑匣檔案 4K",
-      "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
-      "channel_accent": "#64748b",
-      "universe": "science",
-      "language": "ZH"
     }
   ],
   "featured_megas": [
@@ -6667,7 +6690,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/wEeYE00dXM4",
           "thumb": "https://i.ytimg.com/vi/wEeYE00dXM4/hqdefault.jpg",
-          "views": 86,
+          "views": 117,
           "likes": 3
         }
       ],
@@ -6701,7 +6724,7 @@
           "likes": 1
         }
       ],
-      "views": 125,
+      "views": 119,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -7254,11 +7277,27 @@
   ],
   "featured_shorts": [
     {
+      "id": "AwiP1MN-n8A",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/AwiP1MN-n8A",
+      "thumb": "https://i.ytimg.com/vi/AwiP1MN-n8A/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "KV Cache Quantization Explained: How FP8 Cuts Local VRAM?",
+      "date": "2026-12-19",
+      "channel_handle": "@LocalStackAI",
+      "channel_name": "LocalStack AI",
+      "channel_url": "https://www.youtube.com/@LocalStackAI",
+      "channel_accent": "#6366f1",
+      "universe": "tech",
+      "language": "EN"
+    },
+    {
       "id": "wEeYE00dXM4",
       "label": "Short",
       "url": "https://youtube.com/shorts/wEeYE00dXM4",
       "thumb": "https://i.ytimg.com/vi/wEeYE00dXM4/hqdefault.jpg",
-      "views": 86,
+      "views": 117,
       "likes": 3,
       "parent_title": "前奏一響回到90年代香港雨夜🌧️ 港風粵語1小時BGM｜《銅鑼灣雨》",
       "date": "2026-12-19",
@@ -7418,7 +7457,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/qYhcHj61y7g",
       "thumb": "https://i.ytimg.com/vi/qYhcHj61y7g/hqdefault.jpg",
-      "views": 339,
+      "views": 337,
       "likes": 2,
       "parent_title": "午夜銅鑼灣微雨街頭霓虹倒影中無奈回眸轉身離去 《銅鑼灣雨》 蘇晚 Su Wan",
       "date": "2026-12-18",
@@ -7524,22 +7563,6 @@
       "channel_accent": "#06b6d4",
       "universe": "science",
       "language": "ZH"
-    },
-    {
-      "id": "MfPlroY96lM",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/MfPlroY96lM",
-      "thumb": "https://i.ytimg.com/vi/MfPlroY96lM/hqdefault.jpg",
-      "views": 1,
-      "likes": 0,
-      "parent_title": "Beneath Saturn's Amber Haze: Drifting Across Titan at Night",
-      "date": "2026-12-17",
-      "channel_handle": "@QuietCosmos4K",
-      "channel_name": "Quiet Cosmos 4K",
-      "channel_url": "https://www.youtube.com/@QuietCosmos4K",
-      "channel_accent": "#6366f1",
-      "universe": "science",
-      "language": "EN"
     }
   ]
 }
