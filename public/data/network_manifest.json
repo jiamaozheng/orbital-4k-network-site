@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:08:14Z",
+  "generated_at": "2026-12-20T12:44:24Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 266,
-    "shorts": 323,
+    "long_videos": 267,
+    "shorts": 324,
     "mega_movies_and_mixes": 21,
-    "total_public_releases": 589,
+    "total_public_releases": 591,
     "universes": 5,
     "languages": [
       "English",
@@ -378,7 +378,7 @@
             "label": "Short C",
             "url": "https://youtube.com/shorts/sw_-HpNkCds",
             "thumb": "https://i.ytimg.com/vi/sw_-HpNkCds/hqdefault.jpg",
-            "views": 56,
+            "views": 57,
             "likes": 1
           }
         ],
@@ -418,7 +418,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/sw_-HpNkCds",
               "thumb": "https://i.ytimg.com/vi/sw_-HpNkCds/hqdefault.jpg",
-              "views": 56,
+              "views": 57,
               "likes": 1
             }
           ],
@@ -472,7 +472,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/K_5FBHI3rSU",
               "thumb": "https://i.ytimg.com/vi/K_5FBHI3rSU/hqdefault.jpg",
-              "views": 265,
+              "views": 264,
               "likes": 2
             },
             {
@@ -1133,7 +1133,7 @@
             "likes": 0
           }
         ],
-        "views": 26,
+        "views": 24,
         "likes": 0
       },
       "videos": [
@@ -1157,7 +1157,7 @@
               "likes": 0
             }
           ],
-          "views": 26,
+          "views": 24,
           "likes": 0
         },
         {
@@ -2922,36 +2922,59 @@
         "ETF",
         "長期複利"
       ],
-      "long_count": 8,
-      "shorts_count": 8,
+      "long_count": 9,
+      "shorts_count": 9,
       "mega_count": 0,
-      "total_releases": 16,
+      "total_releases": 18,
       "channel_views": 348,
       "subscribers": 2,
       "hero_video": {
-        "id": "q8ekLiJnq6o",
-        "title": "馬斯克帝國 2027 三道硬體死穴：諧波減速器、400億晶圓廠與24.4%反對票",
+        "id": "wcyFVNuSOlU",
+        "title": "美股只免6萬美元？IRS 706-NA非美籍遺產稅與愛爾蘭ETF對比",
         "kind": "long",
-        "url": "https://youtu.be/q8ekLiJnq6o",
-        "thumb": "https://i.ytimg.com/vi/q8ekLiJnq6o/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/q8ekLiJnq6o/hqdefault.jpg",
-        "date": "2026-12-17",
-        "duration": "12:38",
+        "url": "https://youtu.be/wcyFVNuSOlU",
+        "thumb": "https://i.ytimg.com/vi/wcyFVNuSOlU/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/wcyFVNuSOlU/hqdefault.jpg",
+        "date": "2026-12-20",
+        "duration": "10:36",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "MnBt_OShlq8",
+            "id": "NxbyzlOkRTU",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/MnBt_OShlq8",
-            "thumb": "https://i.ytimg.com/vi/MnBt_OShlq8/hqdefault.jpg",
+            "url": "https://youtube.com/shorts/NxbyzlOkRTU",
+            "thumb": "https://i.ytimg.com/vi/NxbyzlOkRTU/hqdefault.jpg",
             "views": 0,
             "likes": 0
           }
         ],
-        "views": 1,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "wcyFVNuSOlU",
+          "title": "美股只免6萬美元？IRS 706-NA非美籍遺產稅與愛爾蘭ETF對比",
+          "kind": "long",
+          "url": "https://youtu.be/wcyFVNuSOlU",
+          "thumb": "https://i.ytimg.com/vi/wcyFVNuSOlU/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/wcyFVNuSOlU/hqdefault.jpg",
+          "date": "2026-12-20",
+          "duration": "10:36",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "NxbyzlOkRTU",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/NxbyzlOkRTU",
+              "thumb": "https://i.ytimg.com/vi/NxbyzlOkRTU/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "q8ekLiJnq6o",
           "title": "馬斯克帝國 2027 三道硬體死穴：諧波減速器、400億晶圓廠與24.4%反對票",
@@ -3352,7 +3375,7 @@
               "likes": 1
             }
           ],
-          "views": 10,
+          "views": 14,
           "likes": 0
         },
         {
@@ -3858,7 +3881,7 @@
             "label": "Short",
             "url": "https://youtube.com/shorts/0ZB0zKfSD4c",
             "thumb": "https://i.ytimg.com/vi/0ZB0zKfSD4c/hqdefault.jpg",
-            "views": 1,
+            "views": 8,
             "likes": 0
           }
         ],
@@ -3882,7 +3905,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/0ZB0zKfSD4c",
               "thumb": "https://i.ytimg.com/vi/0ZB0zKfSD4c/hqdefault.jpg",
-              "views": 1,
+              "views": 8,
               "likes": 0
             }
           ],
@@ -3905,7 +3928,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/wEeYE00dXM4",
               "thumb": "https://i.ytimg.com/vi/wEeYE00dXM4/hqdefault.jpg",
-              "views": 305,
+              "views": 318,
               "likes": 3
             }
           ],
@@ -3928,7 +3951,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/qYhcHj61y7g",
               "thumb": "https://i.ytimg.com/vi/qYhcHj61y7g/hqdefault.jpg",
-              "views": 388,
+              "views": 387,
               "likes": 2
             }
           ],
@@ -3955,7 +3978,7 @@
               "likes": 3
             }
           ],
-          "views": 211,
+          "views": 217,
           "likes": 1
         },
         {
@@ -3978,7 +4001,7 @@
               "likes": 1
             }
           ],
-          "views": 127,
+          "views": 128,
           "likes": 0
         },
         {
@@ -4346,7 +4369,7 @@
               "likes": 0
             }
           ],
-          "views": 41,
+          "views": 40,
           "likes": 0
         },
         {
@@ -5975,7 +5998,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/0ZB0zKfSD4c",
           "thumb": "https://i.ytimg.com/vi/0ZB0zKfSD4c/hqdefault.jpg",
-          "views": 1,
+          "views": 8,
           "likes": 0
         }
       ],
@@ -5987,6 +6010,36 @@
       "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
       "channel_accent": "#f59e0b",
       "universe": "music",
+      "language": "ZH"
+    },
+    {
+      "id": "wcyFVNuSOlU",
+      "title": "美股只免6萬美元？IRS 706-NA非美籍遺產稅與愛爾蘭ETF對比",
+      "kind": "long",
+      "url": "https://youtu.be/wcyFVNuSOlU",
+      "thumb": "https://i.ytimg.com/vi/wcyFVNuSOlU/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/wcyFVNuSOlU/hqdefault.jpg",
+      "date": "2026-12-20",
+      "duration": "10:36",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "NxbyzlOkRTU",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/NxbyzlOkRTU",
+          "thumb": "https://i.ytimg.com/vi/NxbyzlOkRTU/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "silicon_alpha_zh",
+      "channel_handle": "@SiliconAlpha4K",
+      "channel_name": "矽谷美股算帳 SiliconAlpha 4K",
+      "channel_url": "https://www.youtube.com/@SiliconAlpha4K",
+      "channel_accent": "#22c55e",
+      "universe": "finance",
       "language": "ZH"
     },
     {
@@ -6005,7 +6058,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/wEeYE00dXM4",
           "thumb": "https://i.ytimg.com/vi/wEeYE00dXM4/hqdefault.jpg",
-          "views": 305,
+          "views": 318,
           "likes": 3
         }
       ],
@@ -6039,7 +6092,7 @@
           "likes": 0
         }
       ],
-      "views": 26,
+      "views": 24,
       "likes": 0,
       "channel_slug": "cyber_orbit",
       "channel_handle": "@CyberAndOrbit",
@@ -6231,7 +6284,7 @@
           "label": "Short C",
           "url": "https://youtube.com/shorts/sw_-HpNkCds",
           "thumb": "https://i.ytimg.com/vi/sw_-HpNkCds/hqdefault.jpg",
-          "views": 56,
+          "views": 57,
           "likes": 1
         }
       ],
@@ -6351,7 +6404,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/qYhcHj61y7g",
           "thumb": "https://i.ytimg.com/vi/qYhcHj61y7g/hqdefault.jpg",
-          "views": 388,
+          "views": 387,
           "likes": 2
         }
       ],
@@ -6664,36 +6717,6 @@
       "channel_accent": "#f97316",
       "universe": "finance",
       "language": "ZH"
-    },
-    {
-      "id": "HRGi5oht4c8",
-      "title": "72 秒「Wow!」訊號重新校正暴增四倍：塵封七萬頁手稿改寫宇宙懸案",
-      "kind": "long",
-      "url": "https://youtu.be/HRGi5oht4c8",
-      "thumb": "https://i.ytimg.com/vi/HRGi5oht4c8/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/HRGi5oht4c8/hqdefault.jpg",
-      "date": "2026-12-15",
-      "duration": "9:10",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "SSgGvzi2K0c",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/SSgGvzi2K0c",
-          "thumb": "https://i.ytimg.com/vi/SSgGvzi2K0c/hqdefault.jpg",
-          "views": 0,
-          "likes": 0
-        }
-      ],
-      "views": 0,
-      "likes": 0,
-      "channel_slug": "mystery_files",
-      "channel_handle": "@SingularityFiles4K",
-      "channel_name": "奇點檔案 4K",
-      "channel_url": "https://www.youtube.com/@SingularityFiles4K",
-      "channel_accent": "#06b6d4",
-      "universe": "science",
-      "language": "ZH"
     }
   ],
   "featured_megas": [
@@ -6713,7 +6736,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/0ZB0zKfSD4c",
           "thumb": "https://i.ytimg.com/vi/0ZB0zKfSD4c/hqdefault.jpg",
-          "views": 1,
+          "views": 8,
           "likes": 0
         }
       ],
@@ -6743,7 +6766,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/wEeYE00dXM4",
           "thumb": "https://i.ytimg.com/vi/wEeYE00dXM4/hqdefault.jpg",
-          "views": 305,
+          "views": 318,
           "likes": 3
         }
       ],
@@ -6777,7 +6800,7 @@
           "likes": 1
         }
       ],
-      "views": 127,
+      "views": 128,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6987,7 +7010,7 @@
           "likes": 0
         }
       ],
-      "views": 41,
+      "views": 40,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -7330,11 +7353,27 @@
   ],
   "featured_shorts": [
     {
+      "id": "NxbyzlOkRTU",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/NxbyzlOkRTU",
+      "thumb": "https://i.ytimg.com/vi/NxbyzlOkRTU/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "美股只免6萬美元？IRS 706-NA非美籍遺產稅與愛爾蘭ETF對比",
+      "date": "2026-12-20",
+      "channel_handle": "@SiliconAlpha4K",
+      "channel_name": "矽谷美股算帳 SiliconAlpha 4K",
+      "channel_url": "https://www.youtube.com/@SiliconAlpha4K",
+      "channel_accent": "#22c55e",
+      "universe": "finance",
+      "language": "ZH"
+    },
+    {
       "id": "0ZB0zKfSD4c",
       "label": "Short",
       "url": "https://youtube.com/shorts/0ZB0zKfSD4c",
       "thumb": "https://i.ytimg.com/vi/0ZB0zKfSD4c/hqdefault.jpg",
-      "views": 1,
+      "views": 8,
       "likes": 0,
       "parent_title": "戲腔一開頭皮發麻🔥 國風戲腔×古詩1小時BGM｜《春江花月夜》",
       "date": "2026-12-20",
@@ -7382,7 +7421,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/wEeYE00dXM4",
       "thumb": "https://i.ytimg.com/vi/wEeYE00dXM4/hqdefault.jpg",
-      "views": 305,
+      "views": 318,
       "likes": 3,
       "parent_title": "前奏一響回到90年代香港雨夜🌧️ 港風粵語1小時BGM｜《銅鑼灣雨》",
       "date": "2026-12-19",
@@ -7494,7 +7533,7 @@
       "label": "Short C",
       "url": "https://youtube.com/shorts/sw_-HpNkCds",
       "thumb": "https://i.ytimg.com/vi/sw_-HpNkCds/hqdefault.jpg",
-      "views": 56,
+      "views": 57,
       "likes": 1,
       "parent_title": "星穹统领嘲笑五印剑修？｜凡尘断剑录【第16集】",
       "date": "2026-12-18",
@@ -7558,7 +7597,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/qYhcHj61y7g",
       "thumb": "https://i.ytimg.com/vi/qYhcHj61y7g/hqdefault.jpg",
-      "views": 388,
+      "views": 387,
       "likes": 2,
       "parent_title": "午夜銅鑼灣微雨街頭霓虹倒影中無奈回眸轉身離去 《銅鑼灣雨》 蘇晚 Su Wan",
       "date": "2026-12-18",
@@ -7600,22 +7639,6 @@
       "channel_accent": "#6366f1",
       "universe": "tech",
       "language": "EN"
-    },
-    {
-      "id": "MnBt_OShlq8",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/MnBt_OShlq8",
-      "thumb": "https://i.ytimg.com/vi/MnBt_OShlq8/hqdefault.jpg",
-      "views": 0,
-      "likes": 0,
-      "parent_title": "馬斯克帝國 2027 三道硬體死穴：諧波減速器、400億晶圓廠與24.4%反對票",
-      "date": "2026-12-17",
-      "channel_handle": "@SiliconAlpha4K",
-      "channel_name": "矽谷美股算帳 SiliconAlpha 4K",
-      "channel_url": "https://www.youtube.com/@SiliconAlpha4K",
-      "channel_accent": "#22c55e",
-      "universe": "finance",
-      "language": "ZH"
     }
   ]
 }
