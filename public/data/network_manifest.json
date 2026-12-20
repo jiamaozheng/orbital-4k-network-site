@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T11:23:14Z",
+  "generated_at": "2026-12-20T11:53:14Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -120,7 +120,7 @@
             "likes": 0
           }
         ],
-        "views": 168,
+        "views": 166,
         "likes": 1
       },
       "videos": [
@@ -144,7 +144,7 @@
               "likes": 0
             }
           ],
-          "views": 168,
+          "views": 166,
           "likes": 1
         },
         {
@@ -362,7 +362,7 @@
             "label": "Short A",
             "url": "https://youtube.com/shorts/Bzdo0FrY2nM",
             "thumb": "https://i.ytimg.com/vi/Bzdo0FrY2nM/hqdefault.jpg",
-            "views": 49,
+            "views": 50,
             "likes": 1
           },
           {
@@ -402,7 +402,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/Bzdo0FrY2nM",
               "thumb": "https://i.ytimg.com/vi/Bzdo0FrY2nM/hqdefault.jpg",
-              "views": 49,
+              "views": 50,
               "likes": 1
             },
             {
@@ -472,7 +472,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/K_5FBHI3rSU",
               "thumb": "https://i.ytimg.com/vi/K_5FBHI3rSU/hqdefault.jpg",
-              "views": 265,
+              "views": 264,
               "likes": 2
             },
             {
@@ -628,7 +628,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/kH3e1GTWXpM",
               "thumb": "https://i.ytimg.com/vi/kH3e1GTWXpM/hqdefault.jpg",
-              "views": 207,
+              "views": 206,
               "likes": 1
             },
             {
@@ -1129,7 +1129,7 @@
             "label": "Short 1",
             "url": "https://youtube.com/shorts/DdZpMpy6i6Y",
             "thumb": "https://i.ytimg.com/vi/DdZpMpy6i6Y/hqdefault.jpg",
-            "views": 45,
+            "views": 49,
             "likes": 0
           }
         ],
@@ -1153,7 +1153,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/DdZpMpy6i6Y",
               "thumb": "https://i.ytimg.com/vi/DdZpMpy6i6Y/hqdefault.jpg",
-              "views": 45,
+              "views": 49,
               "likes": 0
             }
           ],
@@ -2926,7 +2926,7 @@
       "shorts_count": 8,
       "mega_count": 0,
       "total_releases": 16,
-      "channel_views": 346,
+      "channel_views": 348,
       "subscribers": 2,
       "hero_video": {
         "id": "q8ekLiJnq6o",
@@ -2977,7 +2977,7 @@
         },
         {
           "id": "8VivWQIL4Q8",
-          "title": "SpaceX 悄悄變身 AI 算力巨頭：單季 75 億「超級智慧」營收超車 Starlink、Anthropic 租空 Colossus 算帳",
+          "title": "SpaceX 單季 75 億算力營收超車星鏈：Colossus 經濟帳",
           "kind": "long",
           "url": "https://youtu.be/8VivWQIL4Q8",
           "thumb": "https://i.ytimg.com/vi/8VivWQIL4Q8/maxresdefault.jpg",
@@ -3000,7 +3000,7 @@
         },
         {
           "id": "9g_ImYKTmfQ",
-          "title": "馬斯克壓上 80% 特斯拉營收豪賭：揭開 Fremont 百萬人形機器人產線、5 秒造車與減速器瓶頸算帳",
+          "title": "馬斯克押注 80% 營收：Fremont 百萬機器人產線與減速器瓶頸",
           "kind": "long",
           "url": "https://youtu.be/9g_ImYKTmfQ",
           "thumb": "https://i.ytimg.com/vi/9g_ImYKTmfQ/maxresdefault.jpg",
@@ -3023,7 +3023,7 @@
         },
         {
           "id": "phTcKcM7wNg",
-          "title": "微軟 MSFT 對決亞馬遜 AMZN 誰該買？拆解 1.25 兆雲端積壓訂單、負現金流警訊與 JEPQ / QQQI 稅務算帳！",
+          "title": "微軟對決亞馬遜 1.25 兆雲端積壓：自由現金流與 JEPQ 稅務試算",
           "kind": "long",
           "url": "https://youtu.be/phTcKcM7wNg",
           "thumb": "https://i.ytimg.com/vi/phTcKcM7wNg/maxresdefault.jpg",
@@ -3168,7 +3168,7 @@
       "shorts_count": 12,
       "mega_count": 0,
       "total_releases": 24,
-      "channel_views": 1453,
+      "channel_views": 1459,
       "subscribers": 4,
       "hero_video": {
         "id": "ZXSiURs-_QA",
@@ -3858,7 +3858,7 @@
             "label": "Short",
             "url": "https://youtube.com/shorts/wEeYE00dXM4",
             "thumb": "https://i.ytimg.com/vi/wEeYE00dXM4/hqdefault.jpg",
-            "views": 305,
+            "views": 318,
             "likes": 3
           }
         ],
@@ -3882,7 +3882,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/wEeYE00dXM4",
               "thumb": "https://i.ytimg.com/vi/wEeYE00dXM4/hqdefault.jpg",
-              "views": 305,
+              "views": 318,
               "likes": 3
             }
           ],
@@ -3905,7 +3905,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/qYhcHj61y7g",
               "thumb": "https://i.ytimg.com/vi/qYhcHj61y7g/hqdefault.jpg",
-              "views": 388,
+              "views": 387,
               "likes": 2
             }
           ],
@@ -3932,7 +3932,7 @@
               "likes": 3
             }
           ],
-          "views": 211,
+          "views": 217,
           "likes": 1
         },
         {
@@ -3951,7 +3951,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/O0kO9Q-DU-s",
               "thumb": "https://i.ytimg.com/vi/O0kO9Q-DU-s/hqdefault.jpg",
-              "views": 208,
+              "views": 206,
               "likes": 1
             }
           ],
@@ -4501,7 +4501,7 @@
         },
         {
           "id": "h75wZD7L7Ew",
-          "title": "漆黑4000米海底竟在狂吐氧氣？神秘黑石自帶電壓，恐改寫地球生命起源",
+          "title": "漆黑四千米海底持續釋放氧氣：天然金屬結核 0.95 伏特電池效應",
           "kind": "long",
           "url": "https://youtu.be/h75wZD7L7Ew",
           "thumb": "https://i.ytimg.com/vi/h75wZD7L7Ew/maxresdefault.jpg",
@@ -4524,7 +4524,7 @@
         },
         {
           "id": "HRGi5oht4c8",
-          "title": "72秒「Wow!」外星訊號竟強了4倍？塵封七萬頁手稿重算，48年宇宙懸案大翻轉",
+          "title": "72 秒「Wow!」訊號重新校正暴增四倍：塵封七萬頁手稿改寫宇宙懸案",
           "kind": "long",
           "url": "https://youtu.be/HRGi5oht4c8",
           "thumb": "https://i.ytimg.com/vi/HRGi5oht4c8/maxresdefault.jpg",
@@ -4616,7 +4616,7 @@
         },
         {
           "id": "XQf1ei04SyM",
-          "title": "南極4000米冰層下竟藏「1500萬年活湖」？鑽透3769米冰芯與血瀑布解密，揭開9000萬年前南極雨林真相",
+          "title": "南極四千米冰層下的 1,500 萬年活湖：鑽透冰芯與古代雨林孢子",
           "kind": "long",
           "url": "https://youtu.be/XQf1ei04SyM",
           "thumb": "https://i.ytimg.com/vi/XQf1ei04SyM/maxresdefault.jpg",
@@ -5975,7 +5975,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/wEeYE00dXM4",
           "thumb": "https://i.ytimg.com/vi/wEeYE00dXM4/hqdefault.jpg",
-          "views": 305,
+          "views": 318,
           "likes": 3
         }
       ],
@@ -6005,7 +6005,7 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/DdZpMpy6i6Y",
           "thumb": "https://i.ytimg.com/vi/DdZpMpy6i6Y/hqdefault.jpg",
-          "views": 45,
+          "views": 49,
           "likes": 0
         }
       ],
@@ -6185,7 +6185,7 @@
           "label": "Short A",
           "url": "https://youtube.com/shorts/Bzdo0FrY2nM",
           "thumb": "https://i.ytimg.com/vi/Bzdo0FrY2nM/hqdefault.jpg",
-          "views": 49,
+          "views": 50,
           "likes": 1
         },
         {
@@ -6321,7 +6321,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/qYhcHj61y7g",
           "thumb": "https://i.ytimg.com/vi/qYhcHj61y7g/hqdefault.jpg",
-          "views": 388,
+          "views": 387,
           "likes": 2
         }
       ],
@@ -6475,7 +6475,7 @@
           "likes": 3
         }
       ],
-      "views": 211,
+      "views": 217,
       "likes": 1,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6487,7 +6487,7 @@
     },
     {
       "id": "h75wZD7L7Ew",
-      "title": "漆黑4000米海底竟在狂吐氧氣？神秘黑石自帶電壓，恐改寫地球生命起源",
+      "title": "漆黑四千米海底持續釋放氧氣：天然金屬結核 0.95 伏特電池效應",
       "kind": "long",
       "url": "https://youtu.be/h75wZD7L7Ew",
       "thumb": "https://i.ytimg.com/vi/h75wZD7L7Ew/maxresdefault.jpg",
@@ -6667,7 +6667,7 @@
     },
     {
       "id": "HRGi5oht4c8",
-      "title": "72秒「Wow!」外星訊號竟強了4倍？塵封七萬頁手稿重算，48年宇宙懸案大翻轉",
+      "title": "72 秒「Wow!」訊號重新校正暴增四倍：塵封七萬頁手稿改寫宇宙懸案",
       "kind": "long",
       "url": "https://youtu.be/HRGi5oht4c8",
       "thumb": "https://i.ytimg.com/vi/HRGi5oht4c8/maxresdefault.jpg",
@@ -6713,7 +6713,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/wEeYE00dXM4",
           "thumb": "https://i.ytimg.com/vi/wEeYE00dXM4/hqdefault.jpg",
-          "views": 305,
+          "views": 318,
           "likes": 3
         }
       ],
@@ -6743,7 +6743,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/O0kO9Q-DU-s",
           "thumb": "https://i.ytimg.com/vi/O0kO9Q-DU-s/hqdefault.jpg",
-          "views": 208,
+          "views": 206,
           "likes": 1
         }
       ],
@@ -6897,7 +6897,7 @@
           "likes": 0
         }
       ],
-      "views": 168,
+      "views": 166,
       "likes": 1,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -7304,7 +7304,7 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/DdZpMpy6i6Y",
       "thumb": "https://i.ytimg.com/vi/DdZpMpy6i6Y/hqdefault.jpg",
-      "views": 45,
+      "views": 49,
       "likes": 0,
       "parent_title": "TSLA $393 vs SPCX $154: Why Both Surged After Split",
       "date": "2026-12-19",
@@ -7336,7 +7336,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/wEeYE00dXM4",
       "thumb": "https://i.ytimg.com/vi/wEeYE00dXM4/hqdefault.jpg",
-      "views": 305,
+      "views": 318,
       "likes": 3,
       "parent_title": "前奏一響回到90年代香港雨夜🌧️ 港風粵語1小時BGM｜《銅鑼灣雨》",
       "date": "2026-12-19",
@@ -7416,7 +7416,7 @@
       "label": "Short A",
       "url": "https://youtube.com/shorts/Bzdo0FrY2nM",
       "thumb": "https://i.ytimg.com/vi/Bzdo0FrY2nM/hqdefault.jpg",
-      "views": 49,
+      "views": 50,
       "likes": 1,
       "parent_title": "星穹统领嘲笑五印剑修？｜凡尘断剑录【第16集】",
       "date": "2026-12-18",
@@ -7512,7 +7512,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/qYhcHj61y7g",
       "thumb": "https://i.ytimg.com/vi/qYhcHj61y7g/hqdefault.jpg",
-      "views": 388,
+      "views": 387,
       "likes": 2,
       "parent_title": "午夜銅鑼灣微雨街頭霓虹倒影中無奈回眸轉身離去 《銅鑼灣雨》 蘇晚 Su Wan",
       "date": "2026-12-18",
