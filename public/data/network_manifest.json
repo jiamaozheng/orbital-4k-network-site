@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T15:19:50Z",
+  "generated_at": "2026-12-20T16:19:51Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -98,7 +98,7 @@
       "shorts_count": 12,
       "mega_count": 1,
       "total_releases": 18,
-      "channel_views": 2127,
+      "channel_views": 2099,
       "subscribers": 4,
       "hero_video": {
         "id": "C99MBFkuqe0",
@@ -1176,11 +1176,11 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/UmF70wMmF0w",
               "thumb": "https://i.ytimg.com/vi/UmF70wMmF0w/hqdefault.jpg",
-              "views": 167,
+              "views": 168,
               "likes": 3
             }
           ],
-          "views": 93,
+          "views": 94,
           "likes": 0
         },
         {
@@ -1704,7 +1704,7 @@
         "thumb": "https://i.ytimg.com/vi/-JA9eQp5wVM/maxresdefault.jpg",
         "thumb_fallback": "https://i.ytimg.com/vi/-JA9eQp5wVM/hqdefault.jpg",
         "date": "2026-12-20",
-        "duration": "",
+        "duration": "12:15",
         "badge": "4K Deep Dive",
         "shorts": [
           {
@@ -1728,7 +1728,7 @@
           "thumb": "https://i.ytimg.com/vi/-JA9eQp5wVM/maxresdefault.jpg",
           "thumb_fallback": "https://i.ytimg.com/vi/-JA9eQp5wVM/hqdefault.jpg",
           "date": "2026-12-20",
-          "duration": "",
+          "duration": "12:15",
           "badge": "4K Deep Dive",
           "shorts": [
             {
@@ -2633,7 +2633,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/AwiP1MN-n8A",
             "thumb": "https://i.ytimg.com/vi/AwiP1MN-n8A/hqdefault.jpg",
-            "views": 5,
+            "views": 6,
             "likes": 0
           }
         ],
@@ -2657,7 +2657,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/AwiP1MN-n8A",
               "thumb": "https://i.ytimg.com/vi/AwiP1MN-n8A/hqdefault.jpg",
-              "views": 5,
+              "views": 6,
               "likes": 0
             }
           ],
@@ -2949,7 +2949,7 @@
       "shorts_count": 9,
       "mega_count": 0,
       "total_releases": 18,
-      "channel_views": 349,
+      "channel_views": 348,
       "subscribers": 2,
       "hero_video": {
         "id": "wcyFVNuSOlU",
@@ -3232,11 +3232,11 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/5k4fNX-DkuA",
             "thumb": "https://i.ytimg.com/vi/5k4fNX-DkuA/hqdefault.jpg",
-            "views": 0,
+            "views": 10,
             "likes": 0
           }
         ],
-        "views": 0,
+        "views": 1,
         "likes": 0
       },
       "videos": [
@@ -3256,11 +3256,11 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/5k4fNX-DkuA",
               "thumb": "https://i.ytimg.com/vi/5k4fNX-DkuA/hqdefault.jpg",
-              "views": 0,
+              "views": 10,
               "likes": 0
             }
           ],
-          "views": 0,
+          "views": 1,
           "likes": 0
         },
         {
@@ -3950,8 +3950,8 @@
             "label": "Short",
             "url": "https://youtube.com/shorts/0ZB0zKfSD4c",
             "thumb": "https://i.ytimg.com/vi/0ZB0zKfSD4c/hqdefault.jpg",
-            "views": 246,
-            "likes": 1
+            "views": 265,
+            "likes": 3
           }
         ],
         "views": 0,
@@ -3974,8 +3974,8 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/0ZB0zKfSD4c",
               "thumb": "https://i.ytimg.com/vi/0ZB0zKfSD4c/hqdefault.jpg",
-              "views": 246,
-              "likes": 1
+              "views": 265,
+              "likes": 3
             }
           ],
           "views": 0,
@@ -3997,7 +3997,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/wEeYE00dXM4",
               "thumb": "https://i.ytimg.com/vi/wEeYE00dXM4/hqdefault.jpg",
-              "views": 318,
+              "views": 330,
               "likes": 3
             }
           ],
@@ -4020,11 +4020,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/qYhcHj61y7g",
               "thumb": "https://i.ytimg.com/vi/qYhcHj61y7g/hqdefault.jpg",
-              "views": 390,
+              "views": 392,
               "likes": 2
             }
           ],
-          "views": 60,
+          "views": 58,
           "likes": 1
         },
         {
@@ -4047,7 +4047,7 @@
               "likes": 3
             }
           ],
-          "views": 222,
+          "views": 224,
           "likes": 1
         },
         {
@@ -4116,7 +4116,7 @@
               "likes": 6
             }
           ],
-          "views": 28,
+          "views": 29,
           "likes": 0
         },
         {
@@ -4135,7 +4135,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/X44xLRyfa1U",
               "thumb": "https://i.ytimg.com/vi/X44xLRyfa1U/hqdefault.jpg",
-              "views": 755,
+              "views": 756,
               "likes": 11
             }
           ],
@@ -4542,7 +4542,7 @@
       "shorts_count": 13,
       "mega_count": 0,
       "total_releases": 26,
-      "channel_views": 4291,
+      "channel_views": 4290,
       "subscribers": 5,
       "hero_video": {
         "id": "-03qOXb-ENk",
@@ -4917,7 +4917,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/H_4jUN374Ao",
             "thumb": "https://i.ytimg.com/vi/H_4jUN374Ao/hqdefault.jpg",
-            "views": 44,
+            "views": 46,
             "likes": 0
           }
         ],
@@ -4941,7 +4941,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/H_4jUN374Ao",
               "thumb": "https://i.ytimg.com/vi/H_4jUN374Ao/hqdefault.jpg",
-              "views": 44,
+              "views": 46,
               "likes": 0
             }
           ],
@@ -5709,7 +5709,7 @@
       "cadence_en": "Tue / Thu / Sat · 07:15 CT (21:15 CST / 20:15 CDT HKT)",
       "cadence_zh": "每週二 / 四 / 六 · 21:15/20:15 HKT (07:15 CT)",
       "total_releases": 26,
-      "channel_views": 4291,
+      "channel_views": 4290,
       "subscribers": 5,
       "top_video": {
         "id": "NTryfNxmB6A",
@@ -6067,8 +6067,8 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/0ZB0zKfSD4c",
           "thumb": "https://i.ytimg.com/vi/0ZB0zKfSD4c/hqdefault.jpg",
-          "views": 246,
-          "likes": 1
+          "views": 265,
+          "likes": 3
         }
       ],
       "views": 0,
@@ -6089,7 +6089,7 @@
       "thumb": "https://i.ytimg.com/vi/-JA9eQp5wVM/maxresdefault.jpg",
       "thumb_fallback": "https://i.ytimg.com/vi/-JA9eQp5wVM/hqdefault.jpg",
       "date": "2026-12-20",
-      "duration": "",
+      "duration": "12:15",
       "badge": "4K Deep Dive",
       "shorts": [
         {
@@ -6157,11 +6157,11 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/5k4fNX-DkuA",
           "thumb": "https://i.ytimg.com/vi/5k4fNX-DkuA/hqdefault.jpg",
-          "views": 0,
+          "views": 10,
           "likes": 0
         }
       ],
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "channel_slug": "biz_autopsy_zh",
       "channel_handle": "@BizAutopsy4K",
@@ -6217,7 +6217,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/wEeYE00dXM4",
           "thumb": "https://i.ytimg.com/vi/wEeYE00dXM4/hqdefault.jpg",
-          "views": 318,
+          "views": 330,
           "likes": 3
         }
       ],
@@ -6277,7 +6277,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/AwiP1MN-n8A",
           "thumb": "https://i.ytimg.com/vi/AwiP1MN-n8A/hqdefault.jpg",
-          "views": 5,
+          "views": 6,
           "likes": 0
         }
       ],
@@ -6337,7 +6337,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/H_4jUN374Ao",
           "thumb": "https://i.ytimg.com/vi/H_4jUN374Ao/hqdefault.jpg",
-          "views": 44,
+          "views": 46,
           "likes": 0
         }
       ],
@@ -6563,11 +6563,11 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/qYhcHj61y7g",
           "thumb": "https://i.ytimg.com/vi/qYhcHj61y7g/hqdefault.jpg",
-          "views": 390,
+          "views": 392,
           "likes": 2
         }
       ],
-      "views": 60,
+      "views": 58,
       "likes": 1,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6593,11 +6593,11 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/UmF70wMmF0w",
           "thumb": "https://i.ytimg.com/vi/UmF70wMmF0w/hqdefault.jpg",
-          "views": 167,
+          "views": 168,
           "likes": 3
         }
       ],
-      "views": 93,
+      "views": 94,
       "likes": 0,
       "channel_slug": "cyber_orbit",
       "channel_handle": "@CyberAndOrbit",
@@ -6805,8 +6805,8 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/0ZB0zKfSD4c",
           "thumb": "https://i.ytimg.com/vi/0ZB0zKfSD4c/hqdefault.jpg",
-          "views": 246,
-          "likes": 1
+          "views": 265,
+          "likes": 3
         }
       ],
       "views": 0,
@@ -6835,7 +6835,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/wEeYE00dXM4",
           "thumb": "https://i.ytimg.com/vi/wEeYE00dXM4/hqdefault.jpg",
-          "views": 318,
+          "views": 330,
           "likes": 3
         }
       ],
@@ -7458,7 +7458,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/5k4fNX-DkuA",
       "thumb": "https://i.ytimg.com/vi/5k4fNX-DkuA/hqdefault.jpg",
-      "views": 0,
+      "views": 10,
       "likes": 0,
       "parent_title": "賣貨只賺零頭？亞馬遜靠18%雲端撐起57%利潤與686億廣告帳本",
       "date": "2026-12-20",
@@ -7490,8 +7490,8 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/0ZB0zKfSD4c",
       "thumb": "https://i.ytimg.com/vi/0ZB0zKfSD4c/hqdefault.jpg",
-      "views": 246,
-      "likes": 1,
+      "views": 265,
+      "likes": 3,
       "parent_title": "戲腔一開頭皮發麻🔥 國風戲腔×古詩1小時BGM｜《春江花月夜》",
       "date": "2026-12-20",
       "channel_handle": "@StarIsleMusic4K",
@@ -7522,7 +7522,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/AwiP1MN-n8A",
       "thumb": "https://i.ytimg.com/vi/AwiP1MN-n8A/hqdefault.jpg",
-      "views": 5,
+      "views": 6,
       "likes": 0,
       "parent_title": "KV Cache Quantization Explained: How FP8 Cuts Local VRAM?",
       "date": "2026-12-19",
@@ -7538,7 +7538,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/wEeYE00dXM4",
       "thumb": "https://i.ytimg.com/vi/wEeYE00dXM4/hqdefault.jpg",
-      "views": 318,
+      "views": 330,
       "likes": 3,
       "parent_title": "前奏一響回到90年代香港雨夜🌧️ 港風粵語1小時BGM｜《銅鑼灣雨》",
       "date": "2026-12-19",
@@ -7570,7 +7570,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/H_4jUN374Ao",
       "thumb": "https://i.ytimg.com/vi/H_4jUN374Ao/hqdefault.jpg",
-      "views": 44,
+      "views": 46,
       "likes": 0,
       "parent_title": "聯航232號全液壓斷裂怎麼轉彎？機組純靠油門迫降蘇城實錄",
       "date": "2026-12-19",
