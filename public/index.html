@@ -43,8 +43,8 @@
         <a href="#popular" data-i18n="nav_popular">Most Popular</a>
         <a href="#channels" data-i18n="nav_channels">Channels</a>
         <a href="#screening" data-i18n="nav_screening">4K Screening Room</a>
-        <a href="#schedule" data-i18n="nav_schedule">Release Schedule</a>
-        <a href="#craft" data-i18n="nav_craft">Studio Standard</a>
+        <a href="#tools">Free Tools</a>
+        <a href="#sponsors">Sponsors &amp; Media Kit</a>
       </nav>
       <div class="nav-actions">
         <button class="lang-toggle" id="lang-toggle" type="button" aria-label="Switch Language">中文 / EN</button>
@@ -186,6 +186,182 @@
       </div>
     </section>
 
+    <!-- FREE INTERACTIVE CALCULATORS & VIEWER RESOURCE HUB -->
+    <section class="section" id="tools">
+      <div class="container">
+        <div class="section-hdr">
+          <div>
+            <span class="section-tag">🛠️ FREE INTERACTIVE CALCULATORS &amp; SHEETS</span>
+            <h2>Hands-On Calculators Built for Our 4K Deep Dives</h2>
+            <p class="section-sub">Run the exact retirement, Local AI VRAM, non-US estate tax, TSLA/SpaceX scenario, and clinical biomarker numbers behind our episodes — 100% free in your browser.</p>
+          </div>
+        </div>
+        <div class="tools-grid">
+          <!-- Tool 1: @ClearYieldMath -->
+          <article class="tool-card" id="tool-retirement">
+            <div class="tool-head">
+              <span class="tool-badge">@ClearYieldMath · US Retirement</span>
+              <h3>RMD Age-73, Dividend &amp; Widow’s Tax Trap Calculator</h3>
+              <p>Estimate annual dividend income, IRS Age-73 RMD (26.5 divisor), and single-filer bracket jump.</p>
+            </div>
+            <div class="tool-form">
+              <label>Portfolio Value (USD)<input type="number" id="ret-portfolio" value="750000" min="10000" step="25000" /></label>
+              <label>Portfolio Yield (%)<input type="number" id="ret-yield" value="4.2" min="0" max="20" step="0.1" /></label>
+              <label>Est. Marginal Tax Rate (%)<input type="number" id="ret-tax" value="22" min="0" max="50" step="1" /></label>
+            </div>
+            <div class="tool-output" id="ret-output" aria-live="polite"></div>
+            <div class="tool-actions">
+              <a class="btn btn-ghost btn-sm" href="mailto:dsaieee0@gmail.com?subject=Free%20ClearYieldMath%20Retirement%20Sheet%20Request&amp;body=Hi%20Orbital%204K%20Team%2C%0A%0APlease%20send%20me%20the%20free%20ClearYieldMath%20Retirement%20%26%20RMD%20Google%20Sheet%20and%20new%20math%20updates.">📩 Get Free Google Sheet &amp; Updates</a>
+            </div>
+          </article>
+
+          <!-- Tool 2: @LocalStackAI -->
+          <article class="tool-card" id="tool-localai">
+            <div class="tool-head">
+              <span class="tool-badge">@LocalStackAI · Self-Hosted AI</span>
+              <h3>Local LLM VRAM &amp; KV-Cache Estimator</h3>
+              <p>Size exact model weights + context KV-cache to pick between Mac Mini M4, RTX 5090, or Cloud GPU.</p>
+            </div>
+            <div class="tool-form">
+              <label>Model Parameters (B)
+                <select id="ai-params">
+                  <option value="8">8B (Llama / Qwen)</option>
+                  <option value="14">14B</option>
+                  <option value="32" selected>32B (Qwen / DeepSeek)</option>
+                  <option value="70">70B (Llama 3.3)</option>
+                  <option value="120">120B (MoE / Dense)</option>
+                </select>
+              </label>
+              <label>Quantization
+                <select id="ai-quant">
+                  <option value="0.58" selected>Q4_K_M (~4.6 bpw)</option>
+                  <option value="0.82">Q6_K (~6.5 bpw)</option>
+                  <option value="1.05">Q8_0 / FP8 (~8.4 bpw)</option>
+                  <option value="2.05">FP16 / BF16 (16 bpw)</option>
+                </select>
+              </label>
+              <label>Context Window
+                <select id="ai-ctx">
+                  <option value="8">8K tokens</option>
+                  <option value="32" selected>32K tokens</option>
+                  <option value="64">64K tokens</option>
+                  <option value="128">128K tokens</option>
+                </select>
+              </label>
+            </div>
+            <div class="tool-output" id="ai-output" aria-live="polite"></div>
+            <div class="tool-actions">
+              <a class="btn btn-ghost btn-sm" href="mailto:dsaieee0@gmail.com?subject=LocalStackAI%20Docker%20Blueprint%20Request&amp;body=Hi%20LocalStackAI%20Team%2C%0A%0APlease%20send%20me%20the%20free%20Local%20AI%20Docker%20Compose%20%26%20Benchmark%20Blueprints.">📩 Request Free Docker Stack Blueprint</a>
+            </div>
+          </article>
+
+          <!-- Tool 3: @SiliconAlpha4K & @BizAutopsy4K -->
+          <article class="tool-card" id="tool-tax706na">
+            <div class="tool-head">
+              <span class="tool-badge">@SiliconAlpha4K · @BizAutopsy4K</span>
+              <h3>Non-US IRS 706-NA Estate Tax vs. Irish UCITS ETF</h3>
+              <p>非美籍投資人美股 6 萬免稅額 40% 遺產稅風險與 15% vs 30% 股息稅差額試算。</p>
+            </div>
+            <div class="tool-form">
+              <label>US-Domiciled Stock/ETF Holdings (USD)<input type="number" id="tax-holdings" value="300000" min="10000" step="25000" /></label>
+              <label>Annual Dividend Yield (%)<input type="number" id="tax-yield" value="2.5" min="0" max="15" step="0.1" /></label>
+            </div>
+            <div class="tool-output" id="tax-output" aria-live="polite"></div>
+            <div class="tool-actions">
+              <a class="btn btn-ghost btn-sm" href="mailto:dsaieee0@gmail.com?subject=SiliconAlpha4K%20IRS%20706-NA%20%26%20Irish%20ETF%20Checklist&amp;body=Hi%20SiliconAlpha4K%20Team%2C%0A%0APlease%20send%20me%20the%20free%20US%20vs%20Irish%20UCITS%20ETF%20comparison%20sheet.">📩 索取免費愛爾蘭 ETF 對照試算表</a>
+            </div>
+          </article>
+
+          <!-- Tool 4: @CyberAndOrbit -->
+          <article class="tool-card" id="tool-catalyst">
+            <div class="tool-head">
+              <span class="tool-badge">@CyberAndOrbit · TSLA &amp; SpaceX</span>
+              <h3>TSLA / SpaceX 2030 Valuation Scenario Model</h3>
+              <p>Test bull, base, and bear multi-year compounding scenarios across Robotaxi, Megapack, and Starlink.</p>
+            </div>
+            <div class="tool-form">
+              <label>Starting Position Value (USD)<input type="number" id="cat-start" value="25000" min="1000" step="5000" /></label>
+              <label>Horizon (Years)<input type="number" id="cat-years" value="5" min="1" max="15" step="1" /></label>
+              <label>Annual Growth Scenario (%)<input type="number" id="cat-cagr" value="22" min="-20" max="80" step="1" /></label>
+            </div>
+            <div class="tool-output" id="cat-output" aria-live="polite"></div>
+            <div class="tool-actions">
+              <a class="btn btn-ghost btn-sm" href="mailto:dsaieee0@gmail.com?subject=Cyber%20%26%20Orbit%20Weekly%20Catalyst%20Brief&amp;body=Hi%20Cyber%20%26%20Orbit%20Team%2C%0A%0APlease%20add%20me%20to%20the%20free%20Weekly%20TSLA%20%26%20SpaceX%20Catalyst%20Brief.">📩 Join Free Weekly Catalyst Brief</a>
+            </div>
+          </article>
+
+          <!-- Tool 5: @ClearSpanLongevity -->
+          <article class="tool-card" id="tool-biomarker">
+            <div class="tool-head">
+              <span class="tool-badge">@ClearSpanLongevity · Educational Only</span>
+              <h3>Peer-Reviewed Biomarker Reference Check</h3>
+              <p>Educational reference ranges cited in clinical literature (ApoB, Lp(a), CAC, Ferritin) — not medical advice.</p>
+            </div>
+            <div class="tool-form">
+              <label>ApoB (mg/dL)<input type="number" id="bio-apob" value="95" min="20" max="300" step="1" /></label>
+              <label>Coronary Calcium (CAC Score)<input type="number" id="bio-cac" value="0" min="0" max="2000" step="10" /></label>
+              <label>Serum Ferritin (ng/mL)<input type="number" id="bio-ferritin" value="140" min="5" max="1000" step="5" /></label>
+            </div>
+            <div class="tool-output" id="bio-output" aria-live="polite"></div>
+            <p class="tool-disclaimer">Educational study summary only — always consult a licensed physician for clinical interpretation.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPONSORS & MEDIA KIT -->
+    <section class="section section-alt" id="sponsors">
+      <div class="container">
+        <div class="section-hdr">
+          <div>
+            <span class="section-tag">📩 SPONSORSHIPS &amp; MEDIA KIT</span>
+            <h2>Partner With the Orbital 4K Network</h2>
+            <p class="section-sub">Reach high-intent Tier-1 US finance, self-hosted AI developer, living-room Smart-TV sci-fi cinema, and global Chinese business/music audiences across 14 True 4K YouTube channels.</p>
+          </div>
+          <div class="sponsor-cta-group">
+            <a class="btn btn-primary btn-lg" id="mk-mailto" href="mailto:dsaieee0@gmail.com?subject=Sponsorship%20%26%20Media%20Kit%20Inquiry%20-%20Orbital%204K%20Network">📩 Contact dsaieee0@gmail.com</a>
+            <button class="btn btn-ghost btn-lg" id="mk-copy-email" type="button" data-email="dsaieee0@gmail.com">📋 Copy Email</button>
+          </div>
+        </div>
+
+        <div class="mk-stats-grid" id="mk-stats-grid">
+          <div class="mk-stat"><strong>14 Active</strong><span>True 4K YouTube Channels</span></div>
+          <div class="mk-stat"><strong>94%–100% US</strong><span>Tier-1 Watch Time on EN Finance, AI &amp; Sci-Fi</span></div>
+          <div class="mk-stat"><strong>85% Smart TV</strong><span>Living-Room Lean-Back Sessions (@CyberOrbitCinema)</span></div>
+          <div class="mk-stat"><strong>38%–47% Desktop</strong><span>High-Intent Link Clickers (AI &amp; Retirement)</span></div>
+        </div>
+
+        <div class="mk-packages-grid">
+          <div class="mk-pkg">
+            <span class="tool-badge">HIGH-INTENT B2B / FINTECH</span>
+            <h3>60s Dedicated Mid-Roll Integration</h3>
+            <p>Native analytical read inside 10–22 min 4K deep dives on <strong>@CyberAndOrbit</strong>, <strong>@LocalStackAI</strong>, <strong>@ClearYieldMath</strong>, or <strong>@BizAutopsy4K</strong>, plus pinned comment &amp; tracked link.</p>
+          </div>
+          <div class="mk-pkg">
+            <span class="tool-badge">TOOL &amp; LEAD-MAGNET CO-SPONSOR</span>
+            <h3>Interactive Calculator + Video Bundle</h3>
+            <p>Sponsor one of our evergreen interactive calculators above alongside matched YouTube episodes for continuous high-intent clicks.</p>
+          </div>
+          <div class="mk-pkg">
+            <span class="tool-badge">LIVING-ROOM SMART TV</span>
+            <h3>4K Cinema Title-Card Presentation</h3>
+            <p>Brand presentation at the opening of 30–120 min 4K Sci-Fi features &amp; 2-hour Smart-TV Anthologies on <strong>@CyberOrbitCinema</strong> (45%+ APV).</p>
+          </div>
+          <div class="mk-pkg">
+            <span class="tool-badge">MULTI-CHANNEL NETWORK</span>
+            <h3>Cross-Channel Campaign &amp; BGM Licensing</h3>
+            <p>Custom packages spanning English &amp; Traditional Chinese channels or commercial licensing of original 4K Cantopop &amp; Guofeng catalog (<strong>@StarIsleMusic4K</strong>).</p>
+          </div>
+        </div>
+
+        <div class="mk-partners-wrap" id="mk-partners-wrap" hidden>
+          <h3>Recommended Partner Tools &amp; Resources</h3>
+          <div class="mk-partners-grid" id="mk-partners-grid"></div>
+          <p class="tool-disclaimer" id="mk-ftc-note"></p>
+        </div>
+      </div>
+    </section>
+
     <!-- FINAL CONVERSION BANNER -->
     <section class="section" id="join-cta">
       <div class="container">
@@ -212,6 +388,7 @@
       </div>
       <div class="footer-meta">
         <span id="footer-updated"></span>
+        <a href="#sponsors">Sponsors: dsaieee0@gmail.com</a>
         <a href="https://dsaieee.com/" target="_blank" rel="noopener noreferrer">dsaieee.com ↗</a>
         <a href="#top" data-i18n="back_top">Back to top ↑</a>
       </div>
@@ -263,5 +440,6 @@
   </div>
 
   <script src="./app.js" defer></script>
+  <script src="./monetization.js" defer></script>
 </body>
 </html>

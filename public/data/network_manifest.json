@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T19:00:53Z",
+  "generated_at": "2026-12-21T20:00:54Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -7,6 +7,14 @@
     "tagline_zh": "免費暢看獨立 4K 電影、華爾街財經算帳、前沿科技、深度科學懸案與原創華語音樂。",
     "domain": "https://4k.dsaieee.com",
     "hero_featured_channel": "scifi_cinema"
+  },
+  "monetization": {
+    "media_kit_email": "dsaieee0@gmail.com",
+    "media_kit_url": "https://4k.dsaieee.com/#sponsors",
+    "tools_hub_url": "https://4k.dsaieee.com/#tools",
+    "ftc_disclosure_en": "Disclosure: Some partner links above may be affiliate links that support the channel at no extra cost to you.",
+    "ftc_disclosure_zh_hant": "揭露聲明：上方部分合作連結可能為聯盟推廣連結，透過連結註冊可支持本頻道創作，不會增加您的任何費用。",
+    "active_partner_links": []
   },
   "stats": {
     "active_channels": 14,
@@ -206,7 +214,7 @@
               "likes": 0
             }
           ],
-          "views": 320,
+          "views": 321,
           "likes": 1
         },
         {
@@ -624,7 +632,7 @@
               "likes": 0
             }
           ],
-          "views": 17,
+          "views": 18,
           "likes": 0
         },
         {
@@ -663,7 +671,7 @@
               "likes": 0
             }
           ],
-          "views": 27,
+          "views": 28,
           "likes": 0
         },
         {
@@ -1153,7 +1161,7 @@
             "url": "https://youtube.com/shorts/UH5agJxo-64",
             "thumb": "https://i.ytimg.com/vi/UH5agJxo-64/hqdefault.jpg",
             "views": 40,
-            "likes": 0
+            "likes": 2
           }
         ],
         "views": 1,
@@ -1177,7 +1185,7 @@
               "url": "https://youtube.com/shorts/UH5agJxo-64",
               "thumb": "https://i.ytimg.com/vi/UH5agJxo-64/hqdefault.jpg",
               "views": 40,
-              "likes": 0
+              "likes": 2
             }
           ],
           "views": 1,
@@ -2507,7 +2515,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/NyWChUg23ds",
               "thumb": "https://i.ytimg.com/vi/NyWChUg23ds/hqdefault.jpg",
-              "views": 76,
+              "views": 75,
               "likes": 1
             }
           ],
@@ -2887,7 +2895,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/Y9F8QE1y-tc",
               "thumb": "https://i.ytimg.com/vi/Y9F8QE1y-tc/hqdefault.jpg",
-              "views": 31,
+              "views": 32,
               "likes": 1
             }
           ],
@@ -3225,7 +3233,7 @@
               "likes": 1
             }
           ],
-          "views": 30,
+          "views": 33,
           "likes": 0
         },
         {
@@ -4019,11 +4027,11 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/6FaQmKNoQaM",
             "thumb": "https://i.ytimg.com/vi/6FaQmKNoQaM/hqdefault.jpg",
-            "views": 315,
-            "likes": 2
+            "views": 329,
+            "likes": 3
           }
         ],
-        "views": 28,
+        "views": 30,
         "likes": 0
       },
       "videos": [
@@ -4043,11 +4051,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/6FaQmKNoQaM",
               "thumb": "https://i.ytimg.com/vi/6FaQmKNoQaM/hqdefault.jpg",
-              "views": 315,
-              "likes": 2
+              "views": 329,
+              "likes": 3
             }
           ],
-          "views": 28,
+          "views": 30,
           "likes": 0
         },
         {
@@ -4066,11 +4074,11 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/0ZB0zKfSD4c",
               "thumb": "https://i.ytimg.com/vi/0ZB0zKfSD4c/hqdefault.jpg",
-              "views": 436,
+              "views": 450,
               "likes": 2
             }
           ],
-          "views": 50,
+          "views": 54,
           "likes": 1
         },
         {
@@ -6012,7 +6020,7 @@
           "likes": 0
         }
       ],
-      "views": 320,
+      "views": 321,
       "likes": 1,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -6213,7 +6221,7 @@
           "url": "https://youtube.com/shorts/UH5agJxo-64",
           "thumb": "https://i.ytimg.com/vi/UH5agJxo-64/hqdefault.jpg",
           "views": 40,
-          "likes": 0
+          "likes": 2
         }
       ],
       "views": 1,
@@ -6302,11 +6310,11 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/6FaQmKNoQaM",
           "thumb": "https://i.ytimg.com/vi/6FaQmKNoQaM/hqdefault.jpg",
-          "views": 315,
-          "likes": 2
+          "views": 329,
+          "likes": 3
         }
       ],
-      "views": 28,
+      "views": 30,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6392,11 +6400,11 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/0ZB0zKfSD4c",
           "thumb": "https://i.ytimg.com/vi/0ZB0zKfSD4c/hqdefault.jpg",
-          "views": 436,
+          "views": 450,
           "likes": 2
         }
       ],
-      "views": 50,
+      "views": 54,
       "likes": 1,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6920,11 +6928,11 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/0ZB0zKfSD4c",
           "thumb": "https://i.ytimg.com/vi/0ZB0zKfSD4c/hqdefault.jpg",
-          "views": 436,
+          "views": 450,
           "likes": 2
         }
       ],
-      "views": 50,
+      "views": 54,
       "likes": 1,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -7558,7 +7566,7 @@
       "url": "https://youtube.com/shorts/UH5agJxo-64",
       "thumb": "https://i.ytimg.com/vi/UH5agJxo-64/hqdefault.jpg",
       "views": 40,
-      "likes": 0,
+      "likes": 2,
       "parent_title": "NHTSA Probes 3.2M Teslas: Can 6M-Mile FSD Data Hold?",
       "date": "2026-12-21",
       "channel_handle": "@CyberAndOrbit",
@@ -7605,8 +7613,8 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/6FaQmKNoQaM",
       "thumb": "https://i.ytimg.com/vi/6FaQmKNoQaM/hqdefault.jpg",
-      "views": 315,
-      "likes": 2,
+      "views": 329,
+      "likes": 3,
       "parent_title": "煙嗓一開燃爆全場！萬騎狂飆怒射天狼《江城子》｜沈墨 Shen Mo",
       "date": "2026-12-21",
       "channel_handle": "@StarIsleMusic4K",
@@ -7717,7 +7725,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/0ZB0zKfSD4c",
       "thumb": "https://i.ytimg.com/vi/0ZB0zKfSD4c/hqdefault.jpg",
-      "views": 436,
+      "views": 450,
       "likes": 2,
       "parent_title": "戲腔一開頭皮發麻🔥 國風戲腔×古詩1小時BGM｜《春江花月夜》",
       "date": "2026-12-20",
