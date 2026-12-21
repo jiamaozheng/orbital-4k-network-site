@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T14:42:40Z",
+  "generated_at": "2026-12-21T14:45:51Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 276,
-    "shorts": 332,
+    "long_videos": 277,
+    "shorts": 333,
     "mega_movies_and_mixes": 21,
-    "total_public_releases": 608,
+    "total_public_releases": 610,
     "universes": 5,
     "languages": [
       "English",
@@ -167,7 +167,7 @@
               "likes": 0
             }
           ],
-          "views": 158,
+          "views": 161,
           "likes": 1
         },
         {
@@ -604,7 +604,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/JrNibrQk2cg",
               "thumb": "https://i.ytimg.com/vi/JrNibrQk2cg/hqdefault.jpg",
-              "views": 43,
+              "views": 44,
               "likes": 2
             },
             {
@@ -1203,7 +1203,7 @@
               "likes": 0
             }
           ],
-          "views": 418,
+          "views": 450,
           "likes": 2
         },
         {
@@ -4019,7 +4019,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/6FaQmKNoQaM",
             "thumb": "https://i.ytimg.com/vi/6FaQmKNoQaM/hqdefault.jpg",
-            "views": 229,
+            "views": 221,
             "likes": 2
           }
         ],
@@ -4043,7 +4043,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/6FaQmKNoQaM",
               "thumb": "https://i.ytimg.com/vi/6FaQmKNoQaM/hqdefault.jpg",
-              "views": 229,
+              "views": 221,
               "likes": 2
             }
           ],
@@ -4066,11 +4066,11 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/0ZB0zKfSD4c",
               "thumb": "https://i.ytimg.com/vi/0ZB0zKfSD4c/hqdefault.jpg",
-              "views": 429,
+              "views": 430,
               "likes": 2
             }
           ],
-          "views": 43,
+          "views": 42,
           "likes": 1
         },
         {
@@ -4507,7 +4507,7 @@
               "likes": 1
             }
           ],
-          "views": 10,
+          "views": 9,
           "likes": 0
         },
         {
@@ -5033,7 +5033,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/H_4jUN374Ao",
               "thumb": "https://i.ytimg.com/vi/H_4jUN374Ao/hqdefault.jpg",
-              "views": 55,
+              "views": 54,
               "likes": 0
             }
           ],
@@ -5321,36 +5321,59 @@
         "Science Anomalies",
         "Forensics"
       ],
-      "long_count": 5,
-      "shorts_count": 5,
+      "long_count": 6,
+      "shorts_count": 6,
       "mega_count": 0,
-      "total_releases": 10,
-      "channel_views": 243,
+      "total_releases": 12,
+      "channel_views": 245,
       "subscribers": 1,
       "hero_video": {
-        "id": "0ykQ7sZi22Q",
-        "title": "2003 Northeast Blackout: How One Alarm Race Blinded the Grid?",
+        "id": "wrD6ifMTXUA",
+        "title": "37 Seconds Into Launch: The 16-Bit Bug That Doomed Ariane 5",
         "kind": "long",
-        "url": "https://youtu.be/0ykQ7sZi22Q",
-        "thumb": "https://i.ytimg.com/vi/0ykQ7sZi22Q/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/0ykQ7sZi22Q/hqdefault.jpg",
-        "date": "2026-12-19",
-        "duration": "10:22",
+        "url": "https://youtu.be/wrD6ifMTXUA",
+        "thumb": "https://i.ytimg.com/vi/wrD6ifMTXUA/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/wrD6ifMTXUA/hqdefault.jpg",
+        "date": "2026-12-21",
+        "duration": "",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "VtZ5bMItFMI",
+            "id": "cPEi1-RQH4g",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/VtZ5bMItFMI",
-            "thumb": "https://i.ytimg.com/vi/VtZ5bMItFMI/hqdefault.jpg",
+            "url": "https://youtube.com/shorts/cPEi1-RQH4g",
+            "thumb": "https://i.ytimg.com/vi/cPEi1-RQH4g/hqdefault.jpg",
             "views": 0,
             "likes": 0
           }
         ],
-        "views": 3,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "wrD6ifMTXUA",
+          "title": "37 Seconds Into Launch: The 16-Bit Bug That Doomed Ariane 5",
+          "kind": "long",
+          "url": "https://youtu.be/wrD6ifMTXUA",
+          "thumb": "https://i.ytimg.com/vi/wrD6ifMTXUA/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/wrD6ifMTXUA/hqdefault.jpg",
+          "date": "2026-12-21",
+          "duration": "",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "cPEi1-RQH4g",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/cPEi1-RQH4g",
+              "thumb": "https://i.ytimg.com/vi/cPEi1-RQH4g/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "0ykQ7sZi22Q",
           "title": "2003 Northeast Blackout: How One Alarm Race Blinded the Grid?",
@@ -6279,7 +6302,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/6FaQmKNoQaM",
           "thumb": "https://i.ytimg.com/vi/6FaQmKNoQaM/hqdefault.jpg",
-          "views": 229,
+          "views": 221,
           "likes": 2
         }
       ],
@@ -6324,6 +6347,36 @@
       "language": "ZH"
     },
     {
+      "id": "wrD6ifMTXUA",
+      "title": "37 Seconds Into Launch: The 16-Bit Bug That Doomed Ariane 5",
+      "kind": "long",
+      "url": "https://youtu.be/wrD6ifMTXUA",
+      "thumb": "https://i.ytimg.com/vi/wrD6ifMTXUA/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/wrD6ifMTXUA/hqdefault.jpg",
+      "date": "2026-12-21",
+      "duration": "",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "cPEi1-RQH4g",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/cPEi1-RQH4g",
+          "thumb": "https://i.ytimg.com/vi/cPEi1-RQH4g/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "signal_zero",
+      "channel_handle": "@SignalZero4K",
+      "channel_name": "Signal Zero 4K",
+      "channel_url": "https://www.youtube.com/@SignalZero4K",
+      "channel_accent": "#f59e0b",
+      "universe": "science",
+      "language": "EN"
+    },
+    {
       "id": "Sol6SaWaiwM",
       "title": "戲腔一開頭皮發麻🔥 國風戲腔×古詩1小時BGM｜《春江花月夜》",
       "kind": "mega",
@@ -6339,11 +6392,11 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/0ZB0zKfSD4c",
           "thumb": "https://i.ytimg.com/vi/0ZB0zKfSD4c/hqdefault.jpg",
-          "views": 429,
+          "views": 430,
           "likes": 2
         }
       ],
-      "views": 43,
+      "views": 42,
       "likes": 1,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6523,7 +6576,7 @@
           "likes": 0
         }
       ],
-      "views": 418,
+      "views": 450,
       "likes": 2,
       "channel_slug": "cyber_orbit",
       "channel_handle": "@CyberAndOrbit",
@@ -6609,7 +6662,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/H_4jUN374Ao",
           "thumb": "https://i.ytimg.com/vi/H_4jUN374Ao/hqdefault.jpg",
-          "views": 55,
+          "views": 54,
           "likes": 0
         }
       ],
@@ -6848,36 +6901,6 @@
       "channel_accent": "#38bdf8",
       "universe": "tech",
       "language": "EN"
-    },
-    {
-      "id": "mMNkUerbXSk",
-      "title": "Local Vision Agents With Playwright MCP: Real Speed & Token Cost",
-      "kind": "long",
-      "url": "https://youtu.be/mMNkUerbXSk",
-      "thumb": "https://i.ytimg.com/vi/mMNkUerbXSk/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/mMNkUerbXSk/hqdefault.jpg",
-      "date": "2026-12-17",
-      "duration": "10:23",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "9Z4uH6KgNWY",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/9Z4uH6KgNWY",
-          "thumb": "https://i.ytimg.com/vi/9Z4uH6KgNWY/hqdefault.jpg",
-          "views": 27,
-          "likes": 1
-        }
-      ],
-      "views": 3,
-      "likes": 0,
-      "channel_slug": "localstack_ai",
-      "channel_handle": "@LocalStackAI",
-      "channel_name": "LocalStack AI",
-      "channel_url": "https://www.youtube.com/@LocalStackAI",
-      "channel_accent": "#6366f1",
-      "universe": "tech",
-      "language": "EN"
     }
   ],
   "featured_megas": [
@@ -6897,11 +6920,11 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/0ZB0zKfSD4c",
           "thumb": "https://i.ytimg.com/vi/0ZB0zKfSD4c/hqdefault.jpg",
-          "views": 429,
+          "views": 430,
           "likes": 2
         }
       ],
-      "views": 43,
+      "views": 42,
       "likes": 1,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -7111,7 +7134,7 @@
           "likes": 0
         }
       ],
-      "views": 158,
+      "views": 161,
       "likes": 1,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -7141,7 +7164,7 @@
           "likes": 1
         }
       ],
-      "views": 10,
+      "views": 9,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -7582,7 +7605,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/6FaQmKNoQaM",
       "thumb": "https://i.ytimg.com/vi/6FaQmKNoQaM/hqdefault.jpg",
-      "views": 229,
+      "views": 221,
       "likes": 2,
       "parent_title": "煙嗓一開燃爆全場！萬騎狂飆怒射天狼《江城子》｜沈墨 Shen Mo",
       "date": "2026-12-21",
@@ -7608,6 +7631,22 @@
       "channel_accent": "#64748b",
       "universe": "science",
       "language": "ZH"
+    },
+    {
+      "id": "cPEi1-RQH4g",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/cPEi1-RQH4g",
+      "thumb": "https://i.ytimg.com/vi/cPEi1-RQH4g/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "37 Seconds Into Launch: The 16-Bit Bug That Doomed Ariane 5",
+      "date": "2026-12-21",
+      "channel_handle": "@SignalZero4K",
+      "channel_name": "Signal Zero 4K",
+      "channel_url": "https://www.youtube.com/@SignalZero4K",
+      "channel_accent": "#f59e0b",
+      "universe": "science",
+      "language": "EN"
     },
     {
       "id": "wLcMSZaUoq4",
@@ -7678,7 +7717,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/0ZB0zKfSD4c",
       "thumb": "https://i.ytimg.com/vi/0ZB0zKfSD4c/hqdefault.jpg",
-      "views": 429,
+      "views": 430,
       "likes": 2,
       "parent_title": "戲腔一開頭皮發麻🔥 國風戲腔×古詩1小時BGM｜《春江花月夜》",
       "date": "2026-12-20",
@@ -7758,7 +7797,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/H_4jUN374Ao",
       "thumb": "https://i.ytimg.com/vi/H_4jUN374Ao/hqdefault.jpg",
-      "views": 55,
+      "views": 54,
       "likes": 0,
       "parent_title": "聯航232號全液壓斷裂怎麼轉彎？機組純靠油門迫降蘇城實錄",
       "date": "2026-12-19",
@@ -7782,22 +7821,6 @@
       "channel_name": "Signal Zero 4K",
       "channel_url": "https://www.youtube.com/@SignalZero4K",
       "channel_accent": "#f59e0b",
-      "universe": "science",
-      "language": "EN"
-    },
-    {
-      "id": "VSYiUOqOLDQ",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/VSYiUOqOLDQ",
-      "thumb": "https://i.ytimg.com/vi/VSYiUOqOLDQ/hqdefault.jpg",
-      "views": 0,
-      "likes": 0,
-      "parent_title": "Europa's Frozen Horizon: A Quiet Night Above Jupiter",
-      "date": "2026-12-19",
-      "channel_handle": "@QuietCosmos4K",
-      "channel_name": "Quiet Cosmos 4K",
-      "channel_url": "https://www.youtube.com/@QuietCosmos4K",
-      "channel_accent": "#6366f1",
       "universe": "science",
       "language": "EN"
     }
