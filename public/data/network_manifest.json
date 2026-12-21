@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T12:40:38Z",
+  "generated_at": "2026-12-21T12:44:19Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 272,
-    "shorts": 329,
+    "long_videos": 273,
+    "shorts": 330,
     "mega_movies_and_mixes": 21,
-    "total_public_releases": 601,
+    "total_public_releases": 603,
     "universes": 5,
     "languages": [
       "English",
@@ -1152,7 +1152,7 @@
             "label": "Short 1",
             "url": "https://youtube.com/shorts/DdZpMpy6i6Y",
             "thumb": "https://i.ytimg.com/vi/DdZpMpy6i6Y/hqdefault.jpg",
-            "views": 62,
+            "views": 61,
             "likes": 0
           }
         ],
@@ -1176,7 +1176,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/DdZpMpy6i6Y",
               "thumb": "https://i.ytimg.com/vi/DdZpMpy6i6Y/hqdefault.jpg",
-              "views": 62,
+              "views": 61,
               "likes": 0
             }
           ],
@@ -2968,28 +2968,28 @@
         "ETF",
         "長期複利"
       ],
-      "long_count": 9,
-      "shorts_count": 9,
+      "long_count": 10,
+      "shorts_count": 10,
       "mega_count": 0,
-      "total_releases": 18,
+      "total_releases": 20,
       "channel_views": 349,
       "subscribers": 2,
       "hero_video": {
-        "id": "wcyFVNuSOlU",
-        "title": "美股只免6萬美元？IRS 706-NA非美籍遺產稅與愛爾蘭ETF對比",
+        "id": "04mWRc7FOVo",
+        "title": "AMD單季暴衝97%能破輝達壟斷？CUDA護城河與推理成本對決",
         "kind": "long",
-        "url": "https://youtu.be/wcyFVNuSOlU",
-        "thumb": "https://i.ytimg.com/vi/wcyFVNuSOlU/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/wcyFVNuSOlU/hqdefault.jpg",
-        "date": "2026-12-20",
-        "duration": "10:36",
+        "url": "https://youtu.be/04mWRc7FOVo",
+        "thumb": "https://i.ytimg.com/vi/04mWRc7FOVo/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/04mWRc7FOVo/hqdefault.jpg",
+        "date": "2026-12-21",
+        "duration": "",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "NxbyzlOkRTU",
+            "id": "4R3ZenhTPxk",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/NxbyzlOkRTU",
-            "thumb": "https://i.ytimg.com/vi/NxbyzlOkRTU/hqdefault.jpg",
+            "url": "https://youtube.com/shorts/4R3ZenhTPxk",
+            "thumb": "https://i.ytimg.com/vi/4R3ZenhTPxk/hqdefault.jpg",
             "views": 0,
             "likes": 0
           }
@@ -2998,6 +2998,29 @@
         "likes": 0
       },
       "videos": [
+        {
+          "id": "04mWRc7FOVo",
+          "title": "AMD單季暴衝97%能破輝達壟斷？CUDA護城河與推理成本對決",
+          "kind": "long",
+          "url": "https://youtu.be/04mWRc7FOVo",
+          "thumb": "https://i.ytimg.com/vi/04mWRc7FOVo/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/04mWRc7FOVo/hqdefault.jpg",
+          "date": "2026-12-21",
+          "duration": "",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "4R3ZenhTPxk",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/4R3ZenhTPxk",
+              "thumb": "https://i.ytimg.com/vi/4R3ZenhTPxk/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "wcyFVNuSOlU",
           "title": "美股只免6萬美元？IRS 706-NA非美籍遺產稅與愛爾蘭ETF對比",
@@ -3977,7 +4000,7 @@
             "likes": 2
           }
         ],
-        "views": 16,
+        "views": 25,
         "likes": 0
       },
       "videos": [
@@ -4001,7 +4024,7 @@
               "likes": 2
             }
           ],
-          "views": 16,
+          "views": 25,
           "likes": 0
         },
         {
@@ -4020,11 +4043,11 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/0ZB0zKfSD4c",
               "thumb": "https://i.ytimg.com/vi/0ZB0zKfSD4c/hqdefault.jpg",
-              "views": 427,
+              "views": 430,
               "likes": 2
             }
           ],
-          "views": 37,
+          "views": 43,
           "likes": 1
         },
         {
@@ -4047,7 +4070,7 @@
               "likes": 4
             }
           ],
-          "views": 62,
+          "views": 64,
           "likes": 0
         },
         {
@@ -6105,6 +6128,36 @@
       "language": "EN"
     },
     {
+      "id": "04mWRc7FOVo",
+      "title": "AMD單季暴衝97%能破輝達壟斷？CUDA護城河與推理成本對決",
+      "kind": "long",
+      "url": "https://youtu.be/04mWRc7FOVo",
+      "thumb": "https://i.ytimg.com/vi/04mWRc7FOVo/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/04mWRc7FOVo/hqdefault.jpg",
+      "date": "2026-12-21",
+      "duration": "",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "4R3ZenhTPxk",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/4R3ZenhTPxk",
+          "thumb": "https://i.ytimg.com/vi/4R3ZenhTPxk/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "silicon_alpha_zh",
+      "channel_handle": "@SiliconAlpha4K",
+      "channel_name": "矽谷美股算帳 SiliconAlpha 4K",
+      "channel_url": "https://www.youtube.com/@SiliconAlpha4K",
+      "channel_accent": "#22c55e",
+      "universe": "finance",
+      "language": "ZH"
+    },
+    {
       "id": "YLcRo11D_es",
       "title": "煙嗓一開燃爆全場！萬騎狂飆怒射天狼《江城子》｜沈墨 Shen Mo",
       "kind": "long",
@@ -6124,7 +6177,7 @@
           "likes": 2
         }
       ],
-      "views": 16,
+      "views": 25,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6150,11 +6203,11 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/0ZB0zKfSD4c",
           "thumb": "https://i.ytimg.com/vi/0ZB0zKfSD4c/hqdefault.jpg",
-          "views": 427,
+          "views": 430,
           "likes": 2
         }
       ],
-      "views": 37,
+      "views": 43,
       "likes": 1,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6304,7 +6357,7 @@
           "likes": 4
         }
       ],
-      "views": 62,
+      "views": 64,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6330,7 +6383,7 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/DdZpMpy6i6Y",
           "thumb": "https://i.ytimg.com/vi/DdZpMpy6i6Y/hqdefault.jpg",
-          "views": 62,
+          "views": 61,
           "likes": 0
         }
       ],
@@ -6779,36 +6832,6 @@
       "channel_accent": "#06b6d4",
       "universe": "science",
       "language": "ZH"
-    },
-    {
-      "id": "ITiccXsyDK4",
-      "title": "Beneath Saturn's Amber Haze: Drifting Across Titan at Night",
-      "kind": "long",
-      "url": "https://youtu.be/ITiccXsyDK4",
-      "thumb": "https://i.ytimg.com/vi/ITiccXsyDK4/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/ITiccXsyDK4/hqdefault.jpg",
-      "date": "2026-12-17",
-      "duration": "13:24",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "MfPlroY96lM",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/MfPlroY96lM",
-          "thumb": "https://i.ytimg.com/vi/MfPlroY96lM/hqdefault.jpg",
-          "views": 1,
-          "likes": 0
-        }
-      ],
-      "views": 0,
-      "likes": 0,
-      "channel_slug": "quiet_cosmos",
-      "channel_handle": "@QuietCosmos4K",
-      "channel_name": "Quiet Cosmos 4K",
-      "channel_url": "https://www.youtube.com/@QuietCosmos4K",
-      "channel_accent": "#6366f1",
-      "universe": "science",
-      "language": "EN"
     }
   ],
   "featured_megas": [
@@ -6828,11 +6851,11 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/0ZB0zKfSD4c",
           "thumb": "https://i.ytimg.com/vi/0ZB0zKfSD4c/hqdefault.jpg",
-          "views": 427,
+          "views": 430,
           "likes": 2
         }
       ],
-      "views": 37,
+      "views": 43,
       "likes": 1,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6862,7 +6885,7 @@
           "likes": 4
         }
       ],
-      "views": 62,
+      "views": 64,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -7461,6 +7484,22 @@
       "language": "EN"
     },
     {
+      "id": "4R3ZenhTPxk",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/4R3ZenhTPxk",
+      "thumb": "https://i.ytimg.com/vi/4R3ZenhTPxk/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "AMD單季暴衝97%能破輝達壟斷？CUDA護城河與推理成本對決",
+      "date": "2026-12-21",
+      "channel_handle": "@SiliconAlpha4K",
+      "channel_name": "矽谷美股算帳 SiliconAlpha 4K",
+      "channel_url": "https://www.youtube.com/@SiliconAlpha4K",
+      "channel_accent": "#22c55e",
+      "universe": "finance",
+      "language": "ZH"
+    },
+    {
       "id": "6FaQmKNoQaM",
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/6FaQmKNoQaM",
@@ -7545,7 +7584,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/0ZB0zKfSD4c",
       "thumb": "https://i.ytimg.com/vi/0ZB0zKfSD4c/hqdefault.jpg",
-      "views": 427,
+      "views": 430,
       "likes": 2,
       "parent_title": "戲腔一開頭皮發麻🔥 國風戲腔×古詩1小時BGM｜《春江花月夜》",
       "date": "2026-12-20",
@@ -7561,7 +7600,7 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/DdZpMpy6i6Y",
       "thumb": "https://i.ytimg.com/vi/DdZpMpy6i6Y/hqdefault.jpg",
-      "views": 62,
+      "views": 61,
       "likes": 0,
       "parent_title": "TSLA $393 vs SPCX $154: Why Both Surged After Split",
       "date": "2026-12-19",
@@ -7715,22 +7754,6 @@
       "channel_accent": "#c084fc",
       "universe": "cinema",
       "language": "ZH"
-    },
-    {
-      "id": "bjclVI7u2WU",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/bjclVI7u2WU",
-      "thumb": "https://i.ytimg.com/vi/bjclVI7u2WU/hqdefault.jpg",
-      "views": 0,
-      "likes": 0,
-      "parent_title": "$499 Just to Skip a Line? Disney's $11.2B Theme Park Profit Engine",
-      "date": "2026-12-18",
-      "channel_handle": "@MarginAutopsy4K",
-      "channel_name": "Margin Autopsy",
-      "channel_url": "https://www.youtube.com/@MarginAutopsy4K",
-      "channel_accent": "#ef4444",
-      "universe": "finance",
-      "language": "EN"
     }
   ]
 }
