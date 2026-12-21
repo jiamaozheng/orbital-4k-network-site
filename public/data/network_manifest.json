@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T01:37:12Z",
+  "generated_at": "2026-12-21T01:47:33Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 271,
-    "shorts": 327,
+    "long_videos": 272,
+    "shorts": 328,
     "mega_movies_and_mixes": 21,
-    "total_public_releases": 598,
+    "total_public_releases": 600,
     "universes": 5,
     "languages": [
       "English",
@@ -94,36 +94,59 @@
         "Space Combat",
         "Action"
       ],
-      "long_count": 6,
-      "shorts_count": 12,
+      "long_count": 7,
+      "shorts_count": 13,
       "mega_count": 1,
-      "total_releases": 18,
+      "total_releases": 20,
       "channel_views": 2127,
       "subscribers": 4,
       "hero_video": {
-        "id": "C99MBFkuqe0",
-        "title": "Vol.1 Full 121-Min 4K Sci-Fi Anthology",
-        "kind": "mega",
-        "url": "https://youtu.be/C99MBFkuqe0",
-        "thumb": "https://i.ytimg.com/vi/C99MBFkuqe0/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/C99MBFkuqe0/hqdefault.jpg",
-        "date": "2026-12-06",
-        "duration": "121m",
-        "badge": "5-Ep Mega-Movie",
+        "id": "hzz2d53NRf8",
+        "title": "6 Dreadnoughts Race 2 Ships to Neptune's 10km Ancient Gate",
+        "kind": "long",
+        "url": "https://youtu.be/hzz2d53NRf8",
+        "thumb": "https://i.ytimg.com/vi/hzz2d53NRf8/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/hzz2d53NRf8/hqdefault.jpg",
+        "date": "2026-12-21",
+        "duration": "31:14",
+        "badge": "Ep 06 · 4K Feature",
         "shorts": [
           {
-            "id": "OwP1crykDKI",
-            "label": "Mega Short",
-            "url": "https://youtube.com/shorts/OwP1crykDKI",
-            "thumb": "https://i.ytimg.com/vi/OwP1crykDKI/hqdefault.jpg",
-            "views": 31,
+            "id": "X3uzU28-0qY",
+            "label": "Short A",
+            "url": "https://youtube.com/shorts/X3uzU28-0qY",
+            "thumb": "https://i.ytimg.com/vi/X3uzU28-0qY/hqdefault.jpg",
+            "views": 0,
             "likes": 0
           }
         ],
-        "views": 155,
-        "likes": 1
+        "views": 0,
+        "likes": 0
       },
       "videos": [
+        {
+          "id": "hzz2d53NRf8",
+          "title": "6 Dreadnoughts Race 2 Ships to Neptune's 10km Ancient Gate",
+          "kind": "long",
+          "url": "https://youtu.be/hzz2d53NRf8",
+          "thumb": "https://i.ytimg.com/vi/hzz2d53NRf8/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/hzz2d53NRf8/hqdefault.jpg",
+          "date": "2026-12-21",
+          "duration": "31:14",
+          "badge": "Ep 06 · 4K Feature",
+          "shorts": [
+            {
+              "id": "X3uzU28-0qY",
+              "label": "Short A",
+              "url": "https://youtube.com/shorts/X3uzU28-0qY",
+              "thumb": "https://i.ytimg.com/vi/X3uzU28-0qY/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "C99MBFkuqe0",
           "title": "Vol.1 Full 121-Min 4K Sci-Fi Anthology",
@@ -370,7 +393,7 @@
             "label": "Short B",
             "url": "https://youtube.com/shorts/dTb1aSA88sc",
             "thumb": "https://i.ytimg.com/vi/dTb1aSA88sc/hqdefault.jpg",
-            "views": 176,
+            "views": 178,
             "likes": 1
           },
           {
@@ -410,7 +433,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/dTb1aSA88sc",
               "thumb": "https://i.ytimg.com/vi/dTb1aSA88sc/hqdefault.jpg",
-              "views": 176,
+              "views": 178,
               "likes": 1
             },
             {
@@ -1064,7 +1087,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/MP1eefMyFF0",
               "thumb": "https://i.ytimg.com/vi/MP1eefMyFF0/hqdefault.jpg",
-              "views": 43,
+              "views": 44,
               "likes": 2
             },
             {
@@ -1129,7 +1152,7 @@
             "label": "Short 1",
             "url": "https://youtube.com/shorts/DdZpMpy6i6Y",
             "thumb": "https://i.ytimg.com/vi/DdZpMpy6i6Y/hqdefault.jpg",
-            "views": 59,
+            "views": 60,
             "likes": 0
           }
         ],
@@ -1153,7 +1176,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/DdZpMpy6i6Y",
               "thumb": "https://i.ytimg.com/vi/DdZpMpy6i6Y/hqdefault.jpg",
-              "views": 59,
+              "views": 60,
               "likes": 0
             }
           ],
@@ -2462,7 +2485,7 @@
               "url": "https://youtube.com/shorts/NyWChUg23ds",
               "thumb": "https://i.ytimg.com/vi/NyWChUg23ds/hqdefault.jpg",
               "views": 73,
-              "likes": 0
+              "likes": 1
             }
           ],
           "views": 6,
@@ -3232,7 +3255,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/5k4fNX-DkuA",
             "thumb": "https://i.ytimg.com/vi/5k4fNX-DkuA/hqdefault.jpg",
-            "views": 18,
+            "views": 19,
             "likes": 1
           }
         ],
@@ -3256,7 +3279,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/5k4fNX-DkuA",
               "thumb": "https://i.ytimg.com/vi/5k4fNX-DkuA/hqdefault.jpg",
-              "views": 18,
+              "views": 19,
               "likes": 1
             }
           ],
@@ -3979,7 +4002,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/0ZB0zKfSD4c",
               "thumb": "https://i.ytimg.com/vi/0ZB0zKfSD4c/hqdefault.jpg",
-              "views": 401,
+              "views": 411,
               "likes": 2
             }
           ],
@@ -5410,7 +5433,7 @@
             "likes": 0
           }
         ],
-        "views": 0,
+        "views": 1,
         "likes": 0
       },
       "videos": [
@@ -5434,7 +5457,7 @@
               "likes": 0
             }
           ],
-          "views": 0,
+          "views": 1,
           "likes": 0
         },
         {
@@ -5659,7 +5682,7 @@
             "label": "Short B",
             "url": "https://youtube.com/shorts/MP1eefMyFF0",
             "thumb": "https://i.ytimg.com/vi/MP1eefMyFF0/hqdefault.jpg",
-            "views": 43,
+            "views": 44,
             "likes": 2
           },
           {
@@ -6034,6 +6057,36 @@
   ],
   "featured_videos": [
     {
+      "id": "hzz2d53NRf8",
+      "title": "6 Dreadnoughts Race 2 Ships to Neptune's 10km Ancient Gate",
+      "kind": "long",
+      "url": "https://youtu.be/hzz2d53NRf8",
+      "thumb": "https://i.ytimg.com/vi/hzz2d53NRf8/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/hzz2d53NRf8/hqdefault.jpg",
+      "date": "2026-12-21",
+      "duration": "31:14",
+      "badge": "Ep 06 · 4K Feature",
+      "shorts": [
+        {
+          "id": "X3uzU28-0qY",
+          "label": "Short A",
+          "url": "https://youtube.com/shorts/X3uzU28-0qY",
+          "thumb": "https://i.ytimg.com/vi/X3uzU28-0qY/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "scifi_cinema",
+      "channel_handle": "@CyberOrbitCinema",
+      "channel_name": "Cyber & Orbit Cinema",
+      "channel_url": "https://www.youtube.com/@CyberOrbitCinema",
+      "channel_accent": "#a855f7",
+      "universe": "cinema",
+      "language": "EN"
+    },
+    {
       "id": "YLcRo11D_es",
       "title": "煙嗓一開燃爆全場！萬騎狂飆怒射天狼《江城子》｜沈墨 Shen Mo",
       "kind": "long",
@@ -6070,7 +6123,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/0ZB0zKfSD4c",
           "thumb": "https://i.ytimg.com/vi/0ZB0zKfSD4c/hqdefault.jpg",
-          "views": 401,
+          "views": 411,
           "likes": 2
         }
       ],
@@ -6160,7 +6213,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/5k4fNX-DkuA",
           "thumb": "https://i.ytimg.com/vi/5k4fNX-DkuA/hqdefault.jpg",
-          "views": 18,
+          "views": 19,
           "likes": 1
         }
       ],
@@ -6250,7 +6303,7 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/DdZpMpy6i6Y",
           "thumb": "https://i.ytimg.com/vi/DdZpMpy6i6Y/hqdefault.jpg",
-          "views": 59,
+          "views": 60,
           "likes": 0
         }
       ],
@@ -6404,7 +6457,7 @@
           "likes": 0
         }
       ],
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "channel_slug": "quiet_cosmos",
       "channel_handle": "@QuietCosmos4K",
@@ -6438,7 +6491,7 @@
           "label": "Short B",
           "url": "https://youtube.com/shorts/dTb1aSA88sc",
           "thumb": "https://i.ytimg.com/vi/dTb1aSA88sc/hqdefault.jpg",
-          "views": 176,
+          "views": 178,
           "likes": 1
         },
         {
@@ -6729,36 +6782,6 @@
       "channel_accent": "#6366f1",
       "universe": "science",
       "language": "EN"
-    },
-    {
-      "id": "nJIMaIltCQE",
-      "title": "Dividends vs Selling Shares: $750K SCHD & JEPQ Test",
-      "kind": "long",
-      "url": "https://youtu.be/nJIMaIltCQE",
-      "thumb": "https://i.ytimg.com/vi/nJIMaIltCQE/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/nJIMaIltCQE/hqdefault.jpg",
-      "date": "2026-12-16",
-      "duration": "13:06",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "JTBkDE6N1oM",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/JTBkDE6N1oM",
-          "thumb": "https://i.ytimg.com/vi/JTBkDE6N1oM/hqdefault.jpg",
-          "views": 14,
-          "likes": 1
-        }
-      ],
-      "views": 1,
-      "likes": 0,
-      "channel_slug": "clearyield_math",
-      "channel_handle": "@ClearYieldMath",
-      "channel_name": "ClearYield Retirement",
-      "channel_url": "https://www.youtube.com/@ClearYieldMath",
-      "channel_accent": "#10b981",
-      "universe": "finance",
-      "language": "EN"
     }
   ],
   "featured_megas": [
@@ -6778,7 +6801,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/0ZB0zKfSD4c",
           "thumb": "https://i.ytimg.com/vi/0ZB0zKfSD4c/hqdefault.jpg",
-          "views": 401,
+          "views": 411,
           "likes": 2
         }
       ],
@@ -7395,6 +7418,22 @@
   ],
   "featured_shorts": [
     {
+      "id": "X3uzU28-0qY",
+      "label": "Short A",
+      "url": "https://youtube.com/shorts/X3uzU28-0qY",
+      "thumb": "https://i.ytimg.com/vi/X3uzU28-0qY/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "6 Dreadnoughts Race 2 Ships to Neptune's 10km Ancient Gate",
+      "date": "2026-12-21",
+      "channel_handle": "@CyberOrbitCinema",
+      "channel_name": "Cyber & Orbit Cinema",
+      "channel_url": "https://www.youtube.com/@CyberOrbitCinema",
+      "channel_accent": "#a855f7",
+      "universe": "cinema",
+      "language": "EN"
+    },
+    {
       "id": "wLcMSZaUoq4",
       "label": "4K Short",
       "url": "https://youtube.com/shorts/wLcMSZaUoq4",
@@ -7431,7 +7470,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/5k4fNX-DkuA",
       "thumb": "https://i.ytimg.com/vi/5k4fNX-DkuA/hqdefault.jpg",
-      "views": 18,
+      "views": 19,
       "likes": 1,
       "parent_title": "賣貨只賺零頭？亞馬遜靠18%雲端撐起57%利潤與686億廣告帳本",
       "date": "2026-12-20",
@@ -7463,7 +7502,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/0ZB0zKfSD4c",
       "thumb": "https://i.ytimg.com/vi/0ZB0zKfSD4c/hqdefault.jpg",
-      "views": 401,
+      "views": 411,
       "likes": 2,
       "parent_title": "戲腔一開頭皮發麻🔥 國風戲腔×古詩1小時BGM｜《春江花月夜》",
       "date": "2026-12-20",
@@ -7479,7 +7518,7 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/DdZpMpy6i6Y",
       "thumb": "https://i.ytimg.com/vi/DdZpMpy6i6Y/hqdefault.jpg",
-      "views": 59,
+      "views": 60,
       "likes": 0,
       "parent_title": "TSLA $393 vs SPCX $154: Why Both Surged After Split",
       "date": "2026-12-19",
@@ -7607,7 +7646,7 @@
       "label": "Short B",
       "url": "https://youtube.com/shorts/dTb1aSA88sc",
       "thumb": "https://i.ytimg.com/vi/dTb1aSA88sc/hqdefault.jpg",
-      "views": 176,
+      "views": 178,
       "likes": 1,
       "parent_title": "星穹统领嘲笑五印剑修？｜凡尘断剑录【第16集】",
       "date": "2026-12-18",
@@ -7665,22 +7704,6 @@
       "channel_accent": "#10b981",
       "universe": "finance",
       "language": "EN"
-    },
-    {
-      "id": "8nyEz3pSHh4",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/8nyEz3pSHh4",
-      "thumb": "https://i.ytimg.com/vi/8nyEz3pSHh4/hqdefault.jpg",
-      "views": 40,
-      "likes": 0,
-      "parent_title": "一杯4元檸檬水開出全球最多門市？蜜雪冰城6.4萬店與59億利潤的工廠生意",
-      "date": "2026-12-18",
-      "channel_handle": "@BizAutopsy4K",
-      "channel_name": "商業解剖室 BizAutopsy 4K",
-      "channel_url": "https://www.youtube.com/@BizAutopsy4K",
-      "channel_accent": "#f97316",
-      "universe": "finance",
-      "language": "ZH"
     }
   ]
 }
