@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T14:08:46Z",
+  "generated_at": "2026-12-21T14:38:45Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 275,
+    "long_videos": 276,
     "shorts": 332,
     "mega_movies_and_mixes": 21,
-    "total_public_releases": 607,
+    "total_public_releases": 608,
     "universes": 5,
     "languages": [
       "English",
@@ -167,7 +167,7 @@
               "likes": 0
             }
           ],
-          "views": 158,
+          "views": 162,
           "likes": 1
         },
         {
@@ -1130,36 +1130,59 @@
         "Starship",
         "Deep Dive"
       ],
-      "long_count": 58,
+      "long_count": 59,
       "shorts_count": 77,
       "mega_count": 0,
-      "total_releases": 135,
-      "channel_views": 25585,
+      "total_releases": 136,
+      "channel_views": 25802,
       "subscribers": 43,
       "hero_video": {
-        "id": "H7uSbeOxIUM",
-        "title": "TSLA $393 vs SPCX $154: Why Both Surged After Split",
+        "id": "Hv3-g5zyfJU",
+        "title": "NHTSA Probes 3.2M Teslas: Can 6M-Mile FSD Data Hold?",
         "kind": "long",
-        "url": "https://youtu.be/H7uSbeOxIUM",
-        "thumb": "https://i.ytimg.com/vi/H7uSbeOxIUM/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/H7uSbeOxIUM/hqdefault.jpg",
-        "date": "2026-12-19",
-        "duration": "19:17",
-        "badge": "Weekly Stock Deep Dive",
+        "url": "https://youtu.be/Hv3-g5zyfJU",
+        "thumb": "https://i.ytimg.com/vi/Hv3-g5zyfJU/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/Hv3-g5zyfJU/hqdefault.jpg",
+        "date": "2026-12-21",
+        "duration": "14:23",
+        "badge": "4K Deep Briefing",
         "shorts": [
           {
-            "id": "DdZpMpy6i6Y",
+            "id": "UH5agJxo-64",
             "label": "Short 1",
-            "url": "https://youtube.com/shorts/DdZpMpy6i6Y",
-            "thumb": "https://i.ytimg.com/vi/DdZpMpy6i6Y/hqdefault.jpg",
-            "views": 62,
+            "url": "https://youtube.com/shorts/UH5agJxo-64",
+            "thumb": "https://i.ytimg.com/vi/UH5agJxo-64/hqdefault.jpg",
+            "views": 0,
             "likes": 0
           }
         ],
-        "views": 418,
-        "likes": 2
+        "views": 0,
+        "likes": 0
       },
       "videos": [
+        {
+          "id": "Hv3-g5zyfJU",
+          "title": "NHTSA Probes 3.2M Teslas: Can 6M-Mile FSD Data Hold?",
+          "kind": "long",
+          "url": "https://youtu.be/Hv3-g5zyfJU",
+          "thumb": "https://i.ytimg.com/vi/Hv3-g5zyfJU/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/Hv3-g5zyfJU/hqdefault.jpg",
+          "date": "2026-12-21",
+          "duration": "14:23",
+          "badge": "4K Deep Briefing",
+          "shorts": [
+            {
+              "id": "UH5agJxo-64",
+              "label": "Short 1",
+              "url": "https://youtube.com/shorts/UH5agJxo-64",
+              "thumb": "https://i.ytimg.com/vi/UH5agJxo-64/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "H7uSbeOxIUM",
           "title": "TSLA $393 vs SPCX $154: Why Both Surged After Split",
@@ -1176,7 +1199,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/DdZpMpy6i6Y",
               "thumb": "https://i.ytimg.com/vi/DdZpMpy6i6Y/hqdefault.jpg",
-              "views": 62,
+              "views": 63,
               "likes": 0
             }
           ],
@@ -1661,29 +1684,6 @@
           ],
           "views": 51,
           "likes": 1
-        },
-        {
-          "id": "hDLuRGtyU4g",
-          "title": "Why Tesla's AI4 Cost Doubled Amid an AI Cash Crunch",
-          "kind": "long",
-          "url": "https://youtu.be/hDLuRGtyU4g",
-          "thumb": "https://i.ytimg.com/vi/hDLuRGtyU4g/maxresdefault.jpg",
-          "thumb_fallback": "https://i.ytimg.com/vi/hDLuRGtyU4g/hqdefault.jpg",
-          "date": "2026-11-22",
-          "duration": "11:09",
-          "badge": "4K Deep Briefing",
-          "shorts": [
-            {
-              "id": "c0M9DrbXhNg",
-              "label": "Short 1",
-              "url": "https://youtube.com/shorts/c0M9DrbXhNg",
-              "thumb": "https://i.ytimg.com/vi/c0M9DrbXhNg/hqdefault.jpg",
-              "views": 111,
-              "likes": 3
-            }
-          ],
-          "views": 170,
-          "likes": 2
         }
       ]
     },
@@ -3658,7 +3658,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/G1YXq6g6U2g",
             "thumb": "https://i.ytimg.com/vi/G1YXq6g6U2g/hqdefault.jpg",
-            "views": 3,
+            "views": 4,
             "likes": 0
           }
         ],
@@ -3682,7 +3682,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/G1YXq6g6U2g",
               "thumb": "https://i.ytimg.com/vi/G1YXq6g6U2g/hqdefault.jpg",
-              "views": 3,
+              "views": 4,
               "likes": 0
             }
           ],
@@ -5658,8 +5658,8 @@
       "pitch_zh": "每週一／三機構級 Tesla、SpaceX 與星鏈工程深度簡報，週六 16–22 分鐘量化研報，搭配每月 30+ 分鐘 4K 完整紀錄片。",
       "cadence_en": "Mon / Wed 08:02 CT Deep News + Sat 08:35 CT 16–22m $TSLA / $SPCX + Monthly 30m Doc",
       "cadence_zh": "每週一 / 三 08:02 CT 深度簡報 + 週六 08:35 CT 16–22分研報 + 月度30分紀錄片",
-      "total_releases": 135,
-      "channel_views": 25585,
+      "total_releases": 136,
+      "channel_views": 25802,
       "subscribers": 43,
       "top_video": {
         "id": "Brm-zfjSBBw",
@@ -6174,6 +6174,36 @@
       "language": "EN"
     },
     {
+      "id": "Hv3-g5zyfJU",
+      "title": "NHTSA Probes 3.2M Teslas: Can 6M-Mile FSD Data Hold?",
+      "kind": "long",
+      "url": "https://youtu.be/Hv3-g5zyfJU",
+      "thumb": "https://i.ytimg.com/vi/Hv3-g5zyfJU/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/Hv3-g5zyfJU/hqdefault.jpg",
+      "date": "2026-12-21",
+      "duration": "14:23",
+      "badge": "4K Deep Briefing",
+      "shorts": [
+        {
+          "id": "UH5agJxo-64",
+          "label": "Short 1",
+          "url": "https://youtube.com/shorts/UH5agJxo-64",
+          "thumb": "https://i.ytimg.com/vi/UH5agJxo-64/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "cyber_orbit",
+      "channel_handle": "@CyberAndOrbit",
+      "channel_name": "Cyber & Orbit",
+      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
+      "channel_accent": "#38bdf8",
+      "universe": "tech",
+      "language": "EN"
+    },
+    {
       "id": "ROYYIo233ws",
       "title": "RMD Age 73 & the Widow's Tax Trap: Single-Filer Bracket Math?",
       "kind": "long",
@@ -6429,7 +6459,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/G1YXq6g6U2g",
           "thumb": "https://i.ytimg.com/vi/G1YXq6g6U2g/hqdefault.jpg",
-          "views": 3,
+          "views": 4,
           "likes": 0
         }
       ],
@@ -6489,7 +6519,7 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/DdZpMpy6i6Y",
           "thumb": "https://i.ytimg.com/vi/DdZpMpy6i6Y/hqdefault.jpg",
-          "views": 62,
+          "views": 63,
           "likes": 0
         }
       ],
@@ -6848,36 +6878,6 @@
       "channel_accent": "#6366f1",
       "universe": "tech",
       "language": "EN"
-    },
-    {
-      "id": "q8ekLiJnq6o",
-      "title": "馬斯克帝國 2027 三道硬體死穴：諧波減速器、400億晶圓廠與24.4%反對票",
-      "kind": "long",
-      "url": "https://youtu.be/q8ekLiJnq6o",
-      "thumb": "https://i.ytimg.com/vi/q8ekLiJnq6o/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/q8ekLiJnq6o/hqdefault.jpg",
-      "date": "2026-12-17",
-      "duration": "12:38",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "MnBt_OShlq8",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/MnBt_OShlq8",
-          "thumb": "https://i.ytimg.com/vi/MnBt_OShlq8/hqdefault.jpg",
-          "views": 0,
-          "likes": 0
-        }
-      ],
-      "views": 1,
-      "likes": 0,
-      "channel_slug": "silicon_alpha_zh",
-      "channel_handle": "@SiliconAlpha4K",
-      "channel_name": "矽谷美股算帳 SiliconAlpha 4K",
-      "channel_url": "https://www.youtube.com/@SiliconAlpha4K",
-      "channel_accent": "#22c55e",
-      "universe": "finance",
-      "language": "ZH"
     }
   ],
   "featured_megas": [
@@ -7111,7 +7111,7 @@
           "likes": 0
         }
       ],
-      "views": 158,
+      "views": 162,
       "likes": 1,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -7530,6 +7530,22 @@
       "language": "EN"
     },
     {
+      "id": "UH5agJxo-64",
+      "label": "Short 1",
+      "url": "https://youtube.com/shorts/UH5agJxo-64",
+      "thumb": "https://i.ytimg.com/vi/UH5agJxo-64/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "NHTSA Probes 3.2M Teslas: Can 6M-Mile FSD Data Hold?",
+      "date": "2026-12-21",
+      "channel_handle": "@CyberAndOrbit",
+      "channel_name": "Cyber & Orbit",
+      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
+      "channel_accent": "#38bdf8",
+      "universe": "tech",
+      "language": "EN"
+    },
+    {
       "id": "d4PmHBc4zEA",
       "label": "4K Short",
       "url": "https://youtube.com/shorts/d4PmHBc4zEA",
@@ -7646,7 +7662,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/G1YXq6g6U2g",
       "thumb": "https://i.ytimg.com/vi/G1YXq6g6U2g/hqdefault.jpg",
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "parent_title": "Coronary Calcium Scan: What CAC Shows Beyond Normal LDL?",
       "date": "2026-12-20",
@@ -7678,7 +7694,7 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/DdZpMpy6i6Y",
       "thumb": "https://i.ytimg.com/vi/DdZpMpy6i6Y/hqdefault.jpg",
-      "views": 62,
+      "views": 63,
       "likes": 0,
       "parent_title": "TSLA $393 vs SPCX $154: Why Both Surged After Split",
       "date": "2026-12-19",
@@ -7784,22 +7800,6 @@
       "channel_accent": "#6366f1",
       "universe": "science",
       "language": "EN"
-    },
-    {
-      "id": "Bzdo0FrY2nM",
-      "label": "Short A",
-      "url": "https://youtube.com/shorts/Bzdo0FrY2nM",
-      "thumb": "https://i.ytimg.com/vi/Bzdo0FrY2nM/hqdefault.jpg",
-      "views": 60,
-      "likes": 1,
-      "parent_title": "星穹统领嘲笑五印剑修？｜凡尘断剑录【第16集】",
-      "date": "2026-12-18",
-      "channel_handle": "@ImmortalCinema4K",
-      "channel_name": "万剑仙侠剧场 · Immortal Cinema 4K",
-      "channel_url": "https://www.youtube.com/@ImmortalCinema4K",
-      "channel_accent": "#c084fc",
-      "universe": "cinema",
-      "language": "ZH"
     }
   ]
 }
