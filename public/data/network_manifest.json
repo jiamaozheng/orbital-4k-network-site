@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T13:38:20Z",
+  "generated_at": "2026-12-21T13:53:21Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 274,
-    "shorts": 331,
+    "long_videos": 275,
+    "shorts": 332,
     "mega_movies_and_mixes": 21,
-    "total_public_releases": 605,
+    "total_public_releases": 607,
     "universes": 5,
     "languages": [
       "English",
@@ -167,7 +167,7 @@
               "likes": 0
             }
           ],
-          "views": 162,
+          "views": 158,
           "likes": 1
         },
         {
@@ -284,7 +284,7 @@
               "likes": 5
             }
           ],
-          "views": 31,
+          "views": 32,
           "likes": 1
         },
         {
@@ -604,7 +604,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/JrNibrQk2cg",
               "thumb": "https://i.ytimg.com/vi/JrNibrQk2cg/hqdefault.jpg",
-              "views": 44,
+              "views": 43,
               "likes": 2
             },
             {
@@ -2277,29 +2277,29 @@
         "4% Rule",
         "Personal Finance"
       ],
-      "long_count": 13,
-      "shorts_count": 13,
+      "long_count": 14,
+      "shorts_count": 14,
       "mega_count": 0,
-      "total_releases": 26,
+      "total_releases": 28,
       "channel_views": 312,
       "subscribers": 3,
       "hero_video": {
-        "id": "KBtxSKT5MXo",
-        "title": "What Is $1,000,000 in a 401(k) Really Worth in 2027?",
+        "id": "ROYYIo233ws",
+        "title": "RMD Age 73 & the Widow's Tax Trap: Single-Filer Bracket Math?",
         "kind": "long",
-        "url": "https://youtu.be/KBtxSKT5MXo",
-        "thumb": "https://i.ytimg.com/vi/KBtxSKT5MXo/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/KBtxSKT5MXo/hqdefault.jpg",
-        "date": "2026-12-18",
-        "duration": "14:17",
+        "url": "https://youtu.be/ROYYIo233ws",
+        "thumb": "https://i.ytimg.com/vi/ROYYIo233ws/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/ROYYIo233ws/hqdefault.jpg",
+        "date": "2026-12-21",
+        "duration": "9:52",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "JrsM5-BTeY0",
+            "id": "d4PmHBc4zEA",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/JrsM5-BTeY0",
-            "thumb": "https://i.ytimg.com/vi/JrsM5-BTeY0/hqdefault.jpg",
-            "views": 36,
+            "url": "https://youtube.com/shorts/d4PmHBc4zEA",
+            "thumb": "https://i.ytimg.com/vi/d4PmHBc4zEA/hqdefault.jpg",
+            "views": 0,
             "likes": 0
           }
         ],
@@ -2307,6 +2307,29 @@
         "likes": 0
       },
       "videos": [
+        {
+          "id": "ROYYIo233ws",
+          "title": "RMD Age 73 & the Widow's Tax Trap: Single-Filer Bracket Math?",
+          "kind": "long",
+          "url": "https://youtu.be/ROYYIo233ws",
+          "thumb": "https://i.ytimg.com/vi/ROYYIo233ws/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/ROYYIo233ws/hqdefault.jpg",
+          "date": "2026-12-21",
+          "duration": "9:52",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "d4PmHBc4zEA",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/d4PmHBc4zEA",
+              "thumb": "https://i.ytimg.com/vi/d4PmHBc4zEA/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "KBtxSKT5MXo",
           "title": "What Is $1,000,000 in a 401(k) Really Worth in 2027?",
@@ -3912,7 +3935,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/JnKpLgN4stY",
               "thumb": "https://i.ytimg.com/vi/JnKpLgN4stY/hqdefault.jpg",
-              "views": 17,
+              "views": 18,
               "likes": 1
             }
           ],
@@ -3996,7 +4019,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/6FaQmKNoQaM",
             "thumb": "https://i.ytimg.com/vi/6FaQmKNoQaM/hqdefault.jpg",
-            "views": 221,
+            "views": 220,
             "likes": 2
           }
         ],
@@ -4020,7 +4043,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/6FaQmKNoQaM",
               "thumb": "https://i.ytimg.com/vi/6FaQmKNoQaM/hqdefault.jpg",
-              "views": 221,
+              "views": 220,
               "likes": 2
             }
           ],
@@ -4066,7 +4089,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/wEeYE00dXM4",
               "thumb": "https://i.ytimg.com/vi/wEeYE00dXM4/hqdefault.jpg",
-              "views": 363,
+              "views": 365,
               "likes": 4
             }
           ],
@@ -4963,7 +4986,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/2s7DIDz67j4",
             "thumb": "https://i.ytimg.com/vi/2s7DIDz67j4/hqdefault.jpg",
-            "views": 0,
+            "views": 1,
             "likes": 0
           }
         ],
@@ -4987,7 +5010,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/2s7DIDz67j4",
               "thumb": "https://i.ytimg.com/vi/2s7DIDz67j4/hqdefault.jpg",
-              "views": 0,
+              "views": 1,
               "likes": 0
             }
           ],
@@ -6151,6 +6174,36 @@
       "language": "EN"
     },
     {
+      "id": "ROYYIo233ws",
+      "title": "RMD Age 73 & the Widow's Tax Trap: Single-Filer Bracket Math?",
+      "kind": "long",
+      "url": "https://youtu.be/ROYYIo233ws",
+      "thumb": "https://i.ytimg.com/vi/ROYYIo233ws/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/ROYYIo233ws/hqdefault.jpg",
+      "date": "2026-12-21",
+      "duration": "9:52",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "d4PmHBc4zEA",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/d4PmHBc4zEA",
+          "thumb": "https://i.ytimg.com/vi/d4PmHBc4zEA/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "clearyield_math",
+      "channel_handle": "@ClearYieldMath",
+      "channel_name": "ClearYield Retirement",
+      "channel_url": "https://www.youtube.com/@ClearYieldMath",
+      "channel_accent": "#10b981",
+      "universe": "finance",
+      "language": "EN"
+    },
+    {
       "id": "04mWRc7FOVo",
       "title": "AMD單季暴衝97%能破輝達壟斷？CUDA護城河與推理成本對決",
       "kind": "long",
@@ -6196,7 +6249,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/6FaQmKNoQaM",
           "thumb": "https://i.ytimg.com/vi/6FaQmKNoQaM/hqdefault.jpg",
-          "views": 221,
+          "views": 220,
           "likes": 2
         }
       ],
@@ -6226,7 +6279,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/2s7DIDz67j4",
           "thumb": "https://i.ytimg.com/vi/2s7DIDz67j4/hqdefault.jpg",
-          "views": 0,
+          "views": 1,
           "likes": 0
         }
       ],
@@ -6406,7 +6459,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/wEeYE00dXM4",
           "thumb": "https://i.ytimg.com/vi/wEeYE00dXM4/hqdefault.jpg",
-          "views": 363,
+          "views": 365,
           "likes": 4
         }
       ],
@@ -6825,36 +6878,6 @@
       "channel_accent": "#22c55e",
       "universe": "finance",
       "language": "ZH"
-    },
-    {
-      "id": "X1mASlo2-6E",
-      "title": "Heart Risk Climbs at 5.6 Uric Acid — Yet Standard Labs Wait Until 7.0",
-      "kind": "long",
-      "url": "https://youtu.be/X1mASlo2-6E",
-      "thumb": "https://i.ytimg.com/vi/X1mASlo2-6E/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/X1mASlo2-6E/hqdefault.jpg",
-      "date": "2026-12-17",
-      "duration": "10:46",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "sMQUM0bU1hE",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/sMQUM0bU1hE",
-          "thumb": "https://i.ytimg.com/vi/sMQUM0bU1hE/hqdefault.jpg",
-          "views": 63,
-          "likes": 1
-        }
-      ],
-      "views": 3,
-      "likes": 0,
-      "channel_slug": "clearspan_longevity",
-      "channel_handle": "@ClearSpanLongevity",
-      "channel_name": "ClearSpan Longevity",
-      "channel_url": "https://www.youtube.com/@ClearSpanLongevity",
-      "channel_accent": "#14b8a6",
-      "universe": "science",
-      "language": "EN"
     }
   ],
   "featured_megas": [
@@ -6904,7 +6927,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/wEeYE00dXM4",
           "thumb": "https://i.ytimg.com/vi/wEeYE00dXM4/hqdefault.jpg",
-          "views": 363,
+          "views": 365,
           "likes": 4
         }
       ],
@@ -7088,7 +7111,7 @@
           "likes": 0
         }
       ],
-      "views": 162,
+      "views": 158,
       "likes": 1,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -7507,6 +7530,22 @@
       "language": "EN"
     },
     {
+      "id": "d4PmHBc4zEA",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/d4PmHBc4zEA",
+      "thumb": "https://i.ytimg.com/vi/d4PmHBc4zEA/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "RMD Age 73 & the Widow's Tax Trap: Single-Filer Bracket Math?",
+      "date": "2026-12-21",
+      "channel_handle": "@ClearYieldMath",
+      "channel_name": "ClearYield Retirement",
+      "channel_url": "https://www.youtube.com/@ClearYieldMath",
+      "channel_accent": "#10b981",
+      "universe": "finance",
+      "language": "EN"
+    },
+    {
       "id": "4R3ZenhTPxk",
       "label": "4K Short",
       "url": "https://youtube.com/shorts/4R3ZenhTPxk",
@@ -7527,7 +7566,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/6FaQmKNoQaM",
       "thumb": "https://i.ytimg.com/vi/6FaQmKNoQaM/hqdefault.jpg",
-      "views": 221,
+      "views": 220,
       "likes": 2,
       "parent_title": "煙嗓一開燃爆全場！萬騎狂飆怒射天狼《江城子》｜沈墨 Shen Mo",
       "date": "2026-12-21",
@@ -7543,7 +7582,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/2s7DIDz67j4",
       "thumb": "https://i.ytimg.com/vi/2s7DIDz67j4/hqdefault.jpg",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "parent_title": "機長拉下斷電開關為何沒斷電？瑞航111失火20分鐘全黑匣還原",
       "date": "2026-12-21",
@@ -7671,7 +7710,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/wEeYE00dXM4",
       "thumb": "https://i.ytimg.com/vi/wEeYE00dXM4/hqdefault.jpg",
-      "views": 363,
+      "views": 365,
       "likes": 4,
       "parent_title": "前奏一響回到90年代香港雨夜🌧️ 港風粵語1小時BGM｜《銅鑼灣雨》",
       "date": "2026-12-19",
@@ -7752,22 +7791,6 @@
       "url": "https://youtube.com/shorts/Bzdo0FrY2nM",
       "thumb": "https://i.ytimg.com/vi/Bzdo0FrY2nM/hqdefault.jpg",
       "views": 60,
-      "likes": 1,
-      "parent_title": "星穹统领嘲笑五印剑修？｜凡尘断剑录【第16集】",
-      "date": "2026-12-18",
-      "channel_handle": "@ImmortalCinema4K",
-      "channel_name": "万剑仙侠剧场 · Immortal Cinema 4K",
-      "channel_url": "https://www.youtube.com/@ImmortalCinema4K",
-      "channel_accent": "#c084fc",
-      "universe": "cinema",
-      "language": "ZH"
-    },
-    {
-      "id": "dTb1aSA88sc",
-      "label": "Short B",
-      "url": "https://youtube.com/shorts/dTb1aSA88sc",
-      "thumb": "https://i.ytimg.com/vi/dTb1aSA88sc/hqdefault.jpg",
-      "views": 180,
       "likes": 1,
       "parent_title": "星穹统领嘲笑五印剑修？｜凡尘断剑录【第16集】",
       "date": "2026-12-18",
