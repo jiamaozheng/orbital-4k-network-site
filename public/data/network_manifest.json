@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T12:59:19Z",
+  "generated_at": "2026-12-21T13:23:20Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -10,10 +10,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 273,
-    "shorts": 330,
+    "long_videos": 274,
+    "shorts": 331,
     "mega_movies_and_mixes": 21,
-    "total_public_releases": 603,
+    "total_public_releases": 605,
     "universes": 5,
     "languages": [
       "English",
@@ -284,7 +284,7 @@
               "likes": 5
             }
           ],
-          "views": 30,
+          "views": 31,
           "likes": 1
         },
         {
@@ -2795,7 +2795,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/m9s0HdiyibU",
               "thumb": "https://i.ytimg.com/vi/m9s0HdiyibU/hqdefault.jpg",
-              "views": 29,
+              "views": 31,
               "likes": 0
             }
           ],
@@ -4047,7 +4047,7 @@
               "likes": 2
             }
           ],
-          "views": 43,
+          "views": 42,
           "likes": 1
         },
         {
@@ -4941,36 +4941,59 @@
         "世紀懸案",
         "硬核調查"
       ],
-      "long_count": 12,
-      "shorts_count": 12,
+      "long_count": 13,
+      "shorts_count": 13,
       "mega_count": 0,
-      "total_releases": 24,
+      "total_releases": 26,
       "channel_views": 2836,
       "subscribers": 4,
       "hero_video": {
-        "id": "YZqK3qBbAFs",
-        "title": "聯航232號全液壓斷裂怎麼轉彎？機組純靠油門迫降蘇城實錄",
+        "id": "KF77oRly4Mo",
+        "title": "機長拉下斷電開關為何沒斷電？瑞航111失火20分鐘全黑匣還原",
         "kind": "long",
-        "url": "https://youtu.be/YZqK3qBbAFs",
-        "thumb": "https://i.ytimg.com/vi/YZqK3qBbAFs/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/YZqK3qBbAFs/hqdefault.jpg",
-        "date": "2026-12-19",
-        "duration": "10:51",
+        "url": "https://youtu.be/KF77oRly4Mo",
+        "thumb": "https://i.ytimg.com/vi/KF77oRly4Mo/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/KF77oRly4Mo/hqdefault.jpg",
+        "date": "2026-12-21",
+        "duration": "8:23",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "H_4jUN374Ao",
+            "id": "2s7DIDz67j4",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/H_4jUN374Ao",
-            "thumb": "https://i.ytimg.com/vi/H_4jUN374Ao/hqdefault.jpg",
-            "views": 54,
+            "url": "https://youtube.com/shorts/2s7DIDz67j4",
+            "thumb": "https://i.ytimg.com/vi/2s7DIDz67j4/hqdefault.jpg",
+            "views": 0,
             "likes": 0
           }
         ],
-        "views": 2,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "KF77oRly4Mo",
+          "title": "機長拉下斷電開關為何沒斷電？瑞航111失火20分鐘全黑匣還原",
+          "kind": "long",
+          "url": "https://youtu.be/KF77oRly4Mo",
+          "thumb": "https://i.ytimg.com/vi/KF77oRly4Mo/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/KF77oRly4Mo/hqdefault.jpg",
+          "date": "2026-12-21",
+          "duration": "8:23",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "2s7DIDz67j4",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/2s7DIDz67j4",
+              "thumb": "https://i.ytimg.com/vi/2s7DIDz67j4/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "YZqK3qBbAFs",
           "title": "聯航232號全液壓斷裂怎麼轉彎？機組純靠油門迫降蘇城實錄",
@@ -6188,6 +6211,36 @@
       "language": "ZH"
     },
     {
+      "id": "KF77oRly4Mo",
+      "title": "機長拉下斷電開關為何沒斷電？瑞航111失火20分鐘全黑匣還原",
+      "kind": "long",
+      "url": "https://youtu.be/KF77oRly4Mo",
+      "thumb": "https://i.ytimg.com/vi/KF77oRly4Mo/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/KF77oRly4Mo/hqdefault.jpg",
+      "date": "2026-12-21",
+      "duration": "8:23",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "2s7DIDz67j4",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/2s7DIDz67j4",
+          "thumb": "https://i.ytimg.com/vi/2s7DIDz67j4/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "blackbox_files",
+      "channel_handle": "@BlackBoxFiles4K",
+      "channel_name": "黑匣檔案 4K",
+      "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
+      "channel_accent": "#64748b",
+      "universe": "science",
+      "language": "ZH"
+    },
+    {
       "id": "Sol6SaWaiwM",
       "title": "戲腔一開頭皮發麻🔥 國風戲腔×古詩1小時BGM｜《春江花月夜》",
       "kind": "mega",
@@ -6207,7 +6260,7 @@
           "likes": 2
         }
       ],
-      "views": 43,
+      "views": 42,
       "likes": 1,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6802,36 +6855,6 @@
       "channel_accent": "#14b8a6",
       "universe": "science",
       "language": "EN"
-    },
-    {
-      "id": "h75wZD7L7Ew",
-      "title": "漆黑四千米海底持續釋放氧氣：天然金屬結核 0.95 伏特電池效應",
-      "kind": "long",
-      "url": "https://youtu.be/h75wZD7L7Ew",
-      "thumb": "https://i.ytimg.com/vi/h75wZD7L7Ew/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/h75wZD7L7Ew/hqdefault.jpg",
-      "date": "2026-12-17",
-      "duration": "9:29",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "riFfb0Yz3dI",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/riFfb0Yz3dI",
-          "thumb": "https://i.ytimg.com/vi/riFfb0Yz3dI/hqdefault.jpg",
-          "views": 0,
-          "likes": 0
-        }
-      ],
-      "views": 0,
-      "likes": 0,
-      "channel_slug": "mystery_files",
-      "channel_handle": "@SingularityFiles4K",
-      "channel_name": "奇點檔案 4K",
-      "channel_url": "https://www.youtube.com/@SingularityFiles4K",
-      "channel_accent": "#06b6d4",
-      "universe": "science",
-      "language": "ZH"
     }
   ],
   "featured_megas": [
@@ -6855,7 +6878,7 @@
           "likes": 2
         }
       ],
-      "views": 43,
+      "views": 42,
       "likes": 1,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -7516,6 +7539,22 @@
       "language": "ZH"
     },
     {
+      "id": "2s7DIDz67j4",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/2s7DIDz67j4",
+      "thumb": "https://i.ytimg.com/vi/2s7DIDz67j4/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "機長拉下斷電開關為何沒斷電？瑞航111失火20分鐘全黑匣還原",
+      "date": "2026-12-21",
+      "channel_handle": "@BlackBoxFiles4K",
+      "channel_name": "黑匣檔案 4K",
+      "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
+      "channel_accent": "#64748b",
+      "universe": "science",
+      "language": "ZH"
+    },
+    {
       "id": "wLcMSZaUoq4",
       "label": "4K Short",
       "url": "https://youtube.com/shorts/wLcMSZaUoq4",
@@ -7729,22 +7768,6 @@
       "url": "https://youtube.com/shorts/dTb1aSA88sc",
       "thumb": "https://i.ytimg.com/vi/dTb1aSA88sc/hqdefault.jpg",
       "views": 180,
-      "likes": 1,
-      "parent_title": "星穹统领嘲笑五印剑修？｜凡尘断剑录【第16集】",
-      "date": "2026-12-18",
-      "channel_handle": "@ImmortalCinema4K",
-      "channel_name": "万剑仙侠剧场 · Immortal Cinema 4K",
-      "channel_url": "https://www.youtube.com/@ImmortalCinema4K",
-      "channel_accent": "#c084fc",
-      "universe": "cinema",
-      "language": "ZH"
-    },
-    {
-      "id": "sw_-HpNkCds",
-      "label": "Short C",
-      "url": "https://youtube.com/shorts/sw_-HpNkCds",
-      "thumb": "https://i.ytimg.com/vi/sw_-HpNkCds/hqdefault.jpg",
-      "views": 59,
       "likes": 1,
       "parent_title": "星穹统领嘲笑五印剑修？｜凡尘断剑录【第16集】",
       "date": "2026-12-18",
