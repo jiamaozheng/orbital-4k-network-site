@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T01:47:33Z",
+  "generated_at": "2026-12-21T02:02:32Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -11,9 +11,9 @@
   "stats": {
     "active_channels": 14,
     "long_videos": 272,
-    "shorts": 328,
+    "shorts": 329,
     "mega_movies_and_mixes": 21,
-    "total_public_releases": 600,
+    "total_public_releases": 601,
     "universes": 5,
     "languages": [
       "English",
@@ -116,7 +116,7 @@
             "label": "Short A",
             "url": "https://youtube.com/shorts/X3uzU28-0qY",
             "thumb": "https://i.ytimg.com/vi/X3uzU28-0qY/hqdefault.jpg",
-            "views": 0,
+            "views": 1,
             "likes": 0
           }
         ],
@@ -140,7 +140,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/X3uzU28-0qY",
               "thumb": "https://i.ytimg.com/vi/X3uzU28-0qY/hqdefault.jpg",
-              "views": 0,
+              "views": 1,
               "likes": 0
             }
           ],
@@ -393,7 +393,7 @@
             "label": "Short B",
             "url": "https://youtube.com/shorts/dTb1aSA88sc",
             "thumb": "https://i.ytimg.com/vi/dTb1aSA88sc/hqdefault.jpg",
-            "views": 178,
+            "views": 176,
             "likes": 1
           },
           {
@@ -433,7 +433,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/dTb1aSA88sc",
               "thumb": "https://i.ytimg.com/vi/dTb1aSA88sc/hqdefault.jpg",
-              "views": 178,
+              "views": 176,
               "likes": 1
             },
             {
@@ -3255,7 +3255,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/5k4fNX-DkuA",
             "thumb": "https://i.ytimg.com/vi/5k4fNX-DkuA/hqdefault.jpg",
-            "views": 19,
+            "views": 18,
             "likes": 1
           }
         ],
@@ -3279,7 +3279,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/5k4fNX-DkuA",
               "thumb": "https://i.ytimg.com/vi/5k4fNX-DkuA/hqdefault.jpg",
-              "views": 19,
+              "views": 18,
               "likes": 1
             }
           ],
@@ -3952,9 +3952,9 @@
         "1小時歌單"
       ],
       "long_count": 71,
-      "shorts_count": 70,
+      "shorts_count": 71,
       "mega_count": 17,
-      "total_releases": 141,
+      "total_releases": 142,
       "channel_views": 18667,
       "subscribers": 20,
       "hero_video": {
@@ -3967,7 +3967,16 @@
         "date": "2026-12-21",
         "duration": "4:02",
         "badge": "沈墨 Shen Mo",
-        "shorts": [],
+        "shorts": [
+          {
+            "id": "6FaQmKNoQaM",
+            "label": "Chorus Short",
+            "url": "https://youtube.com/shorts/6FaQmKNoQaM",
+            "thumb": "https://i.ytimg.com/vi/6FaQmKNoQaM/hqdefault.jpg",
+            "views": 3,
+            "likes": 0
+          }
+        ],
         "views": 1,
         "likes": 0
       },
@@ -3982,7 +3991,16 @@
           "date": "2026-12-21",
           "duration": "4:02",
           "badge": "沈墨 Shen Mo",
-          "shorts": [],
+          "shorts": [
+            {
+              "id": "6FaQmKNoQaM",
+              "label": "Chorus Short",
+              "url": "https://youtube.com/shorts/6FaQmKNoQaM",
+              "thumb": "https://i.ytimg.com/vi/6FaQmKNoQaM/hqdefault.jpg",
+              "views": 3,
+              "likes": 0
+            }
+          ],
           "views": 1,
           "likes": 0
         },
@@ -4144,7 +4162,7 @@
               "likes": 6
             }
           ],
-          "views": 31,
+          "views": 32,
           "likes": 0
         },
         {
@@ -5433,7 +5451,7 @@
             "likes": 0
           }
         ],
-        "views": 1,
+        "views": 0,
         "likes": 0
       },
       "videos": [
@@ -5457,7 +5475,7 @@
               "likes": 0
             }
           ],
-          "views": 1,
+          "views": 0,
           "likes": 0
         },
         {
@@ -5613,7 +5631,7 @@
       "pitch_zh": "固定歌手宇宙打造 90 年代港風粵語、絕美國風戲腔與古詩搖滾 4K 動態歌詞 MV，週末推出 1 小時無間斷金曲。",
       "cadence_en": "Mon–Fri 1 Rotating 4K MV/Day · Sat Cantonese 1-Hr · Sun Guofeng 1-Hr",
       "cadence_zh": "週一至五每日 1 支輪播 4K MV · 週六粵語 1 小時 · 週日國風 1 小時",
-      "total_releases": 141,
+      "total_releases": 142,
       "channel_views": 18667,
       "subscribers": 20,
       "top_video": {
@@ -6072,7 +6090,7 @@
           "label": "Short A",
           "url": "https://youtube.com/shorts/X3uzU28-0qY",
           "thumb": "https://i.ytimg.com/vi/X3uzU28-0qY/hqdefault.jpg",
-          "views": 0,
+          "views": 1,
           "likes": 0
         }
       ],
@@ -6096,7 +6114,16 @@
       "date": "2026-12-21",
       "duration": "4:02",
       "badge": "沈墨 Shen Mo",
-      "shorts": [],
+      "shorts": [
+        {
+          "id": "6FaQmKNoQaM",
+          "label": "Chorus Short",
+          "url": "https://youtube.com/shorts/6FaQmKNoQaM",
+          "thumb": "https://i.ytimg.com/vi/6FaQmKNoQaM/hqdefault.jpg",
+          "views": 3,
+          "likes": 0
+        }
+      ],
       "views": 1,
       "likes": 0,
       "channel_slug": "star_isle_music",
@@ -6213,7 +6240,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/5k4fNX-DkuA",
           "thumb": "https://i.ytimg.com/vi/5k4fNX-DkuA/hqdefault.jpg",
-          "views": 19,
+          "views": 18,
           "likes": 1
         }
       ],
@@ -6457,7 +6484,7 @@
           "likes": 0
         }
       ],
-      "views": 1,
+      "views": 0,
       "likes": 0,
       "channel_slug": "quiet_cosmos",
       "channel_handle": "@QuietCosmos4K",
@@ -6491,7 +6518,7 @@
           "label": "Short B",
           "url": "https://youtube.com/shorts/dTb1aSA88sc",
           "thumb": "https://i.ytimg.com/vi/dTb1aSA88sc/hqdefault.jpg",
-          "views": 178,
+          "views": 176,
           "likes": 1
         },
         {
@@ -7422,7 +7449,7 @@
       "label": "Short A",
       "url": "https://youtube.com/shorts/X3uzU28-0qY",
       "thumb": "https://i.ytimg.com/vi/X3uzU28-0qY/hqdefault.jpg",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "parent_title": "6 Dreadnoughts Race 2 Ships to Neptune's 10km Ancient Gate",
       "date": "2026-12-21",
@@ -7432,6 +7459,22 @@
       "channel_accent": "#a855f7",
       "universe": "cinema",
       "language": "EN"
+    },
+    {
+      "id": "6FaQmKNoQaM",
+      "label": "Chorus Short",
+      "url": "https://youtube.com/shorts/6FaQmKNoQaM",
+      "thumb": "https://i.ytimg.com/vi/6FaQmKNoQaM/hqdefault.jpg",
+      "views": 3,
+      "likes": 0,
+      "parent_title": "煙嗓一開燃爆全場！萬騎狂飆怒射天狼《江城子》｜沈墨 Shen Mo",
+      "date": "2026-12-21",
+      "channel_handle": "@StarIsleMusic4K",
+      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
+      "channel_accent": "#f59e0b",
+      "universe": "music",
+      "language": "ZH"
     },
     {
       "id": "wLcMSZaUoq4",
@@ -7470,7 +7513,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/5k4fNX-DkuA",
       "thumb": "https://i.ytimg.com/vi/5k4fNX-DkuA/hqdefault.jpg",
-      "views": 19,
+      "views": 18,
       "likes": 1,
       "parent_title": "賣貨只賺零頭？亞馬遜靠18%雲端撐起57%利潤與686億廣告帳本",
       "date": "2026-12-20",
@@ -7646,7 +7689,7 @@
       "label": "Short B",
       "url": "https://youtube.com/shorts/dTb1aSA88sc",
       "thumb": "https://i.ytimg.com/vi/dTb1aSA88sc/hqdefault.jpg",
-      "views": 178,
+      "views": 176,
       "likes": 1,
       "parent_title": "星穹统领嘲笑五印剑修？｜凡尘断剑录【第16集】",
       "date": "2026-12-18",
@@ -7686,22 +7729,6 @@
       "channel_name": "Margin Autopsy",
       "channel_url": "https://www.youtube.com/@MarginAutopsy4K",
       "channel_accent": "#ef4444",
-      "universe": "finance",
-      "language": "EN"
-    },
-    {
-      "id": "JrsM5-BTeY0",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/JrsM5-BTeY0",
-      "thumb": "https://i.ytimg.com/vi/JrsM5-BTeY0/hqdefault.jpg",
-      "views": 35,
-      "likes": 0,
-      "parent_title": "What Is $1,000,000 in a 401(k) Really Worth in 2027?",
-      "date": "2026-12-18",
-      "channel_handle": "@ClearYieldMath",
-      "channel_name": "ClearYield Retirement",
-      "channel_url": "https://www.youtube.com/@ClearYieldMath",
-      "channel_accent": "#10b981",
       "universe": "finance",
       "language": "EN"
     }
