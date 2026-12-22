@@ -483,6 +483,7 @@
             <div class="ch-cadence">🗓 ${esc(cad)}</div>
             <div class="ch-tags">${(ch.tags || []).map((tg) => `<span class="tag">${esc(tg)}</span>`).join("")}</div>
             ${hv ? `<div class="ch-latest">${esc(t("latest_label"))}<button type="button" data-open-video="${esc(hv.id)}" data-ch-slug="${esc(ch.slug)}">${esc(hv.title)}</button></div>` : ""}
+            ${renderStreamingLinksHtml(ch)}
             <div class="ch-actions">
               <button class="btn btn-ghost btn-sm" type="button" data-open-channel="${esc(ch.slug)}">${esc(t("browse_catalog"))} (${Number((ch.videos || []).length || ch.total_releases || 0)})</button>
               <a class="btn btn-yt btn-sm" href="${safeHref(ch.youtube_url)}" target="_blank" rel="noopener noreferrer">${esc(t("sub_channel"))}</a>
@@ -679,6 +680,18 @@
     document.getElementById("modal-player").innerHTML = "";
   }
 
+  function renderStreamingLinksHtml(ch) {
+    const links = (ch && Array.isArray(ch.streaming_links) ? ch.streaming_links : []).filter((lk) => lk && lk.url);
+    if (!links.length) return "";
+    const pills = links.map((lk) => {
+      const lbl = state.lang === "zh" ? (lk.label_zh || lk.label_en || "串流收聽") : (lk.label_en || lk.label_zh || "Stream");
+      const icon = lk.kind === "apple_music" ? "🎵" : (lk.kind === "spotify" ? "🟢" : "🎧");
+      const cls = lk.kind === "apple_music" ? "btn-stream btn-stream-apple" : (lk.kind === "spotify" ? "btn-stream btn-stream-spotify" : "btn-stream");
+      return `<a class="${cls}" href="${safeHref(lk.url)}" target="_blank" rel="noopener noreferrer">${icon} ${esc(lbl)} ↗</a>`;
+    }).join("");
+    return `<div class="ch-streaming-links">${pills}</div>`;
+  }
+
   function openChannelModal(slug) {
     const ch = (state.data.channels || []).find((c) => c.slug === slug);
     if (!ch) return;
@@ -687,6 +700,22 @@
     document.getElementById("ch-modal-pitch").textContent = state.lang === "zh" ? ch.pitch_zh : ch.pitch_en;
     document.getElementById("ch-modal-meta").textContent = `${ch.long_count} 4K Features · ${ch.shorts_count} 4K Shorts · ${state.lang === "zh" ? ch.cadence_zh : ch.cadence_en}`;
     document.getElementById("ch-modal-sub").href = safeRawUrl(ch.youtube_url);
+    const stBox = document.getElementById("ch-modal-streaming");
+    if (stBox) {
+      const links = (Array.isArray(ch.streaming_links) ? ch.streaming_links : []).filter((lk) => lk && lk.url);
+      if (links.length) {
+        stBox.innerHTML = links.map((lk) => {
+          const lbl = state.lang === "zh" ? (lk.label_zh || lk.label_en || "串流收聽") : (lk.label_en || lk.label_zh || "Stream");
+          const icon = lk.kind === "apple_music" ? "🎵" : (lk.kind === "spotify" ? "🟢" : "🎧");
+          const cls = lk.kind === "apple_music" ? "btn-stream btn-stream-apple" : (lk.kind === "spotify" ? "btn-stream btn-stream-spotify" : "btn-stream");
+          return `<a class="${cls}" href="${safeHref(lk.url)}" target="_blank" rel="noopener noreferrer">${icon} ${esc(lbl)} ↗</a>`;
+        }).join("");
+        stBox.hidden = false;
+      } else {
+        stBox.innerHTML = "";
+        stBox.hidden = true;
+      }
+    }
     document.getElementById("ch-modal-grid").innerHTML = (ch.videos || []).map((v) => `
       <article class="vid-card" data-open-video="${esc(v.id)}" data-ch-slug="${esc(ch.slug)}">
         <div class="vid-thumb">
