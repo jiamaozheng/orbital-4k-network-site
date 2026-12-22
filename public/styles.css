@@ -638,6 +638,9 @@ body {
   gap: 6px;
   margin: 6px 0 4px;
 }
+.ch-streaming-links[hidden] {
+  display: none;
+}
 .btn-stream {
   display: inline-flex;
   align-items: center;
