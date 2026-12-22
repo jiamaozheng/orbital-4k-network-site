@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:20:11Z",
+  "generated_at": "2026-12-22T13:43:37Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -18,10 +18,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 279,
-    "shorts": 336,
+    "long_videos": 280,
+    "shorts": 337,
     "mega_movies_and_mixes": 21,
-    "total_public_releases": 615,
+    "total_public_releases": 617,
     "universes": 5,
     "languages": [
       "English",
@@ -1041,7 +1041,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/VKCjHUn9ZLQ",
               "thumb": "https://i.ytimg.com/vi/VKCjHUn9ZLQ/hqdefault.jpg",
-              "views": 119,
+              "views": 121,
               "likes": 4
             }
           ],
@@ -1227,7 +1227,7 @@
               "likes": 0
             }
           ],
-          "views": 763,
+          "views": 764,
           "likes": 2
         },
         {
@@ -3709,7 +3709,7 @@
             "likes": 0
           }
         ],
-        "views": 14,
+        "views": 11,
         "likes": 0
       },
       "videos": [
@@ -3733,7 +3733,7 @@
               "likes": 0
             }
           ],
-          "views": 14,
+          "views": 11,
           "likes": 0
         },
         {
@@ -4066,7 +4066,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/6FaQmKNoQaM",
             "thumb": "https://i.ytimg.com/vi/6FaQmKNoQaM/hqdefault.jpg",
-            "views": 419,
+            "views": 405,
             "likes": 4
           }
         ],
@@ -4090,7 +4090,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/6FaQmKNoQaM",
               "thumb": "https://i.ytimg.com/vi/6FaQmKNoQaM/hqdefault.jpg",
-              "views": 419,
+              "views": 405,
               "likes": 4
             }
           ],
@@ -4113,7 +4113,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/0ZB0zKfSD4c",
               "thumb": "https://i.ytimg.com/vi/0ZB0zKfSD4c/hqdefault.jpg",
-              "views": 465,
+              "views": 467,
               "likes": 3
             }
           ],
@@ -4654,36 +4654,59 @@
         "遠古黑科技",
         "科學說書"
       ],
-      "long_count": 13,
-      "shorts_count": 13,
+      "long_count": 14,
+      "shorts_count": 14,
       "mega_count": 0,
-      "total_releases": 26,
+      "total_releases": 28,
       "channel_views": 4293,
       "subscribers": 5,
       "hero_video": {
-        "id": "-03qOXb-ENk",
-        "title": "希克蘇魯伯撞擊最初24小時？130米海底岩芯還原大滅絕現場",
+        "id": "D2DaErxPdB0",
+        "title": "1859卡靈頓太陽風暴若今天重演？全球電網與衛星能撐多久",
         "kind": "long",
-        "url": "https://youtu.be/-03qOXb-ENk",
-        "thumb": "https://i.ytimg.com/vi/-03qOXb-ENk/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/-03qOXb-ENk/hqdefault.jpg",
-        "date": "2026-12-19",
-        "duration": "8:07",
+        "url": "https://youtu.be/D2DaErxPdB0",
+        "thumb": "https://i.ytimg.com/vi/D2DaErxPdB0/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/D2DaErxPdB0/hqdefault.jpg",
+        "date": "2026-12-22",
+        "duration": "",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "00_R37IiL38",
+            "id": "ef3seYQCzFE",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/00_R37IiL38",
-            "thumb": "https://i.ytimg.com/vi/00_R37IiL38/hqdefault.jpg",
+            "url": "https://youtube.com/shorts/ef3seYQCzFE",
+            "thumb": "https://i.ytimg.com/vi/ef3seYQCzFE/hqdefault.jpg",
             "views": 0,
             "likes": 0
           }
         ],
-        "views": 2,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "D2DaErxPdB0",
+          "title": "1859卡靈頓太陽風暴若今天重演？全球電網與衛星能撐多久",
+          "kind": "long",
+          "url": "https://youtu.be/D2DaErxPdB0",
+          "thumb": "https://i.ytimg.com/vi/D2DaErxPdB0/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/D2DaErxPdB0/hqdefault.jpg",
+          "date": "2026-12-22",
+          "duration": "",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "ef3seYQCzFE",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/ef3seYQCzFE",
+              "thumb": "https://i.ytimg.com/vi/ef3seYQCzFE/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "-03qOXb-ENk",
           "title": "希克蘇魯伯撞擊最初24小時？130米海底岩芯還原大滅絕現場",
@@ -5033,7 +5056,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/2s7DIDz67j4",
             "thumb": "https://i.ytimg.com/vi/2s7DIDz67j4/hqdefault.jpg",
-            "views": 127,
+            "views": 128,
             "likes": 0
           }
         ],
@@ -5057,7 +5080,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/2s7DIDz67j4",
               "thumb": "https://i.ytimg.com/vi/2s7DIDz67j4/hqdefault.jpg",
-              "views": 127,
+              "views": 128,
               "likes": 0
             }
           ],
@@ -5893,7 +5916,7 @@
       "pitch_zh": "結合 NASA 與頂刊考古解密，沉浸式拆解宇宙奇點、地外文明線索與遠古失落黑科技。",
       "cadence_en": "Tue / Thu / Sat · 07:15 CT (21:15 CST / 20:15 CDT HKT)",
       "cadence_zh": "每週二 / 四 / 六 · 21:15/20:15 HKT (07:15 CT)",
-      "total_releases": 26,
+      "total_releases": 28,
       "channel_views": 4293,
       "subscribers": 5,
       "top_video": {
@@ -6267,6 +6290,36 @@
       "language": "ZH"
     },
     {
+      "id": "D2DaErxPdB0",
+      "title": "1859卡靈頓太陽風暴若今天重演？全球電網與衛星能撐多久",
+      "kind": "long",
+      "url": "https://youtu.be/D2DaErxPdB0",
+      "thumb": "https://i.ytimg.com/vi/D2DaErxPdB0/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/D2DaErxPdB0/hqdefault.jpg",
+      "date": "2026-12-22",
+      "duration": "",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "ef3seYQCzFE",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/ef3seYQCzFE",
+          "thumb": "https://i.ytimg.com/vi/ef3seYQCzFE/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "mystery_files",
+      "channel_handle": "@SingularityFiles4K",
+      "channel_name": "奇點檔案 4K",
+      "channel_url": "https://www.youtube.com/@SingularityFiles4K",
+      "channel_accent": "#06b6d4",
+      "universe": "science",
+      "language": "ZH"
+    },
+    {
       "id": "WLBrhGSBKO0",
       "title": "Floating Through the Carina Nebula: Where Quiet Stars Form",
       "kind": "long",
@@ -6440,7 +6493,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/6FaQmKNoQaM",
           "thumb": "https://i.ytimg.com/vi/6FaQmKNoQaM/hqdefault.jpg",
-          "views": 419,
+          "views": 405,
           "likes": 4
         }
       ],
@@ -6470,7 +6523,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/2s7DIDz67j4",
           "thumb": "https://i.ytimg.com/vi/2s7DIDz67j4/hqdefault.jpg",
-          "views": 127,
+          "views": 128,
           "likes": 0
         }
       ],
@@ -6530,7 +6583,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/0ZB0zKfSD4c",
           "thumb": "https://i.ytimg.com/vi/0ZB0zKfSD4c/hqdefault.jpg",
-          "views": 465,
+          "views": 467,
           "likes": 3
         }
       ],
@@ -6654,7 +6707,7 @@
           "likes": 0
         }
       ],
-      "views": 14,
+      "views": 11,
       "likes": 0,
       "channel_slug": "clearspan_longevity",
       "channel_handle": "@ClearSpanLongevity",
@@ -6714,7 +6767,7 @@
           "likes": 0
         }
       ],
-      "views": 763,
+      "views": 764,
       "likes": 2,
       "channel_slug": "cyber_orbit",
       "channel_handle": "@CyberAndOrbit",
@@ -6949,36 +7002,6 @@
       "channel_accent": "#ef4444",
       "universe": "finance",
       "language": "EN"
-    },
-    {
-      "id": "KBtxSKT5MXo",
-      "title": "What Is $1,000,000 in a 401(k) Really Worth in 2027?",
-      "kind": "long",
-      "url": "https://youtu.be/KBtxSKT5MXo",
-      "thumb": "https://i.ytimg.com/vi/KBtxSKT5MXo/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/KBtxSKT5MXo/hqdefault.jpg",
-      "date": "2026-12-18",
-      "duration": "14:17",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "JrsM5-BTeY0",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/JrsM5-BTeY0",
-          "thumb": "https://i.ytimg.com/vi/JrsM5-BTeY0/hqdefault.jpg",
-          "views": 36,
-          "likes": 0
-        }
-      ],
-      "views": 2,
-      "likes": 0,
-      "channel_slug": "clearyield_math",
-      "channel_handle": "@ClearYieldMath",
-      "channel_name": "ClearYield Retirement",
-      "channel_url": "https://www.youtube.com/@ClearYieldMath",
-      "channel_accent": "#10b981",
-      "universe": "finance",
-      "language": "EN"
     }
   ],
   "featured_megas": [
@@ -6998,7 +7021,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/0ZB0zKfSD4c",
           "thumb": "https://i.ytimg.com/vi/0ZB0zKfSD4c/hqdefault.jpg",
-          "views": 465,
+          "views": 467,
           "likes": 3
         }
       ],
@@ -7631,6 +7654,22 @@
       "language": "ZH"
     },
     {
+      "id": "ef3seYQCzFE",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/ef3seYQCzFE",
+      "thumb": "https://i.ytimg.com/vi/ef3seYQCzFE/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "1859卡靈頓太陽風暴若今天重演？全球電網與衛星能撐多久",
+      "date": "2026-12-22",
+      "channel_handle": "@SingularityFiles4K",
+      "channel_name": "奇點檔案 4K",
+      "channel_url": "https://www.youtube.com/@SingularityFiles4K",
+      "channel_accent": "#06b6d4",
+      "universe": "science",
+      "language": "ZH"
+    },
+    {
       "id": "XahUQMJeaZg",
       "label": "4K Short",
       "url": "https://youtube.com/shorts/XahUQMJeaZg",
@@ -7731,7 +7770,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/6FaQmKNoQaM",
       "thumb": "https://i.ytimg.com/vi/6FaQmKNoQaM/hqdefault.jpg",
-      "views": 419,
+      "views": 405,
       "likes": 4,
       "parent_title": "煙嗓一開燃爆全場！萬騎狂飆怒射天狼《江城子》｜沈墨 Shen Mo",
       "date": "2026-12-21",
@@ -7747,7 +7786,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/2s7DIDz67j4",
       "thumb": "https://i.ytimg.com/vi/2s7DIDz67j4/hqdefault.jpg",
-      "views": 127,
+      "views": 128,
       "likes": 0,
       "parent_title": "機長拉下斷電開關為何沒斷電？瑞航111失火20分鐘全黑匣還原",
       "date": "2026-12-21",
@@ -7843,7 +7882,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/0ZB0zKfSD4c",
       "thumb": "https://i.ytimg.com/vi/0ZB0zKfSD4c/hqdefault.jpg",
-      "views": 465,
+      "views": 467,
       "likes": 3,
       "parent_title": "戲腔一開頭皮發麻🔥 國風戲腔×古詩1小時BGM｜《春江花月夜》",
       "date": "2026-12-20",
@@ -7885,22 +7924,6 @@
       "channel_accent": "#6366f1",
       "universe": "tech",
       "language": "EN"
-    },
-    {
-      "id": "wEeYE00dXM4",
-      "label": "Short",
-      "url": "https://youtube.com/shorts/wEeYE00dXM4",
-      "thumb": "https://i.ytimg.com/vi/wEeYE00dXM4/hqdefault.jpg",
-      "views": 373,
-      "likes": 4,
-      "parent_title": "前奏一響回到90年代香港雨夜🌧️ 港風粵語1小時BGM｜《銅鑼灣雨》",
-      "date": "2026-12-19",
-      "channel_handle": "@StarIsleMusic4K",
-      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
-      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
-      "channel_accent": "#f59e0b",
-      "universe": "music",
-      "language": "ZH"
     }
   ]
 }
