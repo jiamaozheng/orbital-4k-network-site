@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T14:43:21Z",
+  "generated_at": "2026-12-22T14:44:44Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -4653,6 +4653,29 @@
           ],
           "views": 15,
           "likes": 0
+        }
+      ],
+      "streaming_links": [
+        {
+          "id": "apple_music_artist",
+          "label_en": "Apple Music",
+          "label_zh": "Apple Music 無損",
+          "url": "https://music.apple.com/artist/6850433955",
+          "kind": "apple_music"
+        },
+        {
+          "id": "album_cantonese_vol1",
+          "label_en": "星嶼港風雨夜 Vol.1",
+          "label_zh": "專輯《星嶼港風雨夜 Vol.1》",
+          "url": "https://distrokid.com/hyperfollow/556050e/-vol1",
+          "kind": "album"
+        },
+        {
+          "id": "album_guofeng_vol1",
+          "label_en": "星嶼國風戲腔 Vol.1",
+          "label_zh": "專輯《星嶼國風戲腔 Vol.1》",
+          "url": "https://distrokid.com/hyperfollow/c3a7c70/-vol1",
+          "kind": "album"
         }
       ]
     },
