@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T00:51:02Z",
+  "generated_at": "2026-12-22T01:44:24Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -18,10 +18,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 277,
-    "shorts": 333,
+    "long_videos": 278,
+    "shorts": 334,
     "mega_movies_and_mixes": 21,
-    "total_public_releases": 610,
+    "total_public_releases": 612,
     "universes": 5,
     "languages": [
       "English",
@@ -1207,7 +1207,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/DdZpMpy6i6Y",
               "thumb": "https://i.ytimg.com/vi/DdZpMpy6i6Y/hqdefault.jpg",
-              "views": 63,
+              "views": 65,
               "likes": 0
             }
           ],
@@ -2307,7 +2307,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/d4PmHBc4zEA",
             "thumb": "https://i.ytimg.com/vi/d4PmHBc4zEA/hqdefault.jpg",
-            "views": 2,
+            "views": 1,
             "likes": 0
           }
         ],
@@ -2331,7 +2331,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/d4PmHBc4zEA",
               "thumb": "https://i.ytimg.com/vi/d4PmHBc4zEA/hqdefault.jpg",
-              "views": 2,
+              "views": 1,
               "likes": 0
             }
           ],
@@ -2400,7 +2400,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/USWUH1zQIPQ",
               "thumb": "https://i.ytimg.com/vi/USWUH1zQIPQ/hqdefault.jpg",
-              "views": 22,
+              "views": 23,
               "likes": 1
             }
           ],
@@ -4010,7 +4010,7 @@
       "mega_count": 17,
       "total_releases": 142,
       "channel_views": 19439,
-      "subscribers": 20,
+      "subscribers": 21,
       "hero_video": {
         "id": "YLcRo11D_es",
         "title": "煙嗓一開燃爆全場！萬騎狂飆怒射天狼《江城子》｜沈墨 Shen Mo",
@@ -4074,7 +4074,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/0ZB0zKfSD4c",
               "thumb": "https://i.ytimg.com/vi/0ZB0zKfSD4c/hqdefault.jpg",
-              "views": 454,
+              "views": 455,
               "likes": 2
             }
           ],
@@ -4994,7 +4994,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/2s7DIDz67j4",
             "thumb": "https://i.ytimg.com/vi/2s7DIDz67j4/hqdefault.jpg",
-            "views": 109,
+            "views": 106,
             "likes": 0
           }
         ],
@@ -5018,7 +5018,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/2s7DIDz67j4",
               "thumb": "https://i.ytimg.com/vi/2s7DIDz67j4/hqdefault.jpg",
-              "views": 109,
+              "views": 106,
               "likes": 0
             }
           ],
@@ -5525,36 +5525,59 @@
         "Deep Space",
         "Astronomy"
       ],
-      "long_count": 5,
-      "shorts_count": 5,
+      "long_count": 6,
+      "shorts_count": 6,
       "mega_count": 0,
-      "total_releases": 10,
+      "total_releases": 12,
       "channel_views": 13,
       "subscribers": 0,
       "hero_video": {
-        "id": "lS_Yg1isj3M",
-        "title": "Europa's Frozen Horizon: A Quiet Night Above Jupiter",
+        "id": "WLBrhGSBKO0",
+        "title": "Floating Through the Carina Nebula: Where Quiet Stars Form",
         "kind": "long",
-        "url": "https://youtu.be/lS_Yg1isj3M",
-        "thumb": "https://i.ytimg.com/vi/lS_Yg1isj3M/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/lS_Yg1isj3M/hqdefault.jpg",
-        "date": "2026-12-19",
-        "duration": "13:21",
+        "url": "https://youtu.be/WLBrhGSBKO0",
+        "thumb": "https://i.ytimg.com/vi/WLBrhGSBKO0/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/WLBrhGSBKO0/hqdefault.jpg",
+        "date": "2026-12-22",
+        "duration": "",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "VSYiUOqOLDQ",
+            "id": "XahUQMJeaZg",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/VSYiUOqOLDQ",
-            "thumb": "https://i.ytimg.com/vi/VSYiUOqOLDQ/hqdefault.jpg",
+            "url": "https://youtube.com/shorts/XahUQMJeaZg",
+            "thumb": "https://i.ytimg.com/vi/XahUQMJeaZg/hqdefault.jpg",
             "views": 0,
             "likes": 0
           }
         ],
-        "views": 1,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "WLBrhGSBKO0",
+          "title": "Floating Through the Carina Nebula: Where Quiet Stars Form",
+          "kind": "long",
+          "url": "https://youtu.be/WLBrhGSBKO0",
+          "thumb": "https://i.ytimg.com/vi/WLBrhGSBKO0/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/WLBrhGSBKO0/hqdefault.jpg",
+          "date": "2026-12-22",
+          "duration": "",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "XahUQMJeaZg",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/XahUQMJeaZg",
+              "thumb": "https://i.ytimg.com/vi/XahUQMJeaZg/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "lS_Yg1isj3M",
           "title": "Europa's Frozen Horizon: A Quiet Night Above Jupiter",
@@ -5733,7 +5756,7 @@
       "cadence_zh": "週一至五每日 1 支輪播 4K MV · 週六粵語 1 小時 · 週日國風 1 小時",
       "total_releases": 142,
       "channel_views": 19439,
-      "subscribers": 20,
+      "subscribers": 21,
       "top_video": {
         "id": "O9X8GOmDtQg",
         "title": "戲腔一開頭皮發麻🔥 深夜月下孤笛泣血落淚《月影孤笛》青鸞 Qingluan",
@@ -6175,6 +6198,36 @@
   ],
   "featured_videos": [
     {
+      "id": "WLBrhGSBKO0",
+      "title": "Floating Through the Carina Nebula: Where Quiet Stars Form",
+      "kind": "long",
+      "url": "https://youtu.be/WLBrhGSBKO0",
+      "thumb": "https://i.ytimg.com/vi/WLBrhGSBKO0/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/WLBrhGSBKO0/hqdefault.jpg",
+      "date": "2026-12-22",
+      "duration": "",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "XahUQMJeaZg",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/XahUQMJeaZg",
+          "thumb": "https://i.ytimg.com/vi/XahUQMJeaZg/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "quiet_cosmos",
+      "channel_handle": "@QuietCosmos4K",
+      "channel_name": "Quiet Cosmos 4K",
+      "channel_url": "https://www.youtube.com/@QuietCosmos4K",
+      "channel_accent": "#6366f1",
+      "universe": "science",
+      "language": "EN"
+    },
+    {
       "id": "hzz2d53NRf8",
       "title": "6 Dreadnoughts Race 2 Ships to Neptune's 10km Ancient Gate",
       "kind": "long",
@@ -6250,7 +6303,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/d4PmHBc4zEA",
           "thumb": "https://i.ytimg.com/vi/d4PmHBc4zEA/hqdefault.jpg",
-          "views": 2,
+          "views": 1,
           "likes": 0
         }
       ],
@@ -6340,7 +6393,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/2s7DIDz67j4",
           "thumb": "https://i.ytimg.com/vi/2s7DIDz67j4/hqdefault.jpg",
-          "views": 109,
+          "views": 106,
           "likes": 0
         }
       ],
@@ -6400,7 +6453,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/0ZB0zKfSD4c",
           "thumb": "https://i.ytimg.com/vi/0ZB0zKfSD4c/hqdefault.jpg",
-          "views": 454,
+          "views": 455,
           "likes": 2
         }
       ],
@@ -6580,7 +6633,7 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/DdZpMpy6i6Y",
           "thumb": "https://i.ytimg.com/vi/DdZpMpy6i6Y/hqdefault.jpg",
-          "views": 63,
+          "views": 65,
           "likes": 0
         }
       ],
@@ -6879,36 +6932,6 @@
       "channel_accent": "#f97316",
       "universe": "finance",
       "language": "ZH"
-    },
-    {
-      "id": "zpGXlhSm4iQ",
-      "title": "SpaceX Cut 2 Satellites for Starship's Double Catch",
-      "kind": "long",
-      "url": "https://youtu.be/zpGXlhSm4iQ",
-      "thumb": "https://i.ytimg.com/vi/zpGXlhSm4iQ/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/zpGXlhSm4iQ/hqdefault.jpg",
-      "date": "2026-12-17",
-      "duration": "14:31",
-      "badge": "4K Deep Briefing",
-      "shorts": [
-        {
-          "id": "UmF70wMmF0w",
-          "label": "Short 1",
-          "url": "https://youtube.com/shorts/UmF70wMmF0w",
-          "thumb": "https://i.ytimg.com/vi/UmF70wMmF0w/hqdefault.jpg",
-          "views": 168,
-          "likes": 3
-        }
-      ],
-      "views": 97,
-      "likes": 0,
-      "channel_slug": "cyber_orbit",
-      "channel_handle": "@CyberAndOrbit",
-      "channel_name": "Cyber & Orbit",
-      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
-      "channel_accent": "#38bdf8",
-      "universe": "tech",
-      "language": "EN"
     }
   ],
   "featured_megas": [
@@ -6928,7 +6951,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/0ZB0zKfSD4c",
           "thumb": "https://i.ytimg.com/vi/0ZB0zKfSD4c/hqdefault.jpg",
-          "views": 454,
+          "views": 455,
           "likes": 2
         }
       ],
@@ -7545,6 +7568,22 @@
   ],
   "featured_shorts": [
     {
+      "id": "XahUQMJeaZg",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/XahUQMJeaZg",
+      "thumb": "https://i.ytimg.com/vi/XahUQMJeaZg/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "Floating Through the Carina Nebula: Where Quiet Stars Form",
+      "date": "2026-12-22",
+      "channel_handle": "@QuietCosmos4K",
+      "channel_name": "Quiet Cosmos 4K",
+      "channel_url": "https://www.youtube.com/@QuietCosmos4K",
+      "channel_accent": "#6366f1",
+      "universe": "science",
+      "language": "EN"
+    },
+    {
       "id": "X3uzU28-0qY",
       "label": "Short A",
       "url": "https://youtube.com/shorts/X3uzU28-0qY",
@@ -7581,7 +7620,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/d4PmHBc4zEA",
       "thumb": "https://i.ytimg.com/vi/d4PmHBc4zEA/hqdefault.jpg",
-      "views": 2,
+      "views": 1,
       "likes": 0,
       "parent_title": "RMD Age 73 & the Widow's Tax Trap: Single-Filer Bracket Math?",
       "date": "2026-12-21",
@@ -7629,7 +7668,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/2s7DIDz67j4",
       "thumb": "https://i.ytimg.com/vi/2s7DIDz67j4/hqdefault.jpg",
-      "views": 109,
+      "views": 106,
       "likes": 0,
       "parent_title": "機長拉下斷電開關為何沒斷電？瑞航111失火20分鐘全黑匣還原",
       "date": "2026-12-21",
@@ -7725,7 +7764,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/0ZB0zKfSD4c",
       "thumb": "https://i.ytimg.com/vi/0ZB0zKfSD4c/hqdefault.jpg",
-      "views": 454,
+      "views": 455,
       "likes": 2,
       "parent_title": "戲腔一開頭皮發麻🔥 國風戲腔×古詩1小時BGM｜《春江花月夜》",
       "date": "2026-12-20",
@@ -7741,7 +7780,7 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/DdZpMpy6i6Y",
       "thumb": "https://i.ytimg.com/vi/DdZpMpy6i6Y/hqdefault.jpg",
-      "views": 63,
+      "views": 65,
       "likes": 0,
       "parent_title": "TSLA $393 vs SPCX $154: Why Both Surged After Split",
       "date": "2026-12-19",
@@ -7815,22 +7854,6 @@
       "channel_accent": "#64748b",
       "universe": "science",
       "language": "ZH"
-    },
-    {
-      "id": "VtZ5bMItFMI",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/VtZ5bMItFMI",
-      "thumb": "https://i.ytimg.com/vi/VtZ5bMItFMI/hqdefault.jpg",
-      "views": 0,
-      "likes": 0,
-      "parent_title": "2003 Northeast Blackout: How One Alarm Race Blinded the Grid?",
-      "date": "2026-12-19",
-      "channel_handle": "@SignalZero4K",
-      "channel_name": "Signal Zero 4K",
-      "channel_url": "https://www.youtube.com/@SignalZero4K",
-      "channel_accent": "#f59e0b",
-      "universe": "science",
-      "language": "EN"
     }
   ]
 }
