@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T12:43:23Z",
+  "generated_at": "2026-12-22T13:05:10Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -18,10 +18,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 278,
-    "shorts": 335,
+    "long_videos": 279,
+    "shorts": 336,
     "mega_movies_and_mixes": 21,
-    "total_public_releases": 613,
+    "total_public_releases": 615,
     "universes": 5,
     "languages": [
       "English",
@@ -136,7 +136,7 @@
             "likes": 0
           }
         ],
-        "views": 4,
+        "views": 5,
         "likes": 0
       },
       "videos": [
@@ -168,7 +168,7 @@
               "likes": 0
             }
           ],
-          "views": 4,
+          "views": 5,
           "likes": 0
         },
         {
@@ -784,7 +784,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/DEsd9y73aXY",
               "thumb": "https://i.ytimg.com/vi/DEsd9y73aXY/hqdefault.jpg",
-              "views": 52,
+              "views": 51,
               "likes": 2
             }
           ],
@@ -1041,7 +1041,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/VKCjHUn9ZLQ",
               "thumb": "https://i.ytimg.com/vi/VKCjHUn9ZLQ/hqdefault.jpg",
-              "views": 120,
+              "views": 121,
               "likes": 4
             }
           ],
@@ -1176,7 +1176,7 @@
             "label": "Short 1",
             "url": "https://youtube.com/shorts/UH5agJxo-64",
             "thumb": "https://i.ytimg.com/vi/UH5agJxo-64/hqdefault.jpg",
-            "views": 58,
+            "views": 59,
             "likes": 2
           }
         ],
@@ -1200,7 +1200,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/UH5agJxo-64",
               "thumb": "https://i.ytimg.com/vi/UH5agJxo-64/hqdefault.jpg",
-              "views": 58,
+              "views": 59,
               "likes": 2
             }
           ],
@@ -2754,7 +2754,7 @@
               "likes": 1
             }
           ],
-          "views": 3,
+          "views": 4,
           "likes": 0
         },
         {
@@ -2961,7 +2961,7 @@
               "likes": 0
             }
           ],
-          "views": 93,
+          "views": 92,
           "likes": 0
         },
         {
@@ -3303,36 +3303,59 @@
         "暴利真相",
         "深度紀錄片"
       ],
-      "long_count": 13,
-      "shorts_count": 13,
+      "long_count": 14,
+      "shorts_count": 14,
       "mega_count": 0,
-      "total_releases": 26,
+      "total_releases": 28,
       "channel_views": 1529,
       "subscribers": 4,
       "hero_video": {
-        "id": "-r9rIE-Fr5M",
-        "title": "賣貨只賺零頭？亞馬遜靠18%雲端撐起57%利潤與686億廣告帳本",
+        "id": "rA4rH8VLGbQ",
+        "title": "年休145天還分95%利潤？胖東來14店衝破258億的週轉底牌",
         "kind": "long",
-        "url": "https://youtu.be/-r9rIE-Fr5M",
-        "thumb": "https://i.ytimg.com/vi/-r9rIE-Fr5M/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/-r9rIE-Fr5M/hqdefault.jpg",
-        "date": "2026-12-20",
-        "duration": "11:42",
+        "url": "https://youtu.be/rA4rH8VLGbQ",
+        "thumb": "https://i.ytimg.com/vi/rA4rH8VLGbQ/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/rA4rH8VLGbQ/hqdefault.jpg",
+        "date": "2026-12-22",
+        "duration": "11:18",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "5k4fNX-DkuA",
+            "id": "pe5yOg61PMA",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/5k4fNX-DkuA",
-            "thumb": "https://i.ytimg.com/vi/5k4fNX-DkuA/hqdefault.jpg",
-            "views": 51,
-            "likes": 1
+            "url": "https://youtube.com/shorts/pe5yOg61PMA",
+            "thumb": "https://i.ytimg.com/vi/pe5yOg61PMA/hqdefault.jpg",
+            "views": 0,
+            "likes": 0
           }
         ],
-        "views": 2,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "rA4rH8VLGbQ",
+          "title": "年休145天還分95%利潤？胖東來14店衝破258億的週轉底牌",
+          "kind": "long",
+          "url": "https://youtu.be/rA4rH8VLGbQ",
+          "thumb": "https://i.ytimg.com/vi/rA4rH8VLGbQ/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/rA4rH8VLGbQ/hqdefault.jpg",
+          "date": "2026-12-22",
+          "duration": "11:18",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "pe5yOg61PMA",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/pe5yOg61PMA",
+              "thumb": "https://i.ytimg.com/vi/pe5yOg61PMA/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "-r9rIE-Fr5M",
           "title": "賣貨只賺零頭？亞馬遜靠18%雲端撐起57%利潤與686億廣告帳本",
@@ -4094,7 +4117,7 @@
               "likes": 3
             }
           ],
-          "views": 77,
+          "views": 79,
           "likes": 1
         },
         {
@@ -6214,6 +6237,36 @@
   ],
   "featured_videos": [
     {
+      "id": "rA4rH8VLGbQ",
+      "title": "年休145天還分95%利潤？胖東來14店衝破258億的週轉底牌",
+      "kind": "long",
+      "url": "https://youtu.be/rA4rH8VLGbQ",
+      "thumb": "https://i.ytimg.com/vi/rA4rH8VLGbQ/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/rA4rH8VLGbQ/hqdefault.jpg",
+      "date": "2026-12-22",
+      "duration": "11:18",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "pe5yOg61PMA",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/pe5yOg61PMA",
+          "thumb": "https://i.ytimg.com/vi/pe5yOg61PMA/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "biz_autopsy_zh",
+      "channel_handle": "@BizAutopsy4K",
+      "channel_name": "商業解剖室 BizAutopsy 4K",
+      "channel_url": "https://www.youtube.com/@BizAutopsy4K",
+      "channel_accent": "#f97316",
+      "universe": "finance",
+      "language": "ZH"
+    },
+    {
       "id": "WLBrhGSBKO0",
       "title": "Floating Through the Carina Nebula: Where Quiet Stars Form",
       "kind": "long",
@@ -6271,7 +6324,7 @@
           "likes": 0
         }
       ],
-      "views": 4,
+      "views": 5,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -6297,7 +6350,7 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/UH5agJxo-64",
           "thumb": "https://i.ytimg.com/vi/UH5agJxo-64/hqdefault.jpg",
-          "views": 58,
+          "views": 59,
           "likes": 2
         }
       ],
@@ -6481,7 +6534,7 @@
           "likes": 3
         }
       ],
-      "views": 77,
+      "views": 79,
       "likes": 1,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6926,36 +6979,6 @@
       "channel_accent": "#10b981",
       "universe": "finance",
       "language": "EN"
-    },
-    {
-      "id": "ZXSiURs-_QA",
-      "title": "一杯4元檸檬水開出全球最多門市？蜜雪冰城6.4萬店與59億利潤的工廠生意",
-      "kind": "long",
-      "url": "https://youtu.be/ZXSiURs-_QA",
-      "thumb": "https://i.ytimg.com/vi/ZXSiURs-_QA/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/ZXSiURs-_QA/hqdefault.jpg",
-      "date": "2026-12-18",
-      "duration": "11:46",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "8nyEz3pSHh4",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/8nyEz3pSHh4",
-          "thumb": "https://i.ytimg.com/vi/8nyEz3pSHh4/hqdefault.jpg",
-          "views": 40,
-          "likes": 0
-        }
-      ],
-      "views": 14,
-      "likes": 0,
-      "channel_slug": "biz_autopsy_zh",
-      "channel_handle": "@BizAutopsy4K",
-      "channel_name": "商業解剖室 BizAutopsy 4K",
-      "channel_url": "https://www.youtube.com/@BizAutopsy4K",
-      "channel_accent": "#f97316",
-      "universe": "finance",
-      "language": "ZH"
     }
   ],
   "featured_megas": [
@@ -6979,7 +7002,7 @@
           "likes": 3
         }
       ],
-      "views": 77,
+      "views": 79,
       "likes": 1,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -7592,6 +7615,22 @@
   ],
   "featured_shorts": [
     {
+      "id": "pe5yOg61PMA",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/pe5yOg61PMA",
+      "thumb": "https://i.ytimg.com/vi/pe5yOg61PMA/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "年休145天還分95%利潤？胖東來14店衝破258億的週轉底牌",
+      "date": "2026-12-22",
+      "channel_handle": "@BizAutopsy4K",
+      "channel_name": "商業解剖室 BizAutopsy 4K",
+      "channel_url": "https://www.youtube.com/@BizAutopsy4K",
+      "channel_accent": "#f97316",
+      "universe": "finance",
+      "language": "ZH"
+    },
+    {
       "id": "XahUQMJeaZg",
       "label": "4K Short",
       "url": "https://youtube.com/shorts/XahUQMJeaZg",
@@ -7644,7 +7683,7 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/UH5agJxo-64",
       "thumb": "https://i.ytimg.com/vi/UH5agJxo-64/hqdefault.jpg",
-      "views": 58,
+      "views": 59,
       "likes": 2,
       "parent_title": "NHTSA Probes 3.2M Teslas: Can 6M-Mile FSD Data Hold?",
       "date": "2026-12-21",
@@ -7861,22 +7900,6 @@
       "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
       "channel_accent": "#f59e0b",
       "universe": "music",
-      "language": "ZH"
-    },
-    {
-      "id": "00_R37IiL38",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/00_R37IiL38",
-      "thumb": "https://i.ytimg.com/vi/00_R37IiL38/hqdefault.jpg",
-      "views": 0,
-      "likes": 0,
-      "parent_title": "希克蘇魯伯撞擊最初24小時？130米海底岩芯還原大滅絕現場",
-      "date": "2026-12-19",
-      "channel_handle": "@SingularityFiles4K",
-      "channel_name": "奇點檔案 4K",
-      "channel_url": "https://www.youtube.com/@SingularityFiles4K",
-      "channel_accent": "#06b6d4",
-      "universe": "science",
       "language": "ZH"
     }
   ]
