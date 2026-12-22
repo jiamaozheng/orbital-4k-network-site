@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T14:02:07Z",
+  "generated_at": "2026-12-22T14:28:21Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -18,10 +18,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 281,
-    "shorts": 338,
+    "long_videos": 282,
+    "shorts": 339,
     "mega_movies_and_mixes": 21,
-    "total_public_releases": 619,
+    "total_public_releases": 621,
     "universes": 5,
     "languages": [
       "English",
@@ -1227,7 +1227,7 @@
               "likes": 0
             }
           ],
-          "views": 763,
+          "views": 764,
           "likes": 2
         },
         {
@@ -2685,7 +2685,7 @@
       "shorts_count": 13,
       "mega_count": 0,
       "total_releases": 26,
-      "channel_views": 1275,
+      "channel_views": 1283,
       "subscribers": 3,
       "hero_video": {
         "id": "7U7gkmYjr08",
@@ -2703,7 +2703,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/c0EDICWcGbA",
             "thumb": "https://i.ytimg.com/vi/c0EDICWcGbA/hqdefault.jpg",
-            "views": 0,
+            "views": 2,
             "likes": 0
           }
         ],
@@ -2727,7 +2727,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/c0EDICWcGbA",
               "thumb": "https://i.ytimg.com/vi/c0EDICWcGbA/hqdefault.jpg",
-              "views": 0,
+              "views": 2,
               "likes": 0
             }
           ],
@@ -3348,7 +3348,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/pe5yOg61PMA",
             "thumb": "https://i.ytimg.com/vi/pe5yOg61PMA/hqdefault.jpg",
-            "views": 0,
+            "views": 9,
             "likes": 0
           }
         ],
@@ -3372,7 +3372,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/pe5yOg61PMA",
               "thumb": "https://i.ytimg.com/vi/pe5yOg61PMA/hqdefault.jpg",
-              "views": 0,
+              "views": 9,
               "likes": 0
             }
           ],
@@ -3706,36 +3706,59 @@
         "Clinical Science",
         "Healthspan"
       ],
-      "long_count": 13,
-      "shorts_count": 13,
+      "long_count": 14,
+      "shorts_count": 14,
       "mega_count": 0,
-      "total_releases": 26,
+      "total_releases": 28,
       "channel_views": 503,
       "subscribers": 2,
       "hero_video": {
-        "id": "Nc8JGhoJlVY",
-        "title": "Coronary Calcium Scan: What CAC Shows Beyond Normal LDL?",
+        "id": "Qf2Z-YoLVg8",
+        "title": "Normal BMI, High Visceral Fat: Hidden Risk Beyond the Scale?",
         "kind": "long",
-        "url": "https://youtu.be/Nc8JGhoJlVY",
-        "thumb": "https://i.ytimg.com/vi/Nc8JGhoJlVY/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/Nc8JGhoJlVY/hqdefault.jpg",
-        "date": "2026-12-20",
-        "duration": "10:57",
+        "url": "https://youtu.be/Qf2Z-YoLVg8",
+        "thumb": "https://i.ytimg.com/vi/Qf2Z-YoLVg8/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/Qf2Z-YoLVg8/hqdefault.jpg",
+        "date": "2026-12-22",
+        "duration": "11:03",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "G1YXq6g6U2g",
+            "id": "8tZezowZGUk",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/G1YXq6g6U2g",
-            "thumb": "https://i.ytimg.com/vi/G1YXq6g6U2g/hqdefault.jpg",
-            "views": 5,
+            "url": "https://youtube.com/shorts/8tZezowZGUk",
+            "thumb": "https://i.ytimg.com/vi/8tZezowZGUk/hqdefault.jpg",
+            "views": 0,
             "likes": 0
           }
         ],
-        "views": 11,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "Qf2Z-YoLVg8",
+          "title": "Normal BMI, High Visceral Fat: Hidden Risk Beyond the Scale?",
+          "kind": "long",
+          "url": "https://youtu.be/Qf2Z-YoLVg8",
+          "thumb": "https://i.ytimg.com/vi/Qf2Z-YoLVg8/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/Qf2Z-YoLVg8/hqdefault.jpg",
+          "date": "2026-12-22",
+          "duration": "11:03",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "8tZezowZGUk",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/8tZezowZGUk",
+              "thumb": "https://i.ytimg.com/vi/8tZezowZGUk/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "Nc8JGhoJlVY",
           "title": "Coronary Calcium Scan: What CAC Shows Beyond Normal LDL?",
@@ -3756,7 +3779,7 @@
               "likes": 0
             }
           ],
-          "views": 11,
+          "views": 14,
           "likes": 0
         },
         {
@@ -4089,7 +4112,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/6FaQmKNoQaM",
             "thumb": "https://i.ytimg.com/vi/6FaQmKNoQaM/hqdefault.jpg",
-            "views": 405,
+            "views": 419,
             "likes": 4
           }
         ],
@@ -4113,7 +4136,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/6FaQmKNoQaM",
               "thumb": "https://i.ytimg.com/vi/6FaQmKNoQaM/hqdefault.jpg",
-              "views": 405,
+              "views": 419,
               "likes": 4
             }
           ],
@@ -4136,7 +4159,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/0ZB0zKfSD4c",
               "thumb": "https://i.ytimg.com/vi/0ZB0zKfSD4c/hqdefault.jpg",
-              "views": 473,
+              "views": 467,
               "likes": 3
             }
           ],
@@ -4301,7 +4324,7 @@
               "likes": 11
             }
           ],
-          "views": 12,
+          "views": 13,
           "likes": 0
         },
         {
@@ -4691,7 +4714,7 @@
         "thumb": "https://i.ytimg.com/vi/D2DaErxPdB0/maxresdefault.jpg",
         "thumb_fallback": "https://i.ytimg.com/vi/D2DaErxPdB0/hqdefault.jpg",
         "date": "2026-12-22",
-        "duration": "",
+        "duration": "9:57",
         "badge": "4K Deep Dive",
         "shorts": [
           {
@@ -4715,7 +4738,7 @@
           "thumb": "https://i.ytimg.com/vi/D2DaErxPdB0/maxresdefault.jpg",
           "thumb_fallback": "https://i.ytimg.com/vi/D2DaErxPdB0/hqdefault.jpg",
           "date": "2026-12-22",
-          "duration": "",
+          "duration": "9:57",
           "badge": "4K Deep Dive",
           "shorts": [
             {
@@ -5061,8 +5084,8 @@
       "shorts_count": 13,
       "mega_count": 0,
       "total_releases": 26,
-      "channel_views": 2949,
-      "subscribers": 4,
+      "channel_views": 2973,
+      "subscribers": 5,
       "hero_video": {
         "id": "KF77oRly4Mo",
         "title": "機長拉下斷電開關為何沒斷電？瑞航111失火20分鐘全黑匣還原",
@@ -6298,7 +6321,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/c0EDICWcGbA",
           "thumb": "https://i.ytimg.com/vi/c0EDICWcGbA/hqdefault.jpg",
-          "views": 0,
+          "views": 2,
           "likes": 0
         }
       ],
@@ -6328,7 +6351,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/pe5yOg61PMA",
           "thumb": "https://i.ytimg.com/vi/pe5yOg61PMA/hqdefault.jpg",
-          "views": 0,
+          "views": 9,
           "likes": 0
         }
       ],
@@ -6343,6 +6366,36 @@
       "language": "ZH"
     },
     {
+      "id": "Qf2Z-YoLVg8",
+      "title": "Normal BMI, High Visceral Fat: Hidden Risk Beyond the Scale?",
+      "kind": "long",
+      "url": "https://youtu.be/Qf2Z-YoLVg8",
+      "thumb": "https://i.ytimg.com/vi/Qf2Z-YoLVg8/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/Qf2Z-YoLVg8/hqdefault.jpg",
+      "date": "2026-12-22",
+      "duration": "11:03",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "8tZezowZGUk",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/8tZezowZGUk",
+          "thumb": "https://i.ytimg.com/vi/8tZezowZGUk/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "clearspan_longevity",
+      "channel_handle": "@ClearSpanLongevity",
+      "channel_name": "ClearSpan Longevity",
+      "channel_url": "https://www.youtube.com/@ClearSpanLongevity",
+      "channel_accent": "#14b8a6",
+      "universe": "science",
+      "language": "EN"
+    },
+    {
       "id": "D2DaErxPdB0",
       "title": "1859卡靈頓太陽風暴若今天重演？全球電網與衛星能撐多久",
       "kind": "long",
@@ -6350,7 +6403,7 @@
       "thumb": "https://i.ytimg.com/vi/D2DaErxPdB0/maxresdefault.jpg",
       "thumb_fallback": "https://i.ytimg.com/vi/D2DaErxPdB0/hqdefault.jpg",
       "date": "2026-12-22",
-      "duration": "",
+      "duration": "9:57",
       "badge": "4K Deep Dive",
       "shorts": [
         {
@@ -6546,7 +6599,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/6FaQmKNoQaM",
           "thumb": "https://i.ytimg.com/vi/6FaQmKNoQaM/hqdefault.jpg",
-          "views": 405,
+          "views": 419,
           "likes": 4
         }
       ],
@@ -6636,7 +6689,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/0ZB0zKfSD4c",
           "thumb": "https://i.ytimg.com/vi/0ZB0zKfSD4c/hqdefault.jpg",
-          "views": 473,
+          "views": 467,
           "likes": 3
         }
       ],
@@ -6760,7 +6813,7 @@
           "likes": 0
         }
       ],
-      "views": 11,
+      "views": 14,
       "likes": 0,
       "channel_slug": "clearspan_longevity",
       "channel_handle": "@ClearSpanLongevity",
@@ -6820,7 +6873,7 @@
           "likes": 0
         }
       ],
-      "views": 763,
+      "views": 764,
       "likes": 2,
       "channel_slug": "cyber_orbit",
       "channel_handle": "@CyberAndOrbit",
@@ -6979,52 +7032,6 @@
       "channel_accent": "#6366f1",
       "universe": "science",
       "language": "EN"
-    },
-    {
-      "id": "bhbPunwcBvg",
-      "title": "星穹统领嘲笑五印剑修？｜凡尘断剑录【第16集】",
-      "kind": "long",
-      "url": "https://youtu.be/bhbPunwcBvg",
-      "thumb": "https://i.ytimg.com/vi/bhbPunwcBvg/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/bhbPunwcBvg/hqdefault.jpg",
-      "date": "2026-12-18",
-      "duration": "11:21",
-      "badge": "第16集 · 4K 仙俠",
-      "shorts": [
-        {
-          "id": "Bzdo0FrY2nM",
-          "label": "Short A",
-          "url": "https://youtube.com/shorts/Bzdo0FrY2nM",
-          "thumb": "https://i.ytimg.com/vi/Bzdo0FrY2nM/hqdefault.jpg",
-          "views": 60,
-          "likes": 1
-        },
-        {
-          "id": "dTb1aSA88sc",
-          "label": "Short B",
-          "url": "https://youtube.com/shorts/dTb1aSA88sc",
-          "thumb": "https://i.ytimg.com/vi/dTb1aSA88sc/hqdefault.jpg",
-          "views": 185,
-          "likes": 1
-        },
-        {
-          "id": "sw_-HpNkCds",
-          "label": "Short C",
-          "url": "https://youtube.com/shorts/sw_-HpNkCds",
-          "thumb": "https://i.ytimg.com/vi/sw_-HpNkCds/hqdefault.jpg",
-          "views": 63,
-          "likes": 1
-        }
-      ],
-      "views": 6,
-      "likes": 0,
-      "channel_slug": "immortal_cinema",
-      "channel_handle": "@ImmortalCinema4K",
-      "channel_name": "万剑仙侠剧场 · Immortal Cinema 4K",
-      "channel_url": "https://www.youtube.com/@ImmortalCinema4K",
-      "channel_accent": "#c084fc",
-      "universe": "cinema",
-      "language": "ZH"
     }
   ],
   "featured_megas": [
@@ -7044,7 +7051,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/0ZB0zKfSD4c",
           "thumb": "https://i.ytimg.com/vi/0ZB0zKfSD4c/hqdefault.jpg",
-          "views": 473,
+          "views": 467,
           "likes": 3
         }
       ],
@@ -7665,7 +7672,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/c0EDICWcGbA",
       "thumb": "https://i.ytimg.com/vi/c0EDICWcGbA/hqdefault.jpg",
-      "views": 0,
+      "views": 2,
       "likes": 0,
       "parent_title": "Text-to-SQL Agents Without Leaks: Read-Only Postgres Setup",
       "date": "2026-12-22",
@@ -7681,7 +7688,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/pe5yOg61PMA",
       "thumb": "https://i.ytimg.com/vi/pe5yOg61PMA/hqdefault.jpg",
-      "views": 0,
+      "views": 9,
       "likes": 0,
       "parent_title": "年休145天還分95%利潤？胖東來14店衝破258億的週轉底牌",
       "date": "2026-12-22",
@@ -7691,6 +7698,22 @@
       "channel_accent": "#f97316",
       "universe": "finance",
       "language": "ZH"
+    },
+    {
+      "id": "8tZezowZGUk",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/8tZezowZGUk",
+      "thumb": "https://i.ytimg.com/vi/8tZezowZGUk/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "Normal BMI, High Visceral Fat: Hidden Risk Beyond the Scale?",
+      "date": "2026-12-22",
+      "channel_handle": "@ClearSpanLongevity",
+      "channel_name": "ClearSpan Longevity",
+      "channel_url": "https://www.youtube.com/@ClearSpanLongevity",
+      "channel_accent": "#14b8a6",
+      "universe": "science",
+      "language": "EN"
     },
     {
       "id": "ef3seYQCzFE",
@@ -7809,7 +7832,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/6FaQmKNoQaM",
       "thumb": "https://i.ytimg.com/vi/6FaQmKNoQaM/hqdefault.jpg",
-      "views": 405,
+      "views": 419,
       "likes": 4,
       "parent_title": "煙嗓一開燃爆全場！萬騎狂飆怒射天狼《江城子》｜沈墨 Shen Mo",
       "date": "2026-12-21",
@@ -7921,7 +7944,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/0ZB0zKfSD4c",
       "thumb": "https://i.ytimg.com/vi/0ZB0zKfSD4c/hqdefault.jpg",
-      "views": 473,
+      "views": 467,
       "likes": 3,
       "parent_title": "戲腔一開頭皮發麻🔥 國風戲腔×古詩1小時BGM｜《春江花月夜》",
       "date": "2026-12-20",
@@ -7931,22 +7954,6 @@
       "channel_accent": "#f59e0b",
       "universe": "music",
       "language": "ZH"
-    },
-    {
-      "id": "DdZpMpy6i6Y",
-      "label": "Short 1",
-      "url": "https://youtube.com/shorts/DdZpMpy6i6Y",
-      "thumb": "https://i.ytimg.com/vi/DdZpMpy6i6Y/hqdefault.jpg",
-      "views": 66,
-      "likes": 0,
-      "parent_title": "TSLA $393 vs SPCX $154: Why Both Surged After Split",
-      "date": "2026-12-19",
-      "channel_handle": "@CyberAndOrbit",
-      "channel_name": "Cyber & Orbit",
-      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
-      "channel_accent": "#38bdf8",
-      "universe": "tech",
-      "language": "EN"
     }
   ]
 }
