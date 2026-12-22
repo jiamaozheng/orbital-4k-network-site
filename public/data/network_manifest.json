@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T01:44:24Z",
+  "generated_at": "2026-12-22T01:54:33Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -19,9 +19,9 @@
   "stats": {
     "active_channels": 14,
     "long_videos": 278,
-    "shorts": 334,
+    "shorts": 335,
     "mega_movies_and_mixes": 21,
-    "total_public_releases": 612,
+    "total_public_releases": 613,
     "universes": 5,
     "languages": [
       "English",
@@ -103,9 +103,9 @@
         "Action"
       ],
       "long_count": 7,
-      "shorts_count": 13,
+      "shorts_count": 14,
       "mega_count": 1,
-      "total_releases": 20,
+      "total_releases": 21,
       "channel_views": 2150,
       "subscribers": 4,
       "hero_video": {
@@ -126,6 +126,14 @@
             "thumb": "https://i.ytimg.com/vi/X3uzU28-0qY/hqdefault.jpg",
             "views": 26,
             "likes": 1
+          },
+          {
+            "id": "8JSv2ujx534",
+            "label": "Short B",
+            "url": "https://youtube.com/shorts/8JSv2ujx534",
+            "thumb": "https://i.ytimg.com/vi/8JSv2ujx534/hqdefault.jpg",
+            "views": 6,
+            "likes": 0
           }
         ],
         "views": 3,
@@ -150,6 +158,14 @@
               "thumb": "https://i.ytimg.com/vi/X3uzU28-0qY/hqdefault.jpg",
               "views": 26,
               "likes": 1
+            },
+            {
+              "id": "8JSv2ujx534",
+              "label": "Short B",
+              "url": "https://youtube.com/shorts/8JSv2ujx534",
+              "thumb": "https://i.ytimg.com/vi/8JSv2ujx534/hqdefault.jpg",
+              "views": 6,
+              "likes": 0
             }
           ],
           "views": 3,
@@ -2307,7 +2323,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/d4PmHBc4zEA",
             "thumb": "https://i.ytimg.com/vi/d4PmHBc4zEA/hqdefault.jpg",
-            "views": 1,
+            "views": 2,
             "likes": 0
           }
         ],
@@ -2331,7 +2347,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/d4PmHBc4zEA",
               "thumb": "https://i.ytimg.com/vi/d4PmHBc4zEA/hqdefault.jpg",
-              "views": 1,
+              "views": 2,
               "likes": 0
             }
           ],
@@ -2400,7 +2416,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/USWUH1zQIPQ",
               "thumb": "https://i.ytimg.com/vi/USWUH1zQIPQ/hqdefault.jpg",
-              "views": 23,
+              "views": 22,
               "likes": 1
             }
           ],
@@ -3309,7 +3325,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/5k4fNX-DkuA",
             "thumb": "https://i.ytimg.com/vi/5k4fNX-DkuA/hqdefault.jpg",
-            "views": 44,
+            "views": 47,
             "likes": 1
           }
         ],
@@ -3333,7 +3349,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/5k4fNX-DkuA",
               "thumb": "https://i.ytimg.com/vi/5k4fNX-DkuA/hqdefault.jpg",
-              "views": 44,
+              "views": 47,
               "likes": 1
             }
           ],
@@ -6245,6 +6261,14 @@
           "thumb": "https://i.ytimg.com/vi/X3uzU28-0qY/hqdefault.jpg",
           "views": 26,
           "likes": 1
+        },
+        {
+          "id": "8JSv2ujx534",
+          "label": "Short B",
+          "url": "https://youtube.com/shorts/8JSv2ujx534",
+          "thumb": "https://i.ytimg.com/vi/8JSv2ujx534/hqdefault.jpg",
+          "views": 6,
+          "likes": 0
         }
       ],
       "views": 3,
@@ -6303,7 +6327,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/d4PmHBc4zEA",
           "thumb": "https://i.ytimg.com/vi/d4PmHBc4zEA/hqdefault.jpg",
-          "views": 1,
+          "views": 2,
           "likes": 0
         }
       ],
@@ -6543,7 +6567,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/5k4fNX-DkuA",
           "thumb": "https://i.ytimg.com/vi/5k4fNX-DkuA/hqdefault.jpg",
-          "views": 44,
+          "views": 47,
           "likes": 1
         }
       ],
@@ -7600,6 +7624,22 @@
       "language": "EN"
     },
     {
+      "id": "8JSv2ujx534",
+      "label": "Short B",
+      "url": "https://youtube.com/shorts/8JSv2ujx534",
+      "thumb": "https://i.ytimg.com/vi/8JSv2ujx534/hqdefault.jpg",
+      "views": 6,
+      "likes": 0,
+      "parent_title": "6 Dreadnoughts Race 2 Ships to Neptune's 10km Ancient Gate",
+      "date": "2026-12-21",
+      "channel_handle": "@CyberOrbitCinema",
+      "channel_name": "Cyber & Orbit Cinema",
+      "channel_url": "https://www.youtube.com/@CyberOrbitCinema",
+      "channel_accent": "#a855f7",
+      "universe": "cinema",
+      "language": "EN"
+    },
+    {
       "id": "UH5agJxo-64",
       "label": "Short 1",
       "url": "https://youtube.com/shorts/UH5agJxo-64",
@@ -7620,7 +7660,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/d4PmHBc4zEA",
       "thumb": "https://i.ytimg.com/vi/d4PmHBc4zEA/hqdefault.jpg",
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "parent_title": "RMD Age 73 & the Widow's Tax Trap: Single-Filer Bracket Math?",
       "date": "2026-12-21",
@@ -7732,7 +7772,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/5k4fNX-DkuA",
       "thumb": "https://i.ytimg.com/vi/5k4fNX-DkuA/hqdefault.jpg",
-      "views": 44,
+      "views": 47,
       "likes": 1,
       "parent_title": "賣貨只賺零頭？亞馬遜靠18%雲端撐起57%利潤與686億廣告帳本",
       "date": "2026-12-20",
@@ -7836,22 +7876,6 @@
       "channel_name": "奇點檔案 4K",
       "channel_url": "https://www.youtube.com/@SingularityFiles4K",
       "channel_accent": "#06b6d4",
-      "universe": "science",
-      "language": "ZH"
-    },
-    {
-      "id": "H_4jUN374Ao",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/H_4jUN374Ao",
-      "thumb": "https://i.ytimg.com/vi/H_4jUN374Ao/hqdefault.jpg",
-      "views": 55,
-      "likes": 0,
-      "parent_title": "聯航232號全液壓斷裂怎麼轉彎？機組純靠油門迫降蘇城實錄",
-      "date": "2026-12-19",
-      "channel_handle": "@BlackBoxFiles4K",
-      "channel_name": "黑匣檔案 4K",
-      "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
-      "channel_accent": "#64748b",
       "universe": "science",
       "language": "ZH"
     }
