@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T22:05:21Z",
+  "generated_at": "2026-12-23T22:20:15Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -394,8 +394,8 @@
       "language_label_en": "Mandarin + EN Subs · 4K Xianxia",
       "language_label_zh": "中文原聲 · 4K 修仙長劇",
       "accent": "#c084fc",
-      "cadence_en": "Mon–Fri · 11:00 CT · Daily 4K Episode + 5-Ep Mega-Movies",
-      "cadence_zh": "週一至週五 11:00 CT 日更 · 4K 仙俠正片 + 五集大電影",
+      "cadence_en": "Mon–Fri · 10:15 CT · Daily 4K Episode + 5-Ep Mega-Movies",
+      "cadence_zh": "週一至週五 10:15 CT 日更 · 4K 仙俠正片 + 五集大電影",
       "schedule_dows": [
         1,
         2,
@@ -403,7 +403,7 @@
         4,
         5
       ],
-      "schedule_time_cst": "11:00 CT (Mon–Fri)",
+      "schedule_time_cst": "10:15 CT (Mon–Fri)",
       "pitch_en": "Serialized Eastern Xianxia cultivation saga (*Chronicle of the Mortal Broken Sword*) with 40-minute 4K Mega-Cuts.",
       "pitch_zh": "連載原創 4K 東方修仙史詩《凡塵斷劍錄》，每五集推出 40+ 分鐘無縫大電影合輯。",
       "tags": [
@@ -1163,8 +1163,8 @@
       "language_label_en": "English · 3x/Wk 4K Briefing",
       "language_label_zh": "英語 · 每週三更 4K 科技深析",
       "accent": "#38bdf8",
-      "cadence_en": "Mon / Wed 08:02 CT Deep News + Sat 08:35 CT 16–22m $TSLA / $SPCX + Monthly 30m Doc",
-      "cadence_zh": "每週一 / 三 08:02 CT 深度簡報 + 週六 08:35 CT 16–22分研報 + 月度30分紀錄片",
+      "cadence_en": "Mon / Wed 08:02 CT Deep News + Sat 08:15 CT 16–22m $TSLA / $SPCX + Monthly 30m Doc",
+      "cadence_zh": "每週一 / 三 08:02 CT 深度簡報 + 週六 08:15 CT 16–22分研報 + 月度30分紀錄片",
       "schedule_dows": [
         1,
         3,
@@ -1746,13 +1746,13 @@
       "language_label_en": "English · Business Investigations",
       "language_label_zh": "英語 · 商業壟斷調查",
       "accent": "#ef4444",
-      "cadence_en": "Wed / Sun · 08:35 CT",
-      "cadence_zh": "每週三 / 日 · 08:35 CT",
+      "cadence_en": "Wed / Sun · 07:40 CT",
+      "cadence_zh": "每週三 / 日 · 07:40 CT",
       "schedule_dows": [
         3,
         7
       ],
-      "schedule_time_cst": "08:35 CT",
+      "schedule_time_cst": "07:40 CT",
       "pitch_en": "Forensic 10-K breakdowns exposing hidden monopolies, private equity roll-ups, and the real unit economics behind everyday prices.",
       "pitch_zh": "翻開 SEC 10-K 財報，揭穿隱形壟斷巨頭、私募併購套路與日常帳單背後的暴利真相。",
       "tags": [
@@ -2332,14 +2332,14 @@
       "language_label_en": "English · Retirement & Dividend Math",
       "language_label_zh": "英語 · 退休與股息數學",
       "accent": "#10b981",
-      "cadence_en": "Mon / Wed / Fri · 07:15 CT",
-      "cadence_zh": "每週一 / 三 / 五 · 07:15 CT",
+      "cadence_en": "Mon / Wed / Fri · 07:25 CT",
+      "cadence_zh": "每週一 / 三 / 五 · 07:25 CT",
       "schedule_dows": [
         1,
         3,
         5
       ],
-      "schedule_time_cst": "07:15 CT",
+      "schedule_time_cst": "07:25 CT",
       "pitch_en": "Stress-tested U.S. retirement math: 4% rule crash tests, tax-bracket traps, Social Security break-evens & dividend cash-flow models.",
       "pitch_zh": "用真實歷史回測拆解美國退休數學：4% 法則壓力測試、稅階陷阱與現金流資產配置。",
       "tags": [
@@ -2735,14 +2735,14 @@
       "language_label_en": "English · Local AI & Automation",
       "language_label_zh": "英語 · 本地 AI 與自動化",
       "accent": "#6366f1",
-      "cadence_en": "Tue / Thu / Sat · 07:35 CT",
-      "cadence_zh": "每週二 / 四 / 六 · 07:35 CT",
+      "cadence_en": "Tue / Thu / Sat · 07:25 CT",
+      "cadence_zh": "每週二 / 四 / 六 · 07:25 CT",
       "schedule_dows": [
         2,
         4,
         6
       ],
-      "schedule_time_cst": "07:35 CT",
+      "schedule_time_cst": "07:25 CT",
       "pitch_en": "Zero-hype benchmarks of local LLMs, Mac Studio / GPU clusters, and self-hosted n8n workflows that cut cloud API bills to $0.",
       "pitch_zh": "硬核實測本地開源大模型、硬體算力對比與 n8n 自動化架構，幫你省下高額雲端 API 帳單。",
       "tags": [
@@ -3092,13 +3092,13 @@
       "language_label_en": "Traditional Chinese · U.S. Stocks",
       "language_label_zh": "繁體中文 · 矽谷美股算帳",
       "accent": "#22c55e",
-      "cadence_en": "Mon / Thu · 06:15 CT (20:15 CST / 19:15 CDT HKT)",
-      "cadence_zh": "每週一 / 四 · 20:15/19:15 HKT (06:15 CT)",
+      "cadence_en": "Mon / Thu · 06:45 CT (20:45 CST / 19:45 CDT HKT)",
+      "cadence_zh": "每週一 / 四 · 20:45/19:45 HKT (06:45 CT)",
       "schedule_dows": [
         1,
         4
       ],
-      "schedule_time_cst": "06:15 CT",
+      "schedule_time_cst": "06:45 CT",
       "pitch_en": "U.S. big-tech earnings math, ETF yield comparisons, and cross-border investing insights in crisp Traditional Chinese.",
       "pitch_zh": "以機構視角拆解美股科技巨頭財報、高股息 ETF 現金流與長期複利算帳。",
       "tags": [
@@ -3379,14 +3379,14 @@
       "language_label_en": "Traditional Chinese · Business Forensics",
       "language_label_zh": "繁體中文 · 商業解剖室 4K",
       "accent": "#f97316",
-      "cadence_en": "Tue / Fri / Sun · 06:35 CT (20:35 CST / 19:35 CDT HKT)",
-      "cadence_zh": "每週二 / 五 / 日 · 20:35/19:35 HKT (06:35 CT)",
+      "cadence_en": "Tue / Fri / Sun · 06:45 CT (20:45 CST / 19:45 CDT HKT)",
+      "cadence_zh": "每週二 / 五 / 日 · 20:45/19:45 HKT (06:45 CT)",
       "schedule_dows": [
         2,
         5,
         7
       ],
-      "schedule_time_cst": "06:35 CT",
+      "schedule_time_cst": "06:45 CT",
       "pitch_en": "Deep Chinese-language autopsies of global business empires, hidden pricing power, and billion-dollar strategic pivots.",
       "pitch_zh": "深度解剖全球商業巨頭的護城河、暴利定價權與百億級商業戰略博弈。",
       "tags": [
@@ -4783,13 +4783,13 @@
       "language_label_en": "Traditional Chinese · Cosmic Mysteries",
       "language_label_zh": "繁體中文 · 奇點檔案 4K",
       "accent": "#06b6d4",
-      "cadence_en": "Tue / Sat · 07:15 CT (21:15 CST / 20:15 CDT HKT)",
-      "cadence_zh": "每週二 / 六 · 21:15/20:15 HKT (07:15 CT)",
+      "cadence_en": "Tue / Fri · 07:05 CT (21:05 CST / 20:05 CDT HKT)",
+      "cadence_zh": "每週二 / 五 · 21:05/20:05 HKT (07:05 CT)",
       "schedule_dows": [
         2,
-        6
+        5
       ],
-      "schedule_time_cst": "07:15 CT",
+      "schedule_time_cst": "07:05 CT",
       "pitch_en": "Immersive Chinese storytelling on cosmic singularities, Fermi Paradox evidence, NASA papers, and ancient technological enigmas.",
       "pitch_zh": "結合 NASA 與頂刊考古解密，沉浸式拆解宇宙奇點、地外文明線索與遠古失落黑科技。",
       "tags": [
@@ -5162,14 +5162,14 @@
       "language_label_en": "Traditional Chinese · Forensic Mysteries",
       "language_label_zh": "繁體中文 · 黑匣檔案 4K",
       "accent": "#64748b",
-      "cadence_en": "Mon / Wed / Sat · 06:55 CT (20:55 CST / 19:55 CDT HKT)",
-      "cadence_zh": "每週一 / 三 / 六 · 20:55/19:55 HKT (06:55 CT)",
+      "cadence_en": "Mon / Wed / Sat · 07:05 CT (21:05 CST / 20:05 CDT HKT)",
+      "cadence_zh": "每週一 / 三 / 六 · 21:05/20:05 HKT (07:05 CT)",
       "schedule_dows": [
         1,
         3,
         6
       ],
-      "schedule_time_cst": "06:55 CT",
+      "schedule_time_cst": "07:05 CT",
       "pitch_en": "Hard-evidence forensic reconstructions of aviation black-box telemetry, NTSB archives, and history's most baffling cold cases.",
       "pitch_zh": "調閱 NTSB 飛航黑匣子遙測與解密情報檔案，以物理證據硬核還原全球懸案與世紀謎團。",
       "tags": [
@@ -5542,11 +5542,11 @@
       "language_label_en": "English · Forensic Mysteries & Science",
       "language_label_zh": "英語 · 科學奇點與黑匣調查",
       "accent": "#f59e0b",
-      "cadence_en": "Mon / Thu · 08:15 CT",
-      "cadence_zh": "每週一 / 四 · 08:15 CT",
+      "cadence_en": "Thu / Sun · 08:15 CT",
+      "cadence_zh": "每週四 / 日 · 08:15 CT",
       "schedule_dows": [
-        1,
-        4
+        4,
+        7
       ],
       "schedule_time_cst": "08:15 CT",
       "pitch_en": "Hard-evidence 4K investigations of unexplained science anomalies, declassified radar & sonar telemetry, and aviation & engineering black-box disasters.",
@@ -6045,8 +6045,8 @@
       "language_label_zh": "英語 · 每週三更 4K 科技深析",
       "pitch_en": "Institutional-grade Mon/Wed briefings on SpaceX Starship, Tesla FSD & Starlink FCC filings, Sat 16–22m valuation deep dives, plus monthly 30+ min 4K documentaries.",
       "pitch_zh": "每週一／三機構級 Tesla、SpaceX 與星鏈工程深度簡報，週六 16–22 分鐘量化研報，搭配每月 30+ 分鐘 4K 完整紀錄片。",
-      "cadence_en": "Mon / Wed 08:02 CT Deep News + Sat 08:35 CT 16–22m $TSLA / $SPCX + Monthly 30m Doc",
-      "cadence_zh": "每週一 / 三 08:02 CT 深度簡報 + 週六 08:35 CT 16–22分研報 + 月度30分紀錄片",
+      "cadence_en": "Mon / Wed 08:02 CT Deep News + Sat 08:15 CT 16–22m $TSLA / $SPCX + Monthly 30m Doc",
+      "cadence_zh": "每週一 / 三 08:02 CT 深度簡報 + 週六 08:15 CT 16–22分研報 + 月度30分紀錄片",
       "total_releases": 136,
       "channel_views": 26324,
       "subscribers": 44,
@@ -6129,8 +6129,8 @@
       "language_label_zh": "中文原聲 · 4K 修仙長劇",
       "pitch_en": "Serialized Eastern Xianxia cultivation saga (*Chronicle of the Mortal Broken Sword*) with 40-minute 4K Mega-Cuts.",
       "pitch_zh": "連載原創 4K 東方修仙史詩《凡塵斷劍錄》，每五集推出 40+ 分鐘無縫大電影合輯。",
-      "cadence_en": "Mon–Fri · 11:00 CT · Daily 4K Episode + 5-Ep Mega-Movies",
-      "cadence_zh": "週一至週五 11:00 CT 日更 · 4K 仙俠正片 + 五集大電影",
+      "cadence_en": "Mon–Fri · 10:15 CT · Daily 4K Episode + 5-Ep Mega-Movies",
+      "cadence_zh": "週一至週五 10:15 CT 日更 · 4K 仙俠正片 + 五集大電影",
       "total_releases": 70,
       "channel_views": 7011,
       "subscribers": 8,
@@ -6187,8 +6187,8 @@
       "language_label_zh": "繁體中文 · 奇點檔案 4K",
       "pitch_en": "Immersive Chinese storytelling on cosmic singularities, Fermi Paradox evidence, NASA papers, and ancient technological enigmas.",
       "pitch_zh": "結合 NASA 與頂刊考古解密，沉浸式拆解宇宙奇點、地外文明線索與遠古失落黑科技。",
-      "cadence_en": "Tue / Sat · 07:15 CT (21:15 CST / 20:15 CDT HKT)",
-      "cadence_zh": "每週二 / 六 · 21:15/20:15 HKT (07:15 CT)",
+      "cadence_en": "Tue / Fri · 07:05 CT (21:05 CST / 20:05 CDT HKT)",
+      "cadence_zh": "每週二 / 五 · 21:05/20:05 HKT (07:05 CT)",
       "total_releases": 28,
       "channel_views": 4300,
       "subscribers": 5,
