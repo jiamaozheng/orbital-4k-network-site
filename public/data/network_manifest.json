@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T04:05:20Z",
+  "generated_at": "2026-12-23T04:35:25Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -18,10 +18,10 @@
   },
   "stats": {
     "active_channels": 14,
-    "long_videos": 283,
+    "long_videos": 284,
     "shorts": 341,
     "mega_movies_and_mixes": 21,
-    "total_public_releases": 624,
+    "total_public_releases": 625,
     "universes": 5,
     "languages": [
       "English",
@@ -1002,7 +1002,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/hxJg4gKS1cI",
               "thumb": "https://i.ytimg.com/vi/hxJg4gKS1cI/hqdefault.jpg",
-              "views": 190,
+              "views": 188,
               "likes": 4
             },
             {
@@ -2320,7 +2320,7 @@
       "shorts_count": 14,
       "mega_count": 0,
       "total_releases": 28,
-      "channel_views": 328,
+      "channel_views": 329,
       "subscribers": 3,
       "hero_video": {
         "id": "ROYYIo233ws",
@@ -3056,7 +3056,7 @@
       "shorts_count": 10,
       "mega_count": 0,
       "total_releases": 20,
-      "channel_views": 356,
+      "channel_views": 358,
       "subscribers": 2,
       "hero_video": {
         "id": "04mWRc7FOVo",
@@ -3344,7 +3344,7 @@
       "shorts_count": 14,
       "mega_count": 0,
       "total_releases": 28,
-      "channel_views": 1539,
+      "channel_views": 1561,
       "subscribers": 4,
       "hero_video": {
         "id": "rA4rH8VLGbQ",
@@ -4104,36 +4104,41 @@
         "古詩搖滾",
         "1小時歌單"
       ],
-      "long_count": 72,
+      "long_count": 73,
       "shorts_count": 72,
       "mega_count": 17,
-      "total_releases": 144,
+      "total_releases": 145,
       "channel_views": 20045,
       "subscribers": 24,
       "hero_video": {
-        "id": "EOljwiNglmI",
-        "title": "前奏一響夢回雨夜旺角🌧️ 霓虹街角心碎告別｜《旺角霓虹》蘇晚",
+        "id": "vVGaq8CF7qs",
+        "title": "戲腔一開頭皮發麻🔥 深夜雨中紅袖泣血斷腸｜《鳳笙歌》青鸞",
         "kind": "long",
-        "url": "https://youtu.be/EOljwiNglmI",
-        "thumb": "https://i.ytimg.com/vi/EOljwiNglmI/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/EOljwiNglmI/hqdefault.jpg",
-        "date": "2026-12-22",
-        "duration": "4:17",
-        "badge": "蘇晚 Su Wan",
-        "shorts": [
-          {
-            "id": "YXA76KXyXzE",
-            "label": "Chorus Short",
-            "url": "https://youtube.com/shorts/YXA76KXyXzE",
-            "thumb": "https://i.ytimg.com/vi/YXA76KXyXzE/hqdefault.jpg",
-            "views": 182,
-            "likes": 3
-          }
-        ],
-        "views": 5,
+        "url": "https://youtu.be/vVGaq8CF7qs",
+        "thumb": "https://i.ytimg.com/vi/vVGaq8CF7qs/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/vVGaq8CF7qs/hqdefault.jpg",
+        "date": "2026-12-23",
+        "duration": "3:49",
+        "badge": "青鸞 Qingluan",
+        "shorts": [],
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "vVGaq8CF7qs",
+          "title": "戲腔一開頭皮發麻🔥 深夜雨中紅袖泣血斷腸｜《鳳笙歌》青鸞",
+          "kind": "long",
+          "url": "https://youtu.be/vVGaq8CF7qs",
+          "thumb": "https://i.ytimg.com/vi/vVGaq8CF7qs/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/vVGaq8CF7qs/hqdefault.jpg",
+          "date": "2026-12-23",
+          "duration": "3:49",
+          "badge": "青鸞 Qingluan",
+          "shorts": [],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "EOljwiNglmI",
           "title": "前奏一響夢回雨夜旺角🌧️ 霓虹街角心碎告別｜《旺角霓虹》蘇晚",
@@ -4173,11 +4178,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/6FaQmKNoQaM",
               "thumb": "https://i.ytimg.com/vi/6FaQmKNoQaM/hqdefault.jpg",
-              "views": 440,
+              "views": 441,
               "likes": 4
             }
           ],
-          "views": 39,
+          "views": 40,
           "likes": 1
         },
         {
@@ -4200,7 +4205,7 @@
               "likes": 3
             }
           ],
-          "views": 91,
+          "views": 93,
           "likes": 1
         },
         {
@@ -4315,7 +4320,7 @@
               "likes": 6
             }
           ],
-          "views": 269,
+          "views": 271,
           "likes": 0
         },
         {
@@ -4662,29 +4667,6 @@
           ],
           "views": 42,
           "likes": 0
-        },
-        {
-          "id": "bE8jyACnFoU",
-          "title": "雨夜彌敦道街角霓虹閃爍 90年代港風黑膠慢歌催淚極致【蘇晚 Su Wan】《彌敦道雨》『街燈倒影灑滿傷感眼淚』【4K動態歌詞MV】",
-          "kind": "long",
-          "url": "https://youtu.be/bE8jyACnFoU",
-          "thumb": "https://i.ytimg.com/vi/bE8jyACnFoU/maxresdefault.jpg",
-          "thumb_fallback": "https://i.ytimg.com/vi/bE8jyACnFoU/hqdefault.jpg",
-          "date": "2026-12-04",
-          "duration": "3:02",
-          "badge": "蘇晚 Su Wan",
-          "shorts": [
-            {
-              "id": "A_jMvN0dg9U",
-              "label": "Chorus Short",
-              "url": "https://youtube.com/shorts/A_jMvN0dg9U",
-              "thumb": "https://i.ytimg.com/vi/A_jMvN0dg9U/hqdefault.jpg",
-              "views": 72,
-              "likes": 0
-            }
-          ],
-          "views": 15,
-          "likes": 0
         }
       ],
       "streaming_links": [
@@ -4740,7 +4722,7 @@
       "shorts_count": 14,
       "mega_count": 0,
       "total_releases": 28,
-      "channel_views": 4294,
+      "channel_views": 4299,
       "subscribers": 5,
       "hero_video": {
         "id": "D2DaErxPdB0",
@@ -5120,7 +5102,7 @@
       "shorts_count": 13,
       "mega_count": 0,
       "total_releases": 26,
-      "channel_views": 2973,
+      "channel_views": 2996,
       "subscribers": 5,
       "hero_video": {
         "id": "KF77oRly4Mo",
@@ -5442,7 +5424,7 @@
               "likes": 1
             }
           ],
-          "views": 157,
+          "views": 152,
           "likes": 0
         }
       ]
@@ -5476,7 +5458,7 @@
       "shorts_count": 6,
       "mega_count": 0,
       "total_releases": 12,
-      "channel_views": 245,
+      "channel_views": 247,
       "subscribers": 1,
       "hero_video": {
         "id": "wrD6ifMTXUA",
@@ -5897,7 +5879,7 @@
       "pitch_zh": "固定歌手宇宙打造 90 年代港風粵語、絕美國風戲腔與古詩搖滾 4K 動態歌詞 MV，週末推出 1 小時無間斷金曲。",
       "cadence_en": "Mon–Fri 1 Rotating 4K MV/Day · Sat Cantonese 1-Hr · Sun Guofeng 1-Hr",
       "cadence_zh": "週一至五每日 1 支輪播 4K MV · 週六粵語 1 小時 · 週日國風 1 小時",
-      "total_releases": 144,
+      "total_releases": 145,
       "channel_views": 20045,
       "subscribers": 24,
       "top_video": {
@@ -5920,7 +5902,7 @@
             "likes": 6
           }
         ],
-        "views": 269,
+        "views": 271,
         "likes": 0
       }
     },
@@ -5998,7 +5980,7 @@
       "cadence_en": "Tue / Sat · 07:15 CT (21:15 CST / 20:15 CDT HKT)",
       "cadence_zh": "每週二 / 六 · 21:15/20:15 HKT (07:15 CT)",
       "total_releases": 28,
-      "channel_views": 4294,
+      "channel_views": 4299,
       "subscribers": 5,
       "top_video": {
         "id": "NTryfNxmB6A",
@@ -6217,7 +6199,7 @@
           "likes": 6
         }
       ],
-      "views": 269,
+      "views": 271,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6340,6 +6322,27 @@
     }
   ],
   "featured_videos": [
+    {
+      "id": "vVGaq8CF7qs",
+      "title": "戲腔一開頭皮發麻🔥 深夜雨中紅袖泣血斷腸｜《鳳笙歌》青鸞",
+      "kind": "long",
+      "url": "https://youtu.be/vVGaq8CF7qs",
+      "thumb": "https://i.ytimg.com/vi/vVGaq8CF7qs/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/vVGaq8CF7qs/hqdefault.jpg",
+      "date": "2026-12-23",
+      "duration": "3:49",
+      "badge": "青鸞 Qingluan",
+      "shorts": [],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "star_isle_music",
+      "channel_handle": "@StarIsleMusic4K",
+      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
+      "channel_accent": "#f59e0b",
+      "universe": "music",
+      "language": "ZH"
+    },
     {
       "id": "7U7gkmYjr08",
       "title": "Text-to-SQL Agents Without Leaks: Read-Only Postgres Setup",
@@ -6672,11 +6675,11 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/6FaQmKNoQaM",
           "thumb": "https://i.ytimg.com/vi/6FaQmKNoQaM/hqdefault.jpg",
-          "views": 440,
+          "views": 441,
           "likes": 4
         }
       ],
-      "views": 39,
+      "views": 40,
       "likes": 1,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6745,36 +6748,6 @@
       "channel_accent": "#f59e0b",
       "universe": "science",
       "language": "EN"
-    },
-    {
-      "id": "Sol6SaWaiwM",
-      "title": "戲腔一開頭皮發麻🔥 國風戲腔×古詩1小時BGM｜《春江花月夜》",
-      "kind": "mega",
-      "url": "https://youtu.be/Sol6SaWaiwM",
-      "thumb": "https://i.ytimg.com/vi/Sol6SaWaiwM/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/Sol6SaWaiwM/hqdefault.jpg",
-      "date": "2026-12-20",
-      "duration": "~60 min",
-      "badge": "1-Hr BGM",
-      "shorts": [
-        {
-          "id": "0ZB0zKfSD4c",
-          "label": "Short",
-          "url": "https://youtube.com/shorts/0ZB0zKfSD4c",
-          "thumb": "https://i.ytimg.com/vi/0ZB0zKfSD4c/hqdefault.jpg",
-          "views": 474,
-          "likes": 3
-        }
-      ],
-      "views": 91,
-      "likes": 1,
-      "channel_slug": "star_isle_music",
-      "channel_handle": "@StarIsleMusic4K",
-      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
-      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
-      "channel_accent": "#f59e0b",
-      "universe": "music",
-      "language": "ZH"
     },
     {
       "id": "-JA9eQp5wVM",
@@ -7098,7 +7071,7 @@
           "likes": 3
         }
       ],
-      "views": 91,
+      "views": 93,
       "likes": 1,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -7907,7 +7880,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/6FaQmKNoQaM",
       "thumb": "https://i.ytimg.com/vi/6FaQmKNoQaM/hqdefault.jpg",
-      "views": 440,
+      "views": 441,
       "likes": 4,
       "parent_title": "煙嗓一開燃爆全場！萬騎狂飆怒射天狼《江城子》｜沈墨 Shen Mo",
       "date": "2026-12-21",
