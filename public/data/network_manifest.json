@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T11:22:09Z",
+  "generated_at": "2026-12-23T11:37:05Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -2722,7 +2722,7 @@
             "likes": 0
           }
         ],
-        "views": 0,
+        "views": 1,
         "likes": 0
       },
       "videos": [
@@ -2746,7 +2746,7 @@
               "likes": 0
             }
           ],
-          "views": 0,
+          "views": 1,
           "likes": 0
         },
         {
@@ -3510,7 +3510,7 @@
         },
         {
           "id": "AxGW7_VCy6E",
-          "title": "五百元發熱衣淨利率竟逼平LV？Uniqlo、Zara與LVMH供應鏈速度對決",
+          "title": "五百元發熱衣淨利率追平 LV：Uniqlo、Zara 與 LVMH 供應鏈對決",
           "kind": "long",
           "url": "https://youtu.be/AxGW7_VCy6E",
           "thumb": "https://i.ytimg.com/vi/AxGW7_VCy6E/maxresdefault.jpg",
@@ -3533,7 +3533,7 @@
         },
         {
           "id": "3L3zueB7CIM",
-          "title": "同樣幫蘋果代工，毛利竟差10倍？拆解台積電59.9%、立訊與富士康6.1%的暴利帳本",
+          "title": "同為蘋果供應鏈毛利差 10 倍：台積電 59.9%、立訊與富士康帳本",
           "kind": "long",
           "url": "https://youtu.be/3L3zueB7CIM",
           "thumb": "https://i.ytimg.com/vi/3L3zueB7CIM/maxresdefault.jpg",
@@ -4130,7 +4130,7 @@
             "likes": 0
           }
         ],
-        "views": 20,
+        "views": 18,
         "likes": 0
       },
       "videos": [
@@ -4154,7 +4154,7 @@
               "likes": 0
             }
           ],
-          "views": 20,
+          "views": 18,
           "likes": 0
         },
         {
@@ -4177,7 +4177,7 @@
               "likes": 3
             }
           ],
-          "views": 10,
+          "views": 8,
           "likes": 0
         },
         {
@@ -4357,7 +4357,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/Qhc23a1dHqs",
               "thumb": "https://i.ytimg.com/vi/Qhc23a1dHqs/hqdefault.jpg",
-              "views": 450,
+              "views": 451,
               "likes": 6
             }
           ],
@@ -4430,7 +4430,7 @@
               "likes": 5
             }
           ],
-          "views": 21,
+          "views": 22,
           "likes": 0
         },
         {
@@ -6360,7 +6360,7 @@
           "likes": 0
         }
       ],
-      "views": 20,
+      "views": 18,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6390,7 +6390,7 @@
           "likes": 0
         }
       ],
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "channel_slug": "localstack_ai",
       "channel_handle": "@LocalStackAI",
@@ -6480,7 +6480,7 @@
           "likes": 3
         }
       ],
-      "views": 10,
+      "views": 8,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -7218,7 +7218,7 @@
           "likes": 5
         }
       ],
-      "views": 21,
+      "views": 22,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
