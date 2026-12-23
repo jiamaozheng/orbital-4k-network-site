@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:13:32Z",
+  "generated_at": "2026-12-23T01:07:57Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -136,7 +136,7 @@
             "likes": 0
           }
         ],
-        "views": 7,
+        "views": 8,
         "likes": 0
       },
       "videos": [
@@ -168,7 +168,7 @@
               "likes": 0
             }
           ],
-          "views": 7,
+          "views": 8,
           "likes": 0
         },
         {
@@ -308,7 +308,7 @@
               "likes": 5
             }
           ],
-          "views": 37,
+          "views": 38,
           "likes": 1
         },
         {
@@ -1227,7 +1227,7 @@
               "likes": 0
             }
           ],
-          "views": 782,
+          "views": 781,
           "likes": 2
         },
         {
@@ -2702,7 +2702,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/c0EDICWcGbA",
             "thumb": "https://i.ytimg.com/vi/c0EDICWcGbA/hqdefault.jpg",
-            "views": 16,
+            "views": 18,
             "likes": 0
           }
         ],
@@ -2726,7 +2726,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/c0EDICWcGbA",
               "thumb": "https://i.ytimg.com/vi/c0EDICWcGbA/hqdefault.jpg",
-              "views": 16,
+              "views": 18,
               "likes": 0
             }
           ],
@@ -3730,7 +3730,7 @@
             "likes": 0
           }
         ],
-        "views": 1,
+        "views": 3,
         "likes": 0
       },
       "videos": [
@@ -3754,7 +3754,7 @@
               "likes": 0
             }
           ],
-          "views": 1,
+          "views": 3,
           "likes": 0
         },
         {
@@ -4114,7 +4114,7 @@
             "likes": 2
           }
         ],
-        "views": 3,
+        "views": 4,
         "likes": 0
       },
       "videos": [
@@ -4138,7 +4138,7 @@
               "likes": 2
             }
           ],
-          "views": 3,
+          "views": 4,
           "likes": 0
         },
         {
@@ -5042,7 +5042,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/nNRZCgJu3cc",
               "thumb": "https://i.ytimg.com/vi/nNRZCgJu3cc/hqdefault.jpg",
-              "views": 1149,
+              "views": 1151,
               "likes": 14
             }
           ],
@@ -6237,7 +6237,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/nNRZCgJu3cc",
       "thumb": "https://i.ytimg.com/vi/nNRZCgJu3cc/hqdefault.jpg",
-      "views": 1149,
+      "views": 1151,
       "likes": 14,
       "parent_title": "人類曾差點滅絕只剩1280人？DNA驚現「未知幽靈人種」與第2號染色體神秘焊接，揭開人類大腦暴漲3倍真相！",
       "date": "2026-11-25",
@@ -6340,7 +6340,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/c0EDICWcGbA",
           "thumb": "https://i.ytimg.com/vi/c0EDICWcGbA/hqdefault.jpg",
-          "views": 16,
+          "views": 18,
           "likes": 0
         }
       ],
@@ -6404,7 +6404,7 @@
           "likes": 0
         }
       ],
-      "views": 1,
+      "views": 3,
       "likes": 0,
       "channel_slug": "clearspan_longevity",
       "channel_handle": "@ClearSpanLongevity",
@@ -6434,7 +6434,7 @@
           "likes": 2
         }
       ],
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6532,7 +6532,7 @@
           "likes": 0
         }
       ],
-      "views": 7,
+      "views": 8,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -6892,7 +6892,7 @@
           "likes": 0
         }
       ],
-      "views": 782,
+      "views": 781,
       "likes": 2,
       "channel_slug": "cyber_orbit",
       "channel_handle": "@CyberAndOrbit",
@@ -7691,7 +7691,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/c0EDICWcGbA",
       "thumb": "https://i.ytimg.com/vi/c0EDICWcGbA/hqdefault.jpg",
-      "views": 16,
+      "views": 18,
       "likes": 0,
       "parent_title": "Text-to-SQL Agents Without Leaks: Read-Only Postgres Setup",
       "date": "2026-12-22",
