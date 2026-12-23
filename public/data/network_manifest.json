@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T14:14:05Z",
+  "generated_at": "2026-12-23T14:35:14Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -4717,6 +4717,13 @@
           "label_zh": "Apple Music 無損",
           "url": "https://music.apple.com/artist/6850433955",
           "kind": "apple_music"
+        },
+        {
+          "id": "spotify_artist",
+          "label_en": "Spotify",
+          "label_zh": "Spotify 串流",
+          "url": "https://open.spotify.com/artist/0uM4u4u9CLaxIyYbX7uxmi",
+          "kind": "spotify"
         },
         {
           "id": "album_cantonese_vol2",
