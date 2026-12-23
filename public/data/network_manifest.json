@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-23T14:52:50Z",
+  "generated_at": "2026-12-23T14:57:12Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
-    "tagline_en": "Independent 4K Cinema, Institutional Finance, Frontier Tech, Science & Original Music — Free on YouTube.",
-    "tagline_zh": "免費暢看獨立 4K 電影、華爾街財經算帳、前沿科技、深度科學懸案與原創華語音樂。",
+    "tagline_en": "Independent 4K Cinema, Institutional Finance, Frontier Tech, Science, World Travel & Original Music — Free on YouTube.",
+    "tagline_zh": "免費暢看獨立 4K 電影、華爾街財經算帳、前沿科技、深度科學懸案、世界旅拍與原創華語音樂。",
     "domain": "https://4k.dsaieee.com",
     "hero_featured_channel": "scifi_cinema"
   },
@@ -17,12 +17,12 @@
     "active_partner_links": []
   },
   "stats": {
-    "active_channels": 14,
-    "long_videos": 287,
-    "shorts": 343,
+    "active_channels": 15,
+    "long_videos": 292,
+    "shorts": 344,
     "mega_movies_and_mixes": 21,
-    "total_public_releases": 630,
-    "universes": 5,
+    "total_public_releases": 636,
+    "universes": 6,
     "languages": [
       "English",
       "中文",
@@ -74,6 +74,15 @@
       "desc_zh": "固定人設原創 90 年代港風粵語、絕美國風戲腔與古詩搖滾 4K MV，週末 1 小時無間斷歌單。",
       "accent": "#f59e0b",
       "icon": "🎵"
+    },
+    {
+      "id": "travel",
+      "name_en": "4K World Travel & Road Trips",
+      "name_zh": "4K 世界旅拍與自駕紀實",
+      "desc_en": "Unfiltered 4K road-trip and rail travelogues across China and 22 U.S. states with continuous satellite GPS route maps and real human narration.",
+      "desc_zh": "全程零濾鏡 4K 實拍中國高鐵慢遊與美國 22 州兩萬公里大環線，搭配真實連續 GPS 衛星地圖與真人講述。",
+      "accent": "#0ea5e9",
+      "icon": "🌍"
     }
   ],
   "channels": [
@@ -625,7 +634,7 @@
               "likes": 0
             }
           ],
-          "views": 29,
+          "views": 30,
           "likes": 0
         },
         {
@@ -660,7 +669,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/yGzdZLSeU0o",
               "thumb": "https://i.ytimg.com/vi/yGzdZLSeU0o/hqdefault.jpg",
-              "views": 94,
+              "views": 95,
               "likes": 0
             }
           ],
@@ -761,11 +770,11 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/PmYNbQaT1Vo",
               "thumb": "https://i.ytimg.com/vi/PmYNbQaT1Vo/hqdefault.jpg",
-              "views": 103,
+              "views": 104,
               "likes": 1
             }
           ],
-          "views": 9,
+          "views": 10,
           "likes": 0
         },
         {
@@ -804,7 +813,7 @@
               "likes": 2
             }
           ],
-          "views": 53,
+          "views": 54,
           "likes": 0
         },
         {
@@ -1192,8 +1201,8 @@
             "label": "Short 1",
             "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
             "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-            "views": 2,
-            "likes": 0
+            "views": 18,
+            "likes": 1
           }
         ],
         "views": 0,
@@ -1216,8 +1225,8 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
               "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-              "views": 2,
-              "likes": 0
+              "views": 18,
+              "likes": 1
             }
           ],
           "views": 0,
@@ -1239,11 +1248,11 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/UH5agJxo-64",
               "thumb": "https://i.ytimg.com/vi/UH5agJxo-64/hqdefault.jpg",
-              "views": 71,
+              "views": 70,
               "likes": 2
             }
           ],
-          "views": 20,
+          "views": 21,
           "likes": 0
         },
         {
@@ -1752,36 +1761,41 @@
         "Private Equity",
         "Economics"
       ],
-      "long_count": 22,
+      "long_count": 23,
       "shorts_count": 22,
       "mega_count": 0,
-      "total_releases": 44,
-      "channel_views": 475,
+      "total_releases": 45,
+      "channel_views": 477,
       "subscribers": 0,
       "hero_video": {
-        "id": "-JA9eQp5wVM",
-        "title": "Check Your Zipper: Can Anyone Break YKK's 45% Global Lock?",
+        "id": "i2oymLc4kp4",
+        "title": "Why Otis Sells Elevators Cheap to Lock In 90.8% of Profit?",
         "kind": "long",
-        "url": "https://youtu.be/-JA9eQp5wVM",
-        "thumb": "https://i.ytimg.com/vi/-JA9eQp5wVM/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/-JA9eQp5wVM/hqdefault.jpg",
-        "date": "2026-12-20",
-        "duration": "12:15",
+        "url": "https://youtu.be/i2oymLc4kp4",
+        "thumb": "https://i.ytimg.com/vi/i2oymLc4kp4/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/i2oymLc4kp4/hqdefault.jpg",
+        "date": "2026-12-23",
+        "duration": "",
         "badge": "4K Deep Dive",
-        "shorts": [
-          {
-            "id": "wLcMSZaUoq4",
-            "label": "4K Short",
-            "url": "https://youtube.com/shorts/wLcMSZaUoq4",
-            "thumb": "https://i.ytimg.com/vi/wLcMSZaUoq4/hqdefault.jpg",
-            "views": 0,
-            "likes": 0
-          }
-        ],
+        "shorts": [],
         "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "i2oymLc4kp4",
+          "title": "Why Otis Sells Elevators Cheap to Lock In 90.8% of Profit?",
+          "kind": "long",
+          "url": "https://youtu.be/i2oymLc4kp4",
+          "thumb": "https://i.ytimg.com/vi/i2oymLc4kp4/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/i2oymLc4kp4/hqdefault.jpg",
+          "date": "2026-12-23",
+          "duration": "",
+          "badge": "4K Deep Dive",
+          "shorts": [],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "-JA9eQp5wVM",
           "title": "Check Your Zipper: Can Anyone Break YKK's 45% Global Lock?",
@@ -3079,7 +3093,7 @@
       "shorts_count": 10,
       "mega_count": 0,
       "total_releases": 20,
-      "channel_views": 358,
+      "channel_views": 360,
       "subscribers": 2,
       "hero_video": {
         "id": "04mWRc7FOVo",
@@ -4069,7 +4083,7 @@
               "likes": 1
             }
           ],
-          "views": 10,
+          "views": 9,
           "likes": 0
         },
         {
@@ -4149,11 +4163,11 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/cFUb_arLuvY",
             "thumb": "https://i.ytimg.com/vi/cFUb_arLuvY/hqdefault.jpg",
-            "views": 112,
-            "likes": 1
+            "views": 114,
+            "likes": 2
           }
         ],
-        "views": 47,
+        "views": 46,
         "likes": 0
       },
       "videos": [
@@ -4173,11 +4187,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/cFUb_arLuvY",
               "thumb": "https://i.ytimg.com/vi/cFUb_arLuvY/hqdefault.jpg",
-              "views": 112,
-              "likes": 1
+              "views": 114,
+              "likes": 2
             }
           ],
-          "views": 47,
+          "views": 46,
           "likes": 0
         },
         {
@@ -4770,7 +4784,7 @@
       "shorts_count": 14,
       "mega_count": 0,
       "total_releases": 28,
-      "channel_views": 4299,
+      "channel_views": 4300,
       "subscribers": 5,
       "hero_video": {
         "id": "D2DaErxPdB0",
@@ -5168,7 +5182,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/xLiXteBlOKg",
             "thumb": "https://i.ytimg.com/vi/xLiXteBlOKg/hqdefault.jpg",
-            "views": 16,
+            "views": 17,
             "likes": 0
           }
         ],
@@ -5192,7 +5206,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/xLiXteBlOKg",
               "thumb": "https://i.ytimg.com/vi/xLiXteBlOKg/hqdefault.jpg",
-              "views": 16,
+              "views": 17,
               "likes": 0
             }
           ],
@@ -5890,6 +5904,113 @@
           "likes": 0
         }
       ]
+    },
+    {
+      "slug": "star_isle_travel",
+      "handle": "@StarIsleTravel4K",
+      "name": "星屿行记 4K · Star Isle Travel 4K",
+      "youtube_url": "https://www.youtube.com/@StarIsleTravel4K",
+      "universe": "travel",
+      "language": "ZH",
+      "language_label_en": "Mandarin · 4K Travel Documentaries",
+      "language_label_zh": "中文真人講述 · 4K 旅行紀實",
+      "accent": "#0ea5e9",
+      "cadence_en": "2026 U.S. 22-State Series · Dec 23–31 · 18:05 CT · 4K Episodes + Paired Shorts",
+      "cadence_zh": "2026 美國22州大環線 · 12/23–12/31 18:05 CT 連播 · 4K 紀實正片 + 豎屏短片",
+      "schedule_dows": [
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "schedule_time_cst": "18:05 CT",
+      "pitch_en": "Unfiltered 4K travel documentaries across China's high-speed rail corridors and a 21,600 km 22-state American road trip with real continuous GPS satellite maps and real human narration.",
+      "pitch_zh": "全程零濾鏡 4K 實拍中國 12 天高鐵慢遊與美國 22 州兩萬公里大環線，結合 13,000+ 連續 GPS 實景衛星地圖與真人講述。",
+      "tags": [
+        "4K旅行",
+        "美國22州",
+        "黃石公園",
+        "實景衛星地圖"
+      ],
+      "long_count": 4,
+      "shorts_count": 1,
+      "mega_count": 0,
+      "total_releases": 5,
+      "channel_views": 150,
+      "subscribers": 1,
+      "hero_video": {
+        "id": "yqjisO2B9y0",
+        "title": "【第4集大结局】淳杨线最美环湖公路→烟雨汾口→上海市域机场线40分钟直通浦东→温哥华69分钟转机｜12天$1,282账单全公开",
+        "kind": "long",
+        "url": "https://youtu.be/yqjisO2B9y0",
+        "thumb": "https://i.ytimg.com/vi/yqjisO2B9y0/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/yqjisO2B9y0/hqdefault.jpg",
+        "date": "2026-12-23",
+        "duration": "14:18",
+        "badge": "4K Release",
+        "shorts": [],
+        "views": 25,
+        "likes": 0
+      },
+      "videos": [
+        {
+          "id": "yqjisO2B9y0",
+          "title": "【第4集大结局】淳杨线最美环湖公路→烟雨汾口→上海市域机场线40分钟直通浦东→温哥华69分钟转机｜12天$1,282账单全公开",
+          "kind": "long",
+          "url": "https://youtu.be/yqjisO2B9y0",
+          "thumb": "https://i.ytimg.com/vi/yqjisO2B9y0/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/yqjisO2B9y0/hqdefault.jpg",
+          "date": "2026-12-23",
+          "duration": "14:18",
+          "badge": "4K Release",
+          "shorts": [],
+          "views": 25,
+          "likes": 0
+        },
+        {
+          "id": "aEtkhHXoDpo",
+          "title": "【第3集】杭黄最美高铁直奔千岛湖：$31/晚洲际假日酒店含双早、重访淳安母校、滚烫砂锅鱼头汤与千岛全景｜4K",
+          "kind": "long",
+          "url": "https://youtu.be/aEtkhHXoDpo",
+          "thumb": "https://i.ytimg.com/vi/aEtkhHXoDpo/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/aEtkhHXoDpo/hqdefault.jpg",
+          "date": "2026-12-23",
+          "duration": "14:18",
+          "badge": "4K Release",
+          "shorts": [],
+          "views": 29,
+          "likes": 0
+        },
+        {
+          "id": "YxtywnOvJ4k",
+          "title": "【第1集】芝加哥飞中国12天4K全纪录：跨越太平洋→香港添好运→西九龙一地两检G902高铁直奔杭州｜真人讲述",
+          "kind": "long",
+          "url": "https://youtu.be/YxtywnOvJ4k",
+          "thumb": "https://i.ytimg.com/vi/YxtywnOvJ4k/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/YxtywnOvJ4k/hqdefault.jpg",
+          "date": "2026-12-23",
+          "duration": "14:11",
+          "badge": "4K Release",
+          "shorts": [],
+          "views": 4,
+          "likes": 0
+        },
+        {
+          "id": "6yzGhvY8Wug",
+          "title": "【第2集】冬日杭州4K慢游：$50桔子水晶自助早餐、电梯送外卖机器人、重访杭州老街社区与水墨华家池｜芝加哥飞中国",
+          "kind": "long",
+          "url": "https://youtu.be/6yzGhvY8Wug",
+          "thumb": "https://i.ytimg.com/vi/6yzGhvY8Wug/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/6yzGhvY8Wug/hqdefault.jpg",
+          "date": "2026-12-23",
+          "duration": "12:49",
+          "badge": "4K Release",
+          "shorts": [],
+          "views": 4,
+          "likes": 0
+        }
+      ]
     }
   ],
   "popular_channels": [
@@ -6051,7 +6172,7 @@
       "cadence_en": "Tue / Sat · 07:15 CT (21:15 CST / 20:15 CDT HKT)",
       "cadence_zh": "每週二 / 六 · 21:15/20:15 HKT (07:15 CT)",
       "total_releases": 28,
-      "channel_views": 4299,
+      "channel_views": 4300,
       "subscribers": 5,
       "top_video": {
         "id": "NTryfNxmB6A",
@@ -6409,8 +6530,8 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
           "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-          "views": 2,
-          "likes": 0
+          "views": 18,
+          "likes": 1
         }
       ],
       "views": 0,
@@ -6421,6 +6542,27 @@
       "channel_url": "https://www.youtube.com/@CyberAndOrbit",
       "channel_accent": "#38bdf8",
       "universe": "tech",
+      "language": "EN"
+    },
+    {
+      "id": "i2oymLc4kp4",
+      "title": "Why Otis Sells Elevators Cheap to Lock In 90.8% of Profit?",
+      "kind": "long",
+      "url": "https://youtu.be/i2oymLc4kp4",
+      "thumb": "https://i.ytimg.com/vi/i2oymLc4kp4/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/i2oymLc4kp4/hqdefault.jpg",
+      "date": "2026-12-23",
+      "duration": "",
+      "badge": "4K Deep Dive",
+      "shorts": [],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "margin_autopsy",
+      "channel_handle": "@MarginAutopsy4K",
+      "channel_name": "Margin Autopsy",
+      "channel_url": "https://www.youtube.com/@MarginAutopsy4K",
+      "channel_accent": "#ef4444",
+      "universe": "finance",
       "language": "EN"
     },
     {
@@ -6469,11 +6611,11 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/cFUb_arLuvY",
           "thumb": "https://i.ytimg.com/vi/cFUb_arLuvY/hqdefault.jpg",
-          "views": 112,
-          "likes": 1
+          "views": 114,
+          "likes": 2
         }
       ],
-      "views": 47,
+      "views": 46,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6499,7 +6641,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/xLiXteBlOKg",
           "thumb": "https://i.ytimg.com/vi/xLiXteBlOKg/hqdefault.jpg",
-          "views": 16,
+          "views": 17,
           "likes": 0
         }
       ],
@@ -6511,6 +6653,69 @@
       "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
       "channel_accent": "#64748b",
       "universe": "science",
+      "language": "ZH"
+    },
+    {
+      "id": "yqjisO2B9y0",
+      "title": "【第4集大结局】淳杨线最美环湖公路→烟雨汾口→上海市域机场线40分钟直通浦东→温哥华69分钟转机｜12天$1,282账单全公开",
+      "kind": "long",
+      "url": "https://youtu.be/yqjisO2B9y0",
+      "thumb": "https://i.ytimg.com/vi/yqjisO2B9y0/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/yqjisO2B9y0/hqdefault.jpg",
+      "date": "2026-12-23",
+      "duration": "14:18",
+      "badge": "4K Release",
+      "shorts": [],
+      "views": 25,
+      "likes": 0,
+      "channel_slug": "star_isle_travel",
+      "channel_handle": "@StarIsleTravel4K",
+      "channel_name": "星屿行记 4K · Star Isle Travel 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleTravel4K",
+      "channel_accent": "#0ea5e9",
+      "universe": "travel",
+      "language": "ZH"
+    },
+    {
+      "id": "aEtkhHXoDpo",
+      "title": "【第3集】杭黄最美高铁直奔千岛湖：$31/晚洲际假日酒店含双早、重访淳安母校、滚烫砂锅鱼头汤与千岛全景｜4K",
+      "kind": "long",
+      "url": "https://youtu.be/aEtkhHXoDpo",
+      "thumb": "https://i.ytimg.com/vi/aEtkhHXoDpo/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/aEtkhHXoDpo/hqdefault.jpg",
+      "date": "2026-12-23",
+      "duration": "14:18",
+      "badge": "4K Release",
+      "shorts": [],
+      "views": 29,
+      "likes": 0,
+      "channel_slug": "star_isle_travel",
+      "channel_handle": "@StarIsleTravel4K",
+      "channel_name": "星屿行记 4K · Star Isle Travel 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleTravel4K",
+      "channel_accent": "#0ea5e9",
+      "universe": "travel",
+      "language": "ZH"
+    },
+    {
+      "id": "YxtywnOvJ4k",
+      "title": "【第1集】芝加哥飞中国12天4K全纪录：跨越太平洋→香港添好运→西九龙一地两检G902高铁直奔杭州｜真人讲述",
+      "kind": "long",
+      "url": "https://youtu.be/YxtywnOvJ4k",
+      "thumb": "https://i.ytimg.com/vi/YxtywnOvJ4k/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/YxtywnOvJ4k/hqdefault.jpg",
+      "date": "2026-12-23",
+      "duration": "14:11",
+      "badge": "4K Release",
+      "shorts": [],
+      "views": 4,
+      "likes": 0,
+      "channel_slug": "star_isle_travel",
+      "channel_handle": "@StarIsleTravel4K",
+      "channel_name": "星屿行记 4K · Star Isle Travel 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleTravel4K",
+      "channel_accent": "#0ea5e9",
+      "universe": "travel",
       "language": "ZH"
     },
     {
@@ -6755,11 +6960,11 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/UH5agJxo-64",
           "thumb": "https://i.ytimg.com/vi/UH5agJxo-64/hqdefault.jpg",
-          "views": 71,
+          "views": 70,
           "likes": 2
         }
       ],
-      "views": 20,
+      "views": 21,
       "likes": 0,
       "channel_slug": "cyber_orbit",
       "channel_handle": "@CyberAndOrbit",
@@ -7007,126 +7212,6 @@
       "channel_url": "https://www.youtube.com/@BizAutopsy4K",
       "channel_accent": "#f97316",
       "universe": "finance",
-      "language": "ZH"
-    },
-    {
-      "id": "Nc8JGhoJlVY",
-      "title": "Coronary Calcium Scan: What CAC Shows Beyond Normal LDL?",
-      "kind": "long",
-      "url": "https://youtu.be/Nc8JGhoJlVY",
-      "thumb": "https://i.ytimg.com/vi/Nc8JGhoJlVY/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/Nc8JGhoJlVY/hqdefault.jpg",
-      "date": "2026-12-20",
-      "duration": "10:57",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "G1YXq6g6U2g",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/G1YXq6g6U2g",
-          "thumb": "https://i.ytimg.com/vi/G1YXq6g6U2g/hqdefault.jpg",
-          "views": 6,
-          "likes": 0
-        }
-      ],
-      "views": 14,
-      "likes": 0,
-      "channel_slug": "clearspan_longevity",
-      "channel_handle": "@ClearSpanLongevity",
-      "channel_name": "ClearSpan Longevity",
-      "channel_url": "https://www.youtube.com/@ClearSpanLongevity",
-      "channel_accent": "#14b8a6",
-      "universe": "science",
-      "language": "EN"
-    },
-    {
-      "id": "H7uSbeOxIUM",
-      "title": "TSLA $393 vs SPCX $154: Why Both Surged After Split",
-      "kind": "long",
-      "url": "https://youtu.be/H7uSbeOxIUM",
-      "thumb": "https://i.ytimg.com/vi/H7uSbeOxIUM/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/H7uSbeOxIUM/hqdefault.jpg",
-      "date": "2026-12-19",
-      "duration": "19:17",
-      "badge": "Weekly Stock Deep Dive",
-      "shorts": [
-        {
-          "id": "DdZpMpy6i6Y",
-          "label": "Short 1",
-          "url": "https://youtube.com/shorts/DdZpMpy6i6Y",
-          "thumb": "https://i.ytimg.com/vi/DdZpMpy6i6Y/hqdefault.jpg",
-          "views": 67,
-          "likes": 0
-        }
-      ],
-      "views": 790,
-      "likes": 2,
-      "channel_slug": "cyber_orbit",
-      "channel_handle": "@CyberAndOrbit",
-      "channel_name": "Cyber & Orbit",
-      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
-      "channel_accent": "#38bdf8",
-      "universe": "tech",
-      "language": "EN"
-    },
-    {
-      "id": "urZnRkkOuis",
-      "title": "KV Cache Quantization Explained: How FP8 Cuts Local VRAM?",
-      "kind": "long",
-      "url": "https://youtu.be/urZnRkkOuis",
-      "thumb": "https://i.ytimg.com/vi/urZnRkkOuis/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/urZnRkkOuis/hqdefault.jpg",
-      "date": "2026-12-19",
-      "duration": "12:35",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "AwiP1MN-n8A",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/AwiP1MN-n8A",
-          "thumb": "https://i.ytimg.com/vi/AwiP1MN-n8A/hqdefault.jpg",
-          "views": 9,
-          "likes": 0
-        }
-      ],
-      "views": 5,
-      "likes": 0,
-      "channel_slug": "localstack_ai",
-      "channel_handle": "@LocalStackAI",
-      "channel_name": "LocalStack AI",
-      "channel_url": "https://www.youtube.com/@LocalStackAI",
-      "channel_accent": "#6366f1",
-      "universe": "tech",
-      "language": "EN"
-    },
-    {
-      "id": "-03qOXb-ENk",
-      "title": "希克蘇魯伯撞擊最初24小時？130米海底岩芯還原大滅絕現場",
-      "kind": "long",
-      "url": "https://youtu.be/-03qOXb-ENk",
-      "thumb": "https://i.ytimg.com/vi/-03qOXb-ENk/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/-03qOXb-ENk/hqdefault.jpg",
-      "date": "2026-12-19",
-      "duration": "8:07",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "00_R37IiL38",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/00_R37IiL38",
-          "thumb": "https://i.ytimg.com/vi/00_R37IiL38/hqdefault.jpg",
-          "views": 0,
-          "likes": 0
-        }
-      ],
-      "views": 2,
-      "likes": 0,
-      "channel_slug": "mystery_files",
-      "channel_handle": "@SingularityFiles4K",
-      "channel_name": "奇點檔案 4K",
-      "channel_url": "https://www.youtube.com/@SingularityFiles4K",
-      "channel_accent": "#06b6d4",
-      "universe": "science",
       "language": "ZH"
     }
   ],
@@ -7661,7 +7746,7 @@
           "likes": 1
         }
       ],
-      "views": 71,
+      "views": 72,
       "likes": 1,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -7768,8 +7853,8 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
       "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-      "views": 2,
-      "likes": 0,
+      "views": 18,
+      "likes": 1,
       "parent_title": "SpaceX Starship Caught Both Stages: Why SPCX Dropped?",
       "date": "2026-12-23",
       "channel_handle": "@CyberAndOrbit",
@@ -7800,8 +7885,8 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/cFUb_arLuvY",
       "thumb": "https://i.ytimg.com/vi/cFUb_arLuvY/hqdefault.jpg",
-      "views": 112,
-      "likes": 1,
+      "views": 114,
+      "likes": 2,
       "parent_title": "戲腔一開頭皮發麻🔥 深夜雨中紅袖泣血斷腸｜《鳳笙歌》青鸞",
       "date": "2026-12-23",
       "channel_handle": "@StarIsleMusic4K",
@@ -7816,7 +7901,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/xLiXteBlOKg",
       "thumb": "https://i.ytimg.com/vi/xLiXteBlOKg/hqdefault.jpg",
-      "views": 16,
+      "views": 17,
       "likes": 0,
       "parent_title": "全美航空1549號雙引擎熄火？哈德遜河迫降208秒黑匣還原",
       "date": "2026-12-23",
@@ -7825,6 +7910,20 @@
       "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
       "channel_accent": "#64748b",
       "universe": "science",
+      "language": "ZH"
+    },
+    {
+      "id": "fM4jrRAUv_g",
+      "label": "芝加哥飞中国12天全纪录！$31/晚假日酒店含双早+千岛湖鱼头汤+上海市域机场线，真",
+      "url": "https://youtube.com/shorts/fM4jrRAUv_g",
+      "thumb": "https://i.ytimg.com/vi/fM4jrRAUv_g/hqdefault.jpg",
+      "parent_title": "芝加哥飞中国12天全纪录！$31/晚假日酒店含双早+千岛湖鱼头汤+上海市域机场线，真实花费全公开 #中国旅行 #千岛湖 #4K #Shorts",
+      "date": "2026-12-23",
+      "channel_handle": "@StarIsleTravel4K",
+      "channel_name": "星屿行记 4K · Star Isle Travel 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleTravel4K",
+      "channel_accent": "#0ea5e9",
+      "universe": "travel",
       "language": "ZH"
     },
     {
@@ -7976,7 +8075,7 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/UH5agJxo-64",
       "thumb": "https://i.ytimg.com/vi/UH5agJxo-64/hqdefault.jpg",
-      "views": 71,
+      "views": 70,
       "likes": 2,
       "parent_title": "Empty Cybercab Crash Pauses Tesla Robotaxi: 3.2M Recall?",
       "date": "2026-12-21",
@@ -8033,22 +8132,6 @@
       "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
       "channel_accent": "#f59e0b",
       "universe": "music",
-      "language": "ZH"
-    },
-    {
-      "id": "2s7DIDz67j4",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/2s7DIDz67j4",
-      "thumb": "https://i.ytimg.com/vi/2s7DIDz67j4/hqdefault.jpg",
-      "views": 150,
-      "likes": 0,
-      "parent_title": "機長拉下斷電開關為何沒斷電？瑞航111失火20分鐘全黑匣還原",
-      "date": "2026-12-21",
-      "channel_handle": "@BlackBoxFiles4K",
-      "channel_name": "黑匣檔案 4K",
-      "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
-      "channel_accent": "#64748b",
-      "universe": "science",
       "language": "ZH"
     }
   ]

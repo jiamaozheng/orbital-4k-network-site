@@ -2,8 +2,8 @@
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
-    "tagline_en": "Independent 4K Cinema, Institutional Finance, Frontier Tech, Science & Original Music — Free on YouTube.",
-    "tagline_zh": "免費暢看獨立 4K 電影、華爾街財經算帳、前沿科技、深度科學懸案與原創華語音樂。",
+    "tagline_en": "Independent 4K Cinema, Institutional Finance, Frontier Tech, Science, World Travel & Original Music — Free on YouTube.",
+    "tagline_zh": "免費暢看獨立 4K 電影、華爾街財經算帳、前沿科技、深度科學懸案、世界旅拍與原創華語音樂。",
     "domain": "https://4k.dsaieee.com",
     "hero_featured_channel": "scifi_cinema"
   },
@@ -52,6 +52,15 @@
       "desc_zh": "固定人設原創 90 年代港風粵語、絕美國風戲腔與古詩搖滾 4K MV，週末 1 小時無間斷歌單。",
       "accent": "#f59e0b",
       "icon": "🎵"
+    },
+    {
+      "id": "travel",
+      "name_en": "4K World Travel & Road Trips",
+      "name_zh": "4K 世界旅拍與自駕紀實",
+      "desc_en": "Unfiltered 4K road-trip and rail travelogues across China and 22 U.S. states with continuous satellite GPS route maps and real human narration.",
+      "desc_zh": "全程零濾鏡 4K 實拍中國高鐵慢遊與美國 22 州兩萬公里大環線，搭配真實連續 GPS 衛星地圖與真人講述。",
+      "accent": "#0ea5e9",
+      "icon": "🌍"
     }
   ],
   "channels": {
@@ -250,6 +259,24 @@
       "pitch_en": "Cinematic 4K moving music videos with recurring vocalists across 90s Hong Kong Cantopop, Guofeng Opera ballads & Tang-Poetry Rock.",
       "pitch_zh": "固定歌手宇宙打造 90 年代港風粵語、絕美國風戲腔與古詩搖滾 4K 動態歌詞 MV，週末推出 1 小時無間斷金曲。",
       "tags": ["粵語港風", "國風戲腔", "古詩搖滾", "1小時歌單"]
+    },
+    "star_isle_travel": {
+      "channel_id": "UCnZbmqDlH09TvSzRtHNIyNA",
+      "handle": "@StarIsleTravel4K",
+      "name": "星屿行记 4K · Star Isle Travel 4K",
+      "archetype": "travel",
+      "universe": "travel",
+      "language": "ZH",
+      "language_label_en": "Mandarin · 4K Travel Documentaries",
+      "language_label_zh": "中文真人講述 · 4K 旅行紀實",
+      "accent": "#0ea5e9",
+      "cadence_en": "2026 U.S. 22-State Series · Dec 23–31 · 18:05 CT · 4K Episodes + Paired Shorts",
+      "cadence_zh": "2026 美國22州大環線 · 12/23–12/31 18:05 CT 連播 · 4K 紀實正片 + 豎屏短片",
+      "schedule_dows": [2, 3, 4, 6, 7],
+      "schedule_time_cst": "18:05 CT",
+      "pitch_en": "Unfiltered 4K travel documentaries across China's high-speed rail corridors and a 21,600 km 22-state American road trip with real continuous GPS satellite maps and real human narration.",
+      "pitch_zh": "全程零濾鏡 4K 實拍中國 12 天高鐵慢遊與美國 22 州兩萬公里大環線，結合 13,000+ 連續 GPS 實景衛星地圖與真人講述。",
+      "tags": ["4K旅行", "美國22州", "黃石公園", "實景衛星地圖"]
     }
   }
 }

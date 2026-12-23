@@ -193,6 +193,8 @@
     document.getElementById("dir-title").textContent = state.lang === "zh"
       ? `探索全部 ${cnt} 個活躍 4K YouTube 頻道`
       : `Explore All ${cnt} Active 4K YouTube Channels`;
+    const mkCh = document.getElementById("mk-active-channels");
+    if (mkCh && cnt > 0) mkCh.textContent = state.lang === "zh" ? `${cnt} 個活躍頻道` : `${cnt} Active`;
   }
 
   function renderStatsAndHero() {
