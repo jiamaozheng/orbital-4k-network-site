@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T05:17:48Z",
+  "generated_at": "2026-12-24T05:49:54Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -18,10 +18,10 @@
   },
   "stats": {
     "active_channels": 16,
-    "long_videos": 297,
+    "long_videos": 298,
     "shorts": 350,
-    "mega_movies_and_mixes": 21,
-    "total_public_releases": 647,
+    "mega_movies_and_mixes": 22,
+    "total_public_releases": 648,
     "universes": 6,
     "languages": [
       "English",
@@ -117,7 +117,7 @@
       "shorts_count": 15,
       "mega_count": 1,
       "total_releases": 22,
-      "channel_views": 2307,
+      "channel_views": 2321,
       "subscribers": 4,
       "hero_video": {
         "id": "hzz2d53NRf8",
@@ -1149,7 +1149,7 @@
               "likes": 6
             }
           ],
-          "views": 127,
+          "views": 128,
           "likes": 2
         }
       ]
@@ -1206,7 +1206,7 @@
             "likes": 14
           }
         ],
-        "views": 11,
+        "views": 12,
         "likes": 0
       },
       "videos": [
@@ -1230,7 +1230,7 @@
               "likes": 14
             }
           ],
-          "views": 11,
+          "views": 12,
           "likes": 0
         },
         {
@@ -2353,7 +2353,7 @@
       "shorts_count": 15,
       "mega_count": 0,
       "total_releases": 30,
-      "channel_views": 331,
+      "channel_views": 338,
       "subscribers": 3,
       "hero_video": {
         "id": "wIQML8snK8M",
@@ -2756,7 +2756,7 @@
       "shorts_count": 13,
       "mega_count": 0,
       "total_releases": 26,
-      "channel_views": 1315,
+      "channel_views": 1324,
       "subscribers": 3,
       "hero_video": {
         "id": "7U7gkmYjr08",
@@ -3338,7 +3338,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/3WvGWEy7VOo",
               "thumb": "https://i.ytimg.com/vi/3WvGWEy7VOo/hqdefault.jpg",
-              "views": 45,
+              "views": 46,
               "likes": 1
             }
           ],
@@ -3780,7 +3780,7 @@
       "shorts_count": 14,
       "mega_count": 0,
       "total_releases": 28,
-      "channel_views": 525,
+      "channel_views": 519,
       "subscribers": 2,
       "hero_video": {
         "id": "Qf2Z-YoLVg8",
@@ -3802,7 +3802,7 @@
             "likes": 0
           }
         ],
-        "views": 3,
+        "views": 4,
         "likes": 0
       },
       "videos": [
@@ -3826,7 +3826,7 @@
               "likes": 0
             }
           ],
-          "views": 3,
+          "views": 4,
           "likes": 0
         },
         {
@@ -3849,7 +3849,7 @@
               "likes": 0
             }
           ],
-          "views": 14,
+          "views": 15,
           "likes": 0
         },
         {
@@ -4293,7 +4293,7 @@
       "shorts_count": 73,
       "mega_count": 17,
       "total_releases": 146,
-      "channel_views": 20276,
+      "channel_views": 20664,
       "subscribers": 25,
       "hero_video": {
         "id": "vVGaq8CF7qs",
@@ -4358,7 +4358,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/YXA76KXyXzE",
               "thumb": "https://i.ytimg.com/vi/YXA76KXyXzE/hqdefault.jpg",
-              "views": 380,
+              "views": 385,
               "likes": 3
             }
           ],
@@ -4385,7 +4385,7 @@
               "likes": 4
             }
           ],
-          "views": 78,
+          "views": 77,
           "likes": 1
         },
         {
@@ -4427,7 +4427,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/wEeYE00dXM4",
               "thumb": "https://i.ytimg.com/vi/wEeYE00dXM4/hqdefault.jpg",
-              "views": 378,
+              "views": 379,
               "likes": 4
             }
           ],
@@ -4523,7 +4523,7 @@
               "likes": 6
             }
           ],
-          "views": 276,
+          "views": 278,
           "likes": 0
         },
         {
@@ -5312,7 +5312,7 @@
       "shorts_count": 14,
       "mega_count": 0,
       "total_releases": 28,
-      "channel_views": 3010,
+      "channel_views": 3092,
       "subscribers": 5,
       "hero_video": {
         "id": "Egs-q7m65S8",
@@ -5330,7 +5330,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/xLiXteBlOKg",
             "thumb": "https://i.ytimg.com/vi/xLiXteBlOKg/hqdefault.jpg",
-            "views": 77,
+            "views": 91,
             "likes": 2
           }
         ],
@@ -5354,7 +5354,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/xLiXteBlOKg",
               "thumb": "https://i.ytimg.com/vi/xLiXteBlOKg/hqdefault.jpg",
-              "views": 77,
+              "views": 91,
               "likes": 2
             }
           ],
@@ -5883,36 +5883,41 @@
         "Deep Space",
         "Astronomy"
       ],
-      "long_count": 7,
+      "long_count": 8,
       "shorts_count": 7,
-      "mega_count": 0,
-      "total_releases": 14,
+      "mega_count": 1,
+      "total_releases": 15,
       "channel_views": 13,
       "subscribers": 0,
       "hero_video": {
-        "id": "jTYMlz0UPzI",
-        "title": "Old Kyoto in Evening Rain (40 Min) — Boring History for Sleep",
-        "kind": "long",
-        "url": "https://youtu.be/jTYMlz0UPzI",
-        "thumb": "https://i.ytimg.com/vi/jTYMlz0UPzI/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/jTYMlz0UPzI/hqdefault.jpg",
+        "id": "h3YqLWiWgHE",
+        "title": "2 Hours of Cosmos & Ancient History for Deep Sleep (Vol. 1)",
+        "kind": "mega",
+        "url": "https://youtu.be/h3YqLWiWgHE",
+        "thumb": "https://i.ytimg.com/vi/h3YqLWiWgHE/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/h3YqLWiWgHE/hqdefault.jpg",
         "date": "2026-12-24",
-        "duration": "40:26",
-        "badge": "4K Deep Dive",
-        "shorts": [
-          {
-            "id": "uYUDfMT8LVQ",
-            "label": "4K Short",
-            "url": "https://youtube.com/shorts/uYUDfMT8LVQ",
-            "thumb": "https://i.ytimg.com/vi/uYUDfMT8LVQ/hqdefault.jpg",
-            "views": 0,
-            "likes": 0
-          }
-        ],
-        "views": 1,
+        "duration": "2:00:49",
+        "badge": "2-Hr 4K Sleep Omnibus",
+        "shorts": [],
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "h3YqLWiWgHE",
+          "title": "2 Hours of Cosmos & Ancient History for Deep Sleep (Vol. 1)",
+          "kind": "mega",
+          "url": "https://youtu.be/h3YqLWiWgHE",
+          "thumb": "https://i.ytimg.com/vi/h3YqLWiWgHE/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/h3YqLWiWgHE/hqdefault.jpg",
+          "date": "2026-12-24",
+          "duration": "2:00:49",
+          "badge": "2-Hr 4K Sleep Omnibus",
+          "shorts": [],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "jTYMlz0UPzI",
           "title": "Old Kyoto in Evening Rain (40 Min) — Boring History for Sleep",
@@ -6108,7 +6113,7 @@
       "shorts_count": 2,
       "mega_count": 0,
       "total_releases": 7,
-      "channel_views": 137,
+      "channel_views": 202,
       "subscribers": 1,
       "hero_video": {
         "id": "Knqj32QMW2c",
@@ -6178,7 +6183,7 @@
           "duration": "14:11",
           "badge": "4K Release",
           "shorts": [],
-          "views": 14,
+          "views": 20,
           "likes": 0
         },
         {
@@ -6192,7 +6197,7 @@
           "duration": "12:49",
           "badge": "4K Release",
           "shorts": [],
-          "views": 12,
+          "views": 13,
           "likes": 0
         }
       ]
@@ -6257,7 +6262,7 @@
       "cadence_en": "Mon–Fri 1 Rotating 4K MV/Day · Sat Cantonese 1-Hr · Sun Guofeng 1-Hr",
       "cadence_zh": "週一至五每日 1 支輪播 4K MV · 週六粵語 1 小時 · 週日國風 1 小時",
       "total_releases": 146,
-      "channel_views": 20276,
+      "channel_views": 20664,
       "subscribers": 25,
       "top_video": {
         "id": "O9X8GOmDtQg",
@@ -6279,7 +6284,7 @@
             "likes": 6
           }
         ],
-        "views": 276,
+        "views": 278,
         "likes": 0
       }
     },
@@ -6337,7 +6342,7 @@
             "likes": 6
           }
         ],
-        "views": 127,
+        "views": 128,
         "likes": 2
       }
     },
@@ -6576,7 +6581,7 @@
           "likes": 6
         }
       ],
-      "views": 276,
+      "views": 278,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6700,6 +6705,27 @@
   ],
   "featured_videos": [
     {
+      "id": "h3YqLWiWgHE",
+      "title": "2 Hours of Cosmos & Ancient History for Deep Sleep (Vol. 1)",
+      "kind": "mega",
+      "url": "https://youtu.be/h3YqLWiWgHE",
+      "thumb": "https://i.ytimg.com/vi/h3YqLWiWgHE/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/h3YqLWiWgHE/hqdefault.jpg",
+      "date": "2026-12-24",
+      "duration": "2:00:49",
+      "badge": "2-Hr 4K Sleep Omnibus",
+      "shorts": [],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "quiet_cosmos",
+      "channel_handle": "@QuietCosmos4K",
+      "channel_name": "Quiet Cosmos 4K",
+      "channel_url": "https://www.youtube.com/@QuietCosmos4K",
+      "channel_accent": "#6366f1",
+      "universe": "science",
+      "language": "EN"
+    },
+    {
       "id": "jTYMlz0UPzI",
       "title": "Old Kyoto in Evening Rain (40 Min) — Boring History for Sleep",
       "kind": "long",
@@ -6770,7 +6796,7 @@
           "likes": 14
         }
       ],
-      "views": 11,
+      "views": 12,
       "likes": 0,
       "channel_slug": "cyber_orbit",
       "channel_handle": "@CyberAndOrbit",
@@ -6886,7 +6912,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/xLiXteBlOKg",
           "thumb": "https://i.ytimg.com/vi/xLiXteBlOKg/hqdefault.jpg",
-          "views": 77,
+          "views": 91,
           "likes": 2
         }
       ],
@@ -7022,7 +7048,7 @@
           "likes": 0
         }
       ],
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "channel_slug": "clearspan_longevity",
       "channel_handle": "@ClearSpanLongevity",
@@ -7048,7 +7074,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/YXA76KXyXzE",
           "thumb": "https://i.ytimg.com/vi/YXA76KXyXzE/hqdefault.jpg",
-          "views": 380,
+          "views": 385,
           "likes": 3
         }
       ],
@@ -7278,7 +7304,7 @@
           "likes": 4
         }
       ],
-      "views": 78,
+      "views": 77,
       "likes": 1,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -7377,39 +7403,30 @@
       "channel_accent": "#ef4444",
       "universe": "finance",
       "language": "EN"
-    },
-    {
-      "id": "wcyFVNuSOlU",
-      "title": "美股只免6萬美元？IRS 706-NA非美籍遺產稅與愛爾蘭ETF對比",
-      "kind": "long",
-      "url": "https://youtu.be/wcyFVNuSOlU",
-      "thumb": "https://i.ytimg.com/vi/wcyFVNuSOlU/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/wcyFVNuSOlU/hqdefault.jpg",
-      "date": "2026-12-20",
-      "duration": "10:36",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "NxbyzlOkRTU",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/NxbyzlOkRTU",
-          "thumb": "https://i.ytimg.com/vi/NxbyzlOkRTU/hqdefault.jpg",
-          "views": 0,
-          "likes": 0
-        }
-      ],
-      "views": 1,
-      "likes": 0,
-      "channel_slug": "silicon_alpha_zh",
-      "channel_handle": "@SiliconAlpha4K",
-      "channel_name": "矽谷美股算帳 SiliconAlpha 4K",
-      "channel_url": "https://www.youtube.com/@SiliconAlpha4K",
-      "channel_accent": "#22c55e",
-      "universe": "finance",
-      "language": "ZH"
     }
   ],
   "featured_megas": [
+    {
+      "id": "h3YqLWiWgHE",
+      "title": "2 Hours of Cosmos & Ancient History for Deep Sleep (Vol. 1)",
+      "kind": "mega",
+      "url": "https://youtu.be/h3YqLWiWgHE",
+      "thumb": "https://i.ytimg.com/vi/h3YqLWiWgHE/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/h3YqLWiWgHE/hqdefault.jpg",
+      "date": "2026-12-24",
+      "duration": "2:00:49",
+      "badge": "2-Hr 4K Sleep Omnibus",
+      "shorts": [],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "quiet_cosmos",
+      "channel_handle": "@QuietCosmos4K",
+      "channel_name": "Quiet Cosmos 4K",
+      "channel_url": "https://www.youtube.com/@QuietCosmos4K",
+      "channel_accent": "#6366f1",
+      "universe": "science",
+      "language": "EN"
+    },
     {
       "id": "Sol6SaWaiwM",
       "title": "戲腔一開頭皮發麻🔥 國風戲腔×古詩1小時BGM｜《春江花月夜》",
@@ -7456,7 +7473,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/wEeYE00dXM4",
           "thumb": "https://i.ytimg.com/vi/wEeYE00dXM4/hqdefault.jpg",
-          "views": 378,
+          "views": 379,
           "likes": 4
         }
       ],
@@ -8141,7 +8158,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/xLiXteBlOKg",
       "thumb": "https://i.ytimg.com/vi/xLiXteBlOKg/hqdefault.jpg",
-      "views": 77,
+      "views": 91,
       "likes": 2,
       "parent_title": "全美航空1549號雙引擎熄火？哈德遜河迫降208秒黑匣還原",
       "date": "2026-12-23",
@@ -8219,7 +8236,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/YXA76KXyXzE",
       "thumb": "https://i.ytimg.com/vi/YXA76KXyXzE/hqdefault.jpg",
-      "views": 380,
+      "views": 385,
       "likes": 3,
       "parent_title": "前奏一響夢回雨夜旺角🌧️ 霓虹街角心碎告別｜《旺角霓虹》蘇晚",
       "date": "2026-12-22",
