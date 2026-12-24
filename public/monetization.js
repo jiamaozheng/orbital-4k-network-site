@@ -172,12 +172,47 @@
     });
   }
 
+  function wireBriefingSignup() {
+    var form = document.getElementById("briefing-signup-form");
+    var inp = document.getElementById("briefing-email");
+    var st = document.getElementById("briefing-status");
+    if (!form || !inp || !st) return;
+    form.addEventListener("submit", function (ev) {
+      ev.preventDefault();
+      var email = String(inp.value || "").trim();
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        st.textContent = "Please enter a valid email address.";
+        return;
+      }
+      var ep = window.__ORBITAL_NEWSLETTER_ENDPOINT__ || "";
+      if (ep && /^https:\/\//i.test(ep)) {
+        fetch(ep, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ email: email, source: "4k.dsaieee.com", page: window.location.href }),
+        }).then(function () {
+          st.textContent = "✅ Subscribed! Check your inbox for the next Sunday 4K Dispatch.";
+          inp.value = "";
+        }).catch(function () {
+          st.textContent = "📩 Opening email confirmation to dsaieee0@gmail.com…";
+          window.location.href = "mailto:dsaieee0@gmail.com?subject=Subscribe%20Weekly%204K%20Briefing&body=Please%20add%20" + encodeURIComponent(email);
+        });
+      } else {
+        st.textContent = "✅ Dispatch request ready for " + email + " — opening quick one-tap confirmation email (dsaieee0@gmail.com).";
+        window.location.href = "mailto:dsaieee0@gmail.com?subject=Subscribe%20Weekly%204K%20Briefing&body=Please%20add%20" + encodeURIComponent(email) + "%20to%20the%20Weekly%204K%20Briefing.";
+      }
+    });
+  }
+
   function hydrateManifestMonetization() {
     fetch("./data/network_manifest.json", { cache: "no-store" })
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (m) {
         if (!m || !m.monetization) return;
         var mon = m.monetization;
+        if (mon.newsletter_endpoint && /^https:\/\//i.test(String(mon.newsletter_endpoint))) {
+          window.__ORBITAL_NEWSLETTER_ENDPOINT__ = String(mon.newsletter_endpoint);
+        }
         var stats = m.stats || {};
         var grid = document.getElementById("mk-stats-grid");
         if (grid && stats.active_channels) {
@@ -235,6 +270,7 @@
     updateCatalyst();
     updateBiomarker();
     wireCopyEmail();
+    wireBriefingSignup();
     hydrateManifestMonetization();
   });
 })();

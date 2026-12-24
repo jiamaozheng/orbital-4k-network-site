@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T00:57:15Z",
+  "generated_at": "2026-12-24T01:42:11Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -405,8 +405,8 @@
         5
       ],
       "schedule_time_cst": "10:15 CT (Mon/Tue/Thu/Fri)",
-      "pitch_en": "Serialized Eastern Xianxia cultivation saga (*Chronicle of the Mortal Broken Sword*) with 40-minute 4K Mega-Cuts.",
-      "pitch_zh": "連載原創 4K 東方修仙史詩《凡塵斷劍錄》，每五集推出 40+ 分鐘無縫大電影合輯。",
+      "pitch_en": "Twice-weekly standalone 30+ minute 4K Eastern Xianxia movies (plus the complete Season 1 *Chronicle of the Mortal Broken Sword* Mega-Movie Anthology).",
+      "pitch_zh": "每週雙更 30+ 分鐘 4K 獨立東方修仙電影（附第一季《凡塵斷劍錄》完整大電影合輯）。",
       "tags": [
         "Xianxia",
         "4K Drama",
@@ -1202,11 +1202,11 @@
             "label": "Short 1",
             "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
             "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-            "views": 554,
+            "views": 560,
             "likes": 13
           }
         ],
-        "views": 6,
+        "views": 7,
         "likes": 0
       },
       "videos": [
@@ -1226,11 +1226,11 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
               "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-              "views": 554,
+              "views": 560,
               "likes": 13
             }
           ],
-          "views": 6,
+          "views": 7,
           "likes": 0
         },
         {
@@ -4186,7 +4186,7 @@
             "likes": 4
           }
         ],
-        "views": 58,
+        "views": 59,
         "likes": 0
       },
       "videos": [
@@ -4210,7 +4210,7 @@
               "likes": 4
             }
           ],
-          "views": 58,
+          "views": 59,
           "likes": 0
         },
         {
@@ -4229,7 +4229,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/YXA76KXyXzE",
               "thumb": "https://i.ytimg.com/vi/YXA76KXyXzE/hqdefault.jpg",
-              "views": 361,
+              "views": 360,
               "likes": 3
             }
           ],
@@ -4256,7 +4256,7 @@
               "likes": 4
             }
           ],
-          "views": 76,
+          "views": 75,
           "likes": 1
         },
         {
@@ -4298,7 +4298,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/wEeYE00dXM4",
               "thumb": "https://i.ytimg.com/vi/wEeYE00dXM4/hqdefault.jpg",
-              "views": 377,
+              "views": 378,
               "likes": 4
             }
           ],
@@ -5201,7 +5201,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/xLiXteBlOKg",
             "thumb": "https://i.ytimg.com/vi/xLiXteBlOKg/hqdefault.jpg",
-            "views": 68,
+            "views": 76,
             "likes": 2
           }
         ],
@@ -5225,7 +5225,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/xLiXteBlOKg",
               "thumb": "https://i.ytimg.com/vi/xLiXteBlOKg/hqdefault.jpg",
-              "views": 68,
+              "views": 76,
               "likes": 2
             }
           ],
@@ -5998,7 +5998,7 @@
           "duration": "14:18",
           "badge": "4K Release",
           "shorts": [],
-          "views": 43,
+          "views": 44,
           "likes": 0
         },
         {
@@ -6026,7 +6026,7 @@
           "duration": "14:11",
           "badge": "4K Release",
           "shorts": [],
-          "views": 12,
+          "views": 11,
           "likes": 0
         },
         {
@@ -6142,8 +6142,8 @@
       "language": "ZH",
       "language_label_en": "Mandarin + EN Subs · 4K Xianxia",
       "language_label_zh": "中文原聲 · 4K 修仙長劇",
-      "pitch_en": "Serialized Eastern Xianxia cultivation saga (*Chronicle of the Mortal Broken Sword*) with 40-minute 4K Mega-Cuts.",
-      "pitch_zh": "連載原創 4K 東方修仙史詩《凡塵斷劍錄》，每五集推出 40+ 分鐘無縫大電影合輯。",
+      "pitch_en": "Twice-weekly standalone 30+ minute 4K Eastern Xianxia movies (plus the complete Season 1 *Chronicle of the Mortal Broken Sword* Mega-Movie Anthology).",
+      "pitch_zh": "每週雙更 30+ 分鐘 4K 獨立東方修仙電影（附第一季《凡塵斷劍錄》完整大電影合輯）。",
       "cadence_en": "Twice Weekly · Mon+Tue AM & Thu/Fri · 2× 30+ Min 4K Standalone Movies + 3 Shorts Each",
       "cadence_zh": "每週雙更 · 週一/二早 & 週四/五 10:15 CT · 2 部 30+ 分鐘 4K 獨立修仙大電影",
       "total_releases": 70,
@@ -6584,11 +6584,11 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
           "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-          "views": 554,
+          "views": 560,
           "likes": 13
         }
       ],
-      "views": 6,
+      "views": 7,
       "likes": 0,
       "channel_slug": "cyber_orbit",
       "channel_handle": "@CyberAndOrbit",
@@ -6678,7 +6678,7 @@
           "likes": 4
         }
       ],
-      "views": 58,
+      "views": 59,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6704,7 +6704,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/xLiXteBlOKg",
           "thumb": "https://i.ytimg.com/vi/xLiXteBlOKg/hqdefault.jpg",
-          "views": 68,
+          "views": 76,
           "likes": 2
         }
       ],
@@ -6729,7 +6729,7 @@
       "duration": "14:18",
       "badge": "4K Release",
       "shorts": [],
-      "views": 43,
+      "views": 44,
       "likes": 0,
       "channel_slug": "star_isle_travel",
       "channel_handle": "@StarIsleTravel4K",
@@ -6866,7 +6866,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/YXA76KXyXzE",
           "thumb": "https://i.ytimg.com/vi/YXA76KXyXzE/hqdefault.jpg",
-          "views": 361,
+          "views": 360,
           "likes": 3
         }
       ],
@@ -7096,7 +7096,7 @@
           "likes": 4
         }
       ],
-      "views": 76,
+      "views": 75,
       "likes": 1,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -7304,7 +7304,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/wEeYE00dXM4",
           "thumb": "https://i.ytimg.com/vi/wEeYE00dXM4/hqdefault.jpg",
-          "views": 377,
+          "views": 378,
           "likes": 4
         }
       ],
@@ -7909,7 +7909,7 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
       "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-      "views": 554,
+      "views": 560,
       "likes": 13,
       "parent_title": "SpaceX Starship Caught Both Stages: Why SPCX Dropped?",
       "date": "2026-12-23",
@@ -7973,7 +7973,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/xLiXteBlOKg",
       "thumb": "https://i.ytimg.com/vi/xLiXteBlOKg/hqdefault.jpg",
-      "views": 68,
+      "views": 76,
       "likes": 2,
       "parent_title": "全美航空1549號雙引擎熄火？哈德遜河迫降208秒黑匣還原",
       "date": "2026-12-23",
@@ -8051,7 +8051,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/YXA76KXyXzE",
       "thumb": "https://i.ytimg.com/vi/YXA76KXyXzE/hqdefault.jpg",
-      "views": 361,
+      "views": 360,
       "likes": 3,
       "parent_title": "前奏一響夢回雨夜旺角🌧️ 霓虹街角心碎告別｜《旺角霓虹》蘇晚",
       "date": "2026-12-22",

@@ -656,9 +656,18 @@
     `;
     const shortsEl = document.getElementById("modal-shorts");
     const shList = (vid && vid.shorts) || [];
-    shortsEl.innerHTML = shList.length
-      ? shList.map((s) => `<a class="btn btn-ghost btn-sm" href="${safeHref(s.url)}" target="_blank" rel="noopener noreferrer">📱 ${esc(s.label)} ↗</a>`).join("")
-      : "";
+    const sibChs = ch
+      ? (state.data.channels || []).filter((c) => c.slug !== ch.slug && c.universe === ch.universe).slice(0, 2)
+      : [];
+    const shHtml = shList.map((s) => `<a class="btn btn-ghost btn-sm" href="${safeHref(s.url)}" target="_blank" rel="noopener noreferrer">📱 ${esc(s.label)} ↗</a>`);
+    if (ch && ch.youtube_url) {
+      const plUrl = ch.youtube_url.replace(/\/$/, "") + "/playlists";
+      shHtml.push(`<a class="btn btn-ghost btn-sm" href="${safeHref(plUrl)}" target="_blank" rel="noopener noreferrer">📺 ${esc(state.lang === "zh" ? "完整播放清單" : "Full Playlists")} ↗</a>`);
+    }
+    sibChs.forEach((sc) => {
+      shHtml.push(`<a class="btn btn-ghost btn-sm" href="${safeHref(sc.youtube_url)}" target="_blank" rel="noopener noreferrer">▶ ${esc(state.lang === "zh" ? "推薦續看" : "Watch Next")}: ${esc(sc.handle)} ↗</a>`);
+    });
+    shortsEl.innerHTML = shHtml.join("");
 
     const modal = document.getElementById("video-modal");
     modal.classList.toggle("modal-short", isShort);
@@ -958,7 +967,7 @@
     }
     injectJsonLd(state.data);
     renderAll();
-    if (window.location.hash && window.location.hash.startsWith("#channel-")) {
+    if (window.location.hash && (window.location.hash.startsWith("#channel-") || window.location.hash === "#tv" || window.location.hash === "#briefing-signup")) {
       try {
         const target = document.getElementById(decodeURIComponent(window.location.hash.slice(1)));
         if (target) target.scrollIntoView({ behavior: "smooth" });
