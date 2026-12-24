@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:54:54Z",
+  "generated_at": "2026-12-24T14:07:26Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -18,10 +18,10 @@
   },
   "stats": {
     "active_channels": 16,
-    "long_videos": 301,
+    "long_videos": 302,
     "shorts": 353,
     "mega_movies_and_mixes": 22,
-    "total_public_releases": 654,
+    "total_public_releases": 655,
     "universes": 6,
     "languages": [
       "English",
@@ -2917,7 +2917,7 @@
               "likes": 0
             }
           ],
-          "views": 44,
+          "views": 43,
           "likes": 0
         },
         {
@@ -3631,7 +3631,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/dBFC2UWMbMA",
               "thumb": "https://i.ytimg.com/vi/dBFC2UWMbMA/hqdefault.jpg",
-              "views": 148,
+              "views": 150,
               "likes": 4
             }
           ],
@@ -3804,36 +3804,41 @@
         "Clinical Science",
         "Healthspan"
       ],
-      "long_count": 14,
+      "long_count": 15,
       "shorts_count": 14,
       "mega_count": 0,
-      "total_releases": 28,
+      "total_releases": 29,
       "channel_views": 519,
       "subscribers": 2,
       "hero_video": {
-        "id": "Qf2Z-YoLVg8",
-        "title": "Normal BMI, High Visceral Fat: Hidden Risk Beyond the Scale?",
+        "id": "mQbK13zVcUA",
+        "title": "Silent Sleep Apnea: How Night Oxygen Dips Raise Stroke Risk?",
         "kind": "long",
-        "url": "https://youtu.be/Qf2Z-YoLVg8",
-        "thumb": "https://i.ytimg.com/vi/Qf2Z-YoLVg8/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/Qf2Z-YoLVg8/hqdefault.jpg",
-        "date": "2026-12-22",
-        "duration": "11:03",
+        "url": "https://youtu.be/mQbK13zVcUA",
+        "thumb": "https://i.ytimg.com/vi/mQbK13zVcUA/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/mQbK13zVcUA/hqdefault.jpg",
+        "date": "2026-12-24",
+        "duration": "12:52",
         "badge": "4K Deep Dive",
-        "shorts": [
-          {
-            "id": "8tZezowZGUk",
-            "label": "4K Short",
-            "url": "https://youtube.com/shorts/8tZezowZGUk",
-            "thumb": "https://i.ytimg.com/vi/8tZezowZGUk/hqdefault.jpg",
-            "views": 2,
-            "likes": 0
-          }
-        ],
-        "views": 4,
+        "shorts": [],
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "mQbK13zVcUA",
+          "title": "Silent Sleep Apnea: How Night Oxygen Dips Raise Stroke Risk?",
+          "kind": "long",
+          "url": "https://youtu.be/mQbK13zVcUA",
+          "thumb": "https://i.ytimg.com/vi/mQbK13zVcUA/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/mQbK13zVcUA/hqdefault.jpg",
+          "date": "2026-12-24",
+          "duration": "12:52",
+          "badge": "4K Deep Dive",
+          "shorts": [],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "Qf2Z-YoLVg8",
           "title": "Normal BMI, High Visceral Fat: Hidden Risk Beyond the Scale?",
@@ -4252,11 +4257,11 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/rxHWVUhd7NE",
               "thumb": "https://i.ytimg.com/vi/rxHWVUhd7NE/hqdefault.jpg",
-              "views": 33,
+              "views": 32,
               "likes": 2
             }
           ],
-          "views": 16,
+          "views": 15,
           "likes": 0
         },
         {
@@ -4275,7 +4280,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/ox_ZNCqosKo",
               "thumb": "https://i.ytimg.com/vi/ox_ZNCqosKo/hqdefault.jpg",
-              "views": 7,
+              "views": 6,
               "likes": 0
             }
           ],
@@ -4339,7 +4344,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/3kIr8MOAHSo",
             "thumb": "https://i.ytimg.com/vi/3kIr8MOAHSo/hqdefault.jpg",
-            "views": 132,
+            "views": 159,
             "likes": 1
           }
         ],
@@ -4363,7 +4368,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/3kIr8MOAHSo",
               "thumb": "https://i.ytimg.com/vi/3kIr8MOAHSo/hqdefault.jpg",
-              "views": 132,
+              "views": 159,
               "likes": 1
             }
           ],
@@ -4386,7 +4391,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/cFUb_arLuvY",
               "thumb": "https://i.ytimg.com/vi/cFUb_arLuvY/hqdefault.jpg",
-              "views": 247,
+              "views": 246,
               "likes": 5
             }
           ],
@@ -4478,7 +4483,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/wEeYE00dXM4",
               "thumb": "https://i.ytimg.com/vi/wEeYE00dXM4/hqdefault.jpg",
-              "views": 382,
+              "views": 383,
               "likes": 4
             }
           ],
@@ -6832,6 +6837,27 @@
       "language": "ZH"
     },
     {
+      "id": "mQbK13zVcUA",
+      "title": "Silent Sleep Apnea: How Night Oxygen Dips Raise Stroke Risk?",
+      "kind": "long",
+      "url": "https://youtu.be/mQbK13zVcUA",
+      "thumb": "https://i.ytimg.com/vi/mQbK13zVcUA/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/mQbK13zVcUA/hqdefault.jpg",
+      "date": "2026-12-24",
+      "duration": "12:52",
+      "badge": "4K Deep Dive",
+      "shorts": [],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "clearspan_longevity",
+      "channel_handle": "@ClearSpanLongevity",
+      "channel_name": "ClearSpan Longevity",
+      "channel_url": "https://www.youtube.com/@ClearSpanLongevity",
+      "channel_accent": "#14b8a6",
+      "universe": "science",
+      "language": "EN"
+    },
+    {
       "id": "thpjEhbuSGY",
       "title": "維港夜色雨絲中雙人深情對望 《星海長情》 蘇晚 × 陸辰",
       "kind": "long",
@@ -6847,7 +6873,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/3kIr8MOAHSo",
           "thumb": "https://i.ytimg.com/vi/3kIr8MOAHSo/hqdefault.jpg",
-          "views": 132,
+          "views": 159,
           "likes": 1
         }
       ],
@@ -7018,7 +7044,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/cFUb_arLuvY",
           "thumb": "https://i.ytimg.com/vi/cFUb_arLuvY/hqdefault.jpg",
-          "views": 247,
+          "views": 246,
           "likes": 5
         }
       ],
@@ -7419,36 +7445,6 @@
       "channel_accent": "#22c55e",
       "universe": "finance",
       "language": "ZH"
-    },
-    {
-      "id": "KF77oRly4Mo",
-      "title": "機長拉下斷電開關為何沒斷電？瑞航111失火20分鐘全黑匣還原",
-      "kind": "long",
-      "url": "https://youtu.be/KF77oRly4Mo",
-      "thumb": "https://i.ytimg.com/vi/KF77oRly4Mo/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/KF77oRly4Mo/hqdefault.jpg",
-      "date": "2026-12-21",
-      "duration": "8:23",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "2s7DIDz67j4",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/2s7DIDz67j4",
-          "thumb": "https://i.ytimg.com/vi/2s7DIDz67j4/hqdefault.jpg",
-          "views": 153,
-          "likes": 0
-        }
-      ],
-      "views": 3,
-      "likes": 0,
-      "channel_slug": "blackbox_files",
-      "channel_handle": "@BlackBoxFiles4K",
-      "channel_name": "黑匣檔案 4K",
-      "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
-      "channel_accent": "#64748b",
-      "universe": "science",
-      "language": "ZH"
     }
   ],
   "featured_megas": [
@@ -7528,7 +7524,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/wEeYE00dXM4",
           "thumb": "https://i.ytimg.com/vi/wEeYE00dXM4/hqdefault.jpg",
-          "views": 382,
+          "views": 383,
           "likes": 4
         }
       ],
@@ -8135,7 +8131,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/3kIr8MOAHSo",
       "thumb": "https://i.ytimg.com/vi/3kIr8MOAHSo/hqdefault.jpg",
-      "views": 132,
+      "views": 159,
       "likes": 1,
       "parent_title": "維港夜色雨絲中雙人深情對望 《星海長情》 蘇晚 × 陸辰",
       "date": "2026-12-24",
@@ -8245,7 +8241,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/cFUb_arLuvY",
       "thumb": "https://i.ytimg.com/vi/cFUb_arLuvY/hqdefault.jpg",
-      "views": 247,
+      "views": 246,
       "likes": 5,
       "parent_title": "戲腔一開頭皮發麻🔥 深夜雨中紅袖泣血斷腸｜《鳳笙歌》青鸞",
       "date": "2026-12-23",
