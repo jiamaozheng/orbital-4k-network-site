@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:52:39Z",
+  "generated_at": "2026-12-24T13:54:54Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -19,9 +19,9 @@
   "stats": {
     "active_channels": 16,
     "long_videos": 301,
-    "shorts": 352,
+    "shorts": 353,
     "mega_movies_and_mixes": 22,
-    "total_public_releases": 653,
+    "total_public_releases": 654,
     "universes": 6,
     "languages": [
       "English",
@@ -1206,7 +1206,7 @@
             "likes": 15
           }
         ],
-        "views": 13,
+        "views": 14,
         "likes": 0
       },
       "videos": [
@@ -1230,7 +1230,7 @@
               "likes": 15
             }
           ],
-          "views": 13,
+          "views": 14,
           "likes": 0
         },
         {
@@ -2753,9 +2753,9 @@
         "Self-Hosting"
       ],
       "long_count": 14,
-      "shorts_count": 13,
+      "shorts_count": 14,
       "mega_count": 0,
-      "total_releases": 27,
+      "total_releases": 28,
       "channel_views": 1324,
       "subscribers": 3,
       "hero_video": {
@@ -2768,7 +2768,16 @@
         "date": "2026-12-24",
         "duration": "11:08",
         "badge": "4K Deep Dive",
-        "shorts": [],
+        "shorts": [
+          {
+            "id": "2dW2IHreS_c",
+            "label": "4K Short",
+            "url": "https://youtube.com/shorts/2dW2IHreS_c",
+            "thumb": "https://i.ytimg.com/vi/2dW2IHreS_c/hqdefault.jpg",
+            "views": 0,
+            "likes": 0
+          }
+        ],
         "views": 0,
         "likes": 0
       },
@@ -2783,7 +2792,16 @@
           "date": "2026-12-24",
           "duration": "11:08",
           "badge": "4K Deep Dive",
-          "shorts": [],
+          "shorts": [
+            {
+              "id": "2dW2IHreS_c",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/2dW2IHreS_c",
+              "thumb": "https://i.ytimg.com/vi/2dW2IHreS_c/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
           "views": 0,
           "likes": 0
         },
@@ -2876,7 +2894,7 @@
               "likes": 1
             }
           ],
-          "views": 24,
+          "views": 25,
           "likes": 0
         },
         {
@@ -2899,7 +2917,7 @@
               "likes": 0
             }
           ],
-          "views": 43,
+          "views": 44,
           "likes": 0
         },
         {
@@ -4257,7 +4275,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/ox_ZNCqosKo",
               "thumb": "https://i.ytimg.com/vi/ox_ZNCqosKo/hqdefault.jpg",
-              "views": 6,
+              "views": 7,
               "likes": 0
             }
           ],
@@ -4321,7 +4339,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/3kIr8MOAHSo",
             "thumb": "https://i.ytimg.com/vi/3kIr8MOAHSo/hqdefault.jpg",
-            "views": 129,
+            "views": 132,
             "likes": 1
           }
         ],
@@ -4345,7 +4363,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/3kIr8MOAHSo",
               "thumb": "https://i.ytimg.com/vi/3kIr8MOAHSo/hqdefault.jpg",
-              "views": 129,
+              "views": 132,
               "likes": 1
             }
           ],
@@ -4368,7 +4386,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/cFUb_arLuvY",
               "thumb": "https://i.ytimg.com/vi/cFUb_arLuvY/hqdefault.jpg",
-              "views": 246,
+              "views": 247,
               "likes": 5
             }
           ],
@@ -4460,7 +4478,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/wEeYE00dXM4",
               "thumb": "https://i.ytimg.com/vi/wEeYE00dXM4/hqdefault.jpg",
-              "views": 383,
+              "views": 382,
               "likes": 4
             }
           ],
@@ -4964,7 +4982,7 @@
             "likes": 0
           }
         ],
-        "views": 3,
+        "views": 2,
         "likes": 0
       },
       "videos": [
@@ -4988,7 +5006,7 @@
               "likes": 0
             }
           ],
-          "views": 3,
+          "views": 2,
           "likes": 0
         },
         {
@@ -6772,7 +6790,16 @@
       "date": "2026-12-24",
       "duration": "11:08",
       "badge": "4K Deep Dive",
-      "shorts": [],
+      "shorts": [
+        {
+          "id": "2dW2IHreS_c",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/2dW2IHreS_c",
+          "thumb": "https://i.ytimg.com/vi/2dW2IHreS_c/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
       "views": 0,
       "likes": 0,
       "channel_slug": "localstack_ai",
@@ -6820,7 +6847,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/3kIr8MOAHSo",
           "thumb": "https://i.ytimg.com/vi/3kIr8MOAHSo/hqdefault.jpg",
-          "views": 129,
+          "views": 132,
           "likes": 1
         }
       ],
@@ -6905,7 +6932,7 @@
           "likes": 15
         }
       ],
-      "views": 13,
+      "views": 14,
       "likes": 0,
       "channel_slug": "cyber_orbit",
       "channel_handle": "@CyberAndOrbit",
@@ -6991,7 +7018,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/cFUb_arLuvY",
           "thumb": "https://i.ytimg.com/vi/cFUb_arLuvY/hqdefault.jpg",
-          "views": 246,
+          "views": 247,
           "likes": 5
         }
       ],
@@ -7217,7 +7244,7 @@
           "likes": 0
         }
       ],
-      "views": 3,
+      "views": 2,
       "likes": 0,
       "channel_slug": "mystery_files",
       "channel_handle": "@SingularityFiles4K",
@@ -7501,7 +7528,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/wEeYE00dXM4",
           "thumb": "https://i.ytimg.com/vi/wEeYE00dXM4/hqdefault.jpg",
-          "views": 383,
+          "views": 382,
           "likes": 4
         }
       ],
@@ -8088,11 +8115,27 @@
   ],
   "featured_shorts": [
     {
+      "id": "2dW2IHreS_c",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/2dW2IHreS_c",
+      "thumb": "https://i.ytimg.com/vi/2dW2IHreS_c/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "Local Whisper + Pyannote: Private Meeting AI Stack TCO?",
+      "date": "2026-12-24",
+      "channel_handle": "@LocalStackAI",
+      "channel_name": "LocalStack AI",
+      "channel_url": "https://www.youtube.com/@LocalStackAI",
+      "channel_accent": "#6366f1",
+      "universe": "tech",
+      "language": "EN"
+    },
+    {
       "id": "3kIr8MOAHSo",
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/3kIr8MOAHSo",
       "thumb": "https://i.ytimg.com/vi/3kIr8MOAHSo/hqdefault.jpg",
-      "views": 129,
+      "views": 132,
       "likes": 1,
       "parent_title": "維港夜色雨絲中雙人深情對望 《星海長情》 蘇晚 × 陸辰",
       "date": "2026-12-24",
@@ -8202,7 +8245,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/cFUb_arLuvY",
       "thumb": "https://i.ytimg.com/vi/cFUb_arLuvY/hqdefault.jpg",
-      "views": 246,
+      "views": 247,
       "likes": 5,
       "parent_title": "戲腔一開頭皮發麻🔥 深夜雨中紅袖泣血斷腸｜《鳳笙歌》青鸞",
       "date": "2026-12-23",
@@ -8346,22 +8389,6 @@
       "thumb": "https://i.ytimg.com/vi/X3uzU28-0qY/hqdefault.jpg",
       "views": 27,
       "likes": 1,
-      "parent_title": "Neptune's Gate: 2 Ships vs 6 Dreadnoughts — Full 4K Sci-Fi Movie",
-      "date": "2026-12-21",
-      "channel_handle": "@CyberOrbitCinema",
-      "channel_name": "Cyber & Orbit Cinema",
-      "channel_url": "https://www.youtube.com/@CyberOrbitCinema",
-      "channel_accent": "#a855f7",
-      "universe": "cinema",
-      "language": "EN"
-    },
-    {
-      "id": "8JSv2ujx534",
-      "label": "Short B",
-      "url": "https://youtube.com/shorts/8JSv2ujx534",
-      "thumb": "https://i.ytimg.com/vi/8JSv2ujx534/hqdefault.jpg",
-      "views": 59,
-      "likes": 0,
       "parent_title": "Neptune's Gate: 2 Ships vs 6 Dreadnoughts — Full 4K Sci-Fi Movie",
       "date": "2026-12-21",
       "channel_handle": "@CyberOrbitCinema",
