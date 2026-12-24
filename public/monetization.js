@@ -190,7 +190,8 @@
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({ email: email, source: "4k.dsaieee.com", page: window.location.href }),
-        }).then(function () {
+        }).then(function (res) {
+          if (!res || !res.ok) throw new Error("http_" + (res ? res.status : 0));
           st.textContent = "✅ Subscribed! Check your inbox for the next Sunday 4K Dispatch.";
           inp.value = "";
         }).catch(function () {
