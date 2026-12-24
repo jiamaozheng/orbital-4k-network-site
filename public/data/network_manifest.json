@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T00:27:15Z",
+  "generated_at": "2026-12-24T00:43:35Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -19,9 +19,9 @@
   "stats": {
     "active_channels": 15,
     "long_videos": 292,
-    "shorts": 345,
+    "shorts": 346,
     "mega_movies_and_mixes": 21,
-    "total_public_releases": 637,
+    "total_public_releases": 638,
     "universes": 6,
     "languages": [
       "English",
@@ -1202,11 +1202,11 @@
             "label": "Short 1",
             "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
             "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-            "views": 554,
+            "views": 560,
             "likes": 13
           }
         ],
-        "views": 6,
+        "views": 5,
         "likes": 0
       },
       "videos": [
@@ -1226,11 +1226,11 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
               "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-              "views": 554,
+              "views": 560,
               "likes": 13
             }
           ],
-          "views": 6,
+          "views": 5,
           "likes": 0
         },
         {
@@ -4186,7 +4186,7 @@
             "likes": 4
           }
         ],
-        "views": 59,
+        "views": 58,
         "likes": 0
       },
       "videos": [
@@ -4210,7 +4210,7 @@
               "likes": 4
             }
           ],
-          "views": 59,
+          "views": 58,
           "likes": 0
         },
         {
@@ -5201,7 +5201,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/xLiXteBlOKg",
             "thumb": "https://i.ytimg.com/vi/xLiXteBlOKg/hqdefault.jpg",
-            "views": 68,
+            "views": 74,
             "likes": 2
           }
         ],
@@ -5225,7 +5225,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/xLiXteBlOKg",
               "thumb": "https://i.ytimg.com/vi/xLiXteBlOKg/hqdefault.jpg",
-              "views": 68,
+              "views": 74,
               "likes": 2
             }
           ],
@@ -5953,9 +5953,9 @@
         "實景衛星地圖"
       ],
       "long_count": 4,
-      "shorts_count": 1,
+      "shorts_count": 2,
       "mega_count": 0,
-      "total_releases": 5,
+      "total_releases": 6,
       "channel_views": 137,
       "subscribers": 1,
       "hero_video": {
@@ -5969,7 +5969,7 @@
         "duration": "14:18",
         "badge": "4K Release",
         "shorts": [],
-        "views": 41,
+        "views": 43,
         "likes": 0
       },
       "videos": [
@@ -5984,7 +5984,7 @@
           "duration": "14:18",
           "badge": "4K Release",
           "shorts": [],
-          "views": 41,
+          "views": 43,
           "likes": 0
         },
         {
@@ -6549,11 +6549,11 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
           "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-          "views": 554,
+          "views": 560,
           "likes": 13
         }
       ],
-      "views": 6,
+      "views": 5,
       "likes": 0,
       "channel_slug": "cyber_orbit",
       "channel_handle": "@CyberAndOrbit",
@@ -6643,7 +6643,7 @@
           "likes": 4
         }
       ],
-      "views": 59,
+      "views": 58,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -6669,7 +6669,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/xLiXteBlOKg",
           "thumb": "https://i.ytimg.com/vi/xLiXteBlOKg/hqdefault.jpg",
-          "views": 68,
+          "views": 74,
           "likes": 2
         }
       ],
@@ -6694,7 +6694,7 @@
       "duration": "14:18",
       "badge": "4K Release",
       "shorts": [],
-      "views": 41,
+      "views": 43,
       "likes": 0,
       "channel_slug": "star_isle_travel",
       "channel_handle": "@StarIsleTravel4K",
@@ -7877,11 +7877,25 @@
   ],
   "featured_shorts": [
     {
+      "id": "3ID5051lAeo",
+      "label": "尼亚加拉每秒2500吨瀑布双彩虹！航拍佛蒙特绿山与神秘狗狗山教堂 #shorts",
+      "url": "https://youtube.com/shorts/3ID5051lAeo",
+      "thumb": "https://i.ytimg.com/vi/3ID5051lAeo/hqdefault.jpg",
+      "parent_title": "尼亚加拉每秒2500吨瀑布双彩虹！航拍佛蒙特绿山与神秘狗狗山教堂 #shorts",
+      "date": "2026-12-24",
+      "channel_handle": "@StarIsleTravel4K",
+      "channel_name": "星屿行记 4K · Star Isle Travel 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleTravel4K",
+      "channel_accent": "#0ea5e9",
+      "universe": "travel",
+      "language": "ZH"
+    },
+    {
       "id": "Rbs5sDVHPo0",
       "label": "Short 1",
       "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
       "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-      "views": 554,
+      "views": 560,
       "likes": 13,
       "parent_title": "SpaceX Starship Caught Both Stages: Why SPCX Dropped?",
       "date": "2026-12-23",
@@ -7945,7 +7959,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/xLiXteBlOKg",
       "thumb": "https://i.ytimg.com/vi/xLiXteBlOKg/hqdefault.jpg",
-      "views": 68,
+      "views": 74,
       "likes": 2,
       "parent_title": "全美航空1549號雙引擎熄火？哈德遜河迫降208秒黑匣還原",
       "date": "2026-12-23",
@@ -8145,22 +8159,6 @@
       "channel_accent": "#10b981",
       "universe": "finance",
       "language": "EN"
-    },
-    {
-      "id": "4R3ZenhTPxk",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/4R3ZenhTPxk",
-      "thumb": "https://i.ytimg.com/vi/4R3ZenhTPxk/hqdefault.jpg",
-      "views": 0,
-      "likes": 0,
-      "parent_title": "AMD單季暴衝97%能破輝達壟斷？CUDA護城河與推理成本對決",
-      "date": "2026-12-21",
-      "channel_handle": "@SiliconAlpha4K",
-      "channel_name": "矽谷美股算帳 SiliconAlpha 4K",
-      "channel_url": "https://www.youtube.com/@SiliconAlpha4K",
-      "channel_accent": "#22c55e",
-      "universe": "finance",
-      "language": "ZH"
     }
   ]
 }
