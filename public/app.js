@@ -159,6 +159,29 @@
     return /^https?:\/\//i.test(s) ? esc(s) : "#";
   }
 
+  function safeHttpsRaw(url) {
+    const s = String(url == null ? "" : url).trim();
+    if (!s) return "";
+    try {
+      const u = new URL(s);
+      if (u.protocol === "https:" && u.hostname && u.hostname.includes(".")) return u.href;
+    } catch (_) {}
+    return "";
+  }
+
+  function companionSiteMeta(ch) {
+    const url = safeHttpsRaw(ch && ch.website_url);
+    if (!url) return null;
+    let fallbackHost = "Official Website";
+    try {
+      fallbackHost = new URL(url).hostname.replace(/^www\./, "") || fallbackHost;
+    } catch (_) {}
+    const label = state.lang === "zh"
+      ? (ch.website_label_zh || ch.website_label_en || fallbackHost)
+      : (ch.website_label_en || ch.website_label_zh || fallbackHost);
+    return { url, label: String(label) };
+  }
+
   function ytThumbTag(video, alt, opts) {
     const src = safeHref(video.thumb);
     const fb = safeHref(video.thumb_fallback || video.thumb);
@@ -664,6 +687,10 @@
       const plUrl = ch.youtube_url.replace(/\/$/, "") + "/playlists";
       shHtml.push(`<a class="btn btn-ghost btn-sm" href="${safeHref(plUrl)}" target="_blank" rel="noopener noreferrer">📺 ${esc(state.lang === "zh" ? "完整播放清單" : "Full Playlists")} ↗</a>`);
     }
+    const siteMeta = companionSiteMeta(ch);
+    if (siteMeta) {
+      shHtml.push(`<a class="btn btn-ghost btn-sm" href="${esc(siteMeta.url)}" target="_blank" rel="noopener noreferrer">🌐 ${esc(siteMeta.label)} ↗</a>`);
+    }
     sibChs.forEach((sc) => {
       shHtml.push(`<a class="btn btn-ghost btn-sm" href="${safeHref(sc.youtube_url)}" target="_blank" rel="noopener noreferrer">▶ ${esc(state.lang === "zh" ? "推薦續看" : "Watch Next")}: ${esc(sc.handle)} ↗</a>`);
     });
@@ -691,16 +718,25 @@
     document.getElementById("modal-player").innerHTML = "";
   }
 
-  function renderStreamingLinksHtml(ch) {
+  function buildChannelExtraLinksHtml(ch) {
+    const pills = [];
+    const siteMeta = companionSiteMeta(ch);
+    if (siteMeta) {
+      pills.push(`<a class="btn-stream btn-stream-site" href="${esc(siteMeta.url)}" target="_blank" rel="noopener noreferrer">🌐 ${esc(siteMeta.label)} ↗</a>`);
+    }
     const links = (ch && Array.isArray(ch.streaming_links) ? ch.streaming_links : []).filter((lk) => lk && lk.url);
-    if (!links.length) return "";
-    const pills = links.map((lk) => {
+    links.forEach((lk) => {
       const lbl = state.lang === "zh" ? (lk.label_zh || lk.label_en || "串流收聽") : (lk.label_en || lk.label_zh || "Stream");
       const icon = lk.kind === "apple_music" ? "🎵" : (lk.kind === "spotify" ? "🟢" : "🎧");
       const cls = lk.kind === "apple_music" ? "btn-stream btn-stream-apple" : (lk.kind === "spotify" ? "btn-stream btn-stream-spotify" : "btn-stream");
-      return `<a class="${cls}" href="${safeHref(lk.url)}" target="_blank" rel="noopener noreferrer">${icon} ${esc(lbl)} ↗</a>`;
-    }).join("");
-    return `<div class="ch-streaming-links">${pills}</div>`;
+      pills.push(`<a class="${cls}" href="${safeHref(lk.url)}" target="_blank" rel="noopener noreferrer">${icon} ${esc(lbl)} ↗</a>`);
+    });
+    return pills.join("");
+  }
+
+  function renderStreamingLinksHtml(ch) {
+    const inner = buildChannelExtraLinksHtml(ch);
+    return inner ? `<div class="ch-streaming-links">${inner}</div>` : "";
   }
 
   function openChannelModal(slug) {
@@ -713,14 +749,9 @@
     document.getElementById("ch-modal-sub").href = safeRawUrl(ch.youtube_url);
     const stBox = document.getElementById("ch-modal-streaming");
     if (stBox) {
-      const links = (Array.isArray(ch.streaming_links) ? ch.streaming_links : []).filter((lk) => lk && lk.url);
-      if (links.length) {
-        stBox.innerHTML = links.map((lk) => {
-          const lbl = state.lang === "zh" ? (lk.label_zh || lk.label_en || "串流收聽") : (lk.label_en || lk.label_zh || "Stream");
-          const icon = lk.kind === "apple_music" ? "🎵" : (lk.kind === "spotify" ? "🟢" : "🎧");
-          const cls = lk.kind === "apple_music" ? "btn-stream btn-stream-apple" : (lk.kind === "spotify" ? "btn-stream btn-stream-spotify" : "btn-stream");
-          return `<a class="${cls}" href="${safeHref(lk.url)}" target="_blank" rel="noopener noreferrer">${icon} ${esc(lbl)} ↗</a>`;
-        }).join("");
+      const extraHtml = buildChannelExtraLinksHtml(ch);
+      if (extraHtml) {
+        stBox.innerHTML = extraHtml;
         stBox.hidden = false;
       } else {
         stBox.innerHTML = "";
@@ -764,12 +795,18 @@
   }
 
   function injectJsonLd(d) {
+    const sameAsSet = new Set();
+    (d.channels || []).forEach((c) => {
+      if (c && c.youtube_url) sameAsSet.add(c.youtube_url);
+      const w = safeHttpsRaw(c && c.website_url);
+      if (w) sameAsSet.add(w);
+    });
     const ld = {
       "@context": "https://schema.org",
       "@type": "Organization",
       name: (d.network && d.network.brand_en) || "ORBITAL 4K NETWORK",
       url: (d.network && d.network.domain) || window.location.origin,
-      sameAs: (d.channels || []).map((c) => c.youtube_url).filter(Boolean),
+      sameAs: Array.from(sameAsSet),
     };
     let sc = document.getElementById("orbital-jsonld");
     if (!sc) {

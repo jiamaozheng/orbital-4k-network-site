@@ -202,7 +202,10 @@
       "schedule_time_cst": "08:15 CT",
       "pitch_en": "Peer-reviewed pediatric neuroscience on screen-time dopamine, developing focus, sleep, and practical kid-safe phone & home-tech playbooks for parents.",
       "pitch_zh": "以 NIH 與頂尖兒科神經科學研究拆解螢幕多巴胺、專注力發展與家庭數位守護實戰指南。",
-      "tags": ["Pediatric Brain", "Screen Time", "Parenting Science", "Safe Tech"]
+      "tags": ["Pediatric Brain", "Screen Time", "Parenting Science", "Safe Tech"],
+      "website_url": "https://healthydigitalchildhood.org/",
+      "website_label_en": "Official Site & Free Toolkits",
+      "website_label_zh": "官方網站 & 免費家庭工具包"
     },
     "mystery_files": {
       "universe": "science",
