@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T11:25:42Z",
+  "generated_at": "2026-12-24T11:40:41Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -19,9 +19,9 @@
   "stats": {
     "active_channels": 16,
     "long_videos": 299,
-    "shorts": 351,
+    "shorts": 352,
     "mega_movies_and_mixes": 22,
-    "total_public_releases": 650,
+    "total_public_releases": 651,
     "universes": 6,
     "languages": [
       "English",
@@ -443,7 +443,7 @@
             "label": "Short B",
             "url": "https://youtube.com/shorts/dTb1aSA88sc",
             "thumb": "https://i.ytimg.com/vi/dTb1aSA88sc/hqdefault.jpg",
-            "views": 185,
+            "views": 186,
             "likes": 1
           },
           {
@@ -451,7 +451,7 @@
             "label": "Short C",
             "url": "https://youtube.com/shorts/sw_-HpNkCds",
             "thumb": "https://i.ytimg.com/vi/sw_-HpNkCds/hqdefault.jpg",
-            "views": 65,
+            "views": 63,
             "likes": 1
           }
         ],
@@ -483,7 +483,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/dTb1aSA88sc",
               "thumb": "https://i.ytimg.com/vi/dTb1aSA88sc/hqdefault.jpg",
-              "views": 185,
+              "views": 186,
               "likes": 1
             },
             {
@@ -491,7 +491,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/sw_-HpNkCds",
               "thumb": "https://i.ytimg.com/vi/sw_-HpNkCds/hqdefault.jpg",
-              "views": 65,
+              "views": 63,
               "likes": 1
             }
           ],
@@ -631,7 +631,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/aPSqZ_XUYY0",
               "thumb": "https://i.ytimg.com/vi/aPSqZ_XUYY0/hqdefault.jpg",
-              "views": 58,
+              "views": 60,
               "likes": 0
             }
           ],
@@ -794,7 +794,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/c_MjWZWcu-s",
               "thumb": "https://i.ytimg.com/vi/c_MjWZWcu-s/hqdefault.jpg",
-              "views": 37,
+              "views": 40,
               "likes": 2
             },
             {
@@ -1202,7 +1202,7 @@
             "label": "Short 1",
             "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
             "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-            "views": 687,
+            "views": 709,
             "likes": 15
           }
         ],
@@ -1226,7 +1226,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
               "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-              "views": 687,
+              "views": 709,
               "likes": 15
             }
           ],
@@ -2945,7 +2945,7 @@
         },
         {
           "id": "Mp8kozKVoi0",
-          "title": "Claude Code vs Cursor vs Local Qwen3: Real Cost Math",
+          "title": "Claude Code, Cursor & Local Qwen3: Real Monthly Engineering Cost",
           "kind": "long",
           "url": "https://youtu.be/Mp8kozKVoi0",
           "thumb": "https://i.ytimg.com/vi/Mp8kozKVoi0/maxresdefault.jpg",
@@ -2968,7 +2968,7 @@
         },
         {
           "id": "kUd20izsPZ4",
-          "title": "Ollama vs vLLM vs LM Studio vs MLX: Real Speed Math",
+          "title": "Ollama, vLLM, LM Studio & MLX Benchmarked on Identical Hardware",
           "kind": "long",
           "url": "https://youtu.be/kUd20izsPZ4",
           "thumb": "https://i.ytimg.com/vi/kUd20izsPZ4/maxresdefault.jpg",
@@ -2991,7 +2991,7 @@
         },
         {
           "id": "wztv8XOeGXQ",
-          "title": "Postgres pgvector Hybrid RAG vs Pinecone: Full Math",
+          "title": "Postgres pgvector Hybrid RAG at Scale: Benchmarks Against Pinecone",
           "kind": "long",
           "url": "https://youtu.be/wztv8XOeGXQ",
           "thumb": "https://i.ytimg.com/vi/wztv8XOeGXQ/maxresdefault.jpg",
@@ -4290,9 +4290,9 @@
         "1小時歌單"
       ],
       "long_count": 74,
-      "shorts_count": 73,
+      "shorts_count": 74,
       "mega_count": 17,
-      "total_releases": 147,
+      "total_releases": 148,
       "channel_views": 20664,
       "subscribers": 24,
       "hero_video": {
@@ -4305,7 +4305,16 @@
         "date": "2026-12-24",
         "duration": "3:56",
         "badge": "蘇晚 × 陸辰",
-        "shorts": [],
+        "shorts": [
+          {
+            "id": "3kIr8MOAHSo",
+            "label": "Chorus Short",
+            "url": "https://youtube.com/shorts/3kIr8MOAHSo",
+            "thumb": "https://i.ytimg.com/vi/3kIr8MOAHSo/hqdefault.jpg",
+            "views": 0,
+            "likes": 0
+          }
+        ],
         "views": 0,
         "likes": 0
       },
@@ -4320,7 +4329,16 @@
           "date": "2026-12-24",
           "duration": "3:56",
           "badge": "蘇晚 × 陸辰",
-          "shorts": [],
+          "shorts": [
+            {
+              "id": "3kIr8MOAHSo",
+              "label": "Chorus Short",
+              "url": "https://youtube.com/shorts/3kIr8MOAHSo",
+              "thumb": "https://i.ytimg.com/vi/3kIr8MOAHSo/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
           "views": 0,
           "likes": 0
         },
@@ -4413,7 +4431,7 @@
               "likes": 3
             }
           ],
-          "views": 120,
+          "views": 121,
           "likes": 1
         },
         {
@@ -6261,7 +6279,7 @@
       "pitch_zh": "固定歌手宇宙打造 90 年代港風粵語、絕美國風戲腔與古詩搖滾 4K 動態歌詞 MV，週末推出 1 小時無間斷金曲。",
       "cadence_en": "Mon–Fri 1 Rotating 4K MV/Day · Sat Cantonese 1-Hr · Sun Guofeng 1-Hr",
       "cadence_zh": "週一至五每日 1 支輪播 4K MV · 週六粵語 1 小時 · 週日國風 1 小時",
-      "total_releases": 147,
+      "total_releases": 148,
       "channel_views": 20664,
       "subscribers": 24,
       "top_video": {
@@ -6744,7 +6762,16 @@
       "date": "2026-12-24",
       "duration": "3:56",
       "badge": "蘇晚 × 陸辰",
-      "shorts": [],
+      "shorts": [
+        {
+          "id": "3kIr8MOAHSo",
+          "label": "Chorus Short",
+          "url": "https://youtube.com/shorts/3kIr8MOAHSo",
+          "thumb": "https://i.ytimg.com/vi/3kIr8MOAHSo/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
       "views": 0,
       "likes": 0,
       "channel_slug": "star_isle_music",
@@ -6822,7 +6849,7 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
           "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-          "views": 687,
+          "views": 709,
           "likes": 15
         }
       ],
@@ -7456,7 +7483,7 @@
           "likes": 3
         }
       ],
-      "views": 120,
+      "views": 121,
       "likes": 1,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -8069,6 +8096,22 @@
   ],
   "featured_shorts": [
     {
+      "id": "3kIr8MOAHSo",
+      "label": "Chorus Short",
+      "url": "https://youtube.com/shorts/3kIr8MOAHSo",
+      "thumb": "https://i.ytimg.com/vi/3kIr8MOAHSo/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "維港夜色雨絲中雙人深情對望 《星海長情》 蘇晚 × 陸辰",
+      "date": "2026-12-24",
+      "channel_handle": "@StarIsleMusic4K",
+      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
+      "channel_accent": "#f59e0b",
+      "universe": "music",
+      "language": "ZH"
+    },
+    {
       "id": "Tg1EwxY0qvg",
       "label": "4K Short",
       "url": "https://youtube.com/shorts/Tg1EwxY0qvg",
@@ -8119,7 +8162,7 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
       "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-      "views": 687,
+      "views": 709,
       "likes": 15,
       "parent_title": "SpaceX Starship Caught Both Stages: Why SPCX Dropped?",
       "date": "2026-12-23",
@@ -8327,22 +8370,6 @@
       "thumb": "https://i.ytimg.com/vi/8JSv2ujx534/hqdefault.jpg",
       "views": 59,
       "likes": 0,
-      "parent_title": "Neptune's Gate: 2 Ships vs 6 Dreadnoughts — Full 4K Sci-Fi Movie",
-      "date": "2026-12-21",
-      "channel_handle": "@CyberOrbitCinema",
-      "channel_name": "Cyber & Orbit Cinema",
-      "channel_url": "https://www.youtube.com/@CyberOrbitCinema",
-      "channel_accent": "#a855f7",
-      "universe": "cinema",
-      "language": "EN"
-    },
-    {
-      "id": "n6Fnbbyxl5I",
-      "label": "Short C",
-      "url": "https://youtube.com/shorts/n6Fnbbyxl5I",
-      "thumb": "https://i.ytimg.com/vi/n6Fnbbyxl5I/hqdefault.jpg",
-      "views": 46,
-      "likes": 2,
       "parent_title": "Neptune's Gate: 2 Ships vs 6 Dreadnoughts — Full 4K Sci-Fi Movie",
       "date": "2026-12-21",
       "channel_handle": "@CyberOrbitCinema",
