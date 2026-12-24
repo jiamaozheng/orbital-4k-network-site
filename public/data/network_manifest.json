@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:34:07Z",
+  "generated_at": "2026-12-24T14:36:11Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -19,9 +19,9 @@
   "stats": {
     "active_channels": 16,
     "long_videos": 303,
-    "shorts": 353,
+    "shorts": 355,
     "mega_movies_and_mixes": 22,
-    "total_public_releases": 656,
+    "total_public_releases": 658,
     "universes": 6,
     "languages": [
       "English",
@@ -3132,9 +3132,9 @@
         "長期複利"
       ],
       "long_count": 11,
-      "shorts_count": 10,
+      "shorts_count": 11,
       "mega_count": 0,
-      "total_releases": 21,
+      "total_releases": 22,
       "channel_views": 360,
       "subscribers": 2,
       "hero_video": {
@@ -3147,7 +3147,16 @@
         "date": "2026-12-24",
         "duration": "9:41",
         "badge": "4K Deep Dive",
-        "shorts": [],
+        "shorts": [
+          {
+            "id": "-opfMsR0Zbs",
+            "label": "4K Short",
+            "url": "https://youtube.com/shorts/-opfMsR0Zbs",
+            "thumb": "https://i.ytimg.com/vi/-opfMsR0Zbs/hqdefault.jpg",
+            "views": 0,
+            "likes": 0
+          }
+        ],
         "views": 0,
         "likes": 0
       },
@@ -3162,7 +3171,16 @@
           "date": "2026-12-24",
           "duration": "9:41",
           "badge": "4K Deep Dive",
-          "shorts": [],
+          "shorts": [
+            {
+              "id": "-opfMsR0Zbs",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/-opfMsR0Zbs",
+              "thumb": "https://i.ytimg.com/vi/-opfMsR0Zbs/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
           "views": 0,
           "likes": 0
         },
@@ -3805,9 +3823,9 @@
         "Healthspan"
       ],
       "long_count": 15,
-      "shorts_count": 14,
+      "shorts_count": 15,
       "mega_count": 0,
-      "total_releases": 29,
+      "total_releases": 30,
       "channel_views": 519,
       "subscribers": 2,
       "hero_video": {
@@ -3820,8 +3838,17 @@
         "date": "2026-12-24",
         "duration": "12:52",
         "badge": "4K Deep Dive",
-        "shorts": [],
-        "views": 0,
+        "shorts": [
+          {
+            "id": "EsIWX3B4LuM",
+            "label": "4K Short",
+            "url": "https://youtube.com/shorts/EsIWX3B4LuM",
+            "thumb": "https://i.ytimg.com/vi/EsIWX3B4LuM/hqdefault.jpg",
+            "views": 0,
+            "likes": 0
+          }
+        ],
+        "views": 1,
         "likes": 0
       },
       "videos": [
@@ -3835,8 +3862,17 @@
           "date": "2026-12-24",
           "duration": "12:52",
           "badge": "4K Deep Dive",
-          "shorts": [],
-          "views": 0,
+          "shorts": [
+            {
+              "id": "EsIWX3B4LuM",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/EsIWX3B4LuM",
+              "thumb": "https://i.ytimg.com/vi/EsIWX3B4LuM/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 1,
           "likes": 0
         },
         {
@@ -4344,7 +4380,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/3kIr8MOAHSo",
             "thumb": "https://i.ytimg.com/vi/3kIr8MOAHSo/hqdefault.jpg",
-            "views": 212,
+            "views": 217,
             "likes": 1
           }
         ],
@@ -4368,7 +4404,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/3kIr8MOAHSo",
               "thumb": "https://i.ytimg.com/vi/3kIr8MOAHSo/hqdefault.jpg",
-              "views": 212,
+              "views": 217,
               "likes": 1
             }
           ],
@@ -4391,7 +4427,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/cFUb_arLuvY",
               "thumb": "https://i.ytimg.com/vi/cFUb_arLuvY/hqdefault.jpg",
-              "views": 247,
+              "views": 246,
               "likes": 5
             }
           ],
@@ -4987,7 +5023,7 @@
             "likes": 0
           }
         ],
-        "views": 2,
+        "views": 3,
         "likes": 0
       },
       "videos": [
@@ -5011,7 +5047,7 @@
               "likes": 0
             }
           ],
-          "views": 2,
+          "views": 3,
           "likes": 0
         },
         {
@@ -6182,7 +6218,7 @@
         "duration": "13:43",
         "badge": "4K Release",
         "shorts": [],
-        "views": 8,
+        "views": 9,
         "likes": 0
       },
       "videos": [
@@ -6197,7 +6233,7 @@
           "duration": "13:43",
           "badge": "4K Release",
           "shorts": [],
-          "views": 8,
+          "views": 9,
           "likes": 0
         },
         {
@@ -6830,7 +6866,16 @@
       "date": "2026-12-24",
       "duration": "9:41",
       "badge": "4K Deep Dive",
-      "shorts": [],
+      "shorts": [
+        {
+          "id": "-opfMsR0Zbs",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/-opfMsR0Zbs",
+          "thumb": "https://i.ytimg.com/vi/-opfMsR0Zbs/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
       "views": 0,
       "likes": 0,
       "channel_slug": "silicon_alpha_zh",
@@ -6851,8 +6896,17 @@
       "date": "2026-12-24",
       "duration": "12:52",
       "badge": "4K Deep Dive",
-      "shorts": [],
-      "views": 0,
+      "shorts": [
+        {
+          "id": "EsIWX3B4LuM",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/EsIWX3B4LuM",
+          "thumb": "https://i.ytimg.com/vi/EsIWX3B4LuM/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 1,
       "likes": 0,
       "channel_slug": "clearspan_longevity",
       "channel_handle": "@ClearSpanLongevity",
@@ -6878,7 +6932,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/3kIr8MOAHSo",
           "thumb": "https://i.ytimg.com/vi/3kIr8MOAHSo/hqdefault.jpg",
-          "views": 212,
+          "views": 217,
           "likes": 1
         }
       ],
@@ -6954,7 +7008,7 @@
       "duration": "13:43",
       "badge": "4K Release",
       "shorts": [],
-      "views": 8,
+      "views": 9,
       "likes": 0,
       "channel_slug": "star_isle_travel",
       "channel_handle": "@StarIsleTravel4K",
@@ -7070,7 +7124,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/cFUb_arLuvY",
           "thumb": "https://i.ytimg.com/vi/cFUb_arLuvY/hqdefault.jpg",
-          "views": 247,
+          "views": 246,
           "likes": 5
         }
       ],
@@ -7296,7 +7350,7 @@
           "likes": 0
         }
       ],
-      "views": 2,
+      "views": 3,
       "likes": 0,
       "channel_slug": "mystery_files",
       "channel_handle": "@SingularityFiles4K",
@@ -8123,11 +8177,43 @@
       "language": "EN"
     },
     {
+      "id": "-opfMsR0Zbs",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/-opfMsR0Zbs",
+      "thumb": "https://i.ytimg.com/vi/-opfMsR0Zbs/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "Palantir 134倍估值撐得住嗎？165%留存對決股權稀釋",
+      "date": "2026-12-24",
+      "channel_handle": "@SiliconAlpha4K",
+      "channel_name": "矽谷美股算帳 SiliconAlpha 4K",
+      "channel_url": "https://www.youtube.com/@SiliconAlpha4K",
+      "channel_accent": "#22c55e",
+      "universe": "finance",
+      "language": "ZH"
+    },
+    {
+      "id": "EsIWX3B4LuM",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/EsIWX3B4LuM",
+      "thumb": "https://i.ytimg.com/vi/EsIWX3B4LuM/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "Silent Sleep Apnea: How Night Oxygen Dips Raise Stroke Risk?",
+      "date": "2026-12-24",
+      "channel_handle": "@ClearSpanLongevity",
+      "channel_name": "ClearSpan Longevity",
+      "channel_url": "https://www.youtube.com/@ClearSpanLongevity",
+      "channel_accent": "#14b8a6",
+      "universe": "science",
+      "language": "EN"
+    },
+    {
       "id": "3kIr8MOAHSo",
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/3kIr8MOAHSo",
       "thumb": "https://i.ytimg.com/vi/3kIr8MOAHSo/hqdefault.jpg",
-      "views": 212,
+      "views": 217,
       "likes": 1,
       "parent_title": "維港夜色雨絲中雙人深情對望 《星海長情》 蘇晚 × 陸辰",
       "date": "2026-12-24",
@@ -8237,7 +8323,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/cFUb_arLuvY",
       "thumb": "https://i.ytimg.com/vi/cFUb_arLuvY/hqdefault.jpg",
-      "views": 247,
+      "views": 246,
       "likes": 5,
       "parent_title": "戲腔一開頭皮發麻🔥 深夜雨中紅袖泣血斷腸｜《鳳笙歌》青鸞",
       "date": "2026-12-23",
@@ -8357,38 +8443,6 @@
       "channel_accent": "#06b6d4",
       "universe": "science",
       "language": "ZH"
-    },
-    {
-      "id": "XahUQMJeaZg",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/XahUQMJeaZg",
-      "thumb": "https://i.ytimg.com/vi/XahUQMJeaZg/hqdefault.jpg",
-      "views": 0,
-      "likes": 0,
-      "parent_title": "Inside the Carina Nebula: Deep Space Astronomy for Sleep",
-      "date": "2026-12-22",
-      "channel_handle": "@QuietCosmos4K",
-      "channel_name": "Quiet Cosmos 4K",
-      "channel_url": "https://www.youtube.com/@QuietCosmos4K",
-      "channel_accent": "#6366f1",
-      "universe": "science",
-      "language": "EN"
-    },
-    {
-      "id": "X3uzU28-0qY",
-      "label": "Short A",
-      "url": "https://youtube.com/shorts/X3uzU28-0qY",
-      "thumb": "https://i.ytimg.com/vi/X3uzU28-0qY/hqdefault.jpg",
-      "views": 27,
-      "likes": 1,
-      "parent_title": "Neptune's Gate: 2 Ships vs 6 Dreadnoughts — Full 4K Sci-Fi Movie",
-      "date": "2026-12-21",
-      "channel_handle": "@CyberOrbitCinema",
-      "channel_name": "Cyber & Orbit Cinema",
-      "channel_url": "https://www.youtube.com/@CyberOrbitCinema",
-      "channel_accent": "#a855f7",
-      "universe": "cinema",
-      "language": "EN"
     }
   ]
 }
