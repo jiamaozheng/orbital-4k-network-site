@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T12:40:43Z",
+  "generated_at": "2026-12-24T13:07:51Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -18,10 +18,10 @@
   },
   "stats": {
     "active_channels": 16,
-    "long_videos": 299,
+    "long_videos": 300,
     "shorts": 352,
     "mega_movies_and_mixes": 22,
-    "total_public_releases": 651,
+    "total_public_releases": 652,
     "universes": 6,
     "languages": [
       "English",
@@ -3108,36 +3108,41 @@
         "ETF",
         "長期複利"
       ],
-      "long_count": 10,
+      "long_count": 11,
       "shorts_count": 10,
       "mega_count": 0,
-      "total_releases": 20,
+      "total_releases": 21,
       "channel_views": 360,
       "subscribers": 2,
       "hero_video": {
-        "id": "04mWRc7FOVo",
-        "title": "AMD單季暴衝97%能破輝達壟斷？CUDA護城河與推理成本對決",
+        "id": "-2PAO-pYw2M",
+        "title": "Palantir 134倍估值撐得住嗎？165%留存對決股權稀釋",
         "kind": "long",
-        "url": "https://youtu.be/04mWRc7FOVo",
-        "thumb": "https://i.ytimg.com/vi/04mWRc7FOVo/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/04mWRc7FOVo/hqdefault.jpg",
-        "date": "2026-12-21",
-        "duration": "11:07",
+        "url": "https://youtu.be/-2PAO-pYw2M",
+        "thumb": "https://i.ytimg.com/vi/-2PAO-pYw2M/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/-2PAO-pYw2M/hqdefault.jpg",
+        "date": "2026-12-24",
+        "duration": "",
         "badge": "4K Deep Dive",
-        "shorts": [
-          {
-            "id": "4R3ZenhTPxk",
-            "label": "4K Short",
-            "url": "https://youtube.com/shorts/4R3ZenhTPxk",
-            "thumb": "https://i.ytimg.com/vi/4R3ZenhTPxk/hqdefault.jpg",
-            "views": 0,
-            "likes": 0
-          }
-        ],
+        "shorts": [],
         "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "-2PAO-pYw2M",
+          "title": "Palantir 134倍估值撐得住嗎？165%留存對決股權稀釋",
+          "kind": "long",
+          "url": "https://youtu.be/-2PAO-pYw2M",
+          "thumb": "https://i.ytimg.com/vi/-2PAO-pYw2M/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/-2PAO-pYw2M/hqdefault.jpg",
+          "date": "2026-12-24",
+          "duration": "",
+          "badge": "4K Deep Dive",
+          "shorts": [],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "04mWRc7FOVo",
           "title": "AMD單季暴衝97%能破輝達壟斷？CUDA護城河與推理成本對決",
@@ -4358,11 +4363,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/cFUb_arLuvY",
               "thumb": "https://i.ytimg.com/vi/cFUb_arLuvY/hqdefault.jpg",
-              "views": 242,
+              "views": 246,
               "likes": 5
             }
           ],
-          "views": 64,
+          "views": 67,
           "likes": 0
         },
         {
@@ -4381,7 +4386,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/YXA76KXyXzE",
               "thumb": "https://i.ytimg.com/vi/YXA76KXyXzE/hqdefault.jpg",
-              "views": 397,
+              "views": 395,
               "likes": 3
             }
           ],
@@ -4450,7 +4455,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/wEeYE00dXM4",
               "thumb": "https://i.ytimg.com/vi/wEeYE00dXM4/hqdefault.jpg",
-              "views": 380,
+              "views": 383,
               "likes": 4
             }
           ],
@@ -6753,6 +6758,27 @@
       "language": "EN"
     },
     {
+      "id": "-2PAO-pYw2M",
+      "title": "Palantir 134倍估值撐得住嗎？165%留存對決股權稀釋",
+      "kind": "long",
+      "url": "https://youtu.be/-2PAO-pYw2M",
+      "thumb": "https://i.ytimg.com/vi/-2PAO-pYw2M/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/-2PAO-pYw2M/hqdefault.jpg",
+      "date": "2026-12-24",
+      "duration": "",
+      "badge": "4K Deep Dive",
+      "shorts": [],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "silicon_alpha_zh",
+      "channel_handle": "@SiliconAlpha4K",
+      "channel_name": "矽谷美股算帳 SiliconAlpha 4K",
+      "channel_url": "https://www.youtube.com/@SiliconAlpha4K",
+      "channel_accent": "#22c55e",
+      "universe": "finance",
+      "language": "ZH"
+    },
+    {
       "id": "thpjEhbuSGY",
       "title": "維港夜色雨絲中雙人深情對望 《星海長情》 蘇晚 × 陸辰",
       "kind": "long",
@@ -6939,11 +6965,11 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/cFUb_arLuvY",
           "thumb": "https://i.ytimg.com/vi/cFUb_arLuvY/hqdefault.jpg",
-          "views": 242,
+          "views": 246,
           "likes": 5
         }
       ],
-      "views": 64,
+      "views": 67,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -7131,7 +7157,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/YXA76KXyXzE",
           "thumb": "https://i.ytimg.com/vi/YXA76KXyXzE/hqdefault.jpg",
-          "views": 397,
+          "views": 395,
           "likes": 3
         }
       ],
@@ -7400,36 +7426,6 @@
       "channel_accent": "#f59e0b",
       "universe": "science",
       "language": "EN"
-    },
-    {
-      "id": "-JA9eQp5wVM",
-      "title": "Check Your Zipper: Can Anyone Break YKK's 45% Global Lock?",
-      "kind": "long",
-      "url": "https://youtu.be/-JA9eQp5wVM",
-      "thumb": "https://i.ytimg.com/vi/-JA9eQp5wVM/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/-JA9eQp5wVM/hqdefault.jpg",
-      "date": "2026-12-20",
-      "duration": "12:15",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "wLcMSZaUoq4",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/wLcMSZaUoq4",
-          "thumb": "https://i.ytimg.com/vi/wLcMSZaUoq4/hqdefault.jpg",
-          "views": 0,
-          "likes": 0
-        }
-      ],
-      "views": 0,
-      "likes": 0,
-      "channel_slug": "margin_autopsy",
-      "channel_handle": "@MarginAutopsy4K",
-      "channel_name": "Margin Autopsy",
-      "channel_url": "https://www.youtube.com/@MarginAutopsy4K",
-      "channel_accent": "#ef4444",
-      "universe": "finance",
-      "language": "EN"
     }
   ],
   "featured_megas": [
@@ -7509,7 +7505,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/wEeYE00dXM4",
           "thumb": "https://i.ytimg.com/vi/wEeYE00dXM4/hqdefault.jpg",
-          "views": 380,
+          "views": 383,
           "likes": 4
         }
       ],
@@ -8210,7 +8206,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/cFUb_arLuvY",
       "thumb": "https://i.ytimg.com/vi/cFUb_arLuvY/hqdefault.jpg",
-      "views": 242,
+      "views": 246,
       "likes": 5,
       "parent_title": "戲腔一開頭皮發麻🔥 深夜雨中紅袖泣血斷腸｜《鳳笙歌》青鸞",
       "date": "2026-12-23",
@@ -8304,7 +8300,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/YXA76KXyXzE",
       "thumb": "https://i.ytimg.com/vi/YXA76KXyXzE/hqdefault.jpg",
-      "views": 397,
+      "views": 395,
       "likes": 3,
       "parent_title": "前奏一響夢回雨夜旺角🌧️ 霓虹街角心碎告別｜《旺角霓虹》蘇晚",
       "date": "2026-12-22",
