@@ -161,10 +161,17 @@
 
   function safeHttpsRaw(url) {
     const s = String(url == null ? "" : url).trim();
-    if (!s) return "";
+    if (!s || /[\u0000-\u001f\u007f\s\\]/.test(s) || /^https:\/\/[^/?#]*@/i.test(s)) return "";
     try {
       const u = new URL(s);
-      if (u.protocol === "https:" && u.hostname && u.hostname.includes(".")) return u.href;
+      if (u.protocol !== "https:" || u.username || u.password) return "";
+      const host = String(u.hostname || "").toLowerCase().replace(/\.$/, "");
+      if (!host || !host.includes(".")) return "";
+      if (host === "localhost" || host.endsWith(".localhost") || host.endsWith(".local") || host.endsWith(".internal")) return "";
+      if (/^\d+(?:\.\d+){3}$/.test(host) || host.includes(":")) return "";
+      const labels = host.split(".");
+      if (labels.length < 2 || labels.some((l) => !l || l.startsWith("-") || l.endsWith("-") || !/^[a-z0-9-]+$/.test(l))) return "";
+      return u.href;
     } catch (_) {}
     return "";
   }
@@ -174,12 +181,14 @@
     if (!url) return null;
     let fallbackHost = "Official Website";
     try {
-      fallbackHost = new URL(url).hostname.replace(/^www\./, "") || fallbackHost;
+      fallbackHost = new URL(url).hostname.replace(/^www\./i, "") || fallbackHost;
     } catch (_) {}
+    const lblEn = String((ch && ch.website_label_en) || "").trim();
+    const lblZh = String((ch && ch.website_label_zh) || "").trim();
     const label = state.lang === "zh"
-      ? (ch.website_label_zh || ch.website_label_en || fallbackHost)
-      : (ch.website_label_en || ch.website_label_zh || fallbackHost);
-    return { url, label: String(label) };
+      ? (lblZh || lblEn || fallbackHost)
+      : (lblEn || lblZh || fallbackHost);
+    return { url, label };
   }
 
   function ytThumbTag(video, alt, opts) {
@@ -648,7 +657,10 @@
 
   function openVideoModal(videoId, chSlug, fallbackMeta) {
     if (!state.data) return;
-    const ch = chSlug ? (state.data.channels || []).find((c) => c.slug === chSlug) : null;
+    const fbHandle = String((fallbackMeta && fallbackMeta.handle) || "").trim().toLowerCase();
+    const ch = chSlug
+      ? (state.data.channels || []).find((c) => c.slug === chSlug)
+      : (fbHandle ? (state.data.channels || []).find((c) => String(c.handle || "").trim().toLowerCase() === fbHandle) : null);
     const vid =
       (ch && (ch.videos || []).find((v) => v.id === videoId)) ||
       (state.data.popular_videos || []).find((v) => v.id === videoId) ||
