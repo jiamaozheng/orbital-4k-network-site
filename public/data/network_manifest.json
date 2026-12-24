@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:22:51Z",
+  "generated_at": "2026-12-24T13:52:39Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -18,10 +18,10 @@
   },
   "stats": {
     "active_channels": 16,
-    "long_videos": 300,
+    "long_videos": 301,
     "shorts": 352,
     "mega_movies_and_mixes": 22,
-    "total_public_releases": 652,
+    "total_public_releases": 653,
     "universes": 6,
     "languages": [
       "English",
@@ -1253,7 +1253,7 @@
               "likes": 2
             }
           ],
-          "views": 27,
+          "views": 28,
           "likes": 0
         },
         {
@@ -2752,36 +2752,41 @@
         "LLMs",
         "Self-Hosting"
       ],
-      "long_count": 13,
+      "long_count": 14,
       "shorts_count": 13,
       "mega_count": 0,
-      "total_releases": 26,
+      "total_releases": 27,
       "channel_views": 1324,
       "subscribers": 3,
       "hero_video": {
-        "id": "7U7gkmYjr08",
-        "title": "Text-to-SQL Agents Without Leaks: Read-Only Postgres Setup",
+        "id": "JCpnWdBTcgU",
+        "title": "Local Whisper + Pyannote: Private Meeting AI Stack TCO?",
         "kind": "long",
-        "url": "https://youtu.be/7U7gkmYjr08",
-        "thumb": "https://i.ytimg.com/vi/7U7gkmYjr08/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/7U7gkmYjr08/hqdefault.jpg",
-        "date": "2026-12-22",
-        "duration": "11:27",
+        "url": "https://youtu.be/JCpnWdBTcgU",
+        "thumb": "https://i.ytimg.com/vi/JCpnWdBTcgU/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/JCpnWdBTcgU/hqdefault.jpg",
+        "date": "2026-12-24",
+        "duration": "11:08",
         "badge": "4K Deep Dive",
-        "shorts": [
-          {
-            "id": "c0EDICWcGbA",
-            "label": "4K Short",
-            "url": "https://youtube.com/shorts/c0EDICWcGbA",
-            "thumb": "https://i.ytimg.com/vi/c0EDICWcGbA/hqdefault.jpg",
-            "views": 28,
-            "likes": 0
-          }
-        ],
-        "views": 3,
+        "shorts": [],
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "JCpnWdBTcgU",
+          "title": "Local Whisper + Pyannote: Private Meeting AI Stack TCO?",
+          "kind": "long",
+          "url": "https://youtu.be/JCpnWdBTcgU",
+          "thumb": "https://i.ytimg.com/vi/JCpnWdBTcgU/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/JCpnWdBTcgU/hqdefault.jpg",
+          "date": "2026-12-24",
+          "duration": "11:08",
+          "badge": "4K Deep Dive",
+          "shorts": [],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "7U7gkmYjr08",
           "title": "Text-to-SQL Agents Without Leaks: Read-Only Postgres Setup",
@@ -3122,7 +3127,7 @@
         "thumb": "https://i.ytimg.com/vi/-2PAO-pYw2M/maxresdefault.jpg",
         "thumb_fallback": "https://i.ytimg.com/vi/-2PAO-pYw2M/hqdefault.jpg",
         "date": "2026-12-24",
-        "duration": "",
+        "duration": "9:41",
         "badge": "4K Deep Dive",
         "shorts": [],
         "views": 0,
@@ -3137,7 +3142,7 @@
           "thumb": "https://i.ytimg.com/vi/-2PAO-pYw2M/maxresdefault.jpg",
           "thumb_fallback": "https://i.ytimg.com/vi/-2PAO-pYw2M/hqdefault.jpg",
           "date": "2026-12-24",
-          "duration": "",
+          "duration": "9:41",
           "badge": "4K Deep Dive",
           "shorts": [],
           "views": 0,
@@ -4229,11 +4234,11 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/rxHWVUhd7NE",
               "thumb": "https://i.ytimg.com/vi/rxHWVUhd7NE/hqdefault.jpg",
-              "views": 32,
+              "views": 33,
               "likes": 2
             }
           ],
-          "views": 15,
+          "views": 16,
           "likes": 0
         },
         {
@@ -4252,11 +4257,11 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/ox_ZNCqosKo",
               "thumb": "https://i.ytimg.com/vi/ox_ZNCqosKo/hqdefault.jpg",
-              "views": 7,
+              "views": 6,
               "likes": 0
             }
           ],
-          "views": 30,
+          "views": 29,
           "likes": 0
         }
       ],
@@ -4316,7 +4321,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/3kIr8MOAHSo",
             "thumb": "https://i.ytimg.com/vi/3kIr8MOAHSo/hqdefault.jpg",
-            "views": 72,
+            "views": 129,
             "likes": 1
           }
         ],
@@ -4340,7 +4345,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/3kIr8MOAHSo",
               "thumb": "https://i.ytimg.com/vi/3kIr8MOAHSo/hqdefault.jpg",
-              "views": 72,
+              "views": 129,
               "likes": 1
             }
           ],
@@ -4386,7 +4391,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/YXA76KXyXzE",
               "thumb": "https://i.ytimg.com/vi/YXA76KXyXzE/hqdefault.jpg",
-              "views": 403,
+              "views": 399,
               "likes": 3
             }
           ],
@@ -4959,7 +4964,7 @@
             "likes": 0
           }
         ],
-        "views": 2,
+        "views": 3,
         "likes": 0
       },
       "videos": [
@@ -4983,7 +4988,7 @@
               "likes": 0
             }
           ],
-          "views": 2,
+          "views": 3,
           "likes": 0
         },
         {
@@ -6137,7 +6142,7 @@
       "mega_count": 0,
       "total_releases": 7,
       "channel_views": 202,
-      "subscribers": 1,
+      "subscribers": 2,
       "hero_video": {
         "id": "Knqj32QMW2c",
         "title": "🇺🇸美国22州4K公路旅行(1)｜尼亚加拉双彩虹奇观！航拍佛蒙特绿山、狗狗山教堂与北卡夏夜",
@@ -6149,7 +6154,7 @@
         "duration": "13:43",
         "badge": "4K Release",
         "shorts": [],
-        "views": 7,
+        "views": 9,
         "likes": 0
       },
       "videos": [
@@ -6164,7 +6169,7 @@
           "duration": "13:43",
           "badge": "4K Release",
           "shorts": [],
-          "views": 7,
+          "views": 9,
           "likes": 0
         },
         {
@@ -6758,6 +6763,27 @@
       "language": "EN"
     },
     {
+      "id": "JCpnWdBTcgU",
+      "title": "Local Whisper + Pyannote: Private Meeting AI Stack TCO?",
+      "kind": "long",
+      "url": "https://youtu.be/JCpnWdBTcgU",
+      "thumb": "https://i.ytimg.com/vi/JCpnWdBTcgU/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/JCpnWdBTcgU/hqdefault.jpg",
+      "date": "2026-12-24",
+      "duration": "11:08",
+      "badge": "4K Deep Dive",
+      "shorts": [],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "localstack_ai",
+      "channel_handle": "@LocalStackAI",
+      "channel_name": "LocalStack AI",
+      "channel_url": "https://www.youtube.com/@LocalStackAI",
+      "channel_accent": "#6366f1",
+      "universe": "tech",
+      "language": "EN"
+    },
+    {
       "id": "-2PAO-pYw2M",
       "title": "Palantir 134倍估值撐得住嗎？165%留存對決股權稀釋",
       "kind": "long",
@@ -6765,7 +6791,7 @@
       "thumb": "https://i.ytimg.com/vi/-2PAO-pYw2M/maxresdefault.jpg",
       "thumb_fallback": "https://i.ytimg.com/vi/-2PAO-pYw2M/hqdefault.jpg",
       "date": "2026-12-24",
-      "duration": "",
+      "duration": "9:41",
       "badge": "4K Deep Dive",
       "shorts": [],
       "views": 0,
@@ -6794,7 +6820,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/3kIr8MOAHSo",
           "thumb": "https://i.ytimg.com/vi/3kIr8MOAHSo/hqdefault.jpg",
-          "views": 72,
+          "views": 129,
           "likes": 1
         }
       ],
@@ -6849,7 +6875,7 @@
       "duration": "13:43",
       "badge": "4K Release",
       "shorts": [],
-      "views": 7,
+      "views": 9,
       "likes": 0,
       "channel_slug": "star_isle_travel",
       "channel_handle": "@StarIsleTravel4K",
@@ -7157,7 +7183,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/YXA76KXyXzE",
           "thumb": "https://i.ytimg.com/vi/YXA76KXyXzE/hqdefault.jpg",
-          "views": 403,
+          "views": 399,
           "likes": 3
         }
       ],
@@ -7191,7 +7217,7 @@
           "likes": 0
         }
       ],
-      "views": 2,
+      "views": 3,
       "likes": 0,
       "channel_slug": "mystery_files",
       "channel_handle": "@SingularityFiles4K",
@@ -7297,7 +7323,7 @@
           "likes": 2
         }
       ],
-      "views": 27,
+      "views": 28,
       "likes": 0,
       "channel_slug": "cyber_orbit",
       "channel_handle": "@CyberAndOrbit",
@@ -7396,36 +7422,6 @@
       "channel_accent": "#64748b",
       "universe": "science",
       "language": "ZH"
-    },
-    {
-      "id": "wrD6ifMTXUA",
-      "title": "37 Seconds Into Launch: The 16-Bit Bug That Doomed Ariane 5",
-      "kind": "long",
-      "url": "https://youtu.be/wrD6ifMTXUA",
-      "thumb": "https://i.ytimg.com/vi/wrD6ifMTXUA/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/wrD6ifMTXUA/hqdefault.jpg",
-      "date": "2026-12-21",
-      "duration": "9:32",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "cPEi1-RQH4g",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/cPEi1-RQH4g",
-          "thumb": "https://i.ytimg.com/vi/cPEi1-RQH4g/hqdefault.jpg",
-          "views": 0,
-          "likes": 0
-        }
-      ],
-      "views": 0,
-      "likes": 0,
-      "channel_slug": "signal_zero",
-      "channel_handle": "@SignalZero4K",
-      "channel_name": "Signal Zero 4K",
-      "channel_url": "https://www.youtube.com/@SignalZero4K",
-      "channel_accent": "#f59e0b",
-      "universe": "science",
-      "language": "EN"
     }
   ],
   "featured_megas": [
@@ -8096,7 +8092,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/3kIr8MOAHSo",
       "thumb": "https://i.ytimg.com/vi/3kIr8MOAHSo/hqdefault.jpg",
-      "views": 72,
+      "views": 129,
       "likes": 1,
       "parent_title": "維港夜色雨絲中雙人深情對望 《星海長情》 蘇晚 × 陸辰",
       "date": "2026-12-24",
@@ -8300,7 +8296,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/YXA76KXyXzE",
       "thumb": "https://i.ytimg.com/vi/YXA76KXyXzE/hqdefault.jpg",
-      "views": 403,
+      "views": 399,
       "likes": 3,
       "parent_title": "前奏一響夢回雨夜旺角🌧️ 霓虹街角心碎告別｜《旺角霓虹》蘇晚",
       "date": "2026-12-22",
