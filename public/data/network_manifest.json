@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T04:27:17Z",
+  "generated_at": "2026-12-24T04:32:48Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -19,9 +19,9 @@
   "stats": {
     "active_channels": 16,
     "long_videos": 297,
-    "shorts": 349,
+    "shorts": 350,
     "mega_movies_and_mixes": 21,
-    "total_public_releases": 646,
+    "total_public_releases": 647,
     "universes": 6,
     "languages": [
       "English",
@@ -1202,7 +1202,7 @@
             "label": "Short 1",
             "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
             "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-            "views": 642,
+            "views": 645,
             "likes": 13
           }
         ],
@@ -1226,7 +1226,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
               "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-              "views": 642,
+              "views": 645,
               "likes": 13
             }
           ],
@@ -5330,7 +5330,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/xLiXteBlOKg",
             "thumb": "https://i.ytimg.com/vi/xLiXteBlOKg/hqdefault.jpg",
-            "views": 77,
+            "views": 83,
             "likes": 2
           }
         ],
@@ -5354,7 +5354,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/xLiXteBlOKg",
               "thumb": "https://i.ytimg.com/vi/xLiXteBlOKg/hqdefault.jpg",
-              "views": 77,
+              "views": 83,
               "likes": 2
             }
           ],
@@ -5884,9 +5884,9 @@
         "Astronomy"
       ],
       "long_count": 7,
-      "shorts_count": 6,
+      "shorts_count": 7,
       "mega_count": 0,
-      "total_releases": 13,
+      "total_releases": 14,
       "channel_views": 13,
       "subscribers": 0,
       "hero_video": {
@@ -5897,9 +5897,18 @@
         "thumb": "https://i.ytimg.com/vi/jTYMlz0UPzI/maxresdefault.jpg",
         "thumb_fallback": "https://i.ytimg.com/vi/jTYMlz0UPzI/hqdefault.jpg",
         "date": "2026-12-24",
-        "duration": "",
+        "duration": "40:26",
         "badge": "4K Deep Dive",
-        "shorts": [],
+        "shorts": [
+          {
+            "id": "uYUDfMT8LVQ",
+            "label": "4K Short",
+            "url": "https://youtube.com/shorts/uYUDfMT8LVQ",
+            "thumb": "https://i.ytimg.com/vi/uYUDfMT8LVQ/hqdefault.jpg",
+            "views": 0,
+            "likes": 0
+          }
+        ],
         "views": 0,
         "likes": 0
       },
@@ -5912,9 +5921,18 @@
           "thumb": "https://i.ytimg.com/vi/jTYMlz0UPzI/maxresdefault.jpg",
           "thumb_fallback": "https://i.ytimg.com/vi/jTYMlz0UPzI/hqdefault.jpg",
           "date": "2026-12-24",
-          "duration": "",
+          "duration": "40:26",
           "badge": "4K Deep Dive",
-          "shorts": [],
+          "shorts": [
+            {
+              "id": "uYUDfMT8LVQ",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/uYUDfMT8LVQ",
+              "thumb": "https://i.ytimg.com/vi/uYUDfMT8LVQ/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
           "views": 0,
           "likes": 0
         },
@@ -6132,7 +6150,7 @@
           "duration": "14:18",
           "badge": "4K Release",
           "shorts": [],
-          "views": 47,
+          "views": 46,
           "likes": 0
         },
         {
@@ -6160,7 +6178,7 @@
           "duration": "14:11",
           "badge": "4K Release",
           "shorts": [],
-          "views": 13,
+          "views": 20,
           "likes": 0
         },
         {
@@ -6689,9 +6707,18 @@
       "thumb": "https://i.ytimg.com/vi/jTYMlz0UPzI/maxresdefault.jpg",
       "thumb_fallback": "https://i.ytimg.com/vi/jTYMlz0UPzI/hqdefault.jpg",
       "date": "2026-12-24",
-      "duration": "",
+      "duration": "40:26",
       "badge": "4K Deep Dive",
-      "shorts": [],
+      "shorts": [
+        {
+          "id": "uYUDfMT8LVQ",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/uYUDfMT8LVQ",
+          "thumb": "https://i.ytimg.com/vi/uYUDfMT8LVQ/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
       "views": 0,
       "likes": 0,
       "channel_slug": "quiet_cosmos",
@@ -6739,7 +6766,7 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
           "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-          "views": 642,
+          "views": 645,
           "likes": 13
         }
       ],
@@ -6859,7 +6886,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/xLiXteBlOKg",
           "thumb": "https://i.ytimg.com/vi/xLiXteBlOKg/hqdefault.jpg",
-          "views": 77,
+          "views": 83,
           "likes": 2
         }
       ],
@@ -6884,7 +6911,7 @@
       "duration": "14:18",
       "badge": "4K Release",
       "shorts": [],
-      "views": 47,
+      "views": 46,
       "likes": 0,
       "channel_slug": "star_isle_travel",
       "channel_handle": "@StarIsleTravel4K",
@@ -8016,6 +8043,22 @@
   ],
   "featured_shorts": [
     {
+      "id": "uYUDfMT8LVQ",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/uYUDfMT8LVQ",
+      "thumb": "https://i.ytimg.com/vi/uYUDfMT8LVQ/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "Evening Rain in Old Kyoto: Lanterns Along the Canal",
+      "date": "2026-12-24",
+      "channel_handle": "@QuietCosmos4K",
+      "channel_name": "Quiet Cosmos 4K",
+      "channel_url": "https://www.youtube.com/@QuietCosmos4K",
+      "channel_accent": "#6366f1",
+      "universe": "science",
+      "language": "EN"
+    },
+    {
       "id": "3ID5051lAeo",
       "label": "尼亚加拉每秒2500吨瀑布双彩虹！航拍佛蒙特绿山与神秘狗狗山教堂 #shorts",
       "url": "https://youtube.com/shorts/3ID5051lAeo",
@@ -8034,7 +8077,7 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
       "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-      "views": 642,
+      "views": 645,
       "likes": 13,
       "parent_title": "SpaceX Starship Caught Both Stages: Why SPCX Dropped?",
       "date": "2026-12-23",
@@ -8098,7 +8141,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/xLiXteBlOKg",
       "thumb": "https://i.ytimg.com/vi/xLiXteBlOKg/hqdefault.jpg",
-      "views": 77,
+      "views": 83,
       "likes": 2,
       "parent_title": "全美航空1549號雙引擎熄火？哈德遜河迫降208秒黑匣還原",
       "date": "2026-12-23",
@@ -8281,22 +8324,6 @@
       "channel_url": "https://www.youtube.com/@CyberAndOrbit",
       "channel_accent": "#38bdf8",
       "universe": "tech",
-      "language": "EN"
-    },
-    {
-      "id": "d4PmHBc4zEA",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/d4PmHBc4zEA",
-      "thumb": "https://i.ytimg.com/vi/d4PmHBc4zEA/hqdefault.jpg",
-      "views": 2,
-      "likes": 0,
-      "parent_title": "RMD Age 73 & the Widow's Tax Trap: Single-Filer Bracket Math?",
-      "date": "2026-12-21",
-      "channel_handle": "@ClearYieldMath",
-      "channel_name": "ClearYield Retirement",
-      "channel_url": "https://www.youtube.com/@ClearYieldMath",
-      "channel_accent": "#10b981",
-      "universe": "finance",
       "language": "EN"
     }
   ]
