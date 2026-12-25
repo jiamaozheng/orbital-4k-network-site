@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T01:27:08Z",
+  "generated_at": "2026-12-25T01:31:29Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -19,9 +19,9 @@
   "stats": {
     "active_channels": 16,
     "long_videos": 304,
-    "shorts": 358,
+    "shorts": 360,
     "mega_movies_and_mixes": 22,
-    "total_public_releases": 662,
+    "total_public_releases": 664,
     "universes": 6,
     "languages": [
       "English",
@@ -151,7 +151,7 @@
             "label": "Short C",
             "url": "https://youtube.com/shorts/n6Fnbbyxl5I",
             "thumb": "https://i.ytimg.com/vi/n6Fnbbyxl5I/hqdefault.jpg",
-            "views": 50,
+            "views": 51,
             "likes": 2
           }
         ],
@@ -191,7 +191,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/n6Fnbbyxl5I",
               "thumb": "https://i.ytimg.com/vi/n6Fnbbyxl5I/hqdefault.jpg",
-              "views": 50,
+              "views": 51,
               "likes": 2
             }
           ],
@@ -775,7 +775,7 @@
               "likes": 1
             }
           ],
-          "views": 10,
+          "views": 11,
           "likes": 0
         },
         {
@@ -1202,7 +1202,7 @@
             "label": "Short 1",
             "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
             "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-            "views": 742,
+            "views": 739,
             "likes": 16
           }
         ],
@@ -1226,7 +1226,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
               "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-              "views": 742,
+              "views": 739,
               "likes": 16
             }
           ],
@@ -1276,7 +1276,7 @@
               "likes": 0
             }
           ],
-          "views": 790,
+          "views": 792,
           "likes": 2
         },
         {
@@ -6220,9 +6220,9 @@
         "實景衛星地圖"
       ],
       "long_count": 6,
-      "shorts_count": 4,
+      "shorts_count": 6,
       "mega_count": 0,
-      "total_releases": 10,
+      "total_releases": 12,
       "channel_views": 397,
       "subscribers": 3,
       "hero_video": {
@@ -7096,7 +7096,7 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
           "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-          "views": 742,
+          "views": 739,
           "likes": 16
         }
       ],
@@ -7463,7 +7463,7 @@
           "label": "Short C",
           "url": "https://youtube.com/shorts/n6Fnbbyxl5I",
           "thumb": "https://i.ytimg.com/vi/n6Fnbbyxl5I/hqdefault.jpg",
-          "views": 50,
+          "views": 51,
           "likes": 2
         }
       ],
@@ -8202,6 +8202,34 @@
   ],
   "featured_shorts": [
     {
+      "id": "zGD9LUZcYGE",
+      "label": "40分钟直通浦东机场！淳杨线环湖＋上海市域机场线实测 #shorts",
+      "url": "https://youtube.com/shorts/zGD9LUZcYGE",
+      "thumb": "https://i.ytimg.com/vi/zGD9LUZcYGE/hqdefault.jpg",
+      "parent_title": "40分钟直通浦东机场！淳杨线环湖＋上海市域机场线实测 #shorts",
+      "date": "2026-12-25",
+      "channel_handle": "@StarIsleTravel4K",
+      "channel_name": "星屿行记 4K · Star Isle Travel 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleTravel4K",
+      "channel_accent": "#0ea5e9",
+      "universe": "travel",
+      "language": "ZH"
+    },
+    {
+      "id": "yJ-BHUu1jNc",
+      "label": "$31/晚住洲际含双早！千岛湖有机鱼头汤＋4K全景实拍 #shorts",
+      "url": "https://youtube.com/shorts/yJ-BHUu1jNc",
+      "thumb": "https://i.ytimg.com/vi/yJ-BHUu1jNc/hqdefault.jpg",
+      "parent_title": "$31/晚住洲际含双早！千岛湖有机鱼头汤＋4K全景实拍 #shorts",
+      "date": "2026-12-25",
+      "channel_handle": "@StarIsleTravel4K",
+      "channel_name": "星屿行记 4K · Star Isle Travel 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleTravel4K",
+      "channel_accent": "#0ea5e9",
+      "universe": "travel",
+      "language": "ZH"
+    },
+    {
       "id": "xHiQX2KOnLM",
       "label": "冬日杭州$50酒店早餐＋电梯送餐机器人！独享水墨华家池 #shorts",
       "url": "https://youtube.com/shorts/xHiQX2KOnLM",
@@ -8342,25 +8370,11 @@
       "language": "EN"
     },
     {
-      "id": "3ID5051lAeo",
-      "label": "尼亚加拉每秒2500吨瀑布双彩虹！航拍佛蒙特绿山与神秘狗狗山教堂 #shorts",
-      "url": "https://youtube.com/shorts/3ID5051lAeo",
-      "thumb": "https://i.ytimg.com/vi/3ID5051lAeo/hqdefault.jpg",
-      "parent_title": "尼亚加拉每秒2500吨瀑布双彩虹！航拍佛蒙特绿山与神秘狗狗山教堂 #shorts",
-      "date": "2026-12-24",
-      "channel_handle": "@StarIsleTravel4K",
-      "channel_name": "星屿行记 4K · Star Isle Travel 4K",
-      "channel_url": "https://www.youtube.com/@StarIsleTravel4K",
-      "channel_accent": "#0ea5e9",
-      "universe": "travel",
-      "language": "ZH"
-    },
-    {
       "id": "Rbs5sDVHPo0",
       "label": "Short 1",
       "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
       "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-      "views": 742,
+      "views": 739,
       "likes": 16,
       "parent_title": "SpaceX Starship Caught Both Stages: Why SPCX Dropped?",
       "date": "2026-12-23",
@@ -8433,20 +8447,6 @@
       "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
       "channel_accent": "#64748b",
       "universe": "science",
-      "language": "ZH"
-    },
-    {
-      "id": "fM4jrRAUv_g",
-      "label": "$31/晚住洲际！芝加哥飞中国12天$1,282真实花费 #shorts",
-      "url": "https://youtube.com/shorts/fM4jrRAUv_g",
-      "thumb": "https://i.ytimg.com/vi/fM4jrRAUv_g/hqdefault.jpg",
-      "parent_title": "$31/晚住洲际！芝加哥飞中国12天$1,282真实花费 #shorts",
-      "date": "2026-12-23",
-      "channel_handle": "@StarIsleTravel4K",
-      "channel_name": "星屿行记 4K · Star Isle Travel 4K",
-      "channel_url": "https://www.youtube.com/@StarIsleTravel4K",
-      "channel_accent": "#0ea5e9",
-      "universe": "travel",
       "language": "ZH"
     },
     {
