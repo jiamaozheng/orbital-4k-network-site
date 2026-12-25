@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T14:43:14Z",
+  "generated_at": "2026-12-25T14:49:04Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -19,9 +19,9 @@
   "stats": {
     "active_channels": 16,
     "long_videos": 308,
-    "shorts": 362,
+    "shorts": 363,
     "mega_movies_and_mixes": 22,
-    "total_public_releases": 670,
+    "total_public_releases": 671,
     "universes": 6,
     "languages": [
       "English",
@@ -714,7 +714,7 @@
               "likes": 0
             }
           ],
-          "views": 37,
+          "views": 38,
           "likes": 0
         },
         {
@@ -1203,7 +1203,7 @@
             "label": "Short 1",
             "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
             "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-            "views": 753,
+            "views": 755,
             "likes": 16
           }
         ],
@@ -1227,7 +1227,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
               "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-              "views": 753,
+              "views": 755,
               "likes": 16
             }
           ],
@@ -1733,7 +1733,7 @@
               "likes": 0
             }
           ],
-          "views": 257,
+          "views": 256,
           "likes": 0
         }
       ]
@@ -2868,7 +2868,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/AwiP1MN-n8A",
               "thumb": "https://i.ytimg.com/vi/AwiP1MN-n8A/hqdefault.jpg",
-              "views": 9,
+              "views": 10,
               "likes": 0
             }
           ],
@@ -3488,7 +3488,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/u4MzkBask4s",
             "thumb": "https://i.ytimg.com/vi/u4MzkBask4s/hqdefault.jpg",
-            "views": 2,
+            "views": 4,
             "likes": 0
           }
         ],
@@ -3512,7 +3512,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/u4MzkBask4s",
               "thumb": "https://i.ytimg.com/vi/u4MzkBask4s/hqdefault.jpg",
-              "views": 2,
+              "views": 4,
               "likes": 0
             }
           ],
@@ -4272,9 +4272,9 @@
         "Safe Tech"
       ],
       "long_count": 4,
-      "shorts_count": 3,
+      "shorts_count": 4,
       "mega_count": 0,
-      "total_releases": 7,
+      "total_releases": 8,
       "channel_views": 126,
       "subscribers": 0,
       "hero_video": {
@@ -4287,7 +4287,16 @@
         "date": "2026-12-25",
         "duration": "11:03",
         "badge": "4K Deep Dive",
-        "shorts": [],
+        "shorts": [
+          {
+            "id": "UwHBPOeA2jY",
+            "label": "4K Short",
+            "url": "https://youtube.com/shorts/UwHBPOeA2jY",
+            "thumb": "https://i.ytimg.com/vi/UwHBPOeA2jY/hqdefault.jpg",
+            "views": 1,
+            "likes": 0
+          }
+        ],
         "views": 0,
         "likes": 0
       },
@@ -4302,7 +4311,16 @@
           "date": "2026-12-25",
           "duration": "11:03",
           "badge": "4K Deep Dive",
-          "shorts": [],
+          "shorts": [
+            {
+              "id": "UwHBPOeA2jY",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/UwHBPOeA2jY",
+              "thumb": "https://i.ytimg.com/vi/UwHBPOeA2jY/hqdefault.jpg",
+              "views": 1,
+              "likes": 0
+            }
+          ],
           "views": 0,
           "likes": 0
         },
@@ -4488,7 +4506,7 @@
               "likes": 6
             }
           ],
-          "views": 88,
+          "views": 92,
           "likes": 0
         },
         {
@@ -4833,7 +4851,7 @@
               "likes": 0
             }
           ],
-          "views": 5,
+          "views": 12,
           "likes": 0
         },
         {
@@ -6899,7 +6917,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/u4MzkBask4s",
           "thumb": "https://i.ytimg.com/vi/u4MzkBask4s/hqdefault.jpg",
-          "views": 2,
+          "views": 4,
           "likes": 0
         }
       ],
@@ -6923,7 +6941,16 @@
       "date": "2026-12-25",
       "duration": "11:03",
       "badge": "4K Deep Dive",
-      "shorts": [],
+      "shorts": [
+        {
+          "id": "UwHBPOeA2jY",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/UwHBPOeA2jY",
+          "thumb": "https://i.ytimg.com/vi/UwHBPOeA2jY/hqdefault.jpg",
+          "views": 1,
+          "likes": 0
+        }
+      ],
       "views": 0,
       "likes": 0,
       "channel_slug": "digital_childhood",
@@ -7223,7 +7250,7 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
           "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-          "views": 753,
+          "views": 755,
           "likes": 16
         }
       ],
@@ -7317,7 +7344,7 @@
           "likes": 6
         }
       ],
-      "views": 88,
+      "views": 92,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -8213,7 +8240,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/u4MzkBask4s",
       "thumb": "https://i.ytimg.com/vi/u4MzkBask4s/hqdefault.jpg",
-      "views": 2,
+      "views": 4,
       "likes": 0,
       "parent_title": "版稅被抽70%反賺22億歐元？Spotify連漲三輪竟衝破3億訂戶",
       "date": "2026-12-25",
@@ -8223,6 +8250,22 @@
       "channel_accent": "#f97316",
       "universe": "finance",
       "language": "ZH"
+    },
+    {
+      "id": "UwHBPOeA2jY",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/UwHBPOeA2jY",
+      "thumb": "https://i.ytimg.com/vi/UwHBPOeA2jY/hqdefault.jpg",
+      "views": 1,
+      "likes": 0,
+      "parent_title": "The 14-Day Family Screen Reset: What Changes in Kids' Mood?",
+      "date": "2026-12-25",
+      "channel_handle": "@HealthyDigitalKids4K",
+      "channel_name": "Healthy Digital Childhood",
+      "channel_url": "https://www.youtube.com/@HealthyDigitalKids4K",
+      "channel_accent": "#22c55e",
+      "universe": "science",
+      "language": "EN"
     },
     {
       "id": "zGD9LUZcYGE",
@@ -8397,7 +8440,7 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
       "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-      "views": 753,
+      "views": 755,
       "likes": 16,
       "parent_title": "SpaceX Starship Caught Both Stages: Why SPCX Dropped?",
       "date": "2026-12-23",
@@ -8454,22 +8497,6 @@
       "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
       "channel_accent": "#f59e0b",
       "universe": "music",
-      "language": "ZH"
-    },
-    {
-      "id": "xLiXteBlOKg",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/xLiXteBlOKg",
-      "thumb": "https://i.ytimg.com/vi/xLiXteBlOKg/hqdefault.jpg",
-      "views": 152,
-      "likes": 3,
-      "parent_title": "全美航空1549號雙引擎熄火？哈德遜河迫降208秒黑匣還原",
-      "date": "2026-12-23",
-      "channel_handle": "@BlackBoxFiles4K",
-      "channel_name": "黑匣檔案 4K",
-      "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
-      "channel_accent": "#64748b",
-      "universe": "science",
       "language": "ZH"
     }
   ]
