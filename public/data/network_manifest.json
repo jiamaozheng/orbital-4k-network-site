@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T23:23:34Z",
+  "generated_at": "2026-12-25T23:38:28Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -6295,11 +6295,13 @@
       "language_label_en": "English · 4K R&B & Jazz-Soul Studio",
       "language_label_zh": "英語 · 4K 深夜靈魂爵士現場",
       "accent": "#ec4899",
-      "cadence_en": "Mon / Wed / Fri / Sat / Sun · 18:00 CT",
-      "cadence_zh": "每週一 / 三 / 五 / 六 / 日 · 18:00 CT",
+      "cadence_en": "Mon / Tue / Wed / Thu / Fri / Sat / Sun · 18:00 CT",
+      "cadence_zh": "每週一 / 二 / 三 / 四 / 五 / 六 / 日 · 18:00 CT",
       "schedule_dows": [
         1,
+        2,
         3,
+        4,
         5,
         6,
         7
