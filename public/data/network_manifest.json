@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T20:53:32Z",
+  "generated_at": "2026-12-25T21:23:32Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -29,7 +29,7 @@
       "中文",
       "粵語"
     ],
-    "guardrail_tests_count": 102
+    "guardrail_tests_count": 103
   },
   "universes": [
     {
@@ -259,7 +259,7 @@
               "likes": 0
             }
           ],
-          "views": 329,
+          "views": 330,
           "likes": 1
         },
         {
@@ -445,7 +445,7 @@
             "label": "Short B",
             "url": "https://youtube.com/shorts/dTb1aSA88sc",
             "thumb": "https://i.ytimg.com/vi/dTb1aSA88sc/hqdefault.jpg",
-            "views": 186,
+            "views": 187,
             "likes": 1
           },
           {
@@ -485,7 +485,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/dTb1aSA88sc",
               "thumb": "https://i.ytimg.com/vi/dTb1aSA88sc/hqdefault.jpg",
-              "views": 186,
+              "views": 187,
               "likes": 1
             },
             {
@@ -672,7 +672,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/yGzdZLSeU0o",
               "thumb": "https://i.ytimg.com/vi/yGzdZLSeU0o/hqdefault.jpg",
-              "views": 97,
+              "views": 96,
               "likes": 0
             }
           ],
@@ -2803,7 +2803,7 @@
             "likes": 0
           }
         ],
-        "views": 1,
+        "views": 3,
         "likes": 0
       },
       "videos": [
@@ -2827,7 +2827,7 @@
               "likes": 0
             }
           ],
-          "views": 1,
+          "views": 3,
           "likes": 0
         },
         {
@@ -3966,7 +3966,7 @@
               "likes": 0
             }
           ],
-          "views": 15,
+          "views": 16,
           "likes": 0
         },
         {
@@ -4451,11 +4451,11 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/ELNf5kvTNyc",
             "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-            "views": 473,
+            "views": 517,
             "likes": 1
           }
         ],
-        "views": 2,
+        "views": 4,
         "likes": 0
       },
       "videos": [
@@ -4475,11 +4475,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/ELNf5kvTNyc",
               "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-              "views": 473,
+              "views": 517,
               "likes": 1
             }
           ],
-          "views": 2,
+          "views": 4,
           "likes": 0
         },
         {
@@ -4498,7 +4498,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/3kIr8MOAHSo",
               "thumb": "https://i.ytimg.com/vi/3kIr8MOAHSo/hqdefault.jpg",
-              "views": 821,
+              "views": 820,
               "likes": 5
             }
           ],
@@ -4544,7 +4544,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/YXA76KXyXzE",
               "thumb": "https://i.ytimg.com/vi/YXA76KXyXzE/hqdefault.jpg",
-              "views": 415,
+              "views": 414,
               "likes": 3
             }
           ],
@@ -5872,7 +5872,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/LR2TO1Cp3Bk",
             "thumb": "https://i.ytimg.com/vi/LR2TO1Cp3Bk/hqdefault.jpg",
-            "views": 1,
+            "views": 2,
             "likes": 0
           }
         ],
@@ -5896,7 +5896,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/LR2TO1Cp3Bk",
               "thumb": "https://i.ytimg.com/vi/LR2TO1Cp3Bk/hqdefault.jpg",
-              "views": 1,
+              "views": 2,
               "likes": 0
             }
           ],
@@ -6317,7 +6317,7 @@
       "shorts_count": 1,
       "mega_count": 0,
       "total_releases": 2,
-      "channel_views": 42,
+      "channel_views": 46,
       "subscribers": 0,
       "hero_video": {
         "id": "X8a0KXT2RFU",
@@ -6335,7 +6335,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/5PfViVEby4E",
             "thumb": "https://i.ytimg.com/vi/5PfViVEby4E/hqdefault.jpg",
-            "views": 40,
+            "views": 44,
             "likes": 1
           }
         ],
@@ -6359,7 +6359,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/5PfViVEby4E",
               "thumb": "https://i.ytimg.com/vi/5PfViVEby4E/hqdefault.jpg",
-              "views": 40,
+              "views": 44,
               "likes": 1
             }
           ],
@@ -6484,7 +6484,7 @@
           "duration": "14:11",
           "badge": "4K Release",
           "shorts": [],
-          "views": 252,
+          "views": 253,
           "likes": 0
         },
         {
@@ -6498,7 +6498,7 @@
           "duration": "12:49",
           "badge": "4K Release",
           "shorts": [],
-          "views": 39,
+          "views": 38,
           "likes": 0
         }
       ]
@@ -6851,7 +6851,7 @@
           "likes": 0
         }
       ],
-      "views": 329,
+      "views": 330,
       "likes": 1,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -7111,11 +7111,11 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/ELNf5kvTNyc",
           "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-          "views": 473,
+          "views": 517,
           "likes": 1
         }
       ],
-      "views": 2,
+      "views": 4,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -7171,7 +7171,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/5PfViVEby4E",
           "thumb": "https://i.ytimg.com/vi/5PfViVEby4E/hqdefault.jpg",
-          "views": 40,
+          "views": 44,
           "likes": 1
         }
       ],
@@ -7256,7 +7256,7 @@
           "likes": 0
         }
       ],
-      "views": 1,
+      "views": 3,
       "likes": 0,
       "channel_slug": "localstack_ai",
       "channel_handle": "@LocalStackAI",
@@ -7342,7 +7342,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/3kIr8MOAHSo",
           "thumb": "https://i.ytimg.com/vi/3kIr8MOAHSo/hqdefault.jpg",
-          "views": 821,
+          "views": 820,
           "likes": 5
         }
       ],
@@ -7372,7 +7372,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/LR2TO1Cp3Bk",
           "thumb": "https://i.ytimg.com/vi/LR2TO1Cp3Bk/hqdefault.jpg",
-          "views": 1,
+          "views": 2,
           "likes": 0
         }
       ],
@@ -8415,7 +8415,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/ELNf5kvTNyc",
       "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-      "views": 473,
+      "views": 517,
       "likes": 1,
       "parent_title": "雨打維港霓虹淚光裡憶舊人｜90年代港風粵語《維港秋雨》蘇晚",
       "date": "2026-12-25",
@@ -8447,7 +8447,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/5PfViVEby4E",
       "thumb": "https://i.ytimg.com/vi/5PfViVEby4E/hqdefault.jpg",
-      "views": 40,
+      "views": 44,
       "likes": 1,
       "parent_title": "When 2 AM Rain Turns Into 90s R&B | Slow Burn at 2 AM",
       "date": "2026-12-25",
@@ -8567,7 +8567,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/3kIr8MOAHSo",
       "thumb": "https://i.ytimg.com/vi/3kIr8MOAHSo/hqdefault.jpg",
-      "views": 821,
+      "views": 820,
       "likes": 5,
       "parent_title": "雨夜維港重逢｜90年代港風粵語男女深情對唱《星海長情》蘇晚×陸辰",
       "date": "2026-12-24",
@@ -8583,7 +8583,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/LR2TO1Cp3Bk",
       "thumb": "https://i.ytimg.com/vi/LR2TO1Cp3Bk/hqdefault.jpg",
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "parent_title": "Texas 2021 Grid Collapse: 4 Minutes From Total System Failure",
       "date": "2026-12-24",
