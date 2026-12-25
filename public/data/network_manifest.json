@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T14:38:33Z",
+  "generated_at": "2026-12-25T14:43:14Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -18,10 +18,10 @@
   },
   "stats": {
     "active_channels": 16,
-    "long_videos": 307,
+    "long_videos": 308,
     "shorts": 362,
     "mega_movies_and_mixes": 22,
-    "total_public_releases": 669,
+    "total_public_releases": 670,
     "universes": 6,
     "languages": [
       "English",
@@ -714,7 +714,7 @@
               "likes": 0
             }
           ],
-          "views": 38,
+          "views": 37,
           "likes": 0
         },
         {
@@ -1641,7 +1641,7 @@
               "likes": 1
             }
           ],
-          "views": 4,
+          "views": 5,
           "likes": 0
         },
         {
@@ -3488,7 +3488,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/u4MzkBask4s",
             "thumb": "https://i.ytimg.com/vi/u4MzkBask4s/hqdefault.jpg",
-            "views": 0,
+            "views": 2,
             "likes": 0
           }
         ],
@@ -3512,7 +3512,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/u4MzkBask4s",
               "thumb": "https://i.ytimg.com/vi/u4MzkBask4s/hqdefault.jpg",
-              "views": 0,
+              "views": 2,
               "likes": 0
             }
           ],
@@ -4271,36 +4271,41 @@
         "Parenting Science",
         "Safe Tech"
       ],
-      "long_count": 3,
+      "long_count": 4,
       "shorts_count": 3,
       "mega_count": 0,
-      "total_releases": 6,
-      "channel_views": 120,
+      "total_releases": 7,
+      "channel_views": 126,
       "subscribers": 0,
       "hero_video": {
-        "id": "brKTcd1XYdE",
-        "title": "MIT EEG Study: How AI Chatbots Reshape Kids' Homework Brains",
+        "id": "FqXM5UwQxyk",
+        "title": "The 14-Day Family Screen Reset: What Changes in Kids' Mood?",
         "kind": "long",
-        "url": "https://youtu.be/brKTcd1XYdE",
-        "thumb": "https://i.ytimg.com/vi/brKTcd1XYdE/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/brKTcd1XYdE/hqdefault.jpg",
-        "date": "2026-11-25",
-        "duration": "12:38",
+        "url": "https://youtu.be/FqXM5UwQxyk",
+        "thumb": "https://i.ytimg.com/vi/FqXM5UwQxyk/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/FqXM5UwQxyk/hqdefault.jpg",
+        "date": "2026-12-25",
+        "duration": "11:03",
         "badge": "4K Deep Dive",
-        "shorts": [
-          {
-            "id": "WzCryj3I_xs",
-            "label": "4K Short",
-            "url": "https://youtube.com/shorts/WzCryj3I_xs",
-            "thumb": "https://i.ytimg.com/vi/WzCryj3I_xs/hqdefault.jpg",
-            "views": 30,
-            "likes": 0
-          }
-        ],
-        "views": 3,
+        "shorts": [],
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "FqXM5UwQxyk",
+          "title": "The 14-Day Family Screen Reset: What Changes in Kids' Mood?",
+          "kind": "long",
+          "url": "https://youtu.be/FqXM5UwQxyk",
+          "thumb": "https://i.ytimg.com/vi/FqXM5UwQxyk/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/FqXM5UwQxyk/hqdefault.jpg",
+          "date": "2026-12-25",
+          "duration": "11:03",
+          "badge": "4K Deep Dive",
+          "shorts": [],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "brKTcd1XYdE",
           "title": "MIT EEG Study: How AI Chatbots Reshape Kids' Homework Brains",
@@ -4525,7 +4530,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/6FaQmKNoQaM",
               "thumb": "https://i.ytimg.com/vi/6FaQmKNoQaM/hqdefault.jpg",
-              "views": 443,
+              "views": 444,
               "likes": 4
             }
           ],
@@ -4828,7 +4833,7 @@
               "likes": 0
             }
           ],
-          "views": 9,
+          "views": 5,
           "likes": 0
         },
         {
@@ -6294,7 +6299,7 @@
           "duration": "13:43",
           "badge": "4K Release",
           "shorts": [],
-          "views": 24,
+          "views": 23,
           "likes": 0
         },
         {
@@ -6308,7 +6313,7 @@
           "duration": "14:18",
           "badge": "4K Release",
           "shorts": [],
-          "views": 58,
+          "views": 61,
           "likes": 0
         },
         {
@@ -6322,7 +6327,7 @@
           "duration": "14:18",
           "badge": "4K Release",
           "shorts": [],
-          "views": 84,
+          "views": 86,
           "likes": 0
         },
         {
@@ -6350,7 +6355,7 @@
           "duration": "12:49",
           "badge": "4K Release",
           "shorts": [],
-          "views": 31,
+          "views": 32,
           "likes": 0
         }
       ]
@@ -6894,7 +6899,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/u4MzkBask4s",
           "thumb": "https://i.ytimg.com/vi/u4MzkBask4s/hqdefault.jpg",
-          "views": 0,
+          "views": 2,
           "likes": 0
         }
       ],
@@ -6907,6 +6912,27 @@
       "channel_accent": "#f97316",
       "universe": "finance",
       "language": "ZH"
+    },
+    {
+      "id": "FqXM5UwQxyk",
+      "title": "The 14-Day Family Screen Reset: What Changes in Kids' Mood?",
+      "kind": "long",
+      "url": "https://youtu.be/FqXM5UwQxyk",
+      "thumb": "https://i.ytimg.com/vi/FqXM5UwQxyk/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/FqXM5UwQxyk/hqdefault.jpg",
+      "date": "2026-12-25",
+      "duration": "11:03",
+      "badge": "4K Deep Dive",
+      "shorts": [],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "digital_childhood",
+      "channel_handle": "@HealthyDigitalKids4K",
+      "channel_name": "Healthy Digital Childhood",
+      "channel_url": "https://www.youtube.com/@HealthyDigitalKids4K",
+      "channel_accent": "#22c55e",
+      "universe": "science",
+      "language": "EN"
     },
     {
       "id": "mBeEFPP1tKA",
@@ -7171,7 +7197,7 @@
       "duration": "13:43",
       "badge": "4K Release",
       "shorts": [],
-      "views": 24,
+      "views": 23,
       "likes": 0,
       "channel_slug": "star_isle_travel",
       "channel_handle": "@StarIsleTravel4K",
@@ -7342,7 +7368,7 @@
       "duration": "14:18",
       "badge": "4K Release",
       "shorts": [],
-      "views": 58,
+      "views": 61,
       "likes": 0,
       "channel_slug": "star_isle_travel",
       "channel_handle": "@StarIsleTravel4K",
@@ -7500,52 +7526,6 @@
       "channel_url": "https://www.youtube.com/@QuietCosmos4K",
       "channel_accent": "#6366f1",
       "universe": "science",
-      "language": "EN"
-    },
-    {
-      "id": "hzz2d53NRf8",
-      "title": "Neptune's Gate: 2 Ships vs 6 Dreadnoughts — Full 4K Sci-Fi Movie",
-      "kind": "long",
-      "url": "https://youtu.be/hzz2d53NRf8",
-      "thumb": "https://i.ytimg.com/vi/hzz2d53NRf8/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/hzz2d53NRf8/hqdefault.jpg",
-      "date": "2026-12-21",
-      "duration": "31:14",
-      "badge": "Ep 06 · 4K Feature",
-      "shorts": [
-        {
-          "id": "X3uzU28-0qY",
-          "label": "Short A",
-          "url": "https://youtube.com/shorts/X3uzU28-0qY",
-          "thumb": "https://i.ytimg.com/vi/X3uzU28-0qY/hqdefault.jpg",
-          "views": 27,
-          "likes": 1
-        },
-        {
-          "id": "8JSv2ujx534",
-          "label": "Short B",
-          "url": "https://youtube.com/shorts/8JSv2ujx534",
-          "thumb": "https://i.ytimg.com/vi/8JSv2ujx534/hqdefault.jpg",
-          "views": 60,
-          "likes": 0
-        },
-        {
-          "id": "n6Fnbbyxl5I",
-          "label": "Short C",
-          "url": "https://youtube.com/shorts/n6Fnbbyxl5I",
-          "thumb": "https://i.ytimg.com/vi/n6Fnbbyxl5I/hqdefault.jpg",
-          "views": 52,
-          "likes": 2
-        }
-      ],
-      "views": 18,
-      "likes": 0,
-      "channel_slug": "scifi_cinema",
-      "channel_handle": "@CyberOrbitCinema",
-      "channel_name": "Cyber & Orbit Cinema",
-      "channel_url": "https://www.youtube.com/@CyberOrbitCinema",
-      "channel_accent": "#a855f7",
-      "universe": "cinema",
       "language": "EN"
     }
   ],
@@ -8233,7 +8213,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/u4MzkBask4s",
       "thumb": "https://i.ytimg.com/vi/u4MzkBask4s/hqdefault.jpg",
-      "views": 0,
+      "views": 2,
       "likes": 0,
       "parent_title": "版稅被抽70%反賺22億歐元？Spotify連漲三輪竟衝破3億訂戶",
       "date": "2026-12-25",
