@@ -43,6 +43,9 @@
       dispatch_placeholder: "you@domain.com",
       dispatch_submit: "Get Sunday 4K Dispatch →",
       dispatch_fineprint: "Sent from hello@dsaieee.com · Zero spam, zero data selling · Instant 1-click unsubscribe anytime.",
+      sponsors_brief_badge: "FREE WEEKLY 4K BRIEFING + CALCULATOR PACK",
+      sponsors_brief_title: "Get Weekly Research Notes, 4K Movie Drops & Updated Calculators",
+      sponsors_brief_btn: "Join Free Dispatch →",
       pop_tag: "🔥 LIVE AUDIENCE FAVORITES",
       pop_title: "Most Popular Channels & Top 4K Premieres",
       pop_sub: "Automatically ranked from live YouTube audience views & engagement — start with what viewers love most.",
@@ -128,6 +131,9 @@
       dispatch_placeholder: "輸入您的電子信箱…",
       dispatch_submit: "免費訂閱週日 4K 簡報 →",
       dispatch_fineprint: "由 hello@dsaieee.com 寄送 · 零垃圾信、絕不販售個資 · 隨時一鍵取消訂閱。",
+      sponsors_brief_badge: "免費每週 4K 精選簡報 + 計算器更新包",
+      sponsors_brief_title: "訂閱每週研究筆記、4K 大電影上線與互動計算器更新",
+      sponsors_brief_btn: "免費訂閱週日簡報 →",
       pop_tag: "🔥 即時熱門排行",
       pop_title: "最受歡迎頻道 & 人氣 4K 精選",
       pop_sub: "依據 YouTube 即時觀看與互動數據自動排序，帶你一秒入坑觀眾最愛的 4K 頻道與代表作。",
@@ -294,8 +300,18 @@
         mkCh.textContent = totalRel > 0 ? `${cnt} Active · ${totalRel}+ 4K Videos` : `${cnt} Active`;
       }
     }
+    const briefDesc = document.getElementById("briefing-signup-desc");
+    if (briefDesc) {
+      briefDesc.textContent = state.lang === "zh"
+        ? (cnt > 0
+          ? `零垃圾信——每週日一封精選簡報，整理最新 4K 節目、SEC 財報檔案與免費互動計算器更新，涵蓋全部 ${cnt} 個活躍頻道。`
+          : "零垃圾信——每週日一封精選簡報，整理最新 4K 節目、SEC 財報檔案與免費互動計算器更新。")
+        : (cnt > 0
+          ? `Zero spam — one concise Sunday dispatch covering new 4K episodes, SEC filing sheets, and interactive calculator updates across all ${cnt} active channels.`
+          : "Zero spam — one concise Sunday dispatch covering new 4K episodes, SEC filing sheets, and interactive calculator updates across all active channels.");
+    }
     document.querySelectorAll("[data-live-count='channels']").forEach((node) => {
-      if (cnt > 0) node.textContent = `${cnt} active`;
+      if (cnt > 0) node.textContent = state.lang === "zh" ? `${cnt} 個活躍` : `${cnt} active`;
     });
   }
 

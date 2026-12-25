@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://i.ytimg.com https://yt3.ggpht.com https://*.google-analytics.com https://*.googletagmanager.com; frame-src https://www.youtube.com https://www.youtube-nocookie.com; connect-src 'self' https://oadixpduhbaszo6yyh57jbuy2y0kjtfn.lambda-url.us-east-1.on.aws https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; object-src 'none'; base-uri 'self';" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com https://www.google-analytics.com https://*.clarity.ms https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://i.ytimg.com https://yt3.ggpht.com https://www.googletagmanager.com https://*.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://*.g.doubleclick.net https://*.clarity.ms https://c.bing.com; frame-src https://www.youtube.com https://www.youtube-nocookie.com; connect-src 'self' https://oadixpduhbaszo6yyh57jbuy2y0kjtfn.lambda-url.us-east-1.on.aws https://www.googletagmanager.com https://*.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://*.g.doubleclick.net https://*.clarity.ms https://c.bing.com https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'self';" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
   <title>ORBITAL 4K NETWORK · Independent 4K Cinema, Finance, Tech, Science, Travel &amp; Music on YouTube</title>
   <meta name="description" content="Explore free True 4K YouTube channels across Sci-Fi &amp; Xianxia Cinema, Wall Street Finance Forensics, Frontier Tech &amp; AI, Longevity &amp; Mysteries, World Travel, and Original 4K Music." />
@@ -79,7 +79,7 @@
             <form class="dispatch-inline-form" id="hero-dispatch-form" data-orbital-signup="1" data-entry-point="hero" novalidate>
               <input class="dispatch-email-input" type="email" name="email" required autocomplete="email" placeholder="Get Sunday 4K drops + free calculator updates…" aria-label="Email address for Sunday 4K Dispatch" data-i18n-placeholder="hero_dispatch_placeholder" />
               <div class="hp-field" aria-hidden="true">
-                <label>Leave blank <input type="text" name="hp" tabindex="-1" autocomplete="new-password" data-lpignore="true" data-1p-ignore="true" /></label>
+                <label>Leave blank <input type="text" name="hp" tabindex="-1" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" data-lpignore="true" data-1p-ignore="true" /></label>
               </div>
               <button class="btn btn-primary btn-sm" type="submit" data-i18n="dispatch_btn">Join Free →</button>
             </form>
@@ -219,7 +219,7 @@
                 <button class="btn btn-primary btn-lg" type="submit" data-i18n="dispatch_submit">Get Sunday 4K Dispatch →</button>
               </div>
               <div class="hp-field" aria-hidden="true">
-                <label>Leave blank <input type="text" name="hp" tabindex="-1" autocomplete="new-password" data-lpignore="true" data-1p-ignore="true" /></label>
+                <label>Leave blank <input type="text" name="hp" tabindex="-1" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" data-lpignore="true" data-1p-ignore="true" /></label>
               </div>
               <p class="signup-status-line" id="dispatch-status" data-signup-status="1" aria-live="polite"></p>
               <p class="dispatch-fineprint" data-i18n="dispatch_fineprint">Sent from hello@dsaieee.com · Zero spam, zero data selling · Instant 1-click unsubscribe anytime.</p>
@@ -361,6 +361,9 @@
             </div>
             <div class="tool-output" id="bio-output" aria-live="polite"></div>
             <p class="tool-disclaimer">Educational study summary only — always consult a licensed physician for clinical interpretation.</p>
+            <div class="tool-actions">
+              <a class="btn btn-ghost btn-sm" href="#dispatch" data-preselect-universe="science" data-tool-label="ClearSpanLongevity Biomarker &amp; Science Updates">📩 Get Free Longevity &amp; Science Dispatch →</a>
+            </div>
           </article>
         </div>
       </div>
@@ -418,15 +421,15 @@
         </div>
 
         <div class="mk-pkg" id="briefing-signup" style="margin-top:20px;">
-          <span class="tool-badge">FREE WEEKLY 4K BRIEFING + CALCULATOR PACK</span>
-          <h3>Get Weekly Research Notes, 4K Movie Drops &amp; Updated Calculators</h3>
-          <p>Zero spam — one concise Sunday dispatch covering new 4K episodes, SEC filing sheets, and interactive calculator updates across all <span data-live-count="channels">active</span> channels.</p>
+          <span class="tool-badge" data-i18n="sponsors_brief_badge">FREE WEEKLY 4K BRIEFING + CALCULATOR PACK</span>
+          <h3 data-i18n="sponsors_brief_title">Get Weekly Research Notes, 4K Movie Drops &amp; Updated Calculators</h3>
+          <p id="briefing-signup-desc">Zero spam — one concise Sunday dispatch covering new 4K episodes, SEC filing sheets, and interactive calculator updates across all <span data-live-count="channels">active</span> channels.</p>
           <form id="briefing-signup-form" data-orbital-signup="1" data-entry-point="sponsors" style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;" novalidate>
-            <input id="briefing-email" type="email" name="email" required autocomplete="email" placeholder="you@domain.com" aria-label="Email address" style="flex:1;min-width:220px;padding:10px 12px;border-radius:8px;border:1px solid rgba(148,163,184,0.3);background:rgba(15,23,42,0.7);color:#f8fafc;">
+            <input id="briefing-email" type="email" name="email" required autocomplete="email" placeholder="you@domain.com" aria-label="Email address" data-i18n-placeholder="dispatch_placeholder" style="flex:1;min-width:220px;padding:10px 12px;border-radius:8px;border:1px solid rgba(148,163,184,0.3);background:rgba(15,23,42,0.7);color:#f8fafc;">
             <div class="hp-field" aria-hidden="true">
-              <label>Leave blank <input type="text" name="hp" tabindex="-1" autocomplete="new-password" data-lpignore="true" data-1p-ignore="true" /></label>
+              <label>Leave blank <input type="text" name="hp" tabindex="-1" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" data-lpignore="true" data-1p-ignore="true" /></label>
             </div>
-            <button class="btn btn-primary btn-sm" type="submit">Join Free Dispatch →</button>
+            <button class="btn btn-primary btn-sm" type="submit" data-i18n="sponsors_brief_btn">Join Free Dispatch →</button>
           </form>
           <p class="signup-status-line" id="briefing-status" data-signup-status="1" aria-live="polite"></p>
         </div>

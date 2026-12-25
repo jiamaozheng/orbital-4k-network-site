@@ -1129,7 +1129,7 @@ body {
 .dispatch-section { padding-top: 12px; }
 .dispatch-card {
   display: grid;
-  grid-template-columns: 1fr 1.12fr;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr);
   gap: 28px;
   align-items: center;
   padding: 32px 34px;
@@ -1141,6 +1141,7 @@ body {
   border: 1px solid rgba(125, 211, 252, 0.32);
   box-shadow: var(--shadow);
 }
+.dispatch-copy, .dispatch-panel { min-width: 0; }
 .dispatch-copy h2 {
   margin: 10px 0 10px;
   font-size: clamp(22px, 2.5vw, 31px);
@@ -1224,7 +1225,14 @@ body {
 
 @media (max-width: 960px) {
   .dispatch-card {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     padding: 24px 20px;
+  }
+}
+@media (max-width: 520px) {
+  .dispatch-form-row .btn {
+    width: 100%;
+    white-space: normal;
+    text-align: center;
   }
 }

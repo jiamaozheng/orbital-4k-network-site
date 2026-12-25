@@ -263,16 +263,27 @@
   }
 
   function trackSignupEvent(entryPoint, lang, universes, outcome) {
+    var params = {
+      entry_point: entryPoint,
+      lang: lang,
+      universes: universes.join(","),
+      signup_status: outcome,
+    };
     try {
+      if (window.dsaieeeAnalytics && typeof window.dsaieeeAnalytics.track === "function") {
+        window.dsaieeeAnalytics.track("newsletter_signup", params);
+        return;
+      }
       if (typeof window.gtag === "function") {
-        window.gtag("event", "newsletter_signup", {
-          entry_point: entryPoint,
-          lang: lang,
-          universes: universes.join(","),
-          signup_status: outcome,
-        });
+        window.gtag("event", "newsletter_signup", params);
       }
     } catch (_) {}
+  }
+
+  function defaultButtonLabel(entryPoint, isZh) {
+    if (entryPoint === "hero") return isZh ? "免費訂閱 →" : "Join Free →";
+    if (entryPoint === "sponsors") return isZh ? "免費訂閱週日簡報 →" : "Join Free Dispatch →";
+    return isZh ? "免費訂閱週日 4K 簡報 →" : "Get Sunday 4K Dispatch →";
   }
 
   function wireBriefingSignup() {
@@ -287,8 +298,12 @@
       var st = (form.querySelector("[data-signup-status='1']") || (container && container.querySelector("[data-signup-status='1']")));
       if (!inp || !st) return;
 
+      var entryPoint = String(form.getAttribute("data-entry-point") || "dispatch");
+      var inFlight = false;
+
       form.addEventListener("submit", function (ev) {
         ev.preventDefault();
+        if (inFlight) return;
         var isZh = currentSiteLang() === "zh";
         var email = String(inp.value || "").trim().toLowerCase();
         if (!email || email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email) || email.indexOf("..") !== -1) {
@@ -301,14 +316,13 @@
           return;
         }
 
-        var entryPoint = String(form.getAttribute("data-entry-point") || "dispatch");
         var useChips = form.getAttribute("data-use-chips") === "1";
         var universes = useChips ? Array.from(selectedUniverses) : ["all"];
         if (universes.length === 0) universes = ["all"];
         var hpVal = hpInp ? String(hpInp.value || "") : "";
         var lang = isZh ? "zh" : "en";
 
-        var origBtnText = submitBtn ? submitBtn.textContent : "";
+        inFlight = true;
         if (submitBtn) {
           submitBtn.disabled = true;
           submitBtn.textContent = isZh ? "訂閱中…" : "Subscribing…";
@@ -393,9 +407,10 @@
           );
         }).finally(function () {
           if (timer) clearTimeout(timer);
+          inFlight = false;
           if (submitBtn) {
             submitBtn.disabled = false;
-            submitBtn.textContent = origBtnText;
+            submitBtn.textContent = defaultButtonLabel(entryPoint, currentSiteLang() === "zh");
           }
         });
       });
@@ -427,7 +442,7 @@
         if (stats.active_channels) {
           document.querySelectorAll("[data-live-count='channels']").forEach(function (node) {
             if (String(node.textContent || "").trim() === "active") {
-              node.textContent = stats.active_channels + " active";
+              node.textContent = isZh ? (stats.active_channels + " 個活躍") : (stats.active_channels + " active");
             }
           });
         }
