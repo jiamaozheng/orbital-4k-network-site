@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T12:51:07Z",
+  "generated_at": "2026-12-25T13:10:15Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -18,10 +18,10 @@
   },
   "stats": {
     "active_channels": 16,
-    "long_videos": 304,
+    "long_videos": 305,
     "shorts": 360,
     "mega_movies_and_mixes": 22,
-    "total_public_releases": 664,
+    "total_public_releases": 665,
     "universes": 6,
     "languages": [
       "English",
@@ -1150,7 +1150,7 @@
               "likes": 6
             }
           ],
-          "views": 129,
+          "views": 130,
           "likes": 2
         }
       ]
@@ -3443,36 +3443,41 @@
         "暴利真相",
         "深度紀錄片"
       ],
-      "long_count": 14,
+      "long_count": 15,
       "shorts_count": 14,
       "mega_count": 0,
-      "total_releases": 28,
+      "total_releases": 29,
       "channel_views": 1570,
       "subscribers": 4,
       "hero_video": {
-        "id": "rA4rH8VLGbQ",
-        "title": "年休145天還分95%利潤？胖東來14店衝破258億的週轉底牌",
+        "id": "iWRgOELJ8Nc",
+        "title": "版稅被抽70%反賺22億歐元？Spotify連漲三輪竟衝破3億訂戶",
         "kind": "long",
-        "url": "https://youtu.be/rA4rH8VLGbQ",
-        "thumb": "https://i.ytimg.com/vi/rA4rH8VLGbQ/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/rA4rH8VLGbQ/hqdefault.jpg",
-        "date": "2026-12-22",
-        "duration": "11:18",
+        "url": "https://youtu.be/iWRgOELJ8Nc",
+        "thumb": "https://i.ytimg.com/vi/iWRgOELJ8Nc/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/iWRgOELJ8Nc/hqdefault.jpg",
+        "date": "2026-12-25",
+        "duration": "11:06",
         "badge": "4K Deep Dive",
-        "shorts": [
-          {
-            "id": "pe5yOg61PMA",
-            "label": "4K Short",
-            "url": "https://youtube.com/shorts/pe5yOg61PMA",
-            "thumb": "https://i.ytimg.com/vi/pe5yOg61PMA/hqdefault.jpg",
-            "views": 21,
-            "likes": 0
-          }
-        ],
+        "shorts": [],
         "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "iWRgOELJ8Nc",
+          "title": "版稅被抽70%反賺22億歐元？Spotify連漲三輪竟衝破3億訂戶",
+          "kind": "long",
+          "url": "https://youtu.be/iWRgOELJ8Nc",
+          "thumb": "https://i.ytimg.com/vi/iWRgOELJ8Nc/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/iWRgOELJ8Nc/hqdefault.jpg",
+          "date": "2026-12-25",
+          "duration": "11:06",
+          "badge": "4K Deep Dive",
+          "shorts": [],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "rA4rH8VLGbQ",
           "title": "年休145天還分95%利潤？胖東來14店衝破258億的週轉底牌",
@@ -4428,7 +4433,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/cFUb_arLuvY",
               "thumb": "https://i.ytimg.com/vi/cFUb_arLuvY/hqdefault.jpg",
-              "views": 307,
+              "views": 317,
               "likes": 6
             }
           ],
@@ -4478,7 +4483,7 @@
               "likes": 4
             }
           ],
-          "views": 83,
+          "views": 84,
           "likes": 1
         },
         {
@@ -4777,7 +4782,7 @@
               "likes": 0
             }
           ],
-          "views": 5,
+          "views": 7,
           "likes": 0
         },
         {
@@ -5589,7 +5594,7 @@
               "likes": 7
             }
           ],
-          "views": 12,
+          "views": 10,
           "likes": 0
         },
         {
@@ -6266,7 +6271,7 @@
           "duration": "13:43",
           "badge": "4K Release",
           "shorts": [],
-          "views": 23,
+          "views": 22,
           "likes": 0
         },
         {
@@ -6280,7 +6285,7 @@
           "duration": "14:18",
           "badge": "4K Release",
           "shorts": [],
-          "views": 61,
+          "views": 58,
           "likes": 0
         },
         {
@@ -6294,7 +6299,7 @@
           "duration": "14:18",
           "badge": "4K Release",
           "shorts": [],
-          "views": 86,
+          "views": 84,
           "likes": 0
         },
         {
@@ -6467,7 +6472,7 @@
             "likes": 6
           }
         ],
-        "views": 129,
+        "views": 130,
         "likes": 2
       }
     },
@@ -6821,6 +6826,27 @@
   ],
   "featured_videos": [
     {
+      "id": "iWRgOELJ8Nc",
+      "title": "版稅被抽70%反賺22億歐元？Spotify連漲三輪竟衝破3億訂戶",
+      "kind": "long",
+      "url": "https://youtu.be/iWRgOELJ8Nc",
+      "thumb": "https://i.ytimg.com/vi/iWRgOELJ8Nc/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/iWRgOELJ8Nc/hqdefault.jpg",
+      "date": "2026-12-25",
+      "duration": "11:06",
+      "badge": "4K Deep Dive",
+      "shorts": [],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "biz_autopsy_zh",
+      "channel_handle": "@BizAutopsy4K",
+      "channel_name": "商業解剖室 BizAutopsy 4K",
+      "channel_url": "https://www.youtube.com/@BizAutopsy4K",
+      "channel_accent": "#f97316",
+      "universe": "finance",
+      "language": "ZH"
+    },
+    {
       "id": "V-JyZIxz8po",
       "title": "芝加哥西行！密苏里河金黄日落与2724米大角山峡谷｜4K",
       "kind": "long",
@@ -7062,7 +7088,7 @@
       "duration": "13:43",
       "badge": "4K Release",
       "shorts": [],
-      "views": 23,
+      "views": 22,
       "likes": 0,
       "channel_slug": "star_isle_travel",
       "channel_handle": "@StarIsleTravel4K",
@@ -7178,7 +7204,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/cFUb_arLuvY",
           "thumb": "https://i.ytimg.com/vi/cFUb_arLuvY/hqdefault.jpg",
-          "views": 307,
+          "views": 317,
           "likes": 6
         }
       ],
@@ -7233,7 +7259,7 @@
       "duration": "14:18",
       "badge": "4K Release",
       "shorts": [],
-      "views": 61,
+      "views": 58,
       "likes": 0,
       "channel_slug": "star_isle_travel",
       "channel_handle": "@StarIsleTravel4K",
@@ -7497,36 +7523,6 @@
       "channel_url": "https://www.youtube.com/@CyberAndOrbit",
       "channel_accent": "#38bdf8",
       "universe": "tech",
-      "language": "EN"
-    },
-    {
-      "id": "ROYYIo233ws",
-      "title": "RMD Age 73 & the Widow's Tax Trap: Single-Filer Bracket Math?",
-      "kind": "long",
-      "url": "https://youtu.be/ROYYIo233ws",
-      "thumb": "https://i.ytimg.com/vi/ROYYIo233ws/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/ROYYIo233ws/hqdefault.jpg",
-      "date": "2026-12-21",
-      "duration": "9:52",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "d4PmHBc4zEA",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/d4PmHBc4zEA",
-          "thumb": "https://i.ytimg.com/vi/d4PmHBc4zEA/hqdefault.jpg",
-          "views": 2,
-          "likes": 0
-        }
-      ],
-      "views": 0,
-      "likes": 0,
-      "channel_slug": "clearyield_math",
-      "channel_handle": "@ClearYieldMath",
-      "channel_name": "ClearYield Retirement",
-      "channel_url": "https://www.youtube.com/@ClearYieldMath",
-      "channel_accent": "#10b981",
-      "universe": "finance",
       "language": "EN"
     }
   ],
@@ -8414,7 +8410,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/cFUb_arLuvY",
       "thumb": "https://i.ytimg.com/vi/cFUb_arLuvY/hqdefault.jpg",
-      "views": 307,
+      "views": 317,
       "likes": 6,
       "parent_title": "戲腔一開頭皮發麻🔥 深夜雨中紅袖泣血斷腸｜《鳳笙歌》青鸞",
       "date": "2026-12-23",
