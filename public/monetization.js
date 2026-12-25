@@ -158,7 +158,7 @@
     var btn = document.getElementById("mk-copy-email");
     if (!btn) return;
     btn.addEventListener("click", function () {
-      var email = btn.getAttribute("data-email") || "dsaieee0@gmail.com";
+      var email = btn.getAttribute("data-email") || "hello@dsaieee.com";
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(email).then(function () {
           btn.textContent = "✅ Copied: " + email;
@@ -195,12 +195,12 @@
           st.textContent = "✅ Subscribed! Check your inbox for the next Sunday 4K Dispatch.";
           inp.value = "";
         }).catch(function () {
-          st.textContent = "📩 Opening email confirmation to dsaieee0@gmail.com…";
-          window.location.href = "mailto:dsaieee0@gmail.com?subject=Subscribe%20Weekly%204K%20Briefing&body=Please%20add%20" + encodeURIComponent(email);
+          st.textContent = "📩 Opening email confirmation to hello@dsaieee.com…";
+          window.location.href = "mailto:hello@dsaieee.com?subject=Subscribe%20Weekly%204K%20Briefing&body=Please%20add%20" + encodeURIComponent(email);
         });
       } else {
-        st.textContent = "✅ Dispatch request ready for " + email + " — opening quick one-tap confirmation email (dsaieee0@gmail.com).";
-        window.location.href = "mailto:dsaieee0@gmail.com?subject=Subscribe%20Weekly%204K%20Briefing&body=Please%20add%20" + encodeURIComponent(email) + "%20to%20the%20Weekly%204K%20Briefing.";
+        st.textContent = "✅ Dispatch request ready for " + email + " — opening quick one-tap confirmation email (hello@dsaieee.com).";
+        window.location.href = "mailto:hello@dsaieee.com?subject=Subscribe%20Weekly%204K%20Briefing&body=Please%20add%20" + encodeURIComponent(email) + "%20to%20the%20Weekly%204K%20Briefing.";
       }
     });
   }
