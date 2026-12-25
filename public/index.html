@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://i.ytimg.com https://yt3.ggpht.com https://*.google-analytics.com https://*.googletagmanager.com; frame-src https://www.youtube.com https://www.youtube-nocookie.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; object-src 'none'; base-uri 'self';" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://i.ytimg.com https://yt3.ggpht.com https://*.google-analytics.com https://*.googletagmanager.com; frame-src https://www.youtube.com https://www.youtube-nocookie.com; connect-src 'self' https://oadixpduhbaszo6yyh57jbuy2y0kjtfn.lambda-url.us-east-1.on.aws https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; object-src 'none'; base-uri 'self';" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
   <title>ORBITAL 4K NETWORK · Independent 4K Cinema, Finance, Tech, Science, Travel &amp; Music on YouTube</title>
   <meta name="description" content="Explore free True 4K YouTube channels across Sci-Fi &amp; Xianxia Cinema, Wall Street Finance Forensics, Frontier Tech &amp; AI, Longevity &amp; Mysteries, World Travel, and Original 4K Music." />
@@ -19,7 +19,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;700;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=20261224b" />
+  <link rel="stylesheet" href="./styles.css?v=20261225c" />
   <!-- Google tag (gtag.js) + Unified dsaieee Visitor & Conversion Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-7V1LDWD8G9"></script>
   <script src="./analytics.js" defer></script>
@@ -43,6 +43,7 @@
         <a href="#popular" data-i18n="nav_popular">Most Popular</a>
         <a href="#channels" data-i18n="nav_channels">Channels</a>
         <a href="#screening" data-i18n="nav_screening">4K Screening Room</a>
+        <a href="#dispatch" data-i18n="nav_dispatch">Sunday Dispatch</a>
         <a href="#tools">Free Tools</a>
         <a href="#sponsors">Sponsors &amp; Media Kit</a>
       </nav>
@@ -69,6 +70,20 @@
           <div class="hero-ctas">
             <a class="btn btn-primary btn-lg" href="#matcher" data-i18n="hero_cta_match">✨ Find Your Channel in 10s</a>
             <a class="btn btn-ghost btn-lg" href="#channels" data-i18n="hero_cta_browse">Explore All Channels ↓</a>
+          </div>
+          <div class="hero-dispatch" id="hero-dispatch">
+            <div class="hero-dispatch-head">
+              <span class="hero-dispatch-kicker" data-i18n="hero_dispatch_kicker">FREE SUNDAY 4K DISPATCH · 1 EMAIL / WEEK</span>
+              <a class="hero-dispatch-tune" href="#dispatch" data-i18n="hero_dispatch_tune">Pick topics ↓</a>
+            </div>
+            <form class="dispatch-inline-form" id="hero-dispatch-form" data-orbital-signup="1" data-entry-point="hero" novalidate>
+              <input class="dispatch-email-input" type="email" name="email" required autocomplete="email" placeholder="Get Sunday 4K drops + free calculator updates…" aria-label="Email address for Sunday 4K Dispatch" data-i18n-placeholder="hero_dispatch_placeholder" />
+              <div class="hp-field" aria-hidden="true">
+                <label>Leave blank <input type="text" name="hp" tabindex="-1" autocomplete="new-password" data-lpignore="true" data-1p-ignore="true" /></label>
+              </div>
+              <button class="btn btn-primary btn-sm" type="submit" data-i18n="dispatch_btn">Join Free →</button>
+            </form>
+            <p class="signup-status-line" data-signup-status="1" aria-live="polite"></p>
           </div>
           <div class="stats-bar" id="stats-bar" aria-label="Network Statistics"></div>
         </div>
@@ -172,6 +187,48 @@
       </div>
     </section>
 
+    <!-- SUNDAY 4K DISPATCH NEWSLETTER BAND -->
+    <section class="section dispatch-section" id="dispatch" aria-labelledby="dispatch-heading">
+      <div class="container">
+        <div class="dispatch-card">
+          <div class="dispatch-copy">
+            <span class="section-tag" data-i18n="dispatch_tag">📬 FREE SUNDAY 4K DISPATCH</span>
+            <h2 id="dispatch-heading" data-i18n="dispatch_title">Never miss a 4K premiere, Mega-Movie, or calculator update.</h2>
+            <p class="section-sub" data-i18n="dispatch_sub">One clean Sunday morning roundup tailored to the universes you pick — highlighting the week’s top True 4K drops, paired Shorts, and updated interactive calculators across all <span data-live-count="channels">active</span> channels.</p>
+            <div class="dispatch-perks">
+              <span data-i18n="dispatch_perk_1">✓ 1 email every Sunday</span>
+              <span data-i18n="dispatch_perk_2">✓ Instant Welcome + 5 Calculators</span>
+              <span data-i18n="dispatch_perk_3">✓ EN / 繁體中文 · 1-Click Unsubscribe</span>
+            </div>
+          </div>
+
+          <div class="dispatch-panel">
+            <p class="dispatch-chips-label" id="dispatch-chips-label" data-i18n="dispatch_chips_label">Choose your favorite 4K universes (optional):</p>
+            <div class="dispatch-chips" id="dispatch-universe-chips" role="group" aria-labelledby="dispatch-chips-label">
+              <button class="dispatch-chip is-active" type="button" data-universe="all" aria-pressed="true" data-i18n="chip_all">✨ All Universes</button>
+              <button class="dispatch-chip" type="button" data-universe="cinema" aria-pressed="false" data-i18n="chip_cinema">🎬 4K Cinema</button>
+              <button class="dispatch-chip" type="button" data-universe="finance" aria-pressed="false" data-i18n="chip_finance">📊 Finance</button>
+              <button class="dispatch-chip" type="button" data-universe="tech" aria-pressed="false" data-i18n="chip_tech">🚀 Tech &amp; AI</button>
+              <button class="dispatch-chip" type="button" data-universe="science" aria-pressed="false" data-i18n="chip_science">🔬 Science</button>
+              <button class="dispatch-chip" type="button" data-universe="music" aria-pressed="false" data-i18n="chip_music">🎵 4K Music</button>
+              <button class="dispatch-chip" type="button" data-universe="travel" aria-pressed="false" data-i18n="chip_travel">🌍 Travel</button>
+            </div>
+            <form class="dispatch-form" id="dispatch-signup-form" data-orbital-signup="1" data-entry-point="dispatch" data-use-chips="1" novalidate>
+              <div class="dispatch-form-row">
+                <input id="dispatch-email" class="dispatch-email-input" type="email" name="email" required autocomplete="email" placeholder="you@domain.com" aria-label="Email address" data-i18n-placeholder="dispatch_placeholder" />
+                <button class="btn btn-primary btn-lg" type="submit" data-i18n="dispatch_submit">Get Sunday 4K Dispatch →</button>
+              </div>
+              <div class="hp-field" aria-hidden="true">
+                <label>Leave blank <input type="text" name="hp" tabindex="-1" autocomplete="new-password" data-lpignore="true" data-1p-ignore="true" /></label>
+              </div>
+              <p class="signup-status-line" id="dispatch-status" data-signup-status="1" aria-live="polite"></p>
+              <p class="dispatch-fineprint" data-i18n="dispatch_fineprint">Sent from hello@dsaieee.com · Zero spam, zero data selling · Instant 1-click unsubscribe anytime.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- THE 4K STUDIO STANDARD -->
     <section class="section section-alt" id="craft">
       <div class="container">
@@ -211,7 +268,7 @@
             </div>
             <div class="tool-output" id="ret-output" aria-live="polite"></div>
             <div class="tool-actions">
-              <a class="btn btn-ghost btn-sm" href="mailto:hello@dsaieee.com?subject=Free%20ClearYieldMath%20Retirement%20Sheet%20Request&amp;body=Hi%20Orbital%204K%20Team%2C%0A%0APlease%20send%20me%20the%20free%20ClearYieldMath%20Retirement%20%26%20RMD%20Google%20Sheet%20and%20new%20math%20updates.">📩 Get Free Google Sheet &amp; Updates</a>
+              <a class="btn btn-ghost btn-sm" href="#dispatch" data-preselect-universe="finance" data-tool-label="ClearYieldMath Retirement &amp; RMD Updates">📩 Get Free Retirement Updates &amp; Sheets →</a>
             </div>
           </article>
 
@@ -251,7 +308,7 @@
             </div>
             <div class="tool-output" id="ai-output" aria-live="polite"></div>
             <div class="tool-actions">
-              <a class="btn btn-ghost btn-sm" href="mailto:hello@dsaieee.com?subject=LocalStackAI%20Docker%20Blueprint%20Request&amp;body=Hi%20LocalStackAI%20Team%2C%0A%0APlease%20send%20me%20the%20free%20Local%20AI%20Docker%20Compose%20%26%20Benchmark%20Blueprints.">📩 Request Free Docker Stack Blueprint</a>
+              <a class="btn btn-ghost btn-sm" href="#dispatch" data-preselect-universe="tech" data-tool-label="LocalStackAI Docker Blueprints &amp; Benchmarks">📩 Get Free Local AI Blueprints &amp; Dispatch →</a>
             </div>
           </article>
 
@@ -268,7 +325,7 @@
             </div>
             <div class="tool-output" id="tax-output" aria-live="polite"></div>
             <div class="tool-actions">
-              <a class="btn btn-ghost btn-sm" href="mailto:hello@dsaieee.com?subject=SiliconAlpha4K%20IRS%20706-NA%20%26%20Irish%20ETF%20Checklist&amp;body=Hi%20SiliconAlpha4K%20Team%2C%0A%0APlease%20send%20me%20the%20free%20US%20vs%20Irish%20UCITS%20ETF%20comparison%20sheet.">📩 索取免費愛爾蘭 ETF 對照試算表</a>
+              <a class="btn btn-ghost btn-sm" href="#dispatch" data-preselect-universe="finance" data-tool-label="SiliconAlpha4K 706-NA &amp; 愛爾蘭 ETF 試算更新">📩 訂閱免費美股與愛爾蘭 ETF 算帳簡報 →</a>
             </div>
           </article>
 
@@ -286,7 +343,7 @@
             </div>
             <div class="tool-output" id="cat-output" aria-live="polite"></div>
             <div class="tool-actions">
-              <a class="btn btn-ghost btn-sm" href="mailto:hello@dsaieee.com?subject=Cyber%20%26%20Orbit%20Weekly%20Catalyst%20Brief&amp;body=Hi%20Cyber%20%26%20Orbit%20Team%2C%0A%0APlease%20add%20me%20to%20the%20free%20Weekly%20TSLA%20%26%20SpaceX%20Catalyst%20Brief.">📩 Join Free Weekly Catalyst Brief</a>
+              <a class="btn btn-ghost btn-sm" href="#dispatch" data-preselect-universe="tech" data-tool-label="Cyber &amp; Orbit Weekly TSLA &amp; SpaceX Catalyst Brief">📩 Join Free Weekly Catalyst Brief →</a>
             </div>
           </article>
 
@@ -364,11 +421,14 @@
           <span class="tool-badge">FREE WEEKLY 4K BRIEFING + CALCULATOR PACK</span>
           <h3>Get Weekly Research Notes, 4K Movie Drops &amp; Updated Calculators</h3>
           <p>Zero spam — one concise Sunday dispatch covering new 4K episodes, SEC filing sheets, and interactive calculator updates across all <span data-live-count="channels">active</span> channels.</p>
-          <form id="briefing-signup-form" style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;">
-            <input id="briefing-email" type="email" required placeholder="you@domain.com" aria-label="Email address" style="flex:1;min-width:220px;padding:10px 12px;border-radius:8px;border:1px solid rgba(148,163,184,0.3);background:rgba(15,23,42,0.7);color:#f8fafc;">
+          <form id="briefing-signup-form" data-orbital-signup="1" data-entry-point="sponsors" style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;" novalidate>
+            <input id="briefing-email" type="email" name="email" required autocomplete="email" placeholder="you@domain.com" aria-label="Email address" style="flex:1;min-width:220px;padding:10px 12px;border-radius:8px;border:1px solid rgba(148,163,184,0.3);background:rgba(15,23,42,0.7);color:#f8fafc;">
+            <div class="hp-field" aria-hidden="true">
+              <label>Leave blank <input type="text" name="hp" tabindex="-1" autocomplete="new-password" data-lpignore="true" data-1p-ignore="true" /></label>
+            </div>
             <button class="btn btn-primary btn-sm" type="submit">Join Free Dispatch →</button>
           </form>
-          <p class="tool-disclaimer" id="briefing-status" aria-live="polite"></p>
+          <p class="signup-status-line" id="briefing-status" data-signup-status="1" aria-live="polite"></p>
         </div>
 
         <div class="mk-pkg" id="tv" style="margin-top:16px;">
@@ -461,7 +521,7 @@
     </div>
   </div>
 
-  <script src="./app.js?v=20261225a" defer></script>
-  <script src="./monetization.js?v=20261225b" defer></script>
+  <script src="./app.js?v=20261225c" defer></script>
+  <script src="./monetization.js?v=20261225c" defer></script>
 </body>
 </html>

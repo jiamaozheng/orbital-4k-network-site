@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:16:27Z",
+  "generated_at": "2026-12-25T17:31:28Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -12,6 +12,7 @@
     "media_kit_email": "hello@dsaieee.com",
     "media_kit_url": "https://4k.dsaieee.com/#sponsors",
     "tools_hub_url": "https://4k.dsaieee.com/#tools",
+    "newsletter_endpoint": "https://oadixpduhbaszo6yyh57jbuy2y0kjtfn.lambda-url.us-east-1.on.aws/subscribe",
     "ftc_disclosure_en": "Disclosure: Some partner links above may be affiliate links that support the channel at no extra cost to you.",
     "ftc_disclosure_zh_hant": "揭露聲明：上方部分合作連結可能為聯盟推廣連結，透過連結註冊可支持本頻道創作，不會增加您的任何費用。",
     "active_partner_links": []
@@ -28,7 +29,7 @@
       "中文",
       "粵語"
     ],
-    "guardrail_tests_count": 100
+    "guardrail_tests_count": 101
   },
   "universes": [
     {
@@ -156,7 +157,7 @@
             "likes": 2
           }
         ],
-        "views": 18,
+        "views": 19,
         "likes": 0
       },
       "videos": [
@@ -196,7 +197,7 @@
               "likes": 2
             }
           ],
-          "views": 18,
+          "views": 19,
           "likes": 0
         },
         {
@@ -336,7 +337,7 @@
               "likes": 5
             }
           ],
-          "views": 47,
+          "views": 48,
           "likes": 1
         },
         {
@@ -4497,8 +4498,8 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/3kIr8MOAHSo",
               "thumb": "https://i.ytimg.com/vi/3kIr8MOAHSo/hqdefault.jpg",
-              "views": 750,
-              "likes": 5
+              "views": 672,
+              "likes": 4
             }
           ],
           "views": 8,
@@ -5081,7 +5082,7 @@
         "thumb": "https://i.ytimg.com/vi/Jc20KP6lniw/maxresdefault.jpg",
         "thumb_fallback": "https://i.ytimg.com/vi/Jc20KP6lniw/hqdefault.jpg",
         "date": "2026-12-25",
-        "duration": "",
+        "duration": "11:23",
         "badge": "4K Deep Dive",
         "shorts": [],
         "views": 0,
@@ -5096,7 +5097,7 @@
           "thumb": "https://i.ytimg.com/vi/Jc20KP6lniw/maxresdefault.jpg",
           "thumb_fallback": "https://i.ytimg.com/vi/Jc20KP6lniw/hqdefault.jpg",
           "date": "2026-12-25",
-          "duration": "",
+          "duration": "11:23",
           "badge": "4K Deep Dive",
           "shorts": [],
           "views": 0,
@@ -6311,7 +6312,7 @@
         "duration": "13:01",
         "badge": "4K Release",
         "shorts": [],
-        "views": 15,
+        "views": 17,
         "likes": 0
       },
       "videos": [
@@ -6326,7 +6327,7 @@
           "duration": "13:01",
           "badge": "4K Release",
           "shorts": [],
-          "views": 15,
+          "views": 17,
           "likes": 0
         },
         {
@@ -6368,7 +6369,7 @@
           "duration": "14:18",
           "badge": "4K Release",
           "shorts": [],
-          "views": 86,
+          "views": 87,
           "likes": 0
         },
         {
@@ -7022,7 +7023,7 @@
       "thumb": "https://i.ytimg.com/vi/Jc20KP6lniw/maxresdefault.jpg",
       "thumb_fallback": "https://i.ytimg.com/vi/Jc20KP6lniw/hqdefault.jpg",
       "date": "2026-12-25",
-      "duration": "",
+      "duration": "11:23",
       "badge": "4K Deep Dive",
       "shorts": [],
       "views": 0,
@@ -7046,7 +7047,7 @@
       "duration": "13:01",
       "badge": "4K Release",
       "shorts": [],
-      "views": 15,
+      "views": 17,
       "likes": 0,
       "channel_slug": "star_isle_travel",
       "channel_handle": "@StarIsleTravel4K",
@@ -7192,8 +7193,8 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/3kIr8MOAHSo",
           "thumb": "https://i.ytimg.com/vi/3kIr8MOAHSo/hqdefault.jpg",
-          "views": 750,
-          "likes": 5
+          "views": 672,
+          "likes": 4
         }
       ],
       "views": 8,
@@ -8415,8 +8416,8 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/3kIr8MOAHSo",
       "thumb": "https://i.ytimg.com/vi/3kIr8MOAHSo/hqdefault.jpg",
-      "views": 750,
-      "likes": 5,
+      "views": 672,
+      "likes": 4,
       "parent_title": "雨夜維港重逢｜90年代港風粵語男女深情對唱《星海長情》蘇晚×陸辰",
       "date": "2026-12-24",
       "channel_handle": "@StarIsleMusic4K",

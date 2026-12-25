@@ -19,9 +19,30 @@
       nav_popular: "Most Popular",
       nav_channels: "Channels",
       nav_screening: "4K Screening Room",
+      nav_dispatch: "Sunday Dispatch",
       nav_schedule: "Release Schedule",
       nav_craft: "Studio Standard",
       nav_cta: "Join on YouTube",
+      hero_dispatch_kicker: "FREE SUNDAY 4K DISPATCH · 1 EMAIL / WEEK",
+      hero_dispatch_tune: "Pick topics ↓",
+      hero_dispatch_placeholder: "Get Sunday 4K drops + free calculator updates…",
+      dispatch_btn: "Join Free →",
+      dispatch_tag: "📬 FREE SUNDAY 4K DISPATCH",
+      dispatch_title: "Never miss a 4K premiere, Mega-Movie, or calculator update.",
+      dispatch_perk_1: "✓ 1 email every Sunday",
+      dispatch_perk_2: "✓ Instant Welcome + 5 Calculators",
+      dispatch_perk_3: "✓ EN / 繁體中文 · 1-Click Unsubscribe",
+      dispatch_chips_label: "Choose your favorite 4K universes (optional):",
+      chip_all: "✨ All Universes",
+      chip_cinema: "🎬 4K Cinema",
+      chip_finance: "📊 Finance",
+      chip_tech: "🚀 Tech & AI",
+      chip_science: "🔬 Science",
+      chip_music: "🎵 4K Music",
+      chip_travel: "🌍 Travel",
+      dispatch_placeholder: "you@domain.com",
+      dispatch_submit: "Get Sunday 4K Dispatch →",
+      dispatch_fineprint: "Sent from hello@dsaieee.com · Zero spam, zero data selling · Instant 1-click unsubscribe anytime.",
       pop_tag: "🔥 LIVE AUDIENCE FAVORITES",
       pop_title: "Most Popular Channels & Top 4K Premieres",
       pop_sub: "Automatically ranked from live YouTube audience views & engagement — start with what viewers love most.",
@@ -83,9 +104,30 @@
       nav_popular: "熱門排行",
       nav_channels: "頻道矩陣",
       nav_screening: "4K 放映室",
+      nav_dispatch: "週日精選簡報",
       nav_schedule: "每週更新表",
       nav_craft: "製作標準",
       nav_cta: "前往 YouTube 訂閱",
+      hero_dispatch_kicker: "免費週日 4K 精選簡報 · 每週僅 1 封",
+      hero_dispatch_tune: "自選關注主題 ↓",
+      hero_dispatch_placeholder: "輸入信箱，每週日收 4K 新片與免費試算更新…",
+      dispatch_btn: "免費訂閱 →",
+      dispatch_tag: "📬 免費週日 4K 精選簡報",
+      dispatch_title: "不錯過任何 4K 首播、大電影與免費試算工具更新。",
+      dispatch_perk_1: "✓ 每週日僅寄送 1 封",
+      dispatch_perk_2: "✓ 立即寄送歡迎信 + 5 款計算器",
+      dispatch_perk_3: "✓ 雙語繁中 / EN · 一鍵退訂",
+      dispatch_chips_label: "自選您最關注的 4K 內容宇宙（可多選）：",
+      chip_all: "✨ 全部宇宙",
+      chip_cinema: "🎬 4K 電影",
+      chip_finance: "📊 財經算帳",
+      chip_tech: "🚀 科技與 AI",
+      chip_science: "🔬 科學懸案",
+      chip_music: "🎵 4K 音樂",
+      chip_travel: "🌍 世界旅拍",
+      dispatch_placeholder: "輸入您的電子信箱…",
+      dispatch_submit: "免費訂閱週日 4K 簡報 →",
+      dispatch_fineprint: "由 hello@dsaieee.com 寄送 · 零垃圾信、絕不販售個資 · 隨時一鍵取消訂閱。",
       pop_tag: "🔥 即時熱門排行",
       pop_title: "最受歡迎頻道 & 人氣 4K 精選",
       pop_sub: "依據 YouTube 即時觀看與互動數據自動排序，帶你一秒入坑觀眾最愛的 4K 頻道與代表作。",
@@ -212,7 +254,15 @@
     document.documentElement.lang = state.lang === "zh" ? "zh-Hant" : "en";
     document.querySelectorAll("[data-i18n]").forEach((el) => {
       const k = el.getAttribute("data-i18n");
-      if (k) el.textContent = t(k);
+      if (k && I18N[state.lang] && I18N[state.lang][k]) {
+        el.textContent = t(k);
+      }
+    });
+    document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
+      const k = el.getAttribute("data-i18n-placeholder");
+      if (k && I18N[state.lang] && I18N[state.lang][k]) {
+        el.setAttribute("placeholder", t(k));
+      }
     });
     const net = (state.data && state.data.network) || {};
     document.getElementById("brand-name").textContent = state.lang === "zh" ? (net.brand_zh || net.brand_en || "星嶼 4K 影音矩陣") : (net.brand_en || "ORBITAL 4K NETWORK");
@@ -226,6 +276,16 @@
     document.getElementById("dir-title").textContent = state.lang === "zh"
       ? `探索全部 ${cnt} 個活躍 4K YouTube 頻道`
       : `Explore All ${cnt} Active 4K YouTube Channels`;
+    const dispSub = document.querySelector("[data-i18n='dispatch_sub']");
+    if (dispSub) {
+      dispSub.textContent = state.lang === "zh"
+        ? (cnt > 0
+          ? `每個週日上午依您勾選的宇宙精選寄送——匯整當週必看真 4K 長片、配對短片與免費互動試算工具，橫跨全部 ${cnt} 個活躍頻道。`
+          : "每個週日上午依您勾選的宇宙精選寄送——匯整當週必看真 4K 長片、配對短片與免費互動試算工具。")
+        : (cnt > 0
+          ? `One clean Sunday morning roundup tailored to the universes you pick — highlighting the week’s top True 4K drops, paired Shorts, and updated interactive calculators across all ${cnt} active channels.`
+          : "One clean Sunday morning roundup tailored to the universes you pick — highlighting the week’s top True 4K drops, paired Shorts, and updated interactive calculators across all active channels.");
+    }
     const mkCh = document.getElementById("mk-active-channels");
     if (mkCh && cnt > 0) {
       if (state.lang === "zh") {

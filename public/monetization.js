@@ -172,36 +172,233 @@
     });
   }
 
-  function wireBriefingSignup() {
-    var form = document.getElementById("briefing-signup-form");
-    var inp = document.getElementById("briefing-email");
-    var st = document.getElementById("briefing-status");
-    if (!form || !inp || !st) return;
-    form.addEventListener("submit", function (ev) {
-      ev.preventDefault();
-      var email = String(inp.value || "").trim();
-      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-        st.textContent = "Please enter a valid email address.";
-        return;
+  var DEFAULT_NEWSLETTER_ENDPOINT = "https://oadixpduhbaszo6yyh57jbuy2y0kjtfn.lambda-url.us-east-1.on.aws/subscribe";
+  var SPECIFIC_UNIVERSES = ["cinema", "finance", "tech", "science", "music", "travel"];
+  var selectedUniverses = new Set(["all"]);
+
+  function currentSiteLang() {
+    var htmlLang = String(document.documentElement.lang || "").toLowerCase();
+    return htmlLang.startsWith("zh") ? "zh" : "en";
+  }
+
+  function syncUniverseChipUI() {
+    var wrap = document.getElementById("dispatch-universe-chips");
+    if (!wrap) return;
+    wrap.querySelectorAll(".dispatch-chip[data-universe]").forEach(function (btn) {
+      var u = String(btn.getAttribute("data-universe") || "");
+      var active = selectedUniverses.has(u);
+      btn.classList.toggle("is-active", active);
+      btn.setAttribute("aria-pressed", active ? "true" : "false");
+    });
+  }
+
+  function setUniverseSelection(u, exclusive) {
+    if (u === "all") {
+      selectedUniverses = new Set(["all"]);
+    } else if (SPECIFIC_UNIVERSES.indexOf(u) !== -1) {
+      if (exclusive) {
+        selectedUniverses = new Set([u]);
+      } else {
+        selectedUniverses.delete("all");
+        if (selectedUniverses.has(u)) {
+          selectedUniverses.delete(u);
+        } else {
+          selectedUniverses.add(u);
+        }
+        if (selectedUniverses.size === 0 || selectedUniverses.size === SPECIFIC_UNIVERSES.length) {
+          selectedUniverses = new Set(["all"]);
+        }
       }
-      var ep = window.__ORBITAL_NEWSLETTER_ENDPOINT__ || "";
-      if (ep && /^https:\/\//i.test(ep)) {
+    }
+    syncUniverseChipUI();
+  }
+
+  function wireUniverseChips() {
+    var wrap = document.getElementById("dispatch-universe-chips");
+    if (!wrap) return;
+    wrap.querySelectorAll(".dispatch-chip[data-universe]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var u = String(btn.getAttribute("data-universe") || "");
+        setUniverseSelection(u, false);
+      });
+    });
+    syncUniverseChipUI();
+  }
+
+  function wireToolPreselectLinks() {
+    document.querySelectorAll("[data-preselect-universe]").forEach(function (link) {
+      link.addEventListener("click", function (ev) {
+        var u = String(link.getAttribute("data-preselect-universe") || "").trim().toLowerCase();
+        var lbl = String(link.getAttribute("data-tool-label") || "").trim();
+        if (SPECIFIC_UNIVERSES.indexOf(u) !== -1) {
+          setUniverseSelection(u, true);
+        }
+        var target = document.getElementById("dispatch");
+        if (target && target.scrollIntoView) {
+          ev.preventDefault();
+          target.scrollIntoView({ behavior: "smooth", block: "center" });
+        }
+        var st = document.getElementById("dispatch-status");
+        if (st) {
+          var isZh = currentSiteLang() === "zh";
+          st.className = "signup-status-line is-ok";
+          st.textContent = isZh
+            ? ("已預選主題" + (lbl ? "（" + lbl + "）" : "") + " — 請於上方輸入信箱即可立即收到每週日精選與更新。")
+            : ("Pre-selected" + (lbl ? " (" + lbl + ")" : "") + " — enter your email above to receive weekly Sunday updates.");
+        }
+        var emailInp = document.getElementById("dispatch-email");
+        if (emailInp) {
+          setTimeout(function () {
+            try { emailInp.focus({ preventScroll: true }); } catch (_) { emailInp.focus(); }
+          }, 350);
+        }
+      });
+    });
+  }
+
+  function setStatus(node, cls, text) {
+    if (!node) return;
+    node.className = "signup-status-line" + (cls ? " " + cls : "");
+    node.textContent = text;
+  }
+
+  function trackSignupEvent(entryPoint, lang, universes, outcome) {
+    try {
+      if (typeof window.gtag === "function") {
+        window.gtag("event", "newsletter_signup", {
+          entry_point: entryPoint,
+          lang: lang,
+          universes: universes.join(","),
+          signup_status: outcome,
+        });
+      }
+    } catch (_) {}
+  }
+
+  function wireBriefingSignup() {
+    var forms = document.querySelectorAll("form[data-orbital-signup='1']");
+    if (!forms || forms.length === 0) return;
+
+    forms.forEach(function (form) {
+      var inp = form.querySelector("input[name='email']") || form.querySelector("input[type='email']");
+      var hpInp = form.querySelector("input[name='hp']");
+      var submitBtn = form.querySelector("button[type='submit']");
+      var container = form.closest(".hero-dispatch, .dispatch-panel, .mk-pkg") || form.parentElement;
+      var st = (form.querySelector("[data-signup-status='1']") || (container && container.querySelector("[data-signup-status='1']")));
+      if (!inp || !st) return;
+
+      form.addEventListener("submit", function (ev) {
+        ev.preventDefault();
+        var isZh = currentSiteLang() === "zh";
+        var email = String(inp.value || "").trim().toLowerCase();
+        if (!email || email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email) || email.indexOf("..") !== -1) {
+          setStatus(st, "is-err", isZh ? "請輸入有效的電子信箱地址。" : "Please enter a valid email address.");
+          return;
+        }
+        var ep = String(window.__ORBITAL_NEWSLETTER_ENDPOINT__ || DEFAULT_NEWSLETTER_ENDPOINT || "").trim();
+        if (!ep || !/^https:\/\//i.test(ep)) {
+          setStatus(st, "is-err", isZh ? "訂閱服務暫時無法連線，請稍後再試或來信 hello@dsaieee.com。" : "Signup endpoint unavailable — please retry shortly or email hello@dsaieee.com.");
+          return;
+        }
+
+        var entryPoint = String(form.getAttribute("data-entry-point") || "dispatch");
+        var useChips = form.getAttribute("data-use-chips") === "1";
+        var universes = useChips ? Array.from(selectedUniverses) : ["all"];
+        if (universes.length === 0) universes = ["all"];
+        var hpVal = hpInp ? String(hpInp.value || "") : "";
+        var lang = isZh ? "zh" : "en";
+
+        var origBtnText = submitBtn ? submitBtn.textContent : "";
+        if (submitBtn) {
+          submitBtn.disabled = true;
+          submitBtn.textContent = isZh ? "訂閱中…" : "Subscribing…";
+        }
+        setStatus(st, "", isZh ? "正在為您建立週日 4K 精選訂閱…" : "Subscribing to the Sunday 4K Dispatch…");
+
+        var ctrl = typeof AbortController === "function" ? new AbortController() : null;
+        var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 10000) : null;
+
         fetch(ep, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ email: email, source: "4k.dsaieee.com", page: window.location.href }),
+          body: JSON.stringify({
+            email: email,
+            source: "4k.dsaieee.com",
+            universes: universes,
+            lang: lang,
+            entry_point: entryPoint,
+            hp: hpVal,
+          }),
+          signal: ctrl ? ctrl.signal : undefined,
         }).then(function (res) {
-          if (!res || !res.ok) throw new Error("http_" + (res ? res.status : 0));
-          st.textContent = "✅ Subscribed! Check your inbox for the next Sunday 4K Dispatch.";
-          inp.value = "";
+          return res.json().catch(function () { return {}; }).then(function (data) {
+            return { ok: res.ok, status: res.status, data: data || {} };
+          });
+        }).then(function (out) {
+          if (out.ok && out.data && out.data.ok) {
+            var s = String(out.data.status || "subscribed");
+            if (s === "already_subscribed") {
+              setStatus(
+                st,
+                "is-ok",
+                isZh
+                  ? "✅ 您已經訂閱過囉！請留意每週日上午的 Orbital 4K 精選簡報。"
+                  : "✅ You're already subscribed! Watch your inbox for our next Sunday 4K Dispatch."
+              );
+            } else if (s === "preferences_updated") {
+              setStatus(
+                st,
+                "is-ok",
+                isZh
+                  ? "✅ 已為您更新關注宇宙與語言偏好！下個週日簡報將依最新設定寄送。"
+                  : "✅ Preferences updated! Your next Sunday 4K Dispatch will feature your newly selected universes."
+              );
+            } else {
+              setStatus(
+                st,
+                "is-ok",
+                isZh
+                  ? "✅ 訂閱成功！歡迎信與免費試算工具入口已寄出至您的信箱。"
+                  : "✅ Subscribed! Check your inbox for your Welcome email + free interactive calculator links."
+              );
+            }
+            inp.value = "";
+            trackSignupEvent(entryPoint, lang, universes, s);
+          } else if (out.status === 429 || (out.data && out.data.error === "rate_limited")) {
+            setStatus(
+              st,
+              "is-warn",
+              isZh
+                ? "⏳ 請求過於頻繁，請稍候一小時後再試。"
+                : "⏳ Too many signup attempts from this network — please try again in an hour."
+            );
+          } else if (out.status === 400 && out.data && out.data.error === "invalid_email") {
+            setStatus(st, "is-err", isZh ? "請輸入有效的電子信箱地址。" : "Please enter a valid email address.");
+          } else {
+            setStatus(
+              st,
+              "is-err",
+              isZh
+                ? "⚠️ 暫時無法完成訂閱，請稍後再試或直接寄信至 hello@dsaieee.com。"
+                : "⚠️ Temporary issue saving your subscription — please retry in a moment or email hello@dsaieee.com."
+            );
+          }
         }).catch(function () {
-          st.textContent = "📩 Opening email confirmation to hello@dsaieee.com…";
-          window.location.href = "mailto:hello@dsaieee.com?subject=Subscribe%20Weekly%204K%20Briefing&body=Please%20add%20" + encodeURIComponent(email);
+          setStatus(
+            st,
+            "is-err",
+            isZh
+              ? "⚠️ 連線逾時，請檢查網路後重試或寄信至 hello@dsaieee.com。"
+              : "⚠️ Connection timed out — please try again or email hello@dsaieee.com."
+          );
+        }).finally(function () {
+          if (timer) clearTimeout(timer);
+          if (submitBtn) {
+            submitBtn.disabled = false;
+            submitBtn.textContent = origBtnText;
+          }
         });
-      } else {
-        st.textContent = "✅ Dispatch request ready for " + email + " — opening quick one-tap confirmation email (hello@dsaieee.com).";
-        window.location.href = "mailto:hello@dsaieee.com?subject=Subscribe%20Weekly%204K%20Briefing&body=Please%20add%20" + encodeURIComponent(email) + "%20to%20the%20Weekly%204K%20Briefing.";
-      }
+      });
     });
   }
 
@@ -285,6 +482,8 @@
     updateCatalyst();
     updateBiomarker();
     wireCopyEmail();
+    wireUniverseChips();
+    wireToolPreselectLinks();
     wireBriefingSignup();
     hydrateManifestMonetization();
   });
