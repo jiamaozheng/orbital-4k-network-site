@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T23:38:28Z",
+  "generated_at": "2026-12-25T23:53:34Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -1208,7 +1208,7 @@
             "likes": 16
           }
         ],
-        "views": 44,
+        "views": 45,
         "likes": 0
       },
       "videos": [
@@ -1232,7 +1232,7 @@
               "likes": 16
             }
           ],
-          "views": 44,
+          "views": 45,
           "likes": 0
         },
         {
@@ -2516,7 +2516,7 @@
               "likes": 1
             }
           ],
-          "views": 6,
+          "views": 5,
           "likes": 0
         },
         {
@@ -2965,7 +2965,7 @@
               "likes": 1
             }
           ],
-          "views": 35,
+          "views": 36,
           "likes": 0
         },
         {
@@ -3275,7 +3275,7 @@
               "likes": 0
             }
           ],
-          "views": 2,
+          "views": 3,
           "likes": 0
         },
         {
@@ -4451,7 +4451,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/ELNf5kvTNyc",
             "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-            "views": 679,
+            "views": 714,
             "likes": 3
           }
         ],
@@ -4475,7 +4475,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/ELNf5kvTNyc",
               "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-              "views": 679,
+              "views": 714,
               "likes": 3
             }
           ],
@@ -4613,7 +4613,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/wEeYE00dXM4",
               "thumb": "https://i.ytimg.com/vi/wEeYE00dXM4/hqdefault.jpg",
-              "views": 387,
+              "views": 388,
               "likes": 4
             }
           ],
@@ -6295,8 +6295,8 @@
       "language_label_en": "English · 4K R&B & Jazz-Soul Studio",
       "language_label_zh": "英語 · 4K 深夜靈魂爵士現場",
       "accent": "#ec4899",
-      "cadence_en": "Mon / Tue / Wed / Thu / Fri / Sat / Sun · 18:00 CT",
-      "cadence_zh": "每週一 / 二 / 三 / 四 / 五 / 六 / 日 · 18:00 CT",
+      "cadence_en": "Daily · 18:00 CT",
+      "cadence_zh": "每日 · 18:00 CT",
       "schedule_dows": [
         1,
         2,
@@ -6415,7 +6415,7 @@
         "duration": "13:01",
         "badge": "4K Release",
         "shorts": [],
-        "views": 20,
+        "views": 27,
         "likes": 0
       },
       "videos": [
@@ -6430,7 +6430,7 @@
           "duration": "13:01",
           "badge": "4K Release",
           "shorts": [],
-          "views": 20,
+          "views": 27,
           "likes": 0
         },
         {
@@ -6472,7 +6472,7 @@
           "duration": "14:18",
           "badge": "4K Release",
           "shorts": [],
-          "views": 86,
+          "views": 87,
           "likes": 0
         },
         {
@@ -7113,7 +7113,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/ELNf5kvTNyc",
           "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-          "views": 679,
+          "views": 714,
           "likes": 3
         }
       ],
@@ -7198,7 +7198,7 @@
       "duration": "13:01",
       "badge": "4K Release",
       "shorts": [],
-      "views": 20,
+      "views": 27,
       "likes": 0,
       "channel_slug": "star_isle_travel",
       "channel_handle": "@StarIsleTravel4K",
@@ -7459,7 +7459,7 @@
           "likes": 16
         }
       ],
-      "views": 44,
+      "views": 45,
       "likes": 0,
       "channel_slug": "cyber_orbit",
       "channel_handle": "@CyberAndOrbit",
@@ -7778,7 +7778,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/wEeYE00dXM4",
           "thumb": "https://i.ytimg.com/vi/wEeYE00dXM4/hqdefault.jpg",
-          "views": 387,
+          "views": 388,
           "likes": 4
         }
       ],
@@ -8417,7 +8417,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/ELNf5kvTNyc",
       "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-      "views": 679,
+      "views": 714,
       "likes": 3,
       "parent_title": "雨打維港霓虹淚光裡憶舊人｜90年代港風粵語《維港秋雨》蘇晚",
       "date": "2026-12-25",
