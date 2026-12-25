@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T03:18:25Z",
+  "generated_at": "2026-12-25T03:33:20Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -27,7 +27,8 @@
       "English",
       "中文",
       "粵語"
-    ]
+    ],
+    "guardrail_tests_count": 98
   },
   "universes": [
     {
@@ -68,10 +69,10 @@
     },
     {
       "id": "music",
-      "name_en": "4K Chinese & Cantopop Music",
-      "name_zh": "4K 華語與港風音樂現場",
-      "desc_en": "Original 90s Hong Kong Cantopop, Guofeng Peking-Opera ballads & Classical Poetry Rock with 1-hour weekend mixes.",
-      "desc_zh": "固定人設原創 90 年代港風粵語、絕美國風戲腔與古詩搖滾 4K MV，週末 1 小時無間斷歌單。",
+      "name_en": "4K Original Music & Live Sessions",
+      "name_zh": "4K 原創音樂與現場",
+      "desc_en": "Original 4K music videos & 1-hour mixes across late-night 90s R&B/Jazz-Soul, Hong Kong Cantopop, Guofeng Opera & Classical Poetry Rock.",
+      "desc_zh": "固定歌手原創 4K MV 與 1 小時無間斷歌單：涵蓋 90 年代港風粵語、絕美國風戲腔、古詩搖滾與深夜英文靈魂爵士。",
       "accent": "#f59e0b",
       "icon": "🎵"
     },

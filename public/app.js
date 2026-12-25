@@ -30,8 +30,8 @@
       pop_tab_shorts: "Top 4K Shorts",
       pop_top_pick: "Top Watch:",
       hero_eyebrow: "100% FREE ON YOUTUBE · TRUE 4K UHD · NEW DROPS EVERY DAY",
-      hero_title: "Independent 4K Cinema, Finance, Tech, Science & Music — All in One Network.",
-      hero_lead: "Skip algorithmic noise. Explore our curated collective of free True 4K YouTube channels spanning 10–60 minute investigations, serialized Sci-Fi & Xianxia movies, and original Chinese & Cantopop music.",
+      hero_title: "Independent 4K Cinema, Finance, Tech, Science, Travel & Music — All in One Network.",
+      hero_lead: "Skip algorithmic noise. Explore our curated collective of free True 4K YouTube channels spanning 10–60 minute investigations, serialized Sci-Fi & Xianxia movies, world travelogues, and original English, Cantopop & Guofeng music.",
       hero_cta_match: "✨ Find Your Channel in 10s",
       hero_cta_browse: "Explore All Channels ↓",
       matcher_tag: "INTERACTIVE DISCOVERY",
@@ -94,8 +94,8 @@
       pop_tab_shorts: "人氣 4K 短片",
       pop_top_pick: "代表作：",
       hero_eyebrow: "YouTube 100% 免費觀看 · 真 4K UHD · 每日持續更新",
-      hero_title: "原創 4K 科幻仙俠電影、華爾街算帳、硬核科技與華語音樂矩陣。",
-      hero_lead: "告別演算法標題黨。一站探索全部免費真 4K YouTube 頻道：10–60 分鐘深度財報解剖、五幕式科幻與仙俠大電影、以及固定歌手原創港風粵語與國風音樂。",
+      hero_title: "原創 4K 科幻仙俠電影、華爾街算帳、硬核科技、旅拍與原創音樂矩陣。",
+      hero_lead: "告別演算法標題黨。一站探索全部免費真 4K YouTube 頻道：10–60 分鐘深度財報解剖、五幕式科幻與仙俠大電影、世界旅拍紀實，以及固定歌手原創港風粵語、國風與深夜英文音樂。",
       hero_cta_match: "✨ 10 秒匹配你的專屬頻道",
       hero_cta_browse: "瀏覽全部頻道 ↓",
       matcher_tag: "互動頻道推薦",
@@ -222,11 +222,21 @@
     document.getElementById("hero-lead").textContent = t("hero_lead");
     document.getElementById("lang-toggle").textContent = state.lang === "zh" ? "Switch to EN" : "切換繁體中文";
     const cnt = state.data && Array.isArray(state.data.channels) ? state.data.channels.length : 0;
+    const totalRel = Number((state.data && state.data.stats && state.data.stats.total_public_releases) || 0);
     document.getElementById("dir-title").textContent = state.lang === "zh"
       ? `探索全部 ${cnt} 個活躍 4K YouTube 頻道`
       : `Explore All ${cnt} Active 4K YouTube Channels`;
     const mkCh = document.getElementById("mk-active-channels");
-    if (mkCh && cnt > 0) mkCh.textContent = state.lang === "zh" ? `${cnt} 個活躍頻道` : `${cnt} Active`;
+    if (mkCh && cnt > 0) {
+      if (state.lang === "zh") {
+        mkCh.textContent = totalRel > 0 ? `${cnt} 個活躍頻道 · ${totalRel}+ 支 4K 影片` : `${cnt} 個活躍頻道`;
+      } else {
+        mkCh.textContent = totalRel > 0 ? `${cnt} Active · ${totalRel}+ 4K Videos` : `${cnt} Active`;
+      }
+    }
+    document.querySelectorAll("[data-live-count='channels']").forEach((node) => {
+      if (cnt > 0) node.textContent = state.lang === "zh" ? `${cnt} 個活躍` : `${cnt} active`;
+    });
   }
 
   function renderStatsAndHero() {
@@ -830,6 +840,27 @@
     sc.textContent = JSON.stringify(ld);
   }
 
+  function renderTvPlaylists() {
+    const box = document.getElementById("tv-playlist-links");
+    const d = state.data;
+    if (!box || !d || !Array.isArray(d.channels)) return;
+    const iconByUniverse = { cinema: "🎬", music: "🎵", travel: "🌍", science: "🌌", tech: "🚀", finance: "📊" };
+    const leanBack = d.channels.filter((ch) => {
+      const u = String(ch.universe || "").toLowerCase();
+      const slug = String(ch.slug || "").toLowerCase();
+      const tags = (ch.tags || []).join(" ").toLowerCase();
+      return u === "cinema" || u === "music" || u === "travel" || slug.includes("quiet") || tags.includes("sleep");
+    });
+    const list = leanBack.length ? leanBack : d.channels.slice(0, 6);
+    box.innerHTML = list.map((ch) => {
+      const baseUrl = String(ch.youtube_url || "").replace(/\/$/, "");
+      if (!baseUrl) return "";
+      const icon = iconByUniverse[String(ch.universe || "").toLowerCase()] || "📺";
+      const lbl = ch.name || ch.handle || ch.slug;
+      return `<a class="btn btn-ghost btn-sm" href="${safeHref(baseUrl + "/playlists")}" target="_blank" rel="noopener noreferrer">${icon} ${esc(lbl)} ↗</a>`;
+    }).join("");
+  }
+
   function renderAll() {
     applyStaticI18n();
     if (!state.data) return;
@@ -840,6 +871,7 @@
     renderScreeningRoom();
     renderSchedule();
     renderCraft();
+    renderTvPlaylists();
     if (state.data && state.data.generated_at) {
       document.getElementById("footer-updated").textContent = `Catalog synced: ${state.data.generated_at.replace("T", " ").replace("Z", " UTC")}`;
     }

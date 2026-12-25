@@ -46,10 +46,10 @@
     },
     {
       "id": "music",
-      "name_en": "4K Chinese & Cantopop Music",
-      "name_zh": "4K 華語與港風音樂現場",
-      "desc_en": "Original 90s Hong Kong Cantopop, Guofeng Peking-Opera ballads & Classical Poetry Rock with 1-hour weekend mixes.",
-      "desc_zh": "固定人設原創 90 年代港風粵語、絕美國風戲腔與古詩搖滾 4K MV，週末 1 小時無間斷歌單。",
+      "name_en": "4K Original Music & Live Sessions",
+      "name_zh": "4K 原創音樂與現場",
+      "desc_en": "Original 4K music videos & 1-hour mixes across late-night 90s R&B/Jazz-Soul, Hong Kong Cantopop, Guofeng Opera & Classical Poetry Rock.",
+      "desc_zh": "固定歌手原創 4K MV 與 1 小時無間斷歌單：涵蓋 90 年代港風粵語、絕美國風戲腔、古詩搖滾與深夜英文靈魂爵士。",
       "accent": "#f59e0b",
       "icon": "🎵"
     },
@@ -276,6 +276,20 @@
       "pitch_en": "Cinematic 4K moving music videos with recurring vocalists across 90s Hong Kong Cantopop, Guofeng Opera ballads & Tang-Poetry Rock.",
       "pitch_zh": "固定歌手宇宙打造 90 年代港風粵語、絕美國風戲腔與古詩搖滾 4K 動態歌詞 MV，週末推出 1 小時無間斷金曲。",
       "tags": ["粵語港風", "國風戲腔", "古詩搖滾", "1小時歌單"]
+    },
+    "velvet_rain_music_4k": {
+      "universe": "music",
+      "language": "EN",
+      "language_label_en": "English · 4K R&B & Jazz-Soul Studio",
+      "language_label_zh": "英語 · 4K 深夜靈魂爵士現場",
+      "accent": "#ec4899",
+      "cadence_en": "Weekly 4K Late-Night R&B & Jazz-Soul MVs + 1-Hr Rainy-Night Mixes",
+      "cadence_zh": "每週原創 4K 深夜 R&B / 爵士靈魂樂 MV + 1 小時雨夜純享歌單",
+      "schedule_dows": [1, 3, 5, 6, 7],
+      "schedule_time_cst": "19:30 CT",
+      "pitch_en": "Original 4K late-night 90s R&B, smooth jazz-soul duets, and 1-hour rainy-night studio sessions crafted for deep focus, driving, and midnight unwinding.",
+      "pitch_zh": "原創 4K 深夜 90 年代復古 R&B 與爵士靈魂樂男女對唱 MV，搭配 1 小時雨夜沉浸歌單。",
+      "tags": ["90s R&B", "Jazz-Soul", "4K Music", "1-Hr Mixes"]
     },
     "star_isle_travel": {
       "channel_id": "UCnZbmqDlH09TvSzRtHNIyNA",

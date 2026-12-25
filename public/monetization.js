@@ -220,6 +220,11 @@
           var firstStrong = grid.querySelector(".mk-stat strong");
           if (firstStrong) firstStrong.textContent = stats.active_channels + " Active · " + (stats.total_public_releases || 0) + "+ 4K Videos";
         }
+        if (stats.active_channels) {
+          document.querySelectorAll("[data-live-count='channels']").forEach(function (node) {
+            node.textContent = stats.active_channels + " active";
+          });
+        }
         var partners = Array.isArray(mon.active_partner_links) ? mon.active_partner_links : [];
         var wrap = document.getElementById("mk-partners-wrap");
         var pgrid = document.getElementById("mk-partners-grid");
