@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:04:05Z",
+  "generated_at": "2026-12-25T17:16:27Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -18,10 +18,10 @@
   },
   "stats": {
     "active_channels": 16,
-    "long_videos": 308,
+    "long_videos": 309,
     "shorts": 364,
     "mega_movies_and_mixes": 22,
-    "total_public_releases": 672,
+    "total_public_releases": 673,
     "universes": 6,
     "languages": [
       "English",
@@ -118,7 +118,7 @@
       "shorts_count": 15,
       "mega_count": 1,
       "total_releases": 22,
-      "channel_views": 2341,
+      "channel_views": 2351,
       "subscribers": 4,
       "hero_video": {
         "id": "hzz2d53NRf8",
@@ -156,7 +156,7 @@
             "likes": 2
           }
         ],
-        "views": 19,
+        "views": 18,
         "likes": 0
       },
       "videos": [
@@ -196,7 +196,7 @@
               "likes": 2
             }
           ],
-          "views": 19,
+          "views": 18,
           "likes": 0
         },
         {
@@ -418,7 +418,7 @@
       "shorts_count": 51,
       "mega_count": 3,
       "total_releases": 70,
-      "channel_views": 7053,
+      "channel_views": 7074,
       "subscribers": 8,
       "hero_video": {
         "id": "bhbPunwcBvg",
@@ -1185,7 +1185,7 @@
       "shorts_count": 76,
       "mega_count": 0,
       "total_releases": 136,
-      "channel_views": 27170,
+      "channel_views": 27218,
       "subscribers": 44,
       "hero_video": {
         "id": "QwUpcmjfklU",
@@ -1203,7 +1203,7 @@
             "label": "Short 1",
             "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
             "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-            "views": 753,
+            "views": 755,
             "likes": 16
           }
         ],
@@ -1227,7 +1227,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
               "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-              "views": 753,
+              "views": 755,
               "likes": 16
             }
           ],
@@ -3029,7 +3029,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/Smtqs_qCeMs",
               "thumb": "https://i.ytimg.com/vi/Smtqs_qCeMs/hqdefault.jpg",
-              "views": 110,
+              "views": 109,
               "likes": 1
             }
           ],
@@ -3470,7 +3470,7 @@
       "shorts_count": 15,
       "mega_count": 0,
       "total_releases": 30,
-      "channel_views": 1570,
+      "channel_views": 1571,
       "subscribers": 4,
       "hero_video": {
         "id": "iWRgOELJ8Nc",
@@ -4450,7 +4450,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/ELNf5kvTNyc",
             "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-            "views": 20,
+            "views": 28,
             "likes": 0
           }
         ],
@@ -4474,7 +4474,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/ELNf5kvTNyc",
               "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-              "views": 20,
+              "views": 28,
               "likes": 0
             }
           ],
@@ -5067,36 +5067,41 @@
         "遠古黑科技",
         "科學說書"
       ],
-      "long_count": 14,
+      "long_count": 15,
       "shorts_count": 14,
       "mega_count": 0,
-      "total_releases": 28,
+      "total_releases": 29,
       "channel_views": 4303,
       "subscribers": 5,
       "hero_video": {
-        "id": "D2DaErxPdB0",
-        "title": "1859卡靈頓太陽風暴若今天重演？全球電網與衛星能撐多久",
+        "id": "Jc20KP6lniw",
+        "title": "圖坦卡門3300年隕鐵匕首為何不鏽？X光實測10.8%鎳源自太空",
         "kind": "long",
-        "url": "https://youtu.be/D2DaErxPdB0",
-        "thumb": "https://i.ytimg.com/vi/D2DaErxPdB0/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/D2DaErxPdB0/hqdefault.jpg",
-        "date": "2026-12-22",
-        "duration": "9:57",
+        "url": "https://youtu.be/Jc20KP6lniw",
+        "thumb": "https://i.ytimg.com/vi/Jc20KP6lniw/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/Jc20KP6lniw/hqdefault.jpg",
+        "date": "2026-12-25",
+        "duration": "",
         "badge": "4K Deep Dive",
-        "shorts": [
-          {
-            "id": "ef3seYQCzFE",
-            "label": "4K Short",
-            "url": "https://youtube.com/shorts/ef3seYQCzFE",
-            "thumb": "https://i.ytimg.com/vi/ef3seYQCzFE/hqdefault.jpg",
-            "views": 1,
-            "likes": 0
-          }
-        ],
-        "views": 3,
+        "shorts": [],
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "Jc20KP6lniw",
+          "title": "圖坦卡門3300年隕鐵匕首為何不鏽？X光實測10.8%鎳源自太空",
+          "kind": "long",
+          "url": "https://youtu.be/Jc20KP6lniw",
+          "thumb": "https://i.ytimg.com/vi/Jc20KP6lniw/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/Jc20KP6lniw/hqdefault.jpg",
+          "date": "2026-12-25",
+          "duration": "",
+          "badge": "4K Deep Dive",
+          "shorts": [],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "D2DaErxPdB0",
           "title": "1859卡靈頓太陽風暴若今天重演？全球電網與衛星能撐多久",
@@ -5451,7 +5456,7 @@
       "shorts_count": 14,
       "mega_count": 0,
       "total_releases": 28,
-      "channel_views": 3162,
+      "channel_views": 3175,
       "subscribers": 5,
       "hero_video": {
         "id": "Egs-q7m65S8",
@@ -6293,7 +6298,7 @@
       "shorts_count": 6,
       "mega_count": 0,
       "total_releases": 12,
-      "channel_views": 580,
+      "channel_views": 941,
       "subscribers": 4,
       "hero_video": {
         "id": "V-JyZIxz8po",
@@ -6306,7 +6311,7 @@
         "duration": "13:01",
         "badge": "4K Release",
         "shorts": [],
-        "views": 9,
+        "views": 15,
         "likes": 0
       },
       "videos": [
@@ -6321,7 +6326,7 @@
           "duration": "13:01",
           "badge": "4K Release",
           "shorts": [],
-          "views": 9,
+          "views": 15,
           "likes": 0
         },
         {
@@ -6414,7 +6419,7 @@
       "cadence_en": "Mon / Wed 08:02 CT Deep News + Sat 08:15 CT 16–22m $TSLA / $SPCX + Monthly 30m Doc",
       "cadence_zh": "每週一 / 三 08:02 CT 深度簡報 + 週六 08:15 CT 16–22分研報 + 月度30分紀錄片",
       "total_releases": 136,
-      "channel_views": 27170,
+      "channel_views": 27218,
       "subscribers": 44,
       "top_video": {
         "id": "Brm-zfjSBBw",
@@ -6498,7 +6503,7 @@
       "cadence_en": "Twice Weekly · Mon+Tue AM & Thu/Fri · 2× 30+ Min 4K Standalone Movies + 3 Shorts Each",
       "cadence_zh": "每週雙更 · 週一/二早 & 週四/五 10:15 CT · 2 部 30+ 分鐘 4K 獨立修仙大電影",
       "total_releases": 70,
-      "channel_views": 7053,
+      "channel_views": 7074,
       "subscribers": 8,
       "top_video": {
         "id": "O-YQvmVYpFs",
@@ -6555,7 +6560,7 @@
       "pitch_zh": "結合 NASA 與頂刊考古解密，沉浸式拆解宇宙奇點、地外文明線索與遠古失落黑科技。",
       "cadence_en": "Tue / Fri · 07:05 CT (21:05 CST / 20:05 CDT HKT)",
       "cadence_zh": "每週二 / 五 · 21:05/20:05 HKT (07:05 CT)",
-      "total_releases": 28,
+      "total_releases": 29,
       "channel_views": 4303,
       "subscribers": 5,
       "top_video": {
@@ -6995,7 +7000,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/ELNf5kvTNyc",
           "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-          "views": 20,
+          "views": 28,
           "likes": 0
         }
       ],
@@ -7010,6 +7015,27 @@
       "language": "ZH"
     },
     {
+      "id": "Jc20KP6lniw",
+      "title": "圖坦卡門3300年隕鐵匕首為何不鏽？X光實測10.8%鎳源自太空",
+      "kind": "long",
+      "url": "https://youtu.be/Jc20KP6lniw",
+      "thumb": "https://i.ytimg.com/vi/Jc20KP6lniw/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/Jc20KP6lniw/hqdefault.jpg",
+      "date": "2026-12-25",
+      "duration": "",
+      "badge": "4K Deep Dive",
+      "shorts": [],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "mystery_files",
+      "channel_handle": "@SingularityFiles4K",
+      "channel_name": "奇點檔案 4K",
+      "channel_url": "https://www.youtube.com/@SingularityFiles4K",
+      "channel_accent": "#06b6d4",
+      "universe": "science",
+      "language": "ZH"
+    },
+    {
       "id": "V-JyZIxz8po",
       "title": "芝加哥西行！密苏里河金黄日落与2724米大角山峡谷｜4K",
       "kind": "long",
@@ -7020,7 +7046,7 @@
       "duration": "13:01",
       "badge": "4K Release",
       "shorts": [],
-      "views": 9,
+      "views": 15,
       "likes": 0,
       "channel_slug": "star_isle_travel",
       "channel_handle": "@StarIsleTravel4K",
@@ -7277,7 +7303,7 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
           "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-          "views": 753,
+          "views": 755,
           "likes": 16
         }
       ],
@@ -7551,36 +7577,6 @@
       "channel_accent": "#06b6d4",
       "universe": "science",
       "language": "ZH"
-    },
-    {
-      "id": "WLBrhGSBKO0",
-      "title": "Inside the Carina Nebula: Deep Space Astronomy for Sleep",
-      "kind": "long",
-      "url": "https://youtu.be/WLBrhGSBKO0",
-      "thumb": "https://i.ytimg.com/vi/WLBrhGSBKO0/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/WLBrhGSBKO0/hqdefault.jpg",
-      "date": "2026-12-22",
-      "duration": "13:31",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "XahUQMJeaZg",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/XahUQMJeaZg",
-          "thumb": "https://i.ytimg.com/vi/XahUQMJeaZg/hqdefault.jpg",
-          "views": 0,
-          "likes": 0
-        }
-      ],
-      "views": 0,
-      "likes": 0,
-      "channel_slug": "quiet_cosmos",
-      "channel_handle": "@QuietCosmos4K",
-      "channel_name": "Quiet Cosmos 4K",
-      "channel_url": "https://www.youtube.com/@QuietCosmos4K",
-      "channel_accent": "#6366f1",
-      "universe": "science",
-      "language": "EN"
     }
   ],
   "featured_megas": [
@@ -8299,7 +8295,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/ELNf5kvTNyc",
       "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-      "views": 20,
+      "views": 28,
       "likes": 0,
       "parent_title": "雨打維港霓虹淚光裡憶舊人｜90年代港風粵語《維港秋雨》蘇晚",
       "date": "2026-12-25",
@@ -8483,7 +8479,7 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
       "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-      "views": 753,
+      "views": 755,
       "likes": 16,
       "parent_title": "SpaceX Starship Caught Both Stages: Why SPCX Dropped?",
       "date": "2026-12-23",
