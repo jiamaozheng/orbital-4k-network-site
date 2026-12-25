@@ -23,6 +23,12 @@
       nav_schedule: "Release Schedule",
       nav_craft: "Studio Standard",
       nav_cta: "Join on YouTube",
+      nav_signup: "Sign Up Free",
+      float_title: "Sunday 4K Dispatch",
+      float_sub: "Free weekly 4K drops & calculators",
+      float_cta: "Sign Up Free →",
+      float_aria_bar: "Free Sunday 4K Dispatch Signup",
+      float_aria_close: "Dismiss signup bar",
       hero_dispatch_kicker: "FREE SUNDAY 4K DISPATCH · 1 EMAIL / WEEK",
       hero_dispatch_tune: "Pick topics ↓",
       hero_dispatch_placeholder: "Get Sunday 4K drops + free calculator updates…",
@@ -111,6 +117,12 @@
       nav_schedule: "每週更新表",
       nav_craft: "製作標準",
       nav_cta: "前往 YouTube 訂閱",
+      nav_signup: "免費訂閱簡報",
+      float_title: "週日 4K 精選簡報",
+      float_sub: "每週免費 4K 新片與試算工具",
+      float_cta: "免費訂閱 →",
+      float_aria_bar: "免費訂閱週日 4K 精選簡報",
+      float_aria_close: "關閉訂閱提示列",
       hero_dispatch_kicker: "免費週日 4K 精選簡報 · 每週僅 1 封",
       hero_dispatch_tune: "自選關注主題 ↓",
       hero_dispatch_placeholder: "輸入信箱，每週日收 4K 新片與免費試算更新…",
@@ -270,13 +282,19 @@
         el.setAttribute("placeholder", t(k));
       }
     });
+    document.querySelectorAll("[data-i18n-aria]").forEach((el) => {
+      const k = el.getAttribute("data-i18n-aria");
+      if (k && I18N[state.lang] && I18N[state.lang][k]) {
+        el.setAttribute("aria-label", t(k));
+      }
+    });
     const net = (state.data && state.data.network) || {};
     document.getElementById("brand-name").textContent = state.lang === "zh" ? (net.brand_zh || net.brand_en || "星嶼 4K 影音矩陣") : (net.brand_en || "ORBITAL 4K NETWORK");
     document.getElementById("footer-brand").textContent = document.getElementById("brand-name").textContent;
     document.getElementById("hero-eyebrow").textContent = t("hero_eyebrow");
     document.getElementById("hero-title").textContent = t("hero_title");
     document.getElementById("hero-lead").textContent = t("hero_lead");
-    document.getElementById("lang-toggle").textContent = state.lang === "zh" ? "Switch to EN" : "切換繁體中文";
+    document.getElementById("lang-toggle").textContent = state.lang === "zh" ? "EN" : "中文";
     const cnt = state.data && Array.isArray(state.data.channels) ? state.data.channels.length : 0;
     const totalRel = Number((state.data && state.data.stats && state.data.stats.total_public_releases) || 0);
     document.getElementById("dir-title").textContent = state.lang === "zh"

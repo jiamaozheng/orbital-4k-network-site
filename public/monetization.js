@@ -175,6 +175,36 @@
   var DEFAULT_NEWSLETTER_ENDPOINT = "https://oadixpduhbaszo6yyh57jbuy2y0kjtfn.lambda-url.us-east-1.on.aws/subscribe";
   var SPECIFIC_UNIVERSES = ["cinema", "finance", "tech", "science", "music", "travel"];
   var selectedUniverses = new Set(["all"]);
+  var subscribedInMemory = false;
+  var dismissedInMemory = false;
+
+  function prefersReducedMotion() {
+    try {
+      return Boolean(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+    } catch (_) {
+      return false;
+    }
+  }
+
+  function focusEmailAfterScroll(emailInp) {
+    if (!emailInp) return;
+    function doFocus() {
+      try { emailInp.focus({ preventScroll: true }); } catch (_) { emailInp.focus(); }
+    }
+    if (prefersReducedMotion()) {
+      doFocus();
+      return;
+    }
+    var done = false;
+    function finish() {
+      if (done) return;
+      done = true;
+      window.removeEventListener("scrollend", finish);
+      doFocus();
+    }
+    window.addEventListener("scrollend", finish, { once: true });
+    setTimeout(finish, 650);
+  }
 
   function currentSiteLang() {
     var htmlLang = String(document.documentElement.lang || "").toLowerCase();
@@ -236,7 +266,7 @@
         var target = document.getElementById("dispatch");
         if (target && target.scrollIntoView) {
           ev.preventDefault();
-          target.scrollIntoView({ behavior: "smooth", block: "center" });
+          target.scrollIntoView({ behavior: prefersReducedMotion() ? "auto" : "smooth", block: "start" });
         }
         var st = document.getElementById("dispatch-status");
         if (st) {
@@ -246,12 +276,7 @@
             ? ("已預選主題" + (lbl ? "（" + lbl + "）" : "") + " — 請於上方輸入信箱即可立即收到每週日精選與更新。")
             : ("Pre-selected" + (lbl ? " (" + lbl + ")" : "") + " — enter your email above to receive weekly Sunday updates.");
         }
-        var emailInp = document.getElementById("dispatch-email");
-        if (emailInp) {
-          setTimeout(function () {
-            try { emailInp.focus({ preventScroll: true }); } catch (_) { emailInp.focus(); }
-          }, 350);
-        }
+        focusEmailAfterScroll(document.getElementById("dispatch-email"));
       });
     });
   }
@@ -377,6 +402,10 @@
               );
             }
             inp.value = "";
+            subscribedInMemory = true;
+            try { localStorage.setItem("orbital_subscribed_v1", "1"); } catch (_) {}
+            var flBar = document.getElementById("orbital-floating-signup");
+            if (flBar) flBar.hidden = true;
             trackSignupEvent(entryPoint, lang, universes, s);
           } else if (out.status === 429 || (out.data && out.data.error === "rate_limited")) {
             setStatus(
@@ -415,6 +444,113 @@
         });
       });
     });
+  }
+
+  function wireFloatingSignupBar() {
+    document.querySelectorAll("[data-focus-signup='1']").forEach(function (link) {
+      link.addEventListener("click", function (ev) {
+        var target = document.getElementById("dispatch");
+        if (target && target.scrollIntoView) {
+          ev.preventDefault();
+          target.scrollIntoView({ behavior: prefersReducedMotion() ? "auto" : "smooth", block: "start" });
+        }
+        focusEmailAfterScroll(document.getElementById("dispatch-email"));
+      });
+    });
+
+    var bar = document.getElementById("orbital-floating-signup");
+    if (!bar) return;
+    var closeBtn = document.getElementById("orbital-floating-close");
+    var DISMISS_KEY = "orbital_floating_dismissed_v1";
+    var SUB_KEY = "orbital_subscribed_v1";
+
+    // Hydrate storage flags once so scroll frames never trigger synchronous Web Storage I/O
+    try {
+      if (sessionStorage.getItem(DISMISS_KEY) === "1") dismissedInMemory = true;
+    } catch (_) {}
+    try {
+      if (localStorage.getItem(SUB_KEY) === "1") subscribedInMemory = true;
+    } catch (_) {}
+
+    function isSuppressed() {
+      return dismissedInMemory || subscribedInMemory;
+    }
+
+    var watchedIds = ["hero-dispatch", "dispatch", "briefing-signup", "join-cta", "site-footer"];
+
+    function isAnyModalOpen() {
+      var vm = document.getElementById("video-modal");
+      var cm = document.getElementById("channel-modal");
+      return Boolean((vm && !vm.hidden) || (cm && !cm.hidden));
+    }
+
+    function isAnyWatchedVisibleSync() {
+      var vh = window.innerHeight || document.documentElement.clientHeight || 0;
+      if (vh <= 0) return false;
+      for (var i = 0; i < watchedIds.length; i++) {
+        var el = document.getElementById(watchedIds[i]);
+        if (!el) continue;
+        var rect = el.getBoundingClientRect();
+        if (rect.height > 0 && rect.bottom > 0 && rect.top < vh) {
+          return true;
+        }
+      }
+      return false;
+    }
+
+    function updateVisibility() {
+      if (isSuppressed() || isAnyModalOpen() || isAnyWatchedVisibleSync()) {
+        bar.hidden = true;
+        return;
+      }
+      var scrolledPastHero = (window.scrollY || window.pageYOffset || 0) > 360;
+      bar.hidden = !scrolledPastHero;
+    }
+
+    function dismissBar(restoreFocus) {
+      var focusWasInside = Boolean(document.activeElement && bar.contains(document.activeElement));
+      dismissedInMemory = true;
+      try { sessionStorage.setItem(DISMISS_KEY, "1"); } catch (_) {}
+      bar.hidden = true;
+      if (restoreFocus && focusWasInside) {
+        var navBtn = document.querySelector(".nav-signup-btn");
+        if (navBtn && navBtn.focus) {
+          try { navBtn.focus({ preventScroll: true }); } catch (_) { navBtn.focus(); }
+        }
+      }
+    }
+
+    if (closeBtn) {
+      closeBtn.addEventListener("click", function (ev) {
+        dismissBar(ev && ev.detail === 0);
+      });
+    }
+
+    document.addEventListener("keydown", function (ev) {
+      if (ev.key === "Escape" && !bar.hidden && !isAnyModalOpen()) {
+        dismissBar(true);
+      }
+    });
+
+    if (typeof IntersectionObserver === "function") {
+      var io = new IntersectionObserver(updateVisibility, { threshold: [0, 0.08] });
+      watchedIds.forEach(function (id) {
+        var el = document.getElementById(id);
+        if (el) io.observe(el);
+      });
+    }
+
+    if (typeof MutationObserver === "function") {
+      var mo = new MutationObserver(updateVisibility);
+      ["video-modal", "channel-modal"].forEach(function (mid) {
+        var m = document.getElementById(mid);
+        if (m) mo.observe(m, { attributes: true, attributeFilter: ["hidden"] });
+      });
+    }
+
+    window.addEventListener("scroll", updateVisibility, { passive: true });
+    window.addEventListener("resize", updateVisibility, { passive: true });
+    updateVisibility();
   }
 
   function hydrateManifestMonetization() {
@@ -500,6 +636,7 @@
     wireUniverseChips();
     wireToolPreselectLinks();
     wireBriefingSignup();
+    wireFloatingSignupBar();
     hydrateManifestMonetization();
   });
 })();
