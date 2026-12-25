@@ -215,14 +215,23 @@
           window.__ORBITAL_NEWSLETTER_ENDPOINT__ = String(mon.newsletter_endpoint);
         }
         var stats = m.stats || {};
+        var isZh = String(document.documentElement.lang || "").toLowerCase().startsWith("zh");
         var grid = document.getElementById("mk-stats-grid");
         if (grid && stats.active_channels) {
           var firstStrong = grid.querySelector(".mk-stat strong");
-          if (firstStrong) firstStrong.textContent = stats.active_channels + " Active · " + (stats.total_public_releases || 0) + "+ 4K Videos";
+          var curTxt = firstStrong ? String(firstStrong.textContent || "").trim() : "";
+          if (firstStrong && (!curTxt || curTxt === "Live Network")) {
+            var rel = Number(stats.total_public_releases || 0);
+            firstStrong.textContent = isZh
+              ? (rel > 0 ? stats.active_channels + " 個活躍頻道 · " + rel + "+ 支 4K 影片" : stats.active_channels + " 個活躍頻道")
+              : (rel > 0 ? stats.active_channels + " Active · " + rel + "+ 4K Videos" : stats.active_channels + " Active");
+          }
         }
         if (stats.active_channels) {
           document.querySelectorAll("[data-live-count='channels']").forEach(function (node) {
-            node.textContent = stats.active_channels + " active";
+            if (String(node.textContent || "").trim() === "active") {
+              node.textContent = stats.active_channels + " active";
+            }
           });
         }
         var partners = Array.isArray(mon.active_partner_links) ? mon.active_partner_links : [];

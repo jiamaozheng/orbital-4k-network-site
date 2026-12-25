@@ -235,7 +235,7 @@
       }
     }
     document.querySelectorAll("[data-live-count='channels']").forEach((node) => {
-      if (cnt > 0) node.textContent = state.lang === "zh" ? `${cnt} 個活躍` : `${cnt} active`;
+      if (cnt > 0) node.textContent = `${cnt} active`;
     });
   }
 
@@ -843,7 +843,7 @@
   function renderTvPlaylists() {
     const box = document.getElementById("tv-playlist-links");
     const d = state.data;
-    if (!box || !d || !Array.isArray(d.channels)) return;
+    if (!box || !d || !Array.isArray(d.channels) || !d.channels.length) return;
     const iconByUniverse = { cinema: "🎬", music: "🎵", travel: "🌍", science: "🌌", tech: "🚀", finance: "📊" };
     const leanBack = d.channels.filter((ch) => {
       const u = String(ch.universe || "").toLowerCase();
@@ -852,13 +852,15 @@
       return u === "cinema" || u === "music" || u === "travel" || slug.includes("quiet") || tags.includes("sleep");
     });
     const list = leanBack.length ? leanBack : d.channels.slice(0, 6);
-    box.innerHTML = list.map((ch) => {
-      const baseUrl = String(ch.youtube_url || "").replace(/\/$/, "");
-      if (!baseUrl) return "";
+    const html = list.map((ch) => {
+      const validUrl = safeHttpsRaw(ch && ch.youtube_url);
+      if (!validUrl) return "";
+      const baseUrl = validUrl.split(/[?#]/)[0].replace(/\/+$/, "");
       const icon = iconByUniverse[String(ch.universe || "").toLowerCase()] || "📺";
       const lbl = ch.name || ch.handle || ch.slug;
-      return `<a class="btn btn-ghost btn-sm" href="${safeHref(baseUrl + "/playlists")}" target="_blank" rel="noopener noreferrer">${icon} ${esc(lbl)} ↗</a>`;
-    }).join("");
+      return `<a class="btn btn-ghost btn-sm" href="${esc(baseUrl + "/playlists")}" target="_blank" rel="noopener noreferrer">${icon} ${esc(lbl)} ↗</a>`;
+    }).filter(Boolean).join("");
+    if (html) box.innerHTML = html;
   }
 
   function renderAll() {
