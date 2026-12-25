@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T00:27:07Z",
+  "generated_at": "2026-12-25T01:27:08Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -19,9 +19,9 @@
   "stats": {
     "active_channels": 16,
     "long_videos": 304,
-    "shorts": 356,
+    "shorts": 358,
     "mega_movies_and_mixes": 22,
-    "total_public_releases": 660,
+    "total_public_releases": 662,
     "universes": 6,
     "languages": [
       "English",
@@ -1202,7 +1202,7 @@
             "label": "Short 1",
             "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
             "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-            "views": 739,
+            "views": 742,
             "likes": 16
           }
         ],
@@ -1226,7 +1226,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
               "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-              "views": 739,
+              "views": 742,
               "likes": 16
             }
           ],
@@ -1253,7 +1253,7 @@
               "likes": 2
             }
           ],
-          "views": 28,
+          "views": 30,
           "likes": 0
         },
         {
@@ -2774,7 +2774,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/2dW2IHreS_c",
             "thumb": "https://i.ytimg.com/vi/2dW2IHreS_c/hqdefault.jpg",
-            "views": 5,
+            "views": 6,
             "likes": 0
           }
         ],
@@ -2798,7 +2798,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/2dW2IHreS_c",
               "thumb": "https://i.ytimg.com/vi/2dW2IHreS_c/hqdefault.jpg",
-              "views": 5,
+              "views": 6,
               "likes": 0
             }
           ],
@@ -4380,7 +4380,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/3kIr8MOAHSo",
             "thumb": "https://i.ytimg.com/vi/3kIr8MOAHSo/hqdefault.jpg",
-            "views": 520,
+            "views": 522,
             "likes": 2
           }
         ],
@@ -4404,7 +4404,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/3kIr8MOAHSo",
               "thumb": "https://i.ytimg.com/vi/3kIr8MOAHSo/hqdefault.jpg",
-              "views": 520,
+              "views": 522,
               "likes": 2
             }
           ],
@@ -4427,7 +4427,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/cFUb_arLuvY",
               "thumb": "https://i.ytimg.com/vi/cFUb_arLuvY/hqdefault.jpg",
-              "views": 282,
+              "views": 290,
               "likes": 6
             }
           ],
@@ -5399,7 +5399,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/xLiXteBlOKg",
             "thumb": "https://i.ytimg.com/vi/xLiXteBlOKg/hqdefault.jpg",
-            "views": 140,
+            "views": 142,
             "likes": 3
           }
         ],
@@ -5423,7 +5423,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/xLiXteBlOKg",
               "thumb": "https://i.ytimg.com/vi/xLiXteBlOKg/hqdefault.jpg",
-              "views": 140,
+              "views": 142,
               "likes": 3
             }
           ],
@@ -5829,7 +5829,7 @@
               "likes": 0
             }
           ],
-          "views": 0,
+          "views": 2,
           "likes": 0
         },
         {
@@ -6220,9 +6220,9 @@
         "實景衛星地圖"
       ],
       "long_count": 6,
-      "shorts_count": 2,
+      "shorts_count": 4,
       "mega_count": 0,
-      "total_releases": 8,
+      "total_releases": 10,
       "channel_views": 397,
       "subscribers": 3,
       "hero_video": {
@@ -6256,7 +6256,7 @@
         },
         {
           "id": "Knqj32QMW2c",
-          "title": "🇺🇸美国22州4K公路旅行(1)｜尼亚加拉双彩虹奇观！航拍佛蒙特绿山、狗狗山教堂与北卡夏夜",
+          "title": "尼亚加拉双彩虹奇观！航拍佛蒙特绿山与狗狗山教堂｜美国4K",
           "kind": "long",
           "url": "https://youtu.be/Knqj32QMW2c",
           "thumb": "https://i.ytimg.com/vi/Knqj32QMW2c/maxresdefault.jpg",
@@ -6265,12 +6265,12 @@
           "duration": "13:43",
           "badge": "4K Release",
           "shorts": [],
-          "views": 12,
+          "views": 14,
           "likes": 0
         },
         {
           "id": "yqjisO2B9y0",
-          "title": "【第4集大结局】淳杨线最美环湖公路→烟雨汾口→上海市域机场线40分钟直通浦东→温哥华69分钟转机｜12天$1,282账单全公开",
+          "title": "12天回国全账单$1,282！淳杨线环湖＋40分钟直通浦东机场",
           "kind": "long",
           "url": "https://youtu.be/yqjisO2B9y0",
           "thumb": "https://i.ytimg.com/vi/yqjisO2B9y0/maxresdefault.jpg",
@@ -6284,7 +6284,7 @@
         },
         {
           "id": "aEtkhHXoDpo",
-          "title": "【第3集】杭黄最美高铁直奔千岛湖：$31/晚洲际假日酒店含双早、重访淳安母校、滚烫砂锅鱼头汤与千岛全景｜4K",
+          "title": "千岛湖$31/晚洲际假日含双早！杭黄高铁与滚烫砂锅鱼头汤",
           "kind": "long",
           "url": "https://youtu.be/aEtkhHXoDpo",
           "thumb": "https://i.ytimg.com/vi/aEtkhHXoDpo/maxresdefault.jpg",
@@ -6293,12 +6293,12 @@
           "duration": "14:18",
           "badge": "4K Release",
           "shorts": [],
-          "views": 58,
+          "views": 69,
           "likes": 0
         },
         {
           "id": "YxtywnOvJ4k",
-          "title": "【第1集】芝加哥飞中国12天4K全纪录：跨越太平洋→香港添好运→西九龙一地两检G902高铁直奔杭州｜真人讲述",
+          "title": "芝加哥飞中国！香港添好运＋西九龙G902高铁直奔杭州｜4K",
           "kind": "long",
           "url": "https://youtu.be/YxtywnOvJ4k",
           "thumb": "https://i.ytimg.com/vi/YxtywnOvJ4k/maxresdefault.jpg",
@@ -6307,12 +6307,12 @@
           "duration": "14:11",
           "badge": "4K Release",
           "shorts": [],
-          "views": 179,
+          "views": 216,
           "likes": 0
         },
         {
           "id": "6yzGhvY8Wug",
-          "title": "【第2集】冬日杭州4K慢游：$50桔子水晶自助早餐、电梯送外卖机器人、重访杭州老街社区与水墨华家池｜芝加哥飞中国",
+          "title": "冬日杭州4K慢游：$50桔子水晶早餐、送餐机器人与华家池",
           "kind": "long",
           "url": "https://youtu.be/6yzGhvY8Wug",
           "thumb": "https://i.ytimg.com/vi/6yzGhvY8Wug/maxresdefault.jpg",
@@ -6321,7 +6321,7 @@
           "duration": "12:49",
           "badge": "4K Release",
           "shorts": [],
-          "views": 19,
+          "views": 21,
           "likes": 0
         }
       ]
@@ -6895,7 +6895,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/2dW2IHreS_c",
           "thumb": "https://i.ytimg.com/vi/2dW2IHreS_c/hqdefault.jpg",
-          "views": 5,
+          "views": 6,
           "likes": 0
         }
       ],
@@ -6985,7 +6985,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/3kIr8MOAHSo",
           "thumb": "https://i.ytimg.com/vi/3kIr8MOAHSo/hqdefault.jpg",
-          "views": 520,
+          "views": 522,
           "likes": 2
         }
       ],
@@ -7061,7 +7061,7 @@
     },
     {
       "id": "Knqj32QMW2c",
-      "title": "🇺🇸美国22州4K公路旅行(1)｜尼亚加拉双彩虹奇观！航拍佛蒙特绿山、狗狗山教堂与北卡夏夜",
+      "title": "尼亚加拉双彩虹奇观！航拍佛蒙特绿山与狗狗山教堂｜美国4K",
       "kind": "long",
       "url": "https://youtu.be/Knqj32QMW2c",
       "thumb": "https://i.ytimg.com/vi/Knqj32QMW2c/maxresdefault.jpg",
@@ -7070,7 +7070,7 @@
       "duration": "13:43",
       "badge": "4K Release",
       "shorts": [],
-      "views": 12,
+      "views": 14,
       "likes": 0,
       "channel_slug": "star_isle_travel",
       "channel_handle": "@StarIsleTravel4K",
@@ -7096,7 +7096,7 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
           "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-          "views": 739,
+          "views": 742,
           "likes": 16
         }
       ],
@@ -7186,7 +7186,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/cFUb_arLuvY",
           "thumb": "https://i.ytimg.com/vi/cFUb_arLuvY/hqdefault.jpg",
-          "views": 282,
+          "views": 290,
           "likes": 6
         }
       ],
@@ -7216,7 +7216,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/xLiXteBlOKg",
           "thumb": "https://i.ytimg.com/vi/xLiXteBlOKg/hqdefault.jpg",
-          "views": 140,
+          "views": 142,
           "likes": 3
         }
       ],
@@ -7232,7 +7232,7 @@
     },
     {
       "id": "yqjisO2B9y0",
-      "title": "【第4集大结局】淳杨线最美环湖公路→烟雨汾口→上海市域机场线40分钟直通浦东→温哥华69分钟转机｜12天$1,282账单全公开",
+      "title": "12天回国全账单$1,282！淳杨线环湖＋40分钟直通浦东机场",
       "kind": "long",
       "url": "https://youtu.be/yqjisO2B9y0",
       "thumb": "https://i.ytimg.com/vi/yqjisO2B9y0/maxresdefault.jpg",
@@ -7497,7 +7497,7 @@
           "likes": 2
         }
       ],
-      "views": 28,
+      "views": 30,
       "likes": 0,
       "channel_slug": "cyber_orbit",
       "channel_handle": "@CyberAndOrbit",
@@ -8202,11 +8202,39 @@
   ],
   "featured_shorts": [
     {
+      "id": "xHiQX2KOnLM",
+      "label": "冬日杭州$50酒店早餐＋电梯送餐机器人！独享水墨华家池 #shorts",
+      "url": "https://youtube.com/shorts/xHiQX2KOnLM",
+      "thumb": "https://i.ytimg.com/vi/xHiQX2KOnLM/hqdefault.jpg",
+      "parent_title": "冬日杭州$50酒店早餐＋电梯送餐机器人！独享水墨华家池 #shorts",
+      "date": "2026-12-25",
+      "channel_handle": "@StarIsleTravel4K",
+      "channel_name": "星屿行记 4K · Star Isle Travel 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleTravel4K",
+      "channel_accent": "#0ea5e9",
+      "universe": "travel",
+      "language": "ZH"
+    },
+    {
+      "id": "L-FnMWNpJ7s",
+      "label": "芝加哥向西！密苏里河金黄日落到2724米大角山峡谷 #shorts",
+      "url": "https://youtube.com/shorts/L-FnMWNpJ7s",
+      "thumb": "https://i.ytimg.com/vi/L-FnMWNpJ7s/hqdefault.jpg",
+      "parent_title": "芝加哥向西！密苏里河金黄日落到2724米大角山峡谷 #shorts",
+      "date": "2026-12-25",
+      "channel_handle": "@StarIsleTravel4K",
+      "channel_name": "星屿行记 4K · Star Isle Travel 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleTravel4K",
+      "channel_accent": "#0ea5e9",
+      "universe": "travel",
+      "language": "ZH"
+    },
+    {
       "id": "2dW2IHreS_c",
       "label": "4K Short",
       "url": "https://youtube.com/shorts/2dW2IHreS_c",
       "thumb": "https://i.ytimg.com/vi/2dW2IHreS_c/hqdefault.jpg",
-      "views": 5,
+      "views": 6,
       "likes": 0,
       "parent_title": "Local Whisper + Pyannote: Private Meeting AI Stack TCO?",
       "date": "2026-12-24",
@@ -8254,7 +8282,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/3kIr8MOAHSo",
       "thumb": "https://i.ytimg.com/vi/3kIr8MOAHSo/hqdefault.jpg",
-      "views": 520,
+      "views": 522,
       "likes": 2,
       "parent_title": "雨夜維港重逢｜90年代港風粵語男女深情對唱《星海長情》蘇晚×陸辰",
       "date": "2026-12-24",
@@ -8332,7 +8360,7 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
       "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-      "views": 739,
+      "views": 742,
       "likes": 16,
       "parent_title": "SpaceX Starship Caught Both Stages: Why SPCX Dropped?",
       "date": "2026-12-23",
@@ -8380,7 +8408,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/cFUb_arLuvY",
       "thumb": "https://i.ytimg.com/vi/cFUb_arLuvY/hqdefault.jpg",
-      "views": 282,
+      "views": 290,
       "likes": 6,
       "parent_title": "戲腔一開頭皮發麻🔥 深夜雨中紅袖泣血斷腸｜《鳳笙歌》青鸞",
       "date": "2026-12-23",
@@ -8396,7 +8424,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/xLiXteBlOKg",
       "thumb": "https://i.ytimg.com/vi/xLiXteBlOKg/hqdefault.jpg",
-      "views": 140,
+      "views": 142,
       "likes": 3,
       "parent_title": "全美航空1549號雙引擎熄火？哈德遜河迫降208秒黑匣還原",
       "date": "2026-12-23",
@@ -8409,10 +8437,10 @@
     },
     {
       "id": "fM4jrRAUv_g",
-      "label": "芝加哥飞中国12天全纪录！$31/晚假日酒店含双早+千岛湖鱼头汤+上海市域机场线，真",
+      "label": "$31/晚住洲际！芝加哥飞中国12天$1,282真实花费 #shorts",
       "url": "https://youtube.com/shorts/fM4jrRAUv_g",
       "thumb": "https://i.ytimg.com/vi/fM4jrRAUv_g/hqdefault.jpg",
-      "parent_title": "芝加哥飞中国12天全纪录！$31/晚假日酒店含双早+千岛湖鱼头汤+上海市域机场线，真实花费全公开 #中国旅行 #千岛湖 #4K #Shorts",
+      "parent_title": "$31/晚住洲际！芝加哥飞中国12天$1,282真实花费 #shorts",
       "date": "2026-12-23",
       "channel_handle": "@StarIsleTravel4K",
       "channel_name": "星屿行记 4K · Star Isle Travel 4K",
@@ -8451,38 +8479,6 @@
       "channel_url": "https://www.youtube.com/@BizAutopsy4K",
       "channel_accent": "#f97316",
       "universe": "finance",
-      "language": "ZH"
-    },
-    {
-      "id": "8tZezowZGUk",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/8tZezowZGUk",
-      "thumb": "https://i.ytimg.com/vi/8tZezowZGUk/hqdefault.jpg",
-      "views": 2,
-      "likes": 0,
-      "parent_title": "Normal BMI, High Visceral Fat: Hidden Risk Beyond the Scale?",
-      "date": "2026-12-22",
-      "channel_handle": "@ClearSpanLongevity",
-      "channel_name": "ClearSpan Longevity",
-      "channel_url": "https://www.youtube.com/@ClearSpanLongevity",
-      "channel_accent": "#14b8a6",
-      "universe": "science",
-      "language": "EN"
-    },
-    {
-      "id": "YXA76KXyXzE",
-      "label": "Chorus Short",
-      "url": "https://youtube.com/shorts/YXA76KXyXzE",
-      "thumb": "https://i.ytimg.com/vi/YXA76KXyXzE/hqdefault.jpg",
-      "views": 412,
-      "likes": 3,
-      "parent_title": "前奏一響夢回雨夜旺角🌧️ 霓虹街角心碎告別｜《旺角霓虹》蘇晚",
-      "date": "2026-12-22",
-      "channel_handle": "@StarIsleMusic4K",
-      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
-      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
-      "channel_accent": "#f59e0b",
-      "universe": "music",
       "language": "ZH"
     }
   ]
