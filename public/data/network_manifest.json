@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T18:35:49Z",
+  "generated_at": "2026-12-25T18:38:31Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -20,9 +20,9 @@
   "stats": {
     "active_channels": 17,
     "long_videos": 310,
-    "shorts": 365,
+    "shorts": 366,
     "mega_movies_and_mixes": 22,
-    "total_public_releases": 675,
+    "total_public_releases": 676,
     "universes": 6,
     "languages": [
       "English",
@@ -4451,7 +4451,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/ELNf5kvTNyc",
             "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-            "views": 247,
+            "views": 251,
             "likes": 1
           }
         ],
@@ -4475,7 +4475,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/ELNf5kvTNyc",
               "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-              "views": 247,
+              "views": 251,
               "likes": 1
             }
           ],
@@ -4498,7 +4498,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/3kIr8MOAHSo",
               "thumb": "https://i.ytimg.com/vi/3kIr8MOAHSo/hqdefault.jpg",
-              "views": 762,
+              "views": 750,
               "likes": 5
             }
           ],
@@ -4567,7 +4567,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/6FaQmKNoQaM",
               "thumb": "https://i.ytimg.com/vi/6FaQmKNoQaM/hqdefault.jpg",
-              "views": 445,
+              "views": 444,
               "likes": 4
             }
           ],
@@ -4682,7 +4682,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/O0kO9Q-DU-s",
               "thumb": "https://i.ytimg.com/vi/O0kO9Q-DU-s/hqdefault.jpg",
-              "views": 214,
+              "views": 213,
               "likes": 1
             }
           ],
@@ -6314,10 +6314,10 @@
         "1-Hr Mixes"
       ],
       "long_count": 1,
-      "shorts_count": 0,
+      "shorts_count": 1,
       "mega_count": 0,
-      "total_releases": 1,
-      "channel_views": 0,
+      "total_releases": 2,
+      "channel_views": 1,
       "subscribers": 0,
       "hero_video": {
         "id": "X8a0KXT2RFU",
@@ -6328,9 +6328,18 @@
         "thumb_fallback": "https://i.ytimg.com/vi/X8a0KXT2RFU/hqdefault.jpg",
         "date": "2026-12-25",
         "duration": "3:25",
-        "badge": "4K Release",
-        "shorts": [],
-        "views": 0,
+        "badge": "Elena Vance",
+        "shorts": [
+          {
+            "id": "5PfViVEby4E",
+            "label": "Chorus Short",
+            "url": "https://youtube.com/shorts/5PfViVEby4E",
+            "thumb": "https://i.ytimg.com/vi/5PfViVEby4E/hqdefault.jpg",
+            "views": 0,
+            "likes": 0
+          }
+        ],
+        "views": 1,
         "likes": 0
       },
       "videos": [
@@ -6343,9 +6352,18 @@
           "thumb_fallback": "https://i.ytimg.com/vi/X8a0KXT2RFU/hqdefault.jpg",
           "date": "2026-12-25",
           "duration": "3:25",
-          "badge": "4K Release",
-          "shorts": [],
-          "views": 0,
+          "badge": "Elena Vance",
+          "shorts": [
+            {
+              "id": "5PfViVEby4E",
+              "label": "Chorus Short",
+              "url": "https://youtube.com/shorts/5PfViVEby4E",
+              "thumb": "https://i.ytimg.com/vi/5PfViVEby4E/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 1,
           "likes": 0
         }
       ]
@@ -6480,7 +6498,7 @@
           "duration": "12:49",
           "badge": "4K Release",
           "shorts": [],
-          "views": 36,
+          "views": 38,
           "likes": 0
         }
       ]
@@ -7093,7 +7111,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/ELNf5kvTNyc",
           "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-          "views": 247,
+          "views": 251,
           "likes": 1
         }
       ],
@@ -7146,9 +7164,18 @@
       "thumb_fallback": "https://i.ytimg.com/vi/X8a0KXT2RFU/hqdefault.jpg",
       "date": "2026-12-25",
       "duration": "3:25",
-      "badge": "4K Release",
-      "shorts": [],
-      "views": 0,
+      "badge": "Elena Vance",
+      "shorts": [
+        {
+          "id": "5PfViVEby4E",
+          "label": "Chorus Short",
+          "url": "https://youtube.com/shorts/5PfViVEby4E",
+          "thumb": "https://i.ytimg.com/vi/5PfViVEby4E/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 1,
       "likes": 0,
       "channel_slug": "velvet_rain_music_4k",
       "channel_handle": "@VelvetRainMusic4K",
@@ -7315,7 +7342,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/3kIr8MOAHSo",
           "thumb": "https://i.ytimg.com/vi/3kIr8MOAHSo/hqdefault.jpg",
-          "views": 762,
+          "views": 750,
           "likes": 5
         }
       ],
@@ -7779,7 +7806,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/O0kO9Q-DU-s",
           "thumb": "https://i.ytimg.com/vi/O0kO9Q-DU-s/hqdefault.jpg",
-          "views": 214,
+          "views": 213,
           "likes": 1
         }
       ],
@@ -8388,7 +8415,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/ELNf5kvTNyc",
       "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-      "views": 247,
+      "views": 251,
       "likes": 1,
       "parent_title": "雨打維港霓虹淚光裡憶舊人｜90年代港風粵語《維港秋雨》蘇晚",
       "date": "2026-12-25",
@@ -8414,6 +8441,22 @@
       "channel_accent": "#06b6d4",
       "universe": "science",
       "language": "ZH"
+    },
+    {
+      "id": "5PfViVEby4E",
+      "label": "Chorus Short",
+      "url": "https://youtube.com/shorts/5PfViVEby4E",
+      "thumb": "https://i.ytimg.com/vi/5PfViVEby4E/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "When 2 AM Rain Turns Into 90s R&B | Slow Burn at 2 AM",
+      "date": "2026-12-25",
+      "channel_handle": "@VelvetRainMusic4K",
+      "channel_name": "Velvet Rain Music 4K",
+      "channel_url": "https://www.youtube.com/@VelvetRainMusic4K",
+      "channel_accent": "#ec4899",
+      "universe": "music",
+      "language": "EN"
     },
     {
       "id": "zGD9LUZcYGE",
@@ -8524,7 +8567,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/3kIr8MOAHSo",
       "thumb": "https://i.ytimg.com/vi/3kIr8MOAHSo/hqdefault.jpg",
-      "views": 762,
+      "views": 750,
       "likes": 5,
       "parent_title": "雨夜維港重逢｜90年代港風粵語男女深情對唱《星海長情》蘇晚×陸辰",
       "date": "2026-12-24",
@@ -8597,22 +8640,6 @@
       "channel_url": "https://www.youtube.com/@CyberAndOrbit",
       "channel_accent": "#38bdf8",
       "universe": "tech",
-      "language": "EN"
-    },
-    {
-      "id": "AfeeDIgk05I",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/AfeeDIgk05I",
-      "thumb": "https://i.ytimg.com/vi/AfeeDIgk05I/hqdefault.jpg",
-      "views": 0,
-      "likes": 0,
-      "parent_title": "Why Otis Sells Elevators Cheap to Lock In 90.8% of Profit?",
-      "date": "2026-12-23",
-      "channel_handle": "@MarginAutopsy4K",
-      "channel_name": "Margin Autopsy",
-      "channel_url": "https://www.youtube.com/@MarginAutopsy4K",
-      "channel_accent": "#ef4444",
-      "universe": "finance",
       "language": "EN"
     }
   ]
