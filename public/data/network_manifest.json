@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T23:27:07Z",
+  "generated_at": "2026-12-25T00:27:07Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -18,10 +18,10 @@
   },
   "stats": {
     "active_channels": 16,
-    "long_videos": 303,
+    "long_videos": 304,
     "shorts": 356,
     "mega_movies_and_mixes": 22,
-    "total_public_releases": 659,
+    "total_public_releases": 660,
     "universes": 6,
     "languages": [
       "English",
@@ -155,7 +155,7 @@
             "likes": 2
           }
         ],
-        "views": 14,
+        "views": 15,
         "likes": 0
       },
       "videos": [
@@ -195,7 +195,7 @@
               "likes": 2
             }
           ],
-          "views": 14,
+          "views": 15,
           "likes": 0
         },
         {
@@ -1253,7 +1253,7 @@
               "likes": 2
             }
           ],
-          "views": 30,
+          "views": 28,
           "likes": 0
         },
         {
@@ -1276,7 +1276,7 @@
               "likes": 0
             }
           ],
-          "views": 791,
+          "views": 790,
           "likes": 2
         },
         {
@@ -4380,7 +4380,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/3kIr8MOAHSo",
             "thumb": "https://i.ytimg.com/vi/3kIr8MOAHSo/hqdefault.jpg",
-            "views": 437,
+            "views": 520,
             "likes": 2
           }
         ],
@@ -4404,7 +4404,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/3kIr8MOAHSo",
               "thumb": "https://i.ytimg.com/vi/3kIr8MOAHSo/hqdefault.jpg",
-              "views": 437,
+              "views": 520,
               "likes": 2
             }
           ],
@@ -4427,7 +4427,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/cFUb_arLuvY",
               "thumb": "https://i.ytimg.com/vi/cFUb_arLuvY/hqdefault.jpg",
-              "views": 279,
+              "views": 282,
               "likes": 6
             }
           ],
@@ -6219,27 +6219,41 @@
         "黃石公園",
         "實景衛星地圖"
       ],
-      "long_count": 5,
+      "long_count": 6,
       "shorts_count": 2,
       "mega_count": 0,
-      "total_releases": 7,
+      "total_releases": 8,
       "channel_views": 397,
-      "subscribers": 2,
+      "subscribers": 3,
       "hero_video": {
-        "id": "Knqj32QMW2c",
-        "title": "🇺🇸美国22州4K公路旅行(1)｜尼亚加拉双彩虹奇观！航拍佛蒙特绿山、狗狗山教堂与北卡夏夜",
+        "id": "V-JyZIxz8po",
+        "title": "芝加哥西行！密苏里河金黄日落与2724米大角山峡谷｜4K",
         "kind": "long",
-        "url": "https://youtu.be/Knqj32QMW2c",
-        "thumb": "https://i.ytimg.com/vi/Knqj32QMW2c/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/Knqj32QMW2c/hqdefault.jpg",
-        "date": "2026-12-24",
-        "duration": "13:43",
+        "url": "https://youtu.be/V-JyZIxz8po",
+        "thumb": "https://i.ytimg.com/vi/V-JyZIxz8po/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/V-JyZIxz8po/hqdefault.jpg",
+        "date": "2026-12-25",
+        "duration": "13:01",
         "badge": "4K Release",
         "shorts": [],
-        "views": 10,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "V-JyZIxz8po",
+          "title": "芝加哥西行！密苏里河金黄日落与2724米大角山峡谷｜4K",
+          "kind": "long",
+          "url": "https://youtu.be/V-JyZIxz8po",
+          "thumb": "https://i.ytimg.com/vi/V-JyZIxz8po/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/V-JyZIxz8po/hqdefault.jpg",
+          "date": "2026-12-25",
+          "duration": "13:01",
+          "badge": "4K Release",
+          "shorts": [],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "Knqj32QMW2c",
           "title": "🇺🇸美国22州4K公路旅行(1)｜尼亚加拉双彩虹奇观！航拍佛蒙特绿山、狗狗山教堂与北卡夏夜",
@@ -6251,7 +6265,7 @@
           "duration": "13:43",
           "badge": "4K Release",
           "shorts": [],
-          "views": 10,
+          "views": 12,
           "likes": 0
         },
         {
@@ -6815,6 +6829,27 @@
   ],
   "featured_videos": [
     {
+      "id": "V-JyZIxz8po",
+      "title": "芝加哥西行！密苏里河金黄日落与2724米大角山峡谷｜4K",
+      "kind": "long",
+      "url": "https://youtu.be/V-JyZIxz8po",
+      "thumb": "https://i.ytimg.com/vi/V-JyZIxz8po/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/V-JyZIxz8po/hqdefault.jpg",
+      "date": "2026-12-25",
+      "duration": "13:01",
+      "badge": "4K Release",
+      "shorts": [],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "star_isle_travel",
+      "channel_handle": "@StarIsleTravel4K",
+      "channel_name": "星屿行记 4K · Star Isle Travel 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleTravel4K",
+      "channel_accent": "#0ea5e9",
+      "universe": "travel",
+      "language": "ZH"
+    },
+    {
       "id": "h3YqLWiWgHE",
       "title": "2 Hours of Cosmos & Ancient History for Deep Sleep (Vol. 1)",
       "kind": "mega",
@@ -6950,7 +6985,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/3kIr8MOAHSo",
           "thumb": "https://i.ytimg.com/vi/3kIr8MOAHSo/hqdefault.jpg",
-          "views": 437,
+          "views": 520,
           "likes": 2
         }
       ],
@@ -7035,7 +7070,7 @@
       "duration": "13:43",
       "badge": "4K Release",
       "shorts": [],
-      "views": 10,
+      "views": 12,
       "likes": 0,
       "channel_slug": "star_isle_travel",
       "channel_handle": "@StarIsleTravel4K",
@@ -7151,7 +7186,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/cFUb_arLuvY",
           "thumb": "https://i.ytimg.com/vi/cFUb_arLuvY/hqdefault.jpg",
-          "views": 279,
+          "views": 282,
           "likes": 6
         }
       ],
@@ -7207,27 +7242,6 @@
       "badge": "4K Release",
       "shorts": [],
       "views": 55,
-      "likes": 0,
-      "channel_slug": "star_isle_travel",
-      "channel_handle": "@StarIsleTravel4K",
-      "channel_name": "星屿行记 4K · Star Isle Travel 4K",
-      "channel_url": "https://www.youtube.com/@StarIsleTravel4K",
-      "channel_accent": "#0ea5e9",
-      "universe": "travel",
-      "language": "ZH"
-    },
-    {
-      "id": "aEtkhHXoDpo",
-      "title": "【第3集】杭黄最美高铁直奔千岛湖：$31/晚洲际假日酒店含双早、重访淳安母校、滚烫砂锅鱼头汤与千岛全景｜4K",
-      "kind": "long",
-      "url": "https://youtu.be/aEtkhHXoDpo",
-      "thumb": "https://i.ytimg.com/vi/aEtkhHXoDpo/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/aEtkhHXoDpo/hqdefault.jpg",
-      "date": "2026-12-23",
-      "duration": "14:18",
-      "badge": "4K Release",
-      "shorts": [],
-      "views": 58,
       "likes": 0,
       "channel_slug": "star_isle_travel",
       "channel_handle": "@StarIsleTravel4K",
@@ -7453,7 +7467,7 @@
           "likes": 2
         }
       ],
-      "views": 14,
+      "views": 15,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -7483,7 +7497,7 @@
           "likes": 2
         }
       ],
-      "views": 30,
+      "views": 28,
       "likes": 0,
       "channel_slug": "cyber_orbit",
       "channel_handle": "@CyberAndOrbit",
@@ -8240,7 +8254,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/3kIr8MOAHSo",
       "thumb": "https://i.ytimg.com/vi/3kIr8MOAHSo/hqdefault.jpg",
-      "views": 437,
+      "views": 520,
       "likes": 2,
       "parent_title": "雨夜維港重逢｜90年代港風粵語男女深情對唱《星海長情》蘇晚×陸辰",
       "date": "2026-12-24",
@@ -8366,7 +8380,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/cFUb_arLuvY",
       "thumb": "https://i.ytimg.com/vi/cFUb_arLuvY/hqdefault.jpg",
-      "views": 279,
+      "views": 282,
       "likes": 6,
       "parent_title": "戲腔一開頭皮發麻🔥 深夜雨中紅袖泣血斷腸｜《鳳笙歌》青鸞",
       "date": "2026-12-23",
