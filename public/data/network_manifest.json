@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T04:18:26Z",
+  "generated_at": "2026-12-25T04:48:26Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -28,7 +28,7 @@
       "中文",
       "粵語"
     ],
-    "guardrail_tests_count": 98
+    "guardrail_tests_count": 99
   },
   "universes": [
     {
@@ -418,7 +418,7 @@
       "shorts_count": 51,
       "mega_count": 3,
       "total_releases": 70,
-      "channel_views": 7039,
+      "channel_views": 7053,
       "subscribers": 8,
       "hero_video": {
         "id": "bhbPunwcBvg",
@@ -456,7 +456,7 @@
             "likes": 1
           }
         ],
-        "views": 7,
+        "views": 9,
         "likes": 0
       },
       "videos": [
@@ -496,7 +496,7 @@
               "likes": 1
             }
           ],
-          "views": 7,
+          "views": 9,
           "likes": 0
         },
         {
@@ -1664,7 +1664,7 @@
               "likes": 0
             }
           ],
-          "views": 124,
+          "views": 125,
           "likes": 0
         },
         {
@@ -2354,7 +2354,7 @@
       "shorts_count": 15,
       "mega_count": 0,
       "total_releases": 30,
-      "channel_views": 339,
+      "channel_views": 338,
       "subscribers": 3,
       "hero_video": {
         "id": "wIQML8snK8M",
@@ -2918,7 +2918,7 @@
               "likes": 0
             }
           ],
-          "views": 45,
+          "views": 47,
           "likes": 0
         },
         {
@@ -3447,7 +3447,7 @@
       "shorts_count": 14,
       "mega_count": 0,
       "total_releases": 28,
-      "channel_views": 1570,
+      "channel_views": 1567,
       "subscribers": 4,
       "hero_video": {
         "id": "rA4rH8VLGbQ",
@@ -4057,7 +4057,7 @@
               "likes": 0
             }
           ],
-          "views": 3,
+          "views": 4,
           "likes": 0
         },
         {
@@ -4428,7 +4428,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/cFUb_arLuvY",
               "thumb": "https://i.ytimg.com/vi/cFUb_arLuvY/hqdefault.jpg",
-              "views": 290,
+              "views": 300,
               "likes": 6
             }
           ],
@@ -5002,7 +5002,7 @@
       "shorts_count": 14,
       "mega_count": 0,
       "total_releases": 28,
-      "channel_views": 4303,
+      "channel_views": 4301,
       "subscribers": 5,
       "hero_video": {
         "id": "D2DaErxPdB0",
@@ -5400,7 +5400,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/xLiXteBlOKg",
             "thumb": "https://i.ytimg.com/vi/xLiXteBlOKg/hqdefault.jpg",
-            "views": 142,
+            "views": 144,
             "likes": 3
           }
         ],
@@ -5424,7 +5424,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/xLiXteBlOKg",
               "thumb": "https://i.ytimg.com/vi/xLiXteBlOKg/hqdefault.jpg",
-              "views": 142,
+              "views": 144,
               "likes": 3
             }
           ],
@@ -6224,7 +6224,7 @@
       "shorts_count": 6,
       "mega_count": 0,
       "total_releases": 12,
-      "channel_views": 580,
+      "channel_views": 397,
       "subscribers": 3,
       "hero_video": {
         "id": "V-JyZIxz8po",
@@ -6280,7 +6280,7 @@
           "duration": "14:18",
           "badge": "4K Release",
           "shorts": [],
-          "views": 56,
+          "views": 55,
           "likes": 0
         },
         {
@@ -6308,7 +6308,7 @@
           "duration": "14:11",
           "badge": "4K Release",
           "shorts": [],
-          "views": 216,
+          "views": 251,
           "likes": 0
         },
         {
@@ -6429,7 +6429,7 @@
       "cadence_en": "Twice Weekly · Mon+Tue AM & Thu/Fri · 2× 30+ Min 4K Standalone Movies + 3 Shorts Each",
       "cadence_zh": "每週雙更 · 週一/二早 & 週四/五 10:15 CT · 2 部 30+ 分鐘 4K 獨立修仙大電影",
       "total_releases": 70,
-      "channel_views": 7039,
+      "channel_views": 7053,
       "subscribers": 8,
       "top_video": {
         "id": "O-YQvmVYpFs",
@@ -6487,7 +6487,7 @@
       "cadence_en": "Tue / Fri · 07:05 CT (21:05 CST / 20:05 CDT HKT)",
       "cadence_zh": "每週二 / 五 · 21:05/20:05 HKT (07:05 CT)",
       "total_releases": 28,
-      "channel_views": 4303,
+      "channel_views": 4301,
       "subscribers": 5,
       "top_video": {
         "id": "NTryfNxmB6A",
@@ -7187,7 +7187,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/cFUb_arLuvY",
           "thumb": "https://i.ytimg.com/vi/cFUb_arLuvY/hqdefault.jpg",
-          "views": 290,
+          "views": 300,
           "likes": 6
         }
       ],
@@ -7217,7 +7217,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/xLiXteBlOKg",
           "thumb": "https://i.ytimg.com/vi/xLiXteBlOKg/hqdefault.jpg",
-          "views": 142,
+          "views": 144,
           "likes": 3
         }
       ],
@@ -7242,7 +7242,7 @@
       "duration": "14:18",
       "badge": "4K Release",
       "shorts": [],
-      "views": 56,
+      "views": 55,
       "likes": 0,
       "channel_slug": "star_isle_travel",
       "channel_handle": "@StarIsleTravel4K",
@@ -8423,7 +8423,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/cFUb_arLuvY",
       "thumb": "https://i.ytimg.com/vi/cFUb_arLuvY/hqdefault.jpg",
-      "views": 290,
+      "views": 300,
       "likes": 6,
       "parent_title": "戲腔一開頭皮發麻🔥 深夜雨中紅袖泣血斷腸｜《鳳笙歌》青鸞",
       "date": "2026-12-23",
@@ -8439,7 +8439,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/xLiXteBlOKg",
       "thumb": "https://i.ytimg.com/vi/xLiXteBlOKg/hqdefault.jpg",
-      "views": 142,
+      "views": 144,
       "likes": 3,
       "parent_title": "全美航空1549號雙引擎熄火？哈德遜河迫降208秒黑匣還原",
       "date": "2026-12-23",
