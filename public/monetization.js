@@ -357,7 +357,7 @@
   }
 
   function defaultButtonLabel(entryPoint, isZh) {
-    if (entryPoint === "hero") return isZh ? "免費訂閱 →" : "Join Free →";
+    if (entryPoint === "hero" || entryPoint === "channel") return isZh ? "免費訂閱 →" : "Join Free →";
     if (entryPoint === "sponsors") return isZh ? "免費訂閱週日簡報 →" : "Join Free Dispatch →";
     return isZh ? "免費訂閱週日 4K 簡報 →" : "Get Sunday 4K Dispatch →";
   }
@@ -660,8 +660,10 @@
             a.textContent = (p.channel && !pageChannelHandle ? p.channel + " · " : "") + p.label + " ↗";
             pgrid.appendChild(a);
           });
-          if (ftc) ftc.textContent = mon.ftc_disclosure_en || "";
-          wrap.hidden = false;
+          if (pgrid.childNodes.length > 0) {
+            if (ftc) ftc.textContent = mon.ftc_disclosure_en || "";
+            wrap.hidden = false;
+          }
         }
       })
       .catch(function () {});
