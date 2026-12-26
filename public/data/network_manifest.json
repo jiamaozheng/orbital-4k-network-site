@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T01:27:26Z",
+  "generated_at": "2026-12-26T01:31:44Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -20,9 +20,9 @@
   "stats": {
     "active_channels": 17,
     "long_videos": 313,
-    "shorts": 368,
+    "shorts": 369,
     "mega_movies_and_mixes": 22,
-    "total_public_releases": 681,
+    "total_public_releases": 682,
     "universes": 6,
     "languages": [
       "English",
@@ -3892,7 +3892,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/EsIWX3B4LuM",
             "thumb": "https://i.ytimg.com/vi/EsIWX3B4LuM/hqdefault.jpg",
-            "views": 5,
+            "views": 6,
             "likes": 1
           }
         ],
@@ -3916,7 +3916,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/EsIWX3B4LuM",
               "thumb": "https://i.ytimg.com/vi/EsIWX3B4LuM/hqdefault.jpg",
-              "views": 5,
+              "views": 6,
               "likes": 1
             }
           ],
@@ -4451,7 +4451,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/ELNf5kvTNyc",
             "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-            "views": 816,
+            "views": 827,
             "likes": 3
           }
         ],
@@ -4475,7 +4475,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/ELNf5kvTNyc",
               "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-              "views": 816,
+              "views": 827,
               "likes": 3
             }
           ],
@@ -6070,9 +6070,9 @@
         "Astronomy"
       ],
       "long_count": 9,
-      "shorts_count": 8,
+      "shorts_count": 9,
       "mega_count": 1,
-      "total_releases": 17,
+      "total_releases": 18,
       "channel_views": 15,
       "subscribers": 0,
       "hero_video": {
@@ -6085,7 +6085,16 @@
         "date": "2026-12-26",
         "duration": "44:48",
         "badge": "4K Deep Dive",
-        "shorts": [],
+        "shorts": [
+          {
+            "id": "9TXWuUB3IsE",
+            "label": "4K Short",
+            "url": "https://youtube.com/shorts/9TXWuUB3IsE",
+            "thumb": "https://i.ytimg.com/vi/9TXWuUB3IsE/hqdefault.jpg",
+            "views": 0,
+            "likes": 0
+          }
+        ],
         "views": 0,
         "likes": 0
       },
@@ -6100,7 +6109,16 @@
           "date": "2026-12-26",
           "duration": "44:48",
           "badge": "4K Deep Dive",
-          "shorts": [],
+          "shorts": [
+            {
+              "id": "9TXWuUB3IsE",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/9TXWuUB3IsE",
+              "thumb": "https://i.ytimg.com/vi/9TXWuUB3IsE/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
           "views": 0,
           "likes": 0
         },
@@ -6324,7 +6342,7 @@
       "shorts_count": 1,
       "mega_count": 0,
       "total_releases": 2,
-      "channel_views": 71,
+      "channel_views": 69,
       "subscribers": 0,
       "hero_video": {
         "id": "X8a0KXT2RFU",
@@ -6346,7 +6364,7 @@
             "likes": 1
           }
         ],
-        "views": 8,
+        "views": 6,
         "likes": 0
       },
       "videos": [
@@ -6370,7 +6388,7 @@
               "likes": 1
             }
           ],
-          "views": 8,
+          "views": 6,
           "likes": 0
         }
       ]
@@ -6463,7 +6481,7 @@
           "duration": "13:01",
           "badge": "4K Release",
           "shorts": [],
-          "views": 31,
+          "views": 30,
           "likes": 0
         },
         {
@@ -7050,7 +7068,16 @@
       "date": "2026-12-26",
       "duration": "44:48",
       "badge": "4K Deep Dive",
-      "shorts": [],
+      "shorts": [
+        {
+          "id": "9TXWuUB3IsE",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/9TXWuUB3IsE",
+          "thumb": "https://i.ytimg.com/vi/9TXWuUB3IsE/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
       "views": 0,
       "likes": 0,
       "channel_slug": "quiet_cosmos",
@@ -7209,7 +7236,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/ELNf5kvTNyc",
           "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-          "views": 816,
+          "views": 827,
           "likes": 3
         }
       ],
@@ -7273,7 +7300,7 @@
           "likes": 1
         }
       ],
-      "views": 8,
+      "views": 6,
       "likes": 0,
       "channel_slug": "velvet_rain_music_4k",
       "channel_handle": "@VelvetRainMusic4K",
@@ -7294,7 +7321,7 @@
       "duration": "13:01",
       "badge": "4K Release",
       "shorts": [],
-      "views": 31,
+      "views": 30,
       "likes": 0,
       "channel_slug": "star_isle_travel",
       "channel_handle": "@StarIsleTravel4K",
@@ -7410,7 +7437,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/EsIWX3B4LuM",
           "thumb": "https://i.ytimg.com/vi/EsIWX3B4LuM/hqdefault.jpg",
-          "views": 5,
+          "views": 6,
           "likes": 1
         }
       ],
@@ -8389,6 +8416,22 @@
   ],
   "featured_shorts": [
     {
+      "id": "9TXWuUB3IsE",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/9TXWuUB3IsE",
+      "thumb": "https://i.ytimg.com/vi/9TXWuUB3IsE/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "Beneath 4 Km of Ocean: The Abyssal Ocean Floor for Sleep",
+      "date": "2026-12-26",
+      "channel_handle": "@QuietCosmos4K",
+      "channel_name": "Quiet Cosmos 4K",
+      "channel_url": "https://www.youtube.com/@QuietCosmos4K",
+      "channel_accent": "#6366f1",
+      "universe": "science",
+      "language": "EN"
+    },
+    {
       "id": "Pr0k_9ILGKM",
       "label": "比尼亚加拉高近一倍！94米黄石大峡谷瀑布与野牛群 #shorts",
       "url": "https://youtube.com/shorts/Pr0k_9ILGKM",
@@ -8469,7 +8512,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/ELNf5kvTNyc",
       "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-      "views": 816,
+      "views": 827,
       "likes": 3,
       "parent_title": "雨打維港霓虹淚光裡憶舊人｜90年代港風粵語《維港秋雨》蘇晚",
       "date": "2026-12-25",
@@ -8577,7 +8620,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/EsIWX3B4LuM",
       "thumb": "https://i.ytimg.com/vi/EsIWX3B4LuM/hqdefault.jpg",
-      "views": 5,
+      "views": 6,
       "likes": 1,
       "parent_title": "Silent Sleep Apnea: How Night Oxygen Dips Raise Stroke Risk?",
       "date": "2026-12-24",
@@ -8650,22 +8693,6 @@
       "channel_url": "https://www.youtube.com/@QuietCosmos4K",
       "channel_accent": "#6366f1",
       "universe": "science",
-      "language": "EN"
-    },
-    {
-      "id": "Rbs5sDVHPo0",
-      "label": "Short 1",
-      "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
-      "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-      "views": 754,
-      "likes": 16,
-      "parent_title": "SpaceX Starship Caught Both Stages: Why SPCX Dropped?",
-      "date": "2026-12-23",
-      "channel_handle": "@CyberAndOrbit",
-      "channel_name": "Cyber & Orbit",
-      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
-      "channel_accent": "#38bdf8",
-      "universe": "tech",
       "language": "EN"
     }
   ]
