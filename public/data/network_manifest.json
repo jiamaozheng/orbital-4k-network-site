@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T11:16:49Z",
+  "generated_at": "2026-12-26T11:27:02Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -559,7 +559,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/K_5FBHI3rSU",
               "thumb": "https://i.ytimg.com/vi/K_5FBHI3rSU/hqdefault.jpg",
-              "views": 268,
+              "views": 269,
               "likes": 2
             },
             {
@@ -723,7 +723,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/5YbbxccX-4E",
               "thumb": "https://i.ytimg.com/vi/5YbbxccX-4E/hqdefault.jpg",
-              "views": 157,
+              "views": 158,
               "likes": 0
             }
           ],
@@ -2545,7 +2545,7 @@
             "likes": 0
           }
         ],
-        "views": 4,
+        "views": 5,
         "likes": 1
       },
       "videos": [
@@ -2569,7 +2569,7 @@
               "likes": 0
             }
           ],
-          "views": 4,
+          "views": 5,
           "likes": 1
         },
         {
@@ -2976,7 +2976,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/2dW2IHreS_c",
             "thumb": "https://i.ytimg.com/vi/2dW2IHreS_c/hqdefault.jpg",
-            "views": 9,
+            "views": 11,
             "likes": 0
           }
         ],
@@ -3000,7 +3000,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/2dW2IHreS_c",
               "thumb": "https://i.ytimg.com/vi/2dW2IHreS_c/hqdefault.jpg",
-              "views": 9,
+              "views": 11,
               "likes": 0
             }
           ],
@@ -4686,11 +4686,11 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/ELNf5kvTNyc",
             "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-            "views": 910,
+            "views": 909,
             "likes": 3
           }
         ],
-        "views": 59,
+        "views": 61,
         "likes": 1
       },
       "videos": [
@@ -4710,11 +4710,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/ELNf5kvTNyc",
               "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-              "views": 910,
+              "views": 909,
               "likes": 3
             }
           ],
-          "views": 59,
+          "views": 61,
           "likes": 1
         },
         {
@@ -4898,7 +4898,7 @@
               "likes": 3
             }
           ],
-          "views": 237,
+          "views": 236,
           "likes": 1
         },
         {
@@ -5082,7 +5082,7 @@
               "likes": 1
             }
           ],
-          "views": 7,
+          "views": 8,
           "likes": 0
         },
         {
@@ -6833,7 +6833,7 @@
           "duration": "13:01",
           "badge": "4K Release",
           "shorts": [],
-          "views": 38,
+          "views": 39,
           "likes": 0
         },
         {
@@ -7582,7 +7582,7 @@
           "likes": 0
         }
       ],
-      "views": 4,
+      "views": 5,
       "likes": 1,
       "channel_slug": "clearyield_math",
       "channel_handle": "@ClearYieldMath",
@@ -7668,11 +7668,11 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/ELNf5kvTNyc",
           "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-          "views": 910,
+          "views": 909,
           "likes": 3
         }
       ],
-      "views": 59,
+      "views": 61,
       "likes": 1,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -7753,7 +7753,7 @@
       "duration": "13:01",
       "badge": "4K Release",
       "shorts": [],
-      "views": 38,
+      "views": 39,
       "likes": 0,
       "channel_slug": "star_isle_travel",
       "channel_handle": "@StarIsleTravel4K",
@@ -7809,7 +7809,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/2dW2IHreS_c",
           "thumb": "https://i.ytimg.com/vi/2dW2IHreS_c/hqdefault.jpg",
-          "views": 9,
+          "views": 11,
           "likes": 0
         }
       ],
@@ -8944,7 +8944,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/ELNf5kvTNyc",
       "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-      "views": 910,
+      "views": 909,
       "likes": 3,
       "parent_title": "雨打維港霓虹淚光裡憶舊人｜90年代港風粵語《維港秋雨》蘇晚",
       "date": "2026-12-25",
@@ -9020,7 +9020,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/2dW2IHreS_c",
       "thumb": "https://i.ytimg.com/vi/2dW2IHreS_c/hqdefault.jpg",
-      "views": 9,
+      "views": 11,
       "likes": 0,
       "parent_title": "Local Whisper + Pyannote: Private Meeting AI Stack TCO?",
       "date": "2026-12-24",
