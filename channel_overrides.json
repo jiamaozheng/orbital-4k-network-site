@@ -76,7 +76,16 @@
       "schedule_time_cst": "10:00 CT (Tue/Wed/Sat/Sun)",
       "pitch_en": "Hard-sci-fi orbital combat, rogue starships, and weekly 260-scene 30+ minute 4K theatrical movies engineered for big-screen immersion.",
       "pitch_zh": "硬核軌道星艦對決與每週五幕式 260 鏡頭 30+ 分鐘 4K 科幻動作大片，為大螢幕沉浸觀影而生。",
-      "tags": ["Sci-Fi", "4K Movies", "Space Combat", "Action"]
+      "tags": ["Sci-Fi", "4K Movies", "Space Combat", "Action"],
+      "vanity_url": "https://scifi.dsaieee.com",
+      "tool_key": "binge_planner",
+      "toolkit_title_en": "4K Sci-Fi Movie Night & Mega-Cut Binge Alerts",
+      "toolkit_bullets_en": [
+        "Twice-weekly 30+ minute standalone 4K space-combat features mastered for living-room TVs",
+        "Interactive movie-night runtime & Smart-TV 4K audio/display planner",
+        "Zero-spoiler premiere notifications & 2-hour anthology Mega-Cut drops every Sunday"
+      ],
+      "sponsor_pitch_en": "Present your brand at the opening title card of 30–120m 4K Smart-TV sci-fi features (85% living-room TV watch time)."
     },
     "immortal_cinema": {
       "universe": "cinema",
@@ -90,7 +99,23 @@
       "schedule_time_cst": "10:00 CT (Mon/Tue/Thu/Fri)",
       "pitch_en": "Twice-weekly standalone 30+ minute 4K Eastern Xianxia movies (plus the complete Season 1 *Chronicle of the Mortal Broken Sword* Mega-Movie Anthology).",
       "pitch_zh": "每週雙更 30+ 分鐘 4K 獨立東方修仙電影（附第一季《凡塵斷劍錄》完整大電影合輯）。",
-      "tags": ["Xianxia", "4K Drama", "Mega-Movies", "中文原聲"]
+      "tags": ["Xianxia", "4K Drama", "Mega-Movies", "中文原聲"],
+      "vanity_url": "https://xianxia.dsaieee.com",
+      "tool_key": "xianxia_guide",
+      "toolkit_title_en": "4K Xianxia Standalone Movie & Anthology Drop Alerts",
+      "toolkit_title_zh": "4K 修仙大電影與合輯連播追更提醒",
+      "toolkit_bullets_en": [
+        "Twice-weekly 30+ minute 4K Eastern Xianxia standalone movies with English subtitles",
+        "Complete Season 1 5-episode Mega-Movie arcs built for weekend big-screen binging",
+        "Interactive binge-route planner & zero-spoiler premiere highlights every Sunday"
+      ],
+      "toolkit_bullets_zh": [
+        "每週兩部 30+ 分鐘真 4K 獨立東方修仙大電影（附精校中英字幕）",
+        "第一季《凡塵斷劍錄》每五集無縫合輯大電影，週末一次爽看",
+        "內建追劇路線規劃器，每週日精選最新首播不劇透直達"
+      ],
+      "sponsor_pitch_en": "Partner on 30–120m 4K Chinese Xianxia cinema features & Smart-TV anthologies reaching global Mandarin drama fans.",
+      "sponsor_pitch_zh": "合作冠名 30–120 分鐘真 4K 東方修仙大電影與電視大螢幕合輯，精準觸達全球華語玄幻劇迷。"
     },
     "cyber_orbit": {
       "universe": "tech",
@@ -150,7 +175,16 @@
       "schedule_time_cst": "07:35 CT",
       "pitch_en": "Forensic 10-K breakdowns exposing hidden monopolies, private equity roll-ups, and the real unit economics behind everyday prices.",
       "pitch_zh": "翻開 SEC 10-K 財報，揭穿隱形壟斷巨頭、私募併購套路與日常帳單背後的暴利真相。",
-      "tags": ["Monopolies", "SEC Filings", "Private Equity", "Economics"]
+      "tags": ["Monopolies", "SEC Filings", "Private Equity", "Economics"],
+      "vanity_url": "https://margins.dsaieee.com",
+      "tool_key": "margin_moat",
+      "toolkit_title_en": "10-K Monopoly Margin & Pricing-Power Autopsy Brief",
+      "toolkit_bullets_en": [
+        "Interactive gross-margin & hidden markup calculator for everyday consumer bills",
+        "Forensic SEC 10-K filings on private-equity roll-ups & duopoly pricing power",
+        "Every Wed/Sun 4K business investigation + companion data sheets every Sunday"
+      ],
+      "sponsor_pitch_en": "Reach analytical U.S. business, investing & economics viewers inside high-retention 10-K forensic documentaries."
     },
     "clearyield_math": {
       "universe": "finance",
@@ -191,12 +225,19 @@
       "vanity_url": "https://alpha.dsaieee.com",
       "tool_key": "tax706na",
       "toolkit_title_en": "Non-US Investor 706-NA & Irish UCITS ETF Guide",
+      "toolkit_title_zh": "非美籍投資人 706-NA 遺產稅與愛爾蘭 ETF 算帳工具包",
       "toolkit_bullets_en": [
         "Instant IRS 706-NA $60K estate-tax exposure vs $0 Irish UCITS ETF check",
         "15% Irish dividend withholding vs 30% US withholding annual compounding gap",
         "Mon/Thu institutional big-tech & ETF ledger breakdowns in Traditional Chinese"
       ],
-      "sponsor_pitch_en": "Connect with global Chinese-speaking U.S. stock & ETF investors, brokerages, and financial data platforms."
+      "toolkit_bullets_zh": [
+        "即時試算非美籍 6 萬美元免稅額 40% 遺產稅曝險 vs 愛爾蘭 UCITS 零遺產稅",
+        "15% vs 30% 美股股息預扣稅長期複利差額對照表",
+        "每週一／四繁中真 4K 美股財報與高息 ETF 機構級算帳，週日一封彙整"
+      ],
+      "sponsor_pitch_en": "Connect with global Chinese-speaking U.S. stock & ETF investors, brokerages, and financial data platforms.",
+      "sponsor_pitch_zh": "觸達全球高淨值華語美股與 ETF 投資人，適合券商、財經數據平台與跨境資產工具合作。"
     },
     "biz_autopsy_zh": {
       "universe": "finance",
@@ -210,7 +251,23 @@
       "schedule_time_cst": "06:45 CT",
       "pitch_en": "Deep Chinese-language autopsies of global business empires, hidden pricing power, and billion-dollar strategic pivots.",
       "pitch_zh": "深度解剖全球商業巨頭的護城河、暴利定價權與百億級商業戰略博弈。",
-      "tags": ["商業解剖", "企業護城河", "暴利真相", "深度紀錄片"]
+      "tags": ["商業解剖", "企業護城河", "暴利真相", "深度紀錄片"],
+      "vanity_url": "https://biz.dsaieee.com",
+      "tool_key": "biz_moat",
+      "toolkit_title_en": "Global Business Moat & Pricing-Power Autopsy Brief",
+      "toolkit_title_zh": "商業護城河與隱形暴利算帳簡報",
+      "toolkit_bullets_en": [
+        "Interactive pricing-power & 10-year household monopoly transfer calculator",
+        "Deep 10-K breakdowns of luxury, software, healthcare & consumer conglomerates",
+        "Tue/Fri/Sun Traditional Chinese 4K business documentaries summarized every Sunday"
+      ],
+      "toolkit_bullets_zh": [
+        "互動試算日常消費背後的毛利抽成與 10 年隱形財富轉移",
+        "拆解全球巨頭 SEC 財報、訂閱制鎖死與寡頭定價策略",
+        "每週二／五／日繁中真 4K 深度商業紀錄片，每週日精選直達"
+      ],
+      "sponsor_pitch_en": "Reach high-income Chinese-speaking executives, founders & investors in deep-dive business documentaries.",
+      "sponsor_pitch_zh": "精準觸達全球華語創業者、企業管理者與投資觀眾，提供原生口播與置頂連結合作。"
     },
     "clearspan_longevity": {
       "universe": "science",
@@ -250,7 +307,15 @@
       "tags": ["Pediatric Brain", "Screen Time", "Parenting Science", "Safe Tech"],
       "website_url": "https://healthydigitalchildhood.org/",
       "website_label_en": "Official Site & Free Toolkits",
-      "website_label_zh": "官方網站 & 免費家庭工具包"
+      "website_label_zh": "官方網站 & 免費家庭工具包",
+      "tool_key": "screen_quickcheck",
+      "toolkit_title_en": "Free 14-Day Family Screen Reset & Pediatric Brief",
+      "toolkit_bullets_en": [
+        "Quick 3-signal family screen-hygiene snapshot right on this page",
+        "Full interactive age-by-age playbooks & printable pledges at healthydigitalchildhood.org",
+        "Tue/Fri peer-reviewed NIH & pediatric brain science 4K breakdowns"
+      ],
+      "sponsor_pitch_en": "Partner with kid-safe hardware, parental control, educational & family wellness brands (strict child-safety standards)."
     },
     "mystery_files": {
       "universe": "science",
@@ -264,7 +329,23 @@
       "schedule_time_cst": "07:05 CT",
       "pitch_en": "Immersive Chinese storytelling on cosmic singularities, Fermi Paradox evidence, NASA papers, and ancient technological enigmas.",
       "pitch_zh": "結合 NASA 與頂刊考古解密，沉浸式拆解宇宙奇點、地外文明線索與遠古失落黑科技。",
-      "tags": ["未解之謎", "宇宙奇點", "遠古黑科技", "科學說書"]
+      "tags": ["未解之謎", "宇宙奇點", "遠古黑科技", "科學說書"],
+      "vanity_url": "https://singularity.dsaieee.com",
+      "tool_key": "cosmic_scale",
+      "toolkit_title_en": "Cosmic Singularity & Fermi Paradox Weekly Dossier",
+      "toolkit_title_zh": "宇宙奇點與費米悖論每週科學檔案",
+      "toolkit_bullets_en": [
+        "Interactive Drake Equation & Milky Way civilization distance estimator",
+        "NASA, JWST & peer-reviewed archaeological anomaly source notes",
+        "Tue/Fri immersive Traditional Chinese 4K storytelling episodes delivered Sunday"
+      ],
+      "toolkit_bullets_zh": [
+        "互動式 Drake 德雷克方程式與銀河系地外文明平均距離估算器",
+        "整理每集引用的 NASA、JWST 韋伯望遠鏡與頂刊論文資料來源",
+        "每週二／五 21:05 HKT 繁中真 4K 沉浸科學說書，週日不錯過"
+      ],
+      "sponsor_pitch_en": "Reach curious Mandarin-speaking science, astronomy & tech-storytelling audiences across global Chinese markets.",
+      "sponsor_pitch_zh": "觸達熱愛天文、前沿科技與深度說書的全球華語觀眾，適合科技產品、閱讀與學習品牌合作。"
     },
     "blackbox_files": {
       "universe": "science",
@@ -278,7 +359,23 @@
       "schedule_time_cst": "07:05 CT",
       "pitch_en": "Hard-evidence forensic reconstructions of aviation black-box telemetry, NTSB archives, and history's most baffling cold cases.",
       "pitch_zh": "調閱 NTSB 飛航黑匣子遙測與解密情報檔案，以物理證據硬核還原全球懸案與世紀謎團。",
-      "tags": ["黑匣檔案", "空難解密", "世紀懸案", "硬核調查"]
+      "tags": ["黑匣檔案", "空難解密", "世紀懸案", "硬核調查"],
+      "vanity_url": "https://blackbox.dsaieee.com",
+      "tool_key": "flight_forensics",
+      "toolkit_title_en": "Aviation Black-Box & Forensic Case-File Brief",
+      "toolkit_title_zh": "飛航黑匣子與世紀懸案物理檔案簡報",
+      "toolkit_bullets_en": [
+        "Interactive dead-stick glide distance & descent-time aviation forensics calculator",
+        "NTSB flight-data recorder timelines & physical-evidence reconstructions",
+        "Mon/Wed/Sat Traditional Chinese 4K forensic case files delivered every Sunday"
+      ],
+      "toolkit_bullets_zh": [
+        "互動式無動力滑翔距離與剩餘迫降時間飛航物理計算器",
+        "依據 NTSB 黑匣子遙測數據與解密檔案還原關鍵時間線",
+        "每週一／三／六繁中真 4K 硬核調查上線提醒，週日彙整"
+      ],
+      "sponsor_pitch_en": "Partner inside high-completion aviation, engineering & forensic documentary episodes for global Chinese viewers.",
+      "sponsor_pitch_zh": "在極高完播率的飛航解密與硬核調查紀錄片中植入品牌，精準觸達理性男性與工程科技觀眾。"
     },
     "signal_zero": {
       "universe": "science",
@@ -292,7 +389,16 @@
       "schedule_time_cst": "08:15 CT",
       "pitch_en": "Hard-evidence 4K investigations of unexplained science anomalies, declassified radar & sonar telemetry, and aviation & engineering black-box disasters.",
       "pitch_zh": "以真實遙測、雷達數據與物理證據還原全球未解科學異象與工程黑匣災難的英語 4K 調查紀錄片。",
-      "tags": ["Investigative", "Black Box", "Science Anomalies", "Forensics"]
+      "tags": ["Investigative", "Black Box", "Science Anomalies", "Forensics"],
+      "vanity_url": "https://signal.dsaieee.com",
+      "tool_key": "signal_physics",
+      "toolkit_title_en": "Declassified Telemetry & Engineering Forensics Brief",
+      "toolkit_bullets_en": [
+        "Interactive 4/3-Earth radio radar horizon & Mach transit-time estimator",
+        "Verified NTSB, FAA, sonar & atmospheric anomaly timelines — zero pseudoscience",
+        "Thu/Sun True 4K investigative episodes summarized in one clean Sunday dispatch"
+      ],
+      "sponsor_pitch_en": "Reach analytical U.S. documentary, aviation, cybersecurity & engineering viewers in data-backed 4K investigations."
     },
     "quiet_cosmos": {
       "universe": "science",
@@ -306,7 +412,16 @@
       "schedule_time_cst": "18:45 CT",
       "pitch_en": "Serene 30–45 minute British-narrated journeys through ancient history and deep-space astronomy engineered for effortless sleep and calm focus.",
       "pitch_zh": "溫潤英式男聲娓娓道來 30–45 分鐘遠古文明與深空宇宙助眠紀錄片，零突兀轉場、專為深度放鬆與入眠打造。",
-      "tags": ["Sleep Stories", "Calm History", "Deep Space", "Astronomy"]
+      "tags": ["Sleep Stories", "Calm History", "Deep Space", "Astronomy"],
+      "vanity_url": "https://sleep.dsaieee.com",
+      "tool_key": "sleep_winddown",
+      "toolkit_title_en": "Bedtime Sleep-Cycle Planner & New Calm 4K Releases",
+      "toolkit_bullets_en": [
+        "90-minute ultradian sleep-cycle bedtime calculator matched to 30–45m calm docs",
+        "Zero abrupt volume spikes — mastered at gentle -14 LUFS for uninterrupted rest",
+        "Mon/Wed/Fri 18:45 CT bedtime premieres rounded up calmly every Sunday"
+      ],
+      "sponsor_pitch_en": "Partner with sleep-tech, mattress, wearable & calm-wellness brands via gentle opening title-card mentions only."
     },
     "star_isle_music": {
       "universe": "music",
@@ -320,7 +435,23 @@
       "schedule_time_cst": "08:30–22:30 HKT",
       "pitch_en": "Cinematic 4K moving music videos with recurring vocalists across 90s Hong Kong Cantopop, Guofeng Opera ballads & Tang-Poetry Rock.",
       "pitch_zh": "固定歌手宇宙打造 90 年代港風粵語、絕美國風戲腔與古詩搖滾 4K 動態歌詞 MV，週末推出 1 小時無間斷金曲。",
-      "tags": ["粵語港風", "國風戲腔", "古詩搖滾", "1小時歌單"]
+      "tags": ["粵語港風", "國風戲腔", "古詩搖滾", "1小時歌單"],
+      "vanity_url": "https://music.dsaieee.com",
+      "tool_key": "music_mood_zh",
+      "toolkit_title_en": "Weekend 1-Hr Cantopop & Guofeng 4K Playlist Alerts",
+      "toolkit_title_zh": "週末 1 小時粵語／國風 4K 無間斷歌單通知",
+      "toolkit_bullets_en": [
+        "Interactive mood & work-session matcher across Cantopop, Guofeng Opera & Poetry Rock",
+        "Mon–Fri daily original 4K MVs + Sat 1-Hr Cantonese + Sun 1-Hr Guofeng sets",
+        "Direct links to Apple Music, Spotify & lossless 4K YouTube playlists every Sunday"
+      ],
+      "toolkit_bullets_zh": [
+        "互動情緒與專注時長配對：一秒找到最適合此刻的粵語港風、國風戲腔或古詩搖滾",
+        "週一至五每日新歌 4K MV ＋ 週六粵語 1 小時純享 ＋ 週日國風 1 小時純享",
+        "每週日送達新歌歌單與 Apple Music / Spotify 串流直達連結"
+      ],
+      "sponsor_pitch_en": "License original 4K Cantopop & Guofeng BGM or sponsor 1-hour weekend study/drive mixes reaching global Chinese listeners.",
+      "sponsor_pitch_zh": "提供原創 4K 粵語與國風金曲商業授權，以及週末 1 小時通勤／工作歌單品牌冠名合作。"
     },
     "velvet_rain_music_4k": {
       "universe": "music",
@@ -328,13 +459,22 @@
       "language_label_en": "English · 4K R&B & Jazz-Soul Studio",
       "language_label_zh": "英語 · 4K 深夜靈魂爵士現場",
       "accent": "#ec4899",
-      "cadence_en": "Weekly 4K Late-Night R&B & Jazz-Soul MVs + 1-Hr Rainy-Night Mixes",
-      "cadence_zh": "每週原創 4K 深夜 R&B / 爵士靈魂樂 MV + 1 小時雨夜純享歌單",
-      "schedule_dows": [1, 3, 5, 6, 7],
-      "schedule_time_cst": "19:30 CT",
+      "cadence_en": "Daily 18:00 CT · Original 4K 90s R&B & Rainy Jazz-Soul MVs + Weekend 1-Hr Mixes",
+      "cadence_zh": "每日 18:00 CT 更新 · 原創 4K 深夜 R&B / 爵士靈魂樂 MV + 週末 1 小時純享歌單",
+      "schedule_dows": [1, 2, 3, 4, 5, 6, 7],
+      "schedule_time_cst": "18:00 CT",
       "pitch_en": "Original 4K late-night 90s R&B, smooth jazz-soul duets, and 1-hour rainy-night studio sessions crafted for deep focus, driving, and midnight unwinding.",
       "pitch_zh": "原創 4K 深夜 90 年代復古 R&B 與爵士靈魂樂男女對唱 MV，搭配 1 小時雨夜沉浸歌單。",
-      "tags": ["90s R&B", "Jazz-Soul", "4K Music", "1-Hr Mixes"]
+      "tags": ["90s R&B", "Jazz-Soul", "4K Music", "1-Hr Mixes"],
+      "vanity_url": "https://velvet.dsaieee.com",
+      "tool_key": "music_mood_en",
+      "toolkit_title_en": "Late-Night 90s R&B & Rainy Jazz-Soul Session Drops",
+      "toolkit_bullets_en": [
+        "Interactive vibe & duration matcher for late-night driving, deep coding & midnight study",
+        "Daily 18:00 CT original 4K MVs + paired 4K Chorus Shorts + weekend 1-Hr rainy mixes",
+        "Fresh 4K sessions & upcoming streaming links bundled cleanly every Sunday"
+      ],
+      "sponsor_pitch_en": "Partner with audio gear, headphones, coffee, desk-setup & ambient lifestyle brands inside daily 4K R&B & Jazz-Soul sessions."
     },
     "star_isle_travel": {
       "channel_id": "UCnZbmqDlH09TvSzRtHNIyNA",
@@ -356,12 +496,19 @@
       "vanity_url": "https://travel.dsaieee.com",
       "tool_key": "travel",
       "toolkit_title_en": "Transparent 4K Road-Trip & Rail Budget Planner",
+      "toolkit_title_zh": "透明 4K 自驾与高铁旅行预算工具包",
       "toolkit_bullets_en": [
         "Real itemized cost benchmarks ($1,282 12-day China rail trip & 21,600 km 22-state US loop)",
         "Estimate daily hotel, fuel/rail, and meal budgets for your next family road trip",
         "Continuous ESRI satellite GPS maps & honest hotel/route tips in every 4K episode"
       ],
-      "sponsor_pitch_en": "Sponsor authentic 4K travel gear, eSIM, hotel booking & family road-trip integrations."
+      "toolkit_bullets_zh": [
+        "真实账单对标：中国 12 天高铁慢游 $1,282 实测与美国 22 州两万公里自驾开销",
+        "即时估算住宿、油费/高铁票与餐饮门票日均预算，规划全家无坑行程",
+        "每集自带连续卫星 GPS 路线图与真实酒店/路况避坑，每周日精选送达"
+      ],
+      "sponsor_pitch_en": "Sponsor authentic 4K travel gear, eSIM, hotel booking & family road-trip integrations.",
+      "sponsor_pitch_zh": "合作植入真实 4K 旅行装备、境外 eSIM、酒店预订与亲子自驾周边，零滤镜高信任度转化。"
     }
   }
 }

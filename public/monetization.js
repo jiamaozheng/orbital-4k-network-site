@@ -14,6 +14,25 @@
     return Number.isFinite(v) ? v : fallback;
   }
 
+  function strVal(id, fallback) {
+    var el = document.getElementById(id);
+    return el && typeof el.value === "string" && el.value ? el.value : fallback;
+  }
+
+  function renderOutputRows(out, rows) {
+    if (!out) return;
+    out.textContent = "";
+    rows.forEach(function (item) {
+      var div = document.createElement("div");
+      div.appendChild(document.createTextNode(item[0]));
+      var el = document.createElement(item[2] ? "span" : "strong");
+      if (item[2]) el.className = "warn";
+      el.textContent = item[1];
+      div.appendChild(el);
+      out.appendChild(div);
+    });
+  }
+
   function updateRetirement() {
     var out = document.getElementById("ret-output");
     if (!out) return;
@@ -166,24 +185,333 @@
     var dining = days * food;
     var total = lodging + fuelCost + dining;
     var perDay = total / days;
-    var benchNote = total <= 1400
-      ? "Matches our $1,282 12-day China rail budget tier!"
-      : total <= 3800
-        ? "Mid-range family road-trip sweet spot (~$160–$315/day)"
-        : "Long-haul transcontinental 22-state epic budget tier";
-    out.textContent = "";
-    [
+    var isZh = currentSiteLang() === "zh";
+    var benchNote = isZh
+      ? (total <= 1400
+          ? "接近我们中国 12 天高铁慢游 $1,282 实测档位！"
+          : total <= 3800
+            ? "高性价比家庭自驾甜点区间（约 $160–$315/天）"
+            : "跨州长途 22 州史诗级大环线预算档位")
+      : (total <= 1400
+          ? "Matches our $1,282 12-day China rail budget tier!"
+          : total <= 3800
+            ? "Mid-range family road-trip sweet spot (~$160–$315/day)"
+            : "Long-haul transcontinental 22-state epic budget tier");
+    renderOutputRows(out, isZh ? [
+      ["预计住宿（" + Math.max(0, days - 1) + " 晚）+ 餐饮门票：", fmtUsd(lodging + dining) + "（住宿 " + fmtUsd(lodging) + " + 餐饮 " + fmtUsd(dining) + "）"],
+      ["预计油费 / 交通（" + Math.round(miles).toLocaleString("en-US") + " 英里 @ 28 mpg）：", fmtUsd(fuelCost)],
+      ["行程总预算估算：", fmtUsd(total) + "（日均 " + fmtUsd(perDay) + "/天）"],
+      ["实拍行程对标：", benchNote],
+    ] : [
       ["Est. Lodging (" + Math.max(0, days - 1) + " nights) + Meals: ", fmtUsd(lodging + dining) + " (" + fmtUsd(lodging) + " hotels + " + fmtUsd(dining) + " food)"],
       ["Est. Fuel / Transit (" + Math.round(miles).toLocaleString("en-US") + " mi @ 28 mpg): ", fmtUsd(fuelCost)],
       ["Total Estimated Trip Budget: ", fmtUsd(total) + " (" + fmtUsd(perDay) + "/day)"],
       ["Real-Trip Benchmark: ", benchNote],
-    ].forEach(function (pair) {
-      var div = document.createElement("div");
-      div.appendChild(document.createTextNode(pair[0]));
-      var st = document.createElement("strong");
-      st.textContent = pair[1];
-      div.appendChild(st);
-      out.appendChild(div);
+    ]);
+  }
+
+  function updateMarginMoat() {
+    var out = document.getElementById("mm-output");
+    if (!out) return;
+    var retail = Math.max(1, Math.min(100000, numVal("mm-retail", 120)));
+    var cogs = Math.max(0, Math.min(retail, numVal("mm-cogs", 18)));
+    var indPct = Math.min(95, Math.max(5, numVal("mm-ind", 35)));
+    var gmPct = ((retail - cogs) / retail) * 100;
+    var markupX = cogs > 0 ? (retail / cogs) : 0;
+    var fairPrice = cogs > 0 ? (cogs / (1 - indPct / 100)) : 0;
+    var excess = Math.max(0, retail - fairPrice);
+    var tier = gmPct >= 75 ? "Extreme Monopoly / Toll-Booth Pricing (>75% GM)" : gmPct >= 50 ? "Strong Oligopoly Moat (50–75% GM)" : "Competitive Consumer Margin (<50% GM)";
+    renderOutputRows(out, [
+      ["Implied Gross Margin: ", gmPct.toFixed(1) + "% (" + (markupX > 0 ? markupX.toFixed(1) + "× COGS markup" : "near-zero marginal COGS") + ")"],
+      ["Competitive Benchmark Price (@ " + Math.round(indPct) + "% GM): ", fmtUsd(fairPrice)],
+      ["Hidden Pricing-Power Premium / Unit: ", fmtUsd(excess) + " above competitive benchmark", excess > retail * 0.25],
+      ["Moat Classification: ", tier],
+    ]);
+  }
+
+  function updateBizMoat() {
+    var out = document.getElementById("bm-output");
+    if (!out) return;
+    var annual = Math.max(10, Math.min(500000, numVal("bm-annual", 1200)));
+    var gm = Math.min(95, Math.max(5, numVal("bm-margin", 68)));
+    var yrs = Math.max(1, Math.min(30, Math.round(numVal("bm-years", 10))));
+    var yrGross = annual * (gm / 100);
+    var totalSpend = annual * yrs;
+    var totalGross = yrGross * yrs;
+    var tier = gm >= 70 ? "超強壟斷級定價權（訂閱／奢侈品／平台抽成）" : gm >= 45 ? "高毛利護城河級（品牌溢價顯著）" : "充分競爭型中低毛利市場";
+    renderOutputRows(out, [
+      ["每年為該企業貢獻的毛利：", fmtUsd(yrGross) + "/年（毛利率 " + Math.round(gm) + "%）"],
+      [yrs + " 年累計總支出：", fmtUsd(totalSpend)],
+      [yrs + " 年隱形毛利轉移總額：", fmtUsd(totalGross), gm >= 65],
+      ["護城河評級：", tier],
+    ]);
+  }
+
+  function updateBingePlanner() {
+    var out = document.getElementById("bp-output");
+    if (!out) return;
+    var mins = Math.max(15, Math.min(240, Math.round(numVal("bp-mins", 65))));
+    var screen = strVal("bp-screen", "tv");
+    var mood = strVal("bp-mood", "combat");
+    var plan = mins < 45
+      ? "1 Standalone 30+ Min 4K Feature (~32 min) + 2 Paired 4K Shorts"
+      : mins < 95
+        ? "Double Feature Night (2× 30+ Min 4K Sci-Fi Movies · ~65 min)"
+        : "Full 2-Hour Living-Room 4K Anthology Mega-Movie Binge!";
+    var vibeRec = mood === "combat"
+      ? "Start with high-stakes orbital fleet engagements & dreadnought duels"
+      : mood === "mystery"
+        ? "Start with deep-space anomaly & derelict starship survival arcs"
+        : "Queue a chronological full-season 5-act story marathon";
+    var setupTip = screen === "tv"
+      ? "Smart TV Tip: Lock YouTube quality to 2160p 4K + turn on Cinema/Dark mode (mastered at -14 LUFS)"
+      : screen === "desktop"
+        ? "Desktop Tip: Fullscreen 4K UHD + studio headphones for zero-compression bass dynamics"
+        : "Mobile Tip: Sample paired 9:16 4K Shorts first, then cast the 30m feature to TV";
+    renderOutputRows(out, [
+      ["Recommended Watch Plan (" + mins + " min): ", plan],
+      ["Curated Story Arc: ", vibeRec],
+      ["Optimal 4K Playback Setup: ", setupTip],
+    ]);
+  }
+
+  function updateXianxiaGuide() {
+    var out = document.getElementById("xx-output");
+    if (!out) return;
+    var mins = Math.max(15, Math.min(240, Math.round(numVal("xx-mins", 90))));
+    var taste = strVal("xx-taste", "standalone");
+    var sub = strVal("xx-sub", "zh");
+    var count = Math.max(1, Math.floor(mins / 30));
+    var route = taste === "mega"
+      ? "《凡塵斷劍錄》第一季 5 集無縫合輯大電影（Vol.1 → Vol.3，連貫爽看無片頭打斷）"
+      : taste === "mystery"
+        ? "高能懸疑／宗門破局獨立 4K 修仙電影（每部 30+ 分鐘完整收尾）"
+        : "最新雙更獨立 4K 東方修仙大電影（單部獨立成篇，零門檻直接入坑）";
+    var subTip = sub === "en"
+      ? "開啟 YouTube CC 英文字幕（精準零漂移對齊中文原聲與古風術語）"
+      : "中文原聲搭配 4K 零漂移繁／簡雙語字幕，電視大螢幕觀影更震撼";
+    renderOutputRows(out, [
+      ["推薦片單與入坑路線：", route],
+      ["今晚時長配置（" + mins + " 分鐘）：", "可完整暢看 " + count + " 部 30+ 分鐘真 4K 修仙大片"],
+      ["字幕與畫質建議：", subTip],
+    ]);
+  }
+
+  function updateMusicMoodZh() {
+    var out = document.getElementById("mz-output");
+    if (!out) return;
+    var mood = strVal("mz-mood", "night");
+    var mins = Math.max(10, Math.min(180, Math.round(numVal("mz-mins", 60))));
+    var style = strVal("mz-style", "auto");
+    var tracks = Math.max(1, Math.round(mins / 3.8));
+    var pick = style === "cantopop"
+      ? "90 年代港風粵語獨唱／男女對唱（週六 1 小時粵語純享歌單）"
+      : style === "guofeng"
+        ? "絕美國風戲腔抒情曲（週日 1 小時國風無間斷合輯）"
+        : style === "rock"
+          ? "古詩搖滾熱血燃曲（週日國風搖滾精選）"
+          : (mood === "drive" || mood === "night")
+            ? "90 年代港風粵語雨夜金曲（週六 1 小時粵語純享歌單）"
+            : mood === "focus"
+              ? "絕美國風戲腔與溫潤古風器樂（週日 1 小時沉浸歌單）"
+              : "唐詩宋詞古風搖滾（提神醒腦高燃原創 MV）";
+    var fmt = mins >= 45 ? "直接播放週末 1 小時零間斷 4K 合輯（支援 Apple Music / Spotify）" : "精選週一至週五每日原創 4K 動態歌詞單曲 MV";
+    renderOutputRows(out, [
+      ["專屬推薦歌單：", pick],
+      ["預計收聽曲數（" + mins + " 分鐘）：", "約 " + tracks + " 首原創真 4K 歌曲（固定歌手宇宙）"],
+      ["最佳收聽方式：", fmt],
+    ]);
+  }
+
+  function updateMusicMoodEn() {
+    var out = document.getElementById("me-output");
+    if (!out) return;
+    var mood = strVal("me-mood", "drive");
+    var mins = Math.max(10, Math.min(180, Math.round(numVal("me-mins", 45))));
+    var vibe = strVal("me-vibe", "auto");
+    var tracks = Math.max(1, Math.round(mins / 3.7));
+    var pick = vibe === "rnb"
+      ? "90s Velvet Slow-Jam R&B Vocals (warm analog Rhodes & silk harmonies)"
+      : vibe === "duet"
+        ? "Midnight Male/Female Soul Duets (cinematic 4K studio storytelling)"
+        : vibe === "jazz"
+          ? "Rainy-Window Neo-Soul & Smooth Jazz Sessions (deep focus & calm)"
+          : mood === "drive"
+            ? "90s Late-Night Highway R&B & Velvet Slow Jams"
+            : mood === "focus"
+              ? "Rainy-Night Jazz-Soul 1-Hr Uninterrupted BGM Mix"
+              : "Intimate Midnight R&B & Soul Duets (daily 18:00 CT drops)";
+    var fmt = mins >= 45 ? "Queue a 1-Hour Rainy-Night 4K Mix (mastered at smooth -14 LUFS)" : "Play today's 18:00 CT Original 4K MV + Paired Chorus Shorts";
+    renderOutputRows(out, [
+      ["Curated Session Match: ", pick],
+      ["Estimated Track Count (" + mins + " min): ", "~" + tracks + " original 4K tracks"],
+      ["Recommended Playback: ", fmt],
+    ]);
+  }
+
+  function updateCosmicScale() {
+    var out = document.getElementById("cs-output");
+    if (!out) return;
+    var fp = Math.min(1, Math.max(0.01, numVal("cs-planets", 0.25)));
+    var fl = Math.min(1, Math.max(0.0001, numVal("cs-life", 0.02)));
+    var L = Math.max(50, Math.min(1000000, numVal("cs-years", 2000)));
+    var N = 1.5 * fp * fl * L;
+    var sepTxt = N >= 1
+      ? ("約 " + Math.round(Math.sqrt((Math.PI * 50000 * 50000) / N)).toLocaleString("en-US") + " 光年（雙向無線電往返需 " + Math.round(2 * Math.sqrt((Math.PI * 50000 * 50000) / N)).toLocaleString("en-US") + " 年）")
+      : "小於 1 個文明 — 落入「稀少地球假說」與大過濾器區間";
+    var verdict = N >= 100
+      ? "費米悖論高度緊張：銀河系理應非常熱鬧，為什麼一片寂靜？"
+      : N >= 2
+        ? "銀河系可能存在少數孤島文明，但光年距離阻隔了即時對話"
+        : "高度孤獨區間：生命誕生或跨星際存續可能是極低機率奇蹟";
+    renderOutputRows(out, [
+      ["Drake 估算銀河系同時存在文明數 (N)：", N >= 10 ? Math.round(N).toLocaleString("en-US") + " 個" : N.toFixed(2) + " 個"],
+      ["最近鄰居平均距離（直徑 10 萬光年）：", sepTxt],
+      ["費米悖論解讀：", verdict, N >= 100],
+    ]);
+  }
+
+  function updateFlightForensics() {
+    var out = document.getElementById("ff-output");
+    if (!out) return;
+    var altFt = Math.max(1000, Math.min(60000, numVal("ff-alt", 35000)));
+    var ld = Math.max(4, Math.min(35, numVal("ff-ld", 17)));
+    var windKt = Math.max(-150, Math.min(150, numVal("ff-wind", 0)));
+    var altNm = altFt / 6076.12;
+    var stillNm = altNm * ld;
+    var sinkFpm = 1500 * (17 / ld);
+    var mins = altFt / sinkFpm;
+    var groundNm = Math.max(0, stillNm + windKt * (mins / 60));
+    var groundKm = groundNm * 1.852;
+    var bench = groundNm >= 65
+      ? "接近 2001 越洋航空 236 號班機（A330 雙發熄火滑翔約 65 海里）尺度"
+      : groundNm >= 35
+        ? "類似 1983 吉姆利滑翔機（B767 無動力滑翔成功迫降）決策窗口"
+        : "低空短時黃金處置窗口 — 類似哈德遜河迫降（208 秒）極限考驗";
+    renderOutputRows(out, [
+      ["靜風最大無動力滑翔距離：", stillNm.toFixed(1) + " 海里（" + (stillNm * 1.852).toFixed(0) + " 公里）"],
+      ["計入風速後實際對地滑翔範圍：", groundNm.toFixed(1) + " 海里（" + groundKm.toFixed(0) + " 公里）"],
+      ["預估剩餘滯空處置時間：", "約 " + mins.toFixed(1) + " 分鐘（下降率約 " + Math.round(sinkFpm) + " ft/min）"],
+      ["歷史黑匣案例參照：", bench],
+    ]);
+  }
+
+  function updateSignalPhysics() {
+    var out = document.getElementById("sp-output");
+    if (!out) return;
+    var h1 = Math.max(0, Math.min(100000, numVal("sp-sensor", 100)));
+    var h2 = Math.max(0, Math.min(100000, numVal("sp-target", 30000)));
+    var mach = Math.max(0.2, Math.min(10, numVal("sp-mach", 0.85)));
+    var radarNm = 1.23 * (Math.sqrt(h1) + Math.sqrt(h2));
+    var radarKm = radarNm * 1.852;
+    var optNm = 1.06 * (Math.sqrt(h1) + Math.sqrt(h2));
+    var speedKt = mach * 575;
+    var transitMin = radarNm > 0 ? (radarNm / speedKt) * 60 : 0;
+    renderOutputRows(out, [
+      ["4/3-Earth Radio Radar Horizon: ", radarNm.toFixed(1) + " nm (" + radarKm.toFixed(0) + " km)"],
+      ["Pure Geometric Optical Line-of-Sight: ", optNm.toFixed(1) + " nm (" + (optNm * 1.852).toFixed(0) + " km)"],
+      ["Target Transit Time @ Mach " + mach.toFixed(2) + " (~" + Math.round(speedKt) + " kt): ", transitMin.toFixed(1) + " min from horizon to overhead"],
+    ]);
+  }
+
+  function updateSleepWinddown() {
+    var out = document.getElementById("sw-output");
+    if (!out) return;
+    var wakeStr = strVal("sw-wake", "06:30");
+    var parts = wakeStr.split(":");
+    var wh = parseInt(parts[0], 10);
+    var wm = parseInt(parts[1], 10);
+    if (!Number.isFinite(wh) || wh < 0 || wh > 23) wh = 6;
+    if (!Number.isFinite(wm) || wm < 0 || wm > 59) wm = 30;
+    var wakeTotal = wh * 60 + wm;
+    var lat = Math.max(5, Math.min(60, Math.round(numVal("sw-latency", 20))));
+    var cycles = Math.max(4, Math.min(6, Math.round(numVal("sw-cycles", 5))));
+    function fmtClock(totalMins) {
+      var m = ((totalMins % 1440) + 1440) % 1440;
+      var h = Math.floor(m / 60);
+      var mm = m % 60;
+      var ampm = h >= 12 ? "PM" : "AM";
+      var h12 = h % 12 || 12;
+      return h12 + ":" + (mm < 10 ? "0" + mm : String(mm)) + " " + ampm;
+    }
+    var lightsOut = wakeTotal - cycles * 90 - lat;
+    var playStart = lightsOut - 15;
+    renderOutputRows(out, [
+      ["Optimal Lights-Out (" + cycles + " × 90-min cycles = " + (cycles * 1.5).toFixed(1) + " hrs): ", fmtClock(lightsOut)],
+      ["Start Quiet Cosmos 4K Sleep Doc At: ", fmtClock(playStart) + " (set YouTube 45-min sleep timer)"],
+      ["Why It Works: ", "Waking at the end of a 90-minute ultradian cycle minimizes morning sleep inertia."],
+    ]);
+  }
+
+  function updateScreenQuickcheck() {
+    var out = document.getElementById("sq-output");
+    if (!out) return;
+    var age = strVal("sq-age", "6_10");
+    var hrs = Math.max(0, Math.min(12, numVal("sq-hours", 2.5)));
+    var bed = strVal("sq-bed", "yes");
+    var limit = age === "2_5" ? 1.0 : age === "6_10" ? 1.5 : age === "11_13" ? 2.0 : 2.5;
+    var delta = hrs - limit;
+    var status = delta <= 0
+      ? "Within evidence-aligned recreational range (≤ " + limit.toFixed(1) + " hr/day)"
+      : ("+" + delta.toFixed(1) + " hr/day above common pediatric benchmark (" + limit.toFixed(1) + " hr/day)");
+    var sleepRisk = bed === "yes"
+      ? "High Priority Win: Move devices out of the bedroom 60 min before sleep (melatonin protection)"
+      : "Strong Habit: Keeping bedrooms screen-free protects deep REM & attention recovery";
+    renderOutputRows(out, [
+      ["Daily Recreational Benchmark: ", status, delta > 0.5],
+      ["Bedtime & Melatonin Check: ", sleepRisk, bed === "yes"],
+      ["Next Step: ", "Open the full 14-Day Family Reset & Printable Pledge at healthydigitalchildhood.org"],
+    ]);
+  }
+
+  function wireChannelEpisodeSearch() {
+    var inp = document.getElementById("ch-ep-search");
+    var grid = document.getElementById("ch-ep-grid");
+    if (!inp || !grid) return;
+    var cards = Array.prototype.slice.call(grid.querySelectorAll(".vcard"));
+    var badge = document.getElementById("ch-ep-count");
+    var emptyEl = document.getElementById("ch-ep-empty");
+    var total = cards.length;
+    inp.addEventListener("input", function () {
+      var q = String(inp.value || "").trim().toLowerCase();
+      var shown = 0;
+      cards.forEach(function (card) {
+        var hay = String(card.getAttribute("data-ep-title") || card.textContent || "").toLowerCase();
+        var match = !q || hay.indexOf(q) !== -1;
+        card.hidden = !match;
+        if (match) shown += 1;
+      });
+      if (badge) {
+        var isZh = currentSiteLang() === "zh";
+        badge.textContent = isZh ? ("顯示 " + shown + " / " + total + " 支影片") : ("Showing " + shown + " of " + total);
+      }
+      if (emptyEl) {
+        emptyEl.hidden = shown > 0;
+      }
+    });
+  }
+
+  function wireCopyUrlButtons() {
+    document.querySelectorAll("[data-copy-url]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var url = String(btn.getAttribute("data-copy-url") || "").trim();
+        if (!url || !/^https:\/\//i.test(url)) return;
+        var orig = btn.getAttribute("data-orig-label") || btn.textContent || "Copy Link";
+        btn.setAttribute("data-orig-label", orig);
+        var isZh = currentSiteLang() === "zh";
+        var okMsg = isZh ? "✅ 已複製短網址" : "✅ Short Link Copied!";
+        function onOk() {
+          btn.textContent = okMsg;
+          setTimeout(function () { btn.textContent = orig; }, 2200);
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(url).then(onOk).catch(function () {
+            btn.textContent = url;
+          });
+        } else {
+          btn.textContent = url;
+        }
+      });
     });
   }
 
@@ -210,10 +538,12 @@
     if (!btn) return;
     btn.addEventListener("click", function () {
       var email = btn.getAttribute("data-email") || "hello@dsaieee.com";
+      var orig = btn.getAttribute("data-orig-label") || btn.textContent || "📋 Copy Email";
+      btn.setAttribute("data-orig-label", orig);
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(email).then(function () {
-          btn.textContent = "✅ Copied: " + email;
-          setTimeout(function () { btn.textContent = "📋 Copy Email"; }, 2400);
+          btn.textContent = "✅ " + email;
+          setTimeout(function () { btn.textContent = orig; }, 2400);
         }).catch(function () {
           btn.textContent = email;
         });
@@ -694,6 +1024,26 @@
       var el = document.getElementById(id);
       if (el) el.addEventListener("input", updateTravelBudget);
     });
+    function bindTool(ids, fn) {
+      ids.forEach(function (id) {
+        var el = document.getElementById(id);
+        if (el) {
+          el.addEventListener("input", fn);
+          el.addEventListener("change", fn);
+        }
+      });
+    }
+    bindTool(["mm-retail", "mm-cogs", "mm-ind"], updateMarginMoat);
+    bindTool(["bm-annual", "bm-margin", "bm-years"], updateBizMoat);
+    bindTool(["bp-mins", "bp-screen", "bp-mood"], updateBingePlanner);
+    bindTool(["xx-mins", "xx-taste", "xx-sub"], updateXianxiaGuide);
+    bindTool(["mz-mood", "mz-mins", "mz-style"], updateMusicMoodZh);
+    bindTool(["me-mood", "me-mins", "me-vibe"], updateMusicMoodEn);
+    bindTool(["cs-planets", "cs-life", "cs-years"], updateCosmicScale);
+    bindTool(["ff-alt", "ff-ld", "ff-wind"], updateFlightForensics);
+    bindTool(["sp-sensor", "sp-target", "sp-mach"], updateSignalPhysics);
+    bindTool(["sw-wake", "sw-latency", "sw-cycles"], updateSleepWinddown);
+    bindTool(["sq-age", "sq-hours", "sq-bed"], updateScreenQuickcheck);
 
     updateRetirement();
     updateLocalAi();
@@ -701,7 +1051,20 @@
     updateCatalyst();
     updateBiomarker();
     updateTravelBudget();
+    updateMarginMoat();
+    updateBizMoat();
+    updateBingePlanner();
+    updateXianxiaGuide();
+    updateMusicMoodZh();
+    updateMusicMoodEn();
+    updateCosmicScale();
+    updateFlightForensics();
+    updateSignalPhysics();
+    updateSleepWinddown();
+    updateScreenQuickcheck();
     wireLiteYoutubeEmbeds();
+    wireChannelEpisodeSearch();
+    wireCopyUrlButtons();
     wireCopyEmail();
     wireUniverseChips();
     wireToolPreselectLinks();

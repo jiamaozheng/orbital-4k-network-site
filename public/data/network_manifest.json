@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T02:25:26Z",
+  "generated_at": "2026-12-26T02:46:45Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -119,7 +119,7 @@
       "shorts_count": 15,
       "mega_count": 1,
       "total_releases": 22,
-      "channel_views": 2351,
+      "channel_views": 2357,
       "subscribers": 4,
       "hero_video": {
         "id": "hzz2d53NRf8",
@@ -386,7 +386,16 @@
           "views": 129,
           "likes": 0
         }
-      ]
+      ],
+      "vanity_url": "https://scifi.dsaieee.com",
+      "tool_key": "binge_planner",
+      "toolkit_title_en": "4K Sci-Fi Movie Night & Mega-Cut Binge Alerts",
+      "toolkit_bullets_en": [
+        "Twice-weekly 30+ minute standalone 4K space-combat features mastered for living-room TVs",
+        "Interactive movie-night runtime & Smart-TV 4K audio/display planner",
+        "Zero-spoiler premiere notifications & 2-hour anthology Mega-Cut drops every Sunday"
+      ],
+      "sponsor_pitch_en": "Present your brand at the opening title card of 30–120m 4K Smart-TV sci-fi features (85% living-room TV watch time)."
     },
     {
       "slug": "immortal_cinema",
@@ -555,7 +564,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/H6lStbLKLsc",
               "thumb": "https://i.ytimg.com/vi/H6lStbLKLsc/hqdefault.jpg",
-              "views": 85,
+              "views": 84,
               "likes": 1
             }
           ],
@@ -1154,7 +1163,16 @@
           "views": 130,
           "likes": 2
         }
-      ]
+      ],
+      "vanity_url": "https://xianxia.dsaieee.com",
+      "tool_key": "xianxia_guide",
+      "toolkit_title_en": "4K Xianxia Standalone Movie & Anthology Drop Alerts",
+      "toolkit_bullets_en": [
+        "Twice-weekly 30+ minute 4K Eastern Xianxia standalone movies with English subtitles",
+        "Complete Season 1 5-episode Mega-Movie arcs built for weekend big-screen binging",
+        "Interactive binge-route planner & zero-spoiler premiere highlights every Sunday"
+      ],
+      "sponsor_pitch_en": "Partner on 30–120m 4K Chinese Xianxia cinema features & Smart-TV anthologies reaching global Mandarin drama fans."
     },
     {
       "slug": "cyber_orbit",
@@ -2332,7 +2350,16 @@
           "views": 3,
           "likes": 0
         }
-      ]
+      ],
+      "vanity_url": "https://margins.dsaieee.com",
+      "tool_key": "margin_moat",
+      "toolkit_title_en": "10-K Monopoly Margin & Pricing-Power Autopsy Brief",
+      "toolkit_bullets_en": [
+        "Interactive gross-margin & hidden markup calculator for everyday consumer bills",
+        "Forensic SEC 10-K filings on private-equity roll-ups & duopoly pricing power",
+        "Every Wed/Sun 4K business investigation + companion data sheets every Sunday"
+      ],
+      "sponsor_pitch_en": "Reach analytical U.S. business, investing & economics viewers inside high-retention 10-K forensic documentaries."
     },
     {
       "slug": "clearyield_math",
@@ -3525,11 +3552,11 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/u4MzkBask4s",
             "thumb": "https://i.ytimg.com/vi/u4MzkBask4s/hqdefault.jpg",
-            "views": 18,
+            "views": 15,
             "likes": 0
           }
         ],
-        "views": 0,
+        "views": 1,
         "likes": 0
       },
       "videos": [
@@ -3549,11 +3576,11 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/u4MzkBask4s",
               "thumb": "https://i.ytimg.com/vi/u4MzkBask4s/hqdefault.jpg",
-              "views": 18,
+              "views": 15,
               "likes": 0
             }
           ],
-          "views": 0,
+          "views": 1,
           "likes": 0
         },
         {
@@ -3878,7 +3905,16 @@
           "views": 21,
           "likes": 1
         }
-      ]
+      ],
+      "vanity_url": "https://biz.dsaieee.com",
+      "tool_key": "biz_moat",
+      "toolkit_title_en": "Global Business Moat & Pricing-Power Autopsy Brief",
+      "toolkit_bullets_en": [
+        "Interactive pricing-power & 10-year household monopoly transfer calculator",
+        "Deep 10-K breakdowns of luxury, software, healthcare & consumer conglomerates",
+        "Tue/Fri/Sun Traditional Chinese 4K business documentaries summarized every Sunday"
+      ],
+      "sponsor_pitch_en": "Reach high-income Chinese-speaking executives, founders & investors in deep-dive business documentaries."
     },
     {
       "slug": "clearspan_longevity",
@@ -3928,7 +3964,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/EsIWX3B4LuM",
             "thumb": "https://i.ytimg.com/vi/EsIWX3B4LuM/hqdefault.jpg",
-            "views": 5,
+            "views": 6,
             "likes": 1
           }
         ],
@@ -3952,7 +3988,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/EsIWX3B4LuM",
               "thumb": "https://i.ytimg.com/vi/EsIWX3B4LuM/hqdefault.jpg",
-              "views": 5,
+              "views": 6,
               "likes": 1
             }
           ],
@@ -4442,7 +4478,15 @@
       ],
       "website_url": "https://healthydigitalchildhood.org/",
       "website_label_en": "Official Site & Free Toolkits",
-      "website_label_zh": "官方網站 & 免費家庭工具包"
+      "website_label_zh": "官方網站 & 免費家庭工具包",
+      "tool_key": "screen_quickcheck",
+      "toolkit_title_en": "Free 14-Day Family Screen Reset & Pediatric Brief",
+      "toolkit_bullets_en": [
+        "Quick 3-signal family screen-hygiene snapshot right on this page",
+        "Full interactive age-by-age playbooks & printable pledges at healthydigitalchildhood.org",
+        "Tue/Fri peer-reviewed NIH & pediatric brain science 4K breakdowns"
+      ],
+      "sponsor_pitch_en": "Partner with kid-safe hardware, parental control, educational & family wellness brands (strict child-safety standards)."
     },
     {
       "slug": "star_isle_music",
@@ -4496,7 +4540,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/ELNf5kvTNyc",
             "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-            "views": 869,
+            "views": 852,
             "likes": 3
           }
         ],
@@ -4520,7 +4564,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/ELNf5kvTNyc",
               "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-              "views": 869,
+              "views": 852,
               "likes": 3
             }
           ],
@@ -4543,7 +4587,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/3kIr8MOAHSo",
               "thumb": "https://i.ytimg.com/vi/3kIr8MOAHSo/hqdefault.jpg",
-              "views": 861,
+              "views": 862,
               "likes": 5
             }
           ],
@@ -4612,8 +4656,8 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/6FaQmKNoQaM",
               "thumb": "https://i.ytimg.com/vi/6FaQmKNoQaM/hqdefault.jpg",
-              "views": 446,
-              "likes": 4
+              "views": 447,
+              "likes": 5
             }
           ],
           "views": 85,
@@ -4685,7 +4729,7 @@
               "likes": 2
             }
           ],
-          "views": 70,
+          "views": 71,
           "likes": 1
         },
         {
@@ -4754,7 +4798,7 @@
               "likes": 6
             }
           ],
-          "views": 281,
+          "views": 282,
           "likes": 0
         },
         {
@@ -4869,7 +4913,7 @@
               "likes": 0
             }
           ],
-          "views": 19,
+          "views": 20,
           "likes": 0
         },
         {
@@ -5086,7 +5130,16 @@
           "url": "https://distrokid.com/hyperfollow/920d8af/-vol2",
           "kind": "album"
         }
-      ]
+      ],
+      "vanity_url": "https://music.dsaieee.com",
+      "tool_key": "music_mood_zh",
+      "toolkit_title_en": "Weekend 1-Hr Cantopop & Guofeng 4K Playlist Alerts",
+      "toolkit_bullets_en": [
+        "Interactive mood & work-session matcher across Cantopop, Guofeng Opera & Poetry Rock",
+        "Mon–Fri daily original 4K MVs + Sat 1-Hr Cantonese + Sun 1-Hr Guofeng sets",
+        "Direct links to Apple Music, Spotify & lossless 4K YouTube playlists every Sunday"
+      ],
+      "sponsor_pitch_en": "License original 4K Cantopop & Guofeng BGM or sponsor 1-hour weekend study/drive mixes reaching global Chinese listeners."
     },
     {
       "slug": "mystery_files",
@@ -5488,7 +5541,16 @@
           "views": 333,
           "likes": 3
         }
-      ]
+      ],
+      "vanity_url": "https://singularity.dsaieee.com",
+      "tool_key": "cosmic_scale",
+      "toolkit_title_en": "Cosmic Singularity & Fermi Paradox Weekly Dossier",
+      "toolkit_bullets_en": [
+        "Interactive Drake Equation & Milky Way civilization distance estimator",
+        "NASA, JWST & peer-reviewed archaeological anomaly source notes",
+        "Tue/Fri immersive Traditional Chinese 4K storytelling episodes delivered Sunday"
+      ],
+      "sponsor_pitch_en": "Reach curious Mandarin-speaking science, astronomy & tech-storytelling audiences across global Chinese markets."
     },
     {
       "slug": "blackbox_files",
@@ -5542,7 +5604,7 @@
             "likes": 3
           }
         ],
-        "views": 3,
+        "views": 4,
         "likes": 0
       },
       "videos": [
@@ -5566,7 +5628,7 @@
               "likes": 3
             }
           ],
-          "views": 3,
+          "views": 4,
           "likes": 0
         },
         {
@@ -5868,7 +5930,16 @@
           "views": 161,
           "likes": 0
         }
-      ]
+      ],
+      "vanity_url": "https://blackbox.dsaieee.com",
+      "tool_key": "flight_forensics",
+      "toolkit_title_en": "Aviation Black-Box & Forensic Case-File Brief",
+      "toolkit_bullets_en": [
+        "Interactive dead-stick glide distance & descent-time aviation forensics calculator",
+        "NTSB flight-data recorder timelines & physical-evidence reconstructions",
+        "Mon/Wed/Sat Traditional Chinese 4K forensic case files delivered every Sunday"
+      ],
+      "sponsor_pitch_en": "Partner inside high-completion aviation, engineering & forensic documentary episodes for global Chinese viewers."
     },
     {
       "slug": "signal_zero",
@@ -6086,7 +6157,16 @@
           "views": 10,
           "likes": 0
         }
-      ]
+      ],
+      "vanity_url": "https://signal.dsaieee.com",
+      "tool_key": "signal_physics",
+      "toolkit_title_en": "Declassified Telemetry & Engineering Forensics Brief",
+      "toolkit_bullets_en": [
+        "Interactive 4/3-Earth radio radar horizon & Mach transit-time estimator",
+        "Verified NTSB, FAA, sonar & atmospheric anomaly timelines — zero pseudoscience",
+        "Thu/Sun True 4K investigative episodes summarized in one clean Sunday dispatch"
+      ],
+      "sponsor_pitch_en": "Reach analytical U.S. documentary, aviation, cybersecurity & engineering viewers in data-backed 4K investigations."
     },
     {
       "slug": "quiet_cosmos",
@@ -6351,7 +6431,16 @@
           "views": 3,
           "likes": 0
         }
-      ]
+      ],
+      "vanity_url": "https://sleep.dsaieee.com",
+      "tool_key": "sleep_winddown",
+      "toolkit_title_en": "Bedtime Sleep-Cycle Planner & New Calm 4K Releases",
+      "toolkit_bullets_en": [
+        "90-minute ultradian sleep-cycle bedtime calculator matched to 30–45m calm docs",
+        "Zero abrupt volume spikes — mastered at gentle -14 LUFS for uninterrupted rest",
+        "Mon/Wed/Fri 18:45 CT bedtime premieres rounded up calmly every Sunday"
+      ],
+      "sponsor_pitch_en": "Partner with sleep-tech, mattress, wearable & calm-wellness brands via gentle opening title-card mentions only."
     },
     {
       "slug": "velvet_rain_music_4k",
@@ -6387,7 +6476,7 @@
       "shorts_count": 1,
       "mega_count": 0,
       "total_releases": 2,
-      "channel_views": 78,
+      "channel_views": 95,
       "subscribers": 0,
       "hero_video": {
         "id": "X8a0KXT2RFU",
@@ -6405,7 +6494,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/5PfViVEby4E",
             "thumb": "https://i.ytimg.com/vi/5PfViVEby4E/hqdefault.jpg",
-            "views": 70,
+            "views": 87,
             "likes": 1
           }
         ],
@@ -6429,14 +6518,23 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/5PfViVEby4E",
               "thumb": "https://i.ytimg.com/vi/5PfViVEby4E/hqdefault.jpg",
-              "views": 70,
+              "views": 87,
               "likes": 1
             }
           ],
           "views": 8,
           "likes": 0
         }
-      ]
+      ],
+      "vanity_url": "https://velvet.dsaieee.com",
+      "tool_key": "music_mood_en",
+      "toolkit_title_en": "Late-Night 90s R&B & Rainy Jazz-Soul Session Drops",
+      "toolkit_bullets_en": [
+        "Interactive vibe & duration matcher for late-night driving, deep coding & midnight study",
+        "Daily 18:00 CT original 4K MVs + paired 4K Chorus Shorts + weekend 1-Hr rainy mixes",
+        "Fresh 4K sessions & upcoming streaming links bundled cleanly every Sunday"
+      ],
+      "sponsor_pitch_en": "Partner with audio gear, headphones, coffee, desk-setup & ambient lifestyle brands inside daily 4K R&B & Jazz-Soul sessions."
     },
     {
       "slug": "star_isle_travel",
@@ -6483,7 +6581,7 @@
         "duration": "12:40",
         "badge": "4K Release",
         "shorts": [],
-        "views": 1,
+        "views": 2,
         "likes": 0
       },
       "videos": [
@@ -6498,7 +6596,7 @@
           "duration": "12:40",
           "badge": "4K Release",
           "shorts": [],
-          "views": 1,
+          "views": 2,
           "likes": 0
         },
         {
@@ -6526,7 +6624,7 @@
           "duration": "13:01",
           "badge": "4K Release",
           "shorts": [],
-          "views": 31,
+          "views": 30,
           "likes": 0
         },
         {
@@ -6568,7 +6666,7 @@
           "duration": "14:18",
           "badge": "4K Release",
           "shorts": [],
-          "views": 86,
+          "views": 87,
           "likes": 0
         },
         {
@@ -6582,7 +6680,7 @@
           "duration": "14:11",
           "badge": "4K Release",
           "shorts": [],
-          "views": 257,
+          "views": 258,
           "likes": 0
         },
         {
@@ -6692,7 +6790,7 @@
             "likes": 6
           }
         ],
-        "views": 281,
+        "views": 282,
         "likes": 0
       }
     },
@@ -6989,7 +7087,7 @@
           "likes": 6
         }
       ],
-      "views": 281,
+      "views": 282,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -7153,7 +7251,7 @@
       "duration": "12:40",
       "badge": "4K Release",
       "shorts": [],
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "channel_slug": "star_isle_travel",
       "channel_handle": "@StarIsleTravel4K",
@@ -7230,11 +7328,11 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/u4MzkBask4s",
           "thumb": "https://i.ytimg.com/vi/u4MzkBask4s/hqdefault.jpg",
-          "views": 18,
+          "views": 15,
           "likes": 0
         }
       ],
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "channel_slug": "biz_autopsy_zh",
       "channel_handle": "@BizAutopsy4K",
@@ -7290,7 +7388,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/ELNf5kvTNyc",
           "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-          "views": 869,
+          "views": 852,
           "likes": 3
         }
       ],
@@ -7350,7 +7448,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/5PfViVEby4E",
           "thumb": "https://i.ytimg.com/vi/5PfViVEby4E/hqdefault.jpg",
-          "views": 70,
+          "views": 87,
           "likes": 1
         }
       ],
@@ -7375,7 +7473,7 @@
       "duration": "13:01",
       "badge": "4K Release",
       "shorts": [],
-      "views": 31,
+      "views": 30,
       "likes": 0,
       "channel_slug": "star_isle_travel",
       "channel_handle": "@StarIsleTravel4K",
@@ -7491,7 +7589,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/EsIWX3B4LuM",
           "thumb": "https://i.ytimg.com/vi/EsIWX3B4LuM/hqdefault.jpg",
-          "views": 5,
+          "views": 6,
           "likes": 1
         }
       ],
@@ -7521,7 +7619,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/3kIr8MOAHSo",
           "thumb": "https://i.ytimg.com/vi/3kIr8MOAHSo/hqdefault.jpg",
-          "views": 861,
+          "views": 862,
           "likes": 5
         }
       ],
@@ -7735,7 +7833,7 @@
           "likes": 3
         }
       ],
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "channel_slug": "blackbox_files",
       "channel_handle": "@BlackBoxFiles4K",
@@ -8007,7 +8105,7 @@
           "likes": 0
         }
       ],
-      "views": 19,
+      "views": 20,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -8534,7 +8632,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/u4MzkBask4s",
       "thumb": "https://i.ytimg.com/vi/u4MzkBask4s/hqdefault.jpg",
-      "views": 18,
+      "views": 15,
       "likes": 0,
       "parent_title": "版稅被抽70%反賺22億歐元？Spotify連漲三輪竟衝破3億訂戶",
       "date": "2026-12-25",
@@ -8566,7 +8664,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/ELNf5kvTNyc",
       "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-      "views": 869,
+      "views": 852,
       "likes": 3,
       "parent_title": "雨打維港霓虹淚光裡憶舊人｜90年代港風粵語《維港秋雨》蘇晚",
       "date": "2026-12-25",
@@ -8598,7 +8696,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/5PfViVEby4E",
       "thumb": "https://i.ytimg.com/vi/5PfViVEby4E/hqdefault.jpg",
-      "views": 70,
+      "views": 87,
       "likes": 1,
       "parent_title": "When 2 AM Rain Turns Into 90s R&B | Slow Burn at 2 AM",
       "date": "2026-12-25",
@@ -8674,7 +8772,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/EsIWX3B4LuM",
       "thumb": "https://i.ytimg.com/vi/EsIWX3B4LuM/hqdefault.jpg",
-      "views": 5,
+      "views": 6,
       "likes": 1,
       "parent_title": "Silent Sleep Apnea: How Night Oxygen Dips Raise Stroke Risk?",
       "date": "2026-12-24",
@@ -8690,7 +8788,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/3kIr8MOAHSo",
       "thumb": "https://i.ytimg.com/vi/3kIr8MOAHSo/hqdefault.jpg",
-      "views": 861,
+      "views": 862,
       "likes": 5,
       "parent_title": "雨夜維港重逢｜90年代港風粵語男女深情對唱《星海長情》蘇晚×陸辰",
       "date": "2026-12-24",

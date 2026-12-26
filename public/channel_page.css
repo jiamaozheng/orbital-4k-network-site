@@ -115,8 +115,15 @@ h1 {
 
 .hero-pitch {
   color: var(--soft);
-  margin: 0 0 14px;
+  margin: 0 0 10px;
   font-size: 15.5px;
+}
+
+.pitch-sub {
+  color: var(--muted);
+  margin: 0 0 14px;
+  font-size: 13.5px;
+  line-height: 1.5;
 }
 
 .tag-row {
@@ -597,3 +604,54 @@ h1 {
 
 .site-footer a { color: var(--soft); text-decoration: none; }
 .site-footer a:hover { color: #fff; }
+
+/* Instant Episode Search & Copy Short-Link */
+.ep-search-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 14px;
+}
+
+.ep-search-input {
+  flex: 1 1 260px;
+  padding: 9px 13px;
+  border-radius: 10px;
+  border: 1px solid var(--border-hi);
+  background: #060b16;
+  color: #fff;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.ep-search-input:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.ep-count-badge {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.ep-empty-note {
+  margin: 14px 0 0;
+  padding: 14px;
+  border-radius: 10px;
+  background: var(--surface);
+  border: 1px dashed var(--border-hi);
+  color: var(--muted);
+  font-size: 13.5px;
+}
+
+.btn-copy-link {
+  background: rgba(56, 189, 248, 0.1);
+  border-color: rgba(56, 189, 248, 0.35);
+}
+
+.btn-copy-link:hover {
+  background: rgba(56, 189, 248, 0.2);
+}

@@ -36,7 +36,7 @@
       dispatch_tag: "📬 FREE SUNDAY 4K DISPATCH",
       dispatch_title: "Never miss a 4K premiere, Mega-Movie, or calculator update.",
       dispatch_perk_1: "✓ 1 email every Sunday",
-      dispatch_perk_2: "✓ Instant Welcome + 6 Calculators",
+      dispatch_perk_2: "✓ Instant Welcome + Free Interactive Tools",
       dispatch_perk_3: "✓ EN / 繁體中文 · 1-Click Unsubscribe",
       dispatch_chips_label: "Choose your favorite 4K universes (optional):",
       chip_all: "✨ All Universes",
@@ -130,7 +130,7 @@
       dispatch_tag: "📬 免費週日 4K 精選簡報",
       dispatch_title: "不錯過任何 4K 首播、大電影與免費試算工具更新。",
       dispatch_perk_1: "✓ 每週日僅寄送 1 封",
-      dispatch_perk_2: "✓ 立即寄送歡迎信 + 6 款計算器",
+      dispatch_perk_2: "✓ 立即寄送歡迎信 + 全系列免費互動工具",
       dispatch_perk_3: "✓ 雙語繁中 / EN · 一鍵退訂",
       dispatch_chips_label: "自選您最關注的 4K 內容宇宙（可多選）：",
       chip_all: "✨ 全部宇宙",
@@ -799,6 +799,12 @@
       ? (state.data.channels || []).filter((c) => c.slug !== ch.slug && c.universe === ch.universe).slice(0, 2)
       : [];
     const shHtml = shList.map((s) => `<a class="btn btn-ghost btn-sm" href="${safeHref(s.url)}" target="_blank" rel="noopener noreferrer">📱 ${esc(s.label)} ↗</a>`);
+    if (ch && ch.slug) {
+      const safeSlug = String(ch.slug).replace(/[^a-z0-9_-]/gi, "");
+      if (safeSlug) {
+        shHtml.push(`<a class="btn btn-ghost btn-sm" href="./channels/${safeSlug}/">🛠️ ${esc(state.lang === "zh" ? "頻道專頁與工具" : "Channel Hub & Tool")} →</a>`);
+      }
+    }
     if (ch && ch.youtube_url) {
       const plUrl = ch.youtube_url.replace(/\/$/, "") + "/playlists";
       shHtml.push(`<a class="btn btn-ghost btn-sm" href="${safeHref(plUrl)}" target="_blank" rel="noopener noreferrer">📺 ${esc(state.lang === "zh" ? "完整播放清單" : "Full Playlists")} ↗</a>`);
@@ -836,6 +842,18 @@
 
   function buildChannelExtraLinksHtml(ch) {
     const pills = [];
+    const safeSlug = ch && ch.slug ? String(ch.slug).replace(/[^a-z0-9_-]/gi, "") : "";
+    if (safeSlug) {
+      const vanityRaw = safeHttpsRaw(ch && ch.vanity_url);
+      let vanityHost = "";
+      if (vanityRaw) {
+        try { vanityHost = new URL(vanityRaw).hostname.replace(/^www\./i, ""); } catch (_) {}
+      }
+      const hubLbl = state.lang === "zh"
+        ? (vanityHost ? `專頁與工具 (${vanityHost})` : "頻道專頁與互動工具")
+        : (vanityHost ? `Hub & Tool (${vanityHost})` : "Channel Hub & Tool");
+      pills.push(`<a class="btn-stream btn-stream-hub" href="./channels/${safeSlug}/">🛠️ ${esc(hubLbl)} →</a>`);
+    }
     const siteMeta = companionSiteMeta(ch);
     if (siteMeta) {
       pills.push(`<a class="btn-stream btn-stream-site" href="${esc(siteMeta.url)}" target="_blank" rel="noopener noreferrer">🌐 ${esc(siteMeta.label)} ↗</a>`);
