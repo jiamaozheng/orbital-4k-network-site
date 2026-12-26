@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T23:58:38Z",
+  "generated_at": "2026-12-26T00:10:10Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -20,9 +20,9 @@
   "stats": {
     "active_channels": 17,
     "long_videos": 310,
-    "shorts": 366,
+    "shorts": 367,
     "mega_movies_and_mixes": 22,
-    "total_public_releases": 676,
+    "total_public_releases": 677,
     "universes": 6,
     "languages": [
       "English",
@@ -2869,7 +2869,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/AwiP1MN-n8A",
               "thumb": "https://i.ytimg.com/vi/AwiP1MN-n8A/hqdefault.jpg",
-              "views": 10,
+              "views": 11,
               "likes": 0
             }
           ],
@@ -3275,7 +3275,7 @@
               "likes": 0
             }
           ],
-          "views": 2,
+          "views": 3,
           "likes": 0
         },
         {
@@ -4451,7 +4451,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/ELNf5kvTNyc",
             "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-            "views": 722,
+            "views": 728,
             "likes": 3
           }
         ],
@@ -4475,7 +4475,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/ELNf5kvTNyc",
               "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-              "views": 722,
+              "views": 728,
               "likes": 3
             }
           ],
@@ -4613,7 +4613,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/wEeYE00dXM4",
               "thumb": "https://i.ytimg.com/vi/wEeYE00dXM4/hqdefault.jpg",
-              "views": 387,
+              "views": 388,
               "likes": 4
             }
           ],
@@ -4870,7 +4870,7 @@
               "likes": 0
             }
           ],
-          "views": 13,
+          "views": 14,
           "likes": 0
         },
         {
@@ -6399,9 +6399,9 @@
         "實景衛星地圖"
       ],
       "long_count": 6,
-      "shorts_count": 6,
+      "shorts_count": 7,
       "mega_count": 0,
-      "total_releases": 12,
+      "total_releases": 13,
       "channel_views": 941,
       "subscribers": 4,
       "hero_video": {
@@ -6415,7 +6415,7 @@
         "duration": "13:01",
         "badge": "4K Release",
         "shorts": [],
-        "views": 25,
+        "views": 28,
         "likes": 0
       },
       "videos": [
@@ -6430,7 +6430,7 @@
           "duration": "13:01",
           "badge": "4K Release",
           "shorts": [],
-          "views": 25,
+          "views": 28,
           "likes": 0
         },
         {
@@ -7113,7 +7113,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/ELNf5kvTNyc",
           "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-          "views": 722,
+          "views": 728,
           "likes": 3
         }
       ],
@@ -7198,7 +7198,7 @@
       "duration": "13:01",
       "badge": "4K Release",
       "shorts": [],
-      "views": 25,
+      "views": 28,
       "likes": 0,
       "channel_slug": "star_isle_travel",
       "channel_handle": "@StarIsleTravel4K",
@@ -7778,7 +7778,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/wEeYE00dXM4",
           "thumb": "https://i.ytimg.com/vi/wEeYE00dXM4/hqdefault.jpg",
-          "views": 387,
+          "views": 388,
           "likes": 4
         }
       ],
@@ -8365,6 +8365,20 @@
   ],
   "featured_shorts": [
     {
+      "id": "eaEivkoCGDo",
+      "label": "黄石公园封神画面！老忠实泉与大棱镜彩虹热泉实拍 #shorts",
+      "url": "https://youtube.com/shorts/eaEivkoCGDo",
+      "thumb": "https://i.ytimg.com/vi/eaEivkoCGDo/hqdefault.jpg",
+      "parent_title": "黄石公园封神画面！老忠实泉与大棱镜彩虹热泉实拍 #shorts",
+      "date": "2026-12-26",
+      "channel_handle": "@StarIsleTravel4K",
+      "channel_name": "星屿行记 4K · Star Isle Travel 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleTravel4K",
+      "channel_accent": "#0ea5e9",
+      "universe": "travel",
+      "language": "ZH"
+    },
+    {
       "id": "YjKspo7xKNI",
       "label": "4K Short",
       "url": "https://youtube.com/shorts/YjKspo7xKNI",
@@ -8417,7 +8431,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/ELNf5kvTNyc",
       "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-      "views": 722,
+      "views": 728,
       "likes": 3,
       "parent_title": "雨打維港霓虹淚光裡憶舊人｜90年代港風粵語《維港秋雨》蘇晚",
       "date": "2026-12-25",
@@ -8494,20 +8508,6 @@
       "url": "https://youtube.com/shorts/xHiQX2KOnLM",
       "thumb": "https://i.ytimg.com/vi/xHiQX2KOnLM/hqdefault.jpg",
       "parent_title": "冬日杭州$50酒店早餐＋电梯送餐机器人！独享水墨华家池 #shorts",
-      "date": "2026-12-25",
-      "channel_handle": "@StarIsleTravel4K",
-      "channel_name": "星屿行记 4K · Star Isle Travel 4K",
-      "channel_url": "https://www.youtube.com/@StarIsleTravel4K",
-      "channel_accent": "#0ea5e9",
-      "universe": "travel",
-      "language": "ZH"
-    },
-    {
-      "id": "L-FnMWNpJ7s",
-      "label": "芝加哥向西！密苏里河金黄日落到2724米大角山峡谷 #shorts",
-      "url": "https://youtube.com/shorts/L-FnMWNpJ7s",
-      "thumb": "https://i.ytimg.com/vi/L-FnMWNpJ7s/hqdefault.jpg",
-      "parent_title": "芝加哥向西！密苏里河金黄日落到2724米大角山峡谷 #shorts",
       "date": "2026-12-25",
       "channel_handle": "@StarIsleTravel4K",
       "channel_name": "星屿行记 4K · Star Isle Travel 4K",
