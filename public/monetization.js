@@ -793,7 +793,7 @@
                 st,
                 "is-ok",
                 isZh
-                  ? "✅ 您已經訂閱過囉！請留意每週日上午的 Orbital 4K 精選簡報。"
+                  ? (hans ? "✅ 您已经订阅过啦！请留意每周日上午的 Orbital 4K 精选简报。" : "✅ 您已經訂閱過囉！請留意每週日上午的 Orbital 4K 精選簡報。")
                   : "✅ You're already subscribed! Watch your inbox for our next Sunday 4K Dispatch."
               );
             } else if (s === "preferences_updated") {
@@ -801,7 +801,7 @@
                 st,
                 "is-ok",
                 isZh
-                  ? "✅ 已為您更新關注宇宙與語言偏好！下個週日簡報將依最新設定寄送。"
+                  ? (hans ? "✅ 已为您更新关注宇宙与语言偏好！下个周日简报将依最新设定寄送。" : "✅ 已為您更新關注宇宙與語言偏好！下個週日簡報將依最新設定寄送。")
                   : "✅ Preferences updated! Your next Sunday 4K Dispatch will feature your newly selected universes."
               );
             } else {
@@ -809,7 +809,7 @@
                 st,
                 "is-ok",
                 isZh
-                  ? "✅ 訂閱成功！歡迎信與免費試算工具入口已寄出至您的信箱。"
+                  ? (hans ? "✅ 订阅成功！欢迎信与免费试算工具入口已寄出至您的邮箱。" : "✅ 訂閱成功！歡迎信與免費試算工具入口已寄出至您的信箱。")
                   : "✅ Subscribed! Check your inbox for your Welcome email + free interactive calculator links."
               );
             }
@@ -824,17 +824,17 @@
               st,
               "is-warn",
               isZh
-                ? "⏳ 請求過於頻繁，請稍候一小時後再試。"
+                ? (hans ? "⏳ 请求过于频繁，请稍候一小时后再试。" : "⏳ 請求過於頻繁，請稍候一小時後再試。")
                 : "⏳ Too many signup attempts from this network — please try again in an hour."
             );
           } else if (out.status === 400 && out.data && out.data.error === "invalid_email") {
-            setStatus(st, "is-err", isZh ? "請輸入有效的電子信箱地址。" : "Please enter a valid email address.");
+            setStatus(st, "is-err", isZh ? (hans ? "请输入有效的电子邮箱地址。" : "請輸入有效的電子信箱地址。") : "Please enter a valid email address.");
           } else {
             setStatus(
               st,
               "is-err",
               isZh
-                ? "⚠️ 暫時無法完成訂閱，請稍後再試或直接寄信至 hello@dsaieee.com。"
+                ? (hans ? "⚠️ 暂时无法完成订阅，请稍后再试或直接寄信至 hello@dsaieee.com。" : "⚠️ 暫時無法完成訂閱，請稍後再試或直接寄信至 hello@dsaieee.com。")
                 : "⚠️ Temporary issue saving your subscription — please retry in a moment or email hello@dsaieee.com."
             );
           }
@@ -843,7 +843,7 @@
             st,
             "is-err",
             isZh
-              ? "⚠️ 連線逾時，請檢查網路後重試或寄信至 hello@dsaieee.com。"
+              ? (hans ? "⚠️ 连接超时，请检查网络后重试或寄信至 hello@dsaieee.com。" : "⚠️ 連線逾時，請檢查網路後重試或寄信至 hello@dsaieee.com。")
               : "⚠️ Connection timed out — please try again or email hello@dsaieee.com."
           );
         }).finally(function () {
