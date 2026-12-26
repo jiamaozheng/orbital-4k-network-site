@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T11:42:03Z",
+  "generated_at": "2026-12-26T12:12:03Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -19,10 +19,10 @@
   },
   "stats": {
     "active_channels": 17,
-    "long_videos": 322,
-    "shorts": 420,
-    "mega_movies_and_mixes": 22,
-    "total_public_releases": 742,
+    "long_videos": 323,
+    "shorts": 421,
+    "mega_movies_and_mixes": 23,
+    "total_public_releases": 744,
     "total_channel_views": 72839,
     "total_subscribers": 111,
     "interactive_tools": 17,
@@ -2545,7 +2545,7 @@
             "likes": 0
           }
         ],
-        "views": 5,
+        "views": 4,
         "likes": 1
       },
       "videos": [
@@ -2569,7 +2569,7 @@
               "likes": 0
             }
           ],
-          "views": 5,
+          "views": 4,
           "likes": 1
         },
         {
@@ -2976,7 +2976,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/2dW2IHreS_c",
             "thumb": "https://i.ytimg.com/vi/2dW2IHreS_c/hqdefault.jpg",
-            "views": 9,
+            "views": 11,
             "likes": 0
           }
         ],
@@ -3000,7 +3000,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/2dW2IHreS_c",
               "thumb": "https://i.ytimg.com/vi/2dW2IHreS_c/hqdefault.jpg",
-              "views": 9,
+              "views": 11,
               "likes": 0
             }
           ],
@@ -3119,7 +3119,7 @@
               "likes": 0
             }
           ],
-          "views": 50,
+          "views": 52,
           "likes": 0
         },
         {
@@ -4110,7 +4110,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/EsIWX3B4LuM",
             "thumb": "https://i.ytimg.com/vi/EsIWX3B4LuM/hqdefault.jpg",
-            "views": 6,
+            "views": 7,
             "likes": 1
           }
         ],
@@ -4134,7 +4134,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/EsIWX3B4LuM",
               "thumb": "https://i.ytimg.com/vi/EsIWX3B4LuM/hqdefault.jpg",
-              "views": 6,
+              "views": 7,
               "likes": 1
             }
           ],
@@ -4161,7 +4161,7 @@
               "likes": 0
             }
           ],
-          "views": 4,
+          "views": 5,
           "likes": 0
         },
         {
@@ -4327,7 +4327,7 @@
         },
         {
           "id": "cQRx8RcA1vs",
-          "title": "Why 'Normal' Creatinine Misses Kidney Aging After 45 (Cystatin C, eGFR & uACR Math)",
+          "title": "'Normal' Creatinine Hides Early Kidney Decline: Cystatin C & uACR",
           "kind": "long",
           "url": "https://youtu.be/cQRx8RcA1vs",
           "thumb": "https://i.ytimg.com/vi/cQRx8RcA1vs/maxresdefault.jpg",
@@ -4350,7 +4350,7 @@
         },
         {
           "id": "Zxy1POotM0s",
-          "title": "Why 120/80 Blood Pressure Still Ages Your Arteries After 45 (SPRINT Trial & 115/75 Math)",
+          "title": "120/80 Blood Pressure Still Ages Arteries: SPRINT Trial & 115/75 Data",
           "kind": "long",
           "url": "https://youtu.be/Zxy1POotM0s",
           "thumb": "https://i.ytimg.com/vi/Zxy1POotM0s/maxresdefault.jpg",
@@ -4373,7 +4373,7 @@
         },
         {
           "id": "rnxhy2QwQOE",
-          "title": "Why 'Normal' HbA1c Misses Insulin Resistance for 10 Years (Fasting Insulin & TG/HDL Lab Math)",
+          "title": "'Normal' HbA1c Misses Insulin Resistance for a Decade (TG/HDL & Insulin)",
           "kind": "long",
           "url": "https://youtu.be/rnxhy2QwQOE",
           "thumb": "https://i.ytimg.com/vi/rnxhy2QwQOE/maxresdefault.jpg",
@@ -4664,36 +4664,59 @@
         "古詩搖滾",
         "1小時歌單"
       ],
-      "long_count": 79,
-      "shorts_count": 79,
-      "mega_count": 17,
-      "total_releases": 158,
+      "long_count": 80,
+      "shorts_count": 80,
+      "mega_count": 18,
+      "total_releases": 160,
       "channel_views": 22589,
       "subscribers": 26,
       "hero_video": {
-        "id": "mBeEFPP1tKA",
-        "title": "雨打維港霓虹淚光裡憶舊人｜90年代港風粵語《維港秋雨》蘇晚",
-        "kind": "long",
-        "url": "https://youtu.be/mBeEFPP1tKA",
-        "thumb": "https://i.ytimg.com/vi/mBeEFPP1tKA/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/mBeEFPP1tKA/hqdefault.jpg",
-        "date": "2026-12-25",
-        "duration": "4:17",
-        "badge": "蘇晚 Su Wan",
+        "id": "Tp68habvSyo",
+        "title": "深夜雨夜開車聽到破防🌧️ 90年代港風粵語1小時BGM｜《維港秋雨》",
+        "kind": "mega",
+        "url": "https://youtu.be/Tp68habvSyo",
+        "thumb": "https://i.ytimg.com/vi/Tp68habvSyo/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/Tp68habvSyo/hqdefault.jpg",
+        "date": "2026-12-26",
+        "duration": "~60 min",
+        "badge": "1-Hr BGM",
         "shorts": [
           {
-            "id": "ELNf5kvTNyc",
-            "label": "Chorus Short",
-            "url": "https://youtube.com/shorts/ELNf5kvTNyc",
-            "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-            "views": 906,
-            "likes": 3
+            "id": "3rA55_s1HIo",
+            "label": "Short",
+            "url": "https://youtube.com/shorts/3rA55_s1HIo",
+            "thumb": "https://i.ytimg.com/vi/3rA55_s1HIo/hqdefault.jpg",
+            "views": 1,
+            "likes": 0
           }
         ],
-        "views": 59,
-        "likes": 1
+        "views": 0,
+        "likes": 0
       },
       "videos": [
+        {
+          "id": "Tp68habvSyo",
+          "title": "深夜雨夜開車聽到破防🌧️ 90年代港風粵語1小時BGM｜《維港秋雨》",
+          "kind": "mega",
+          "url": "https://youtu.be/Tp68habvSyo",
+          "thumb": "https://i.ytimg.com/vi/Tp68habvSyo/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/Tp68habvSyo/hqdefault.jpg",
+          "date": "2026-12-26",
+          "duration": "~60 min",
+          "badge": "1-Hr BGM",
+          "shorts": [
+            {
+              "id": "3rA55_s1HIo",
+              "label": "Short",
+              "url": "https://youtube.com/shorts/3rA55_s1HIo",
+              "thumb": "https://i.ytimg.com/vi/3rA55_s1HIo/hqdefault.jpg",
+              "views": 1,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "mBeEFPP1tKA",
           "title": "雨打維港霓虹淚光裡憶舊人｜90年代港風粵語《維港秋雨》蘇晚",
@@ -4737,7 +4760,7 @@
               "likes": 5
             }
           ],
-          "views": 8,
+          "views": 9,
           "likes": 0
         },
         {
@@ -5221,29 +5244,6 @@
             }
           ],
           "views": 6,
-          "likes": 0
-        },
-        {
-          "id": "TEyJ9szhFcA",
-          "title": "塞下秋來萬里霜 震撼滄桑煙嗓搖滾！【沈墨 Shen Mo】《漁家傲·秋思》『濁酒一杯家萬里』【4K動態歌詞MV】",
-          "kind": "long",
-          "url": "https://youtu.be/TEyJ9szhFcA",
-          "thumb": "https://i.ytimg.com/vi/TEyJ9szhFcA/maxresdefault.jpg",
-          "thumb_fallback": "https://i.ytimg.com/vi/TEyJ9szhFcA/hqdefault.jpg",
-          "date": "2026-12-07",
-          "duration": "3:01",
-          "badge": "沈墨 Shen Mo",
-          "shorts": [
-            {
-              "id": "Cs-VvQuMPWs",
-              "label": "Chorus Short",
-              "url": "https://youtube.com/shorts/Cs-VvQuMPWs",
-              "thumb": "https://i.ytimg.com/vi/Cs-VvQuMPWs/hqdefault.jpg",
-              "views": 117,
-              "likes": 1
-            }
-          ],
-          "views": 17,
           "likes": 0
         }
       ],
@@ -5973,7 +5973,7 @@
         },
         {
           "id": "Lr5DUYQkvn4",
-          "title": "蘇-15戰機夜空開火擊落波音747：偏航500公里闖進蘇聯核禁區，被克里姆林宮藏匿十年的黑匣子藏著什麼真相？",
+          "title": "蘇-15 夜空擊落波音 747：偏航 500 公里與被雪藏十年的黑匣錄音",
           "kind": "long",
           "url": "https://youtu.be/Lr5DUYQkvn4",
           "thumb": "https://i.ytimg.com/vi/Lr5DUYQkvn4/maxresdefault.jpg",
@@ -5996,7 +5996,7 @@
         },
         {
           "id": "2ua5GZW7KIQ",
-          "title": "垂直尾翼高空炸飛、4套液壓全歸零！日航123號無舵死撐32分鐘黑匣錄音，7年前波音單排鉚釘奪走520條命！",
+          "title": "垂直尾翼炸飛、液壓歸零：日航 123 號無舵硬撐 32 分鐘黑匣紀錄",
           "kind": "long",
           "url": "https://youtu.be/2ua5GZW7KIQ",
           "thumb": "https://i.ytimg.com/vi/2ua5GZW7KIQ/maxresdefault.jpg",
@@ -6019,7 +6019,7 @@
         },
         {
           "id": "fJnSHaYvNnY",
-          "title": "3.7秒刺耳無線電干擾吞掉救命警告！兩架波音747濃霧跑道世紀對撞，583人史上最慘特內里費空難黑匣還原！",
+          "title": "3.7 秒無線電干擾蓋掉警告：1977 特內里費濃霧跑道兩架 747 相撞",
           "kind": "long",
           "url": "https://youtu.be/fJnSHaYvNnY",
           "thumb": "https://i.ytimg.com/vi/fJnSHaYvNnY/maxresdefault.jpg",
@@ -6833,7 +6833,7 @@
           "duration": "13:01",
           "badge": "4K Release",
           "shorts": [],
-          "views": 38,
+          "views": 39,
           "likes": 0
         },
         {
@@ -6913,7 +6913,7 @@
           "label": "比尼亚加拉高近一倍！94米黄石大峡谷瀑布与野牛群 #shorts",
           "title": "比尼亚加拉高近一倍！94米黄石大峡谷瀑布与野牛群 #shorts",
           "date": "2026-12-26",
-          "views": 211,
+          "views": 214,
           "likes": 2,
           "url": "https://youtube.com/shorts/Pr0k_9ILGKM",
           "thumb": "https://i.ytimg.com/vi/Pr0k_9ILGKM/hqdefault.jpg"
@@ -7056,7 +7056,7 @@
       "pitch_zh": "固定歌手宇宙打造 90 年代港風粵語、絕美國風戲腔與古詩搖滾 4K 動態歌詞 MV，週末推出 1 小時無間斷金曲。",
       "cadence_en": "Mon–Fri 1 Rotating 4K MV/Day · Sat Cantonese 1-Hr · Sun Guofeng 1-Hr",
       "cadence_zh": "週一至五每日 1 支輪播 4K MV · 週六粵語 1 小時 · 週日國風 1 小時",
-      "total_releases": 158,
+      "total_releases": 160,
       "channel_views": 22589,
       "subscribers": 26,
       "top_video": {
@@ -7491,6 +7491,36 @@
   ],
   "featured_videos": [
     {
+      "id": "Tp68habvSyo",
+      "title": "深夜雨夜開車聽到破防🌧️ 90年代港風粵語1小時BGM｜《維港秋雨》",
+      "kind": "mega",
+      "url": "https://youtu.be/Tp68habvSyo",
+      "thumb": "https://i.ytimg.com/vi/Tp68habvSyo/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/Tp68habvSyo/hqdefault.jpg",
+      "date": "2026-12-26",
+      "duration": "~60 min",
+      "badge": "1-Hr BGM",
+      "shorts": [
+        {
+          "id": "3rA55_s1HIo",
+          "label": "Short",
+          "url": "https://youtube.com/shorts/3rA55_s1HIo",
+          "thumb": "https://i.ytimg.com/vi/3rA55_s1HIo/hqdefault.jpg",
+          "views": 1,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "star_isle_music",
+      "channel_handle": "@StarIsleMusic4K",
+      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
+      "channel_accent": "#f59e0b",
+      "universe": "music",
+      "language": "ZH"
+    },
+    {
       "id": "letS3dOSt4k",
       "title": "Beneath 4 Km of Ocean: The Abyssal Ocean Floor for Sleep",
       "kind": "long",
@@ -7582,7 +7612,7 @@
           "likes": 0
         }
       ],
-      "views": 5,
+      "views": 4,
       "likes": 1,
       "channel_slug": "clearyield_math",
       "channel_handle": "@ClearYieldMath",
@@ -7753,7 +7783,7 @@
       "duration": "13:01",
       "badge": "4K Release",
       "shorts": [],
-      "views": 38,
+      "views": 39,
       "likes": 0,
       "channel_slug": "star_isle_travel",
       "channel_handle": "@StarIsleTravel4K",
@@ -7809,7 +7839,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/2dW2IHreS_c",
           "thumb": "https://i.ytimg.com/vi/2dW2IHreS_c/hqdefault.jpg",
-          "views": 9,
+          "views": 11,
           "likes": 0
         }
       ],
@@ -7869,7 +7899,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/EsIWX3B4LuM",
           "thumb": "https://i.ytimg.com/vi/EsIWX3B4LuM/hqdefault.jpg",
-          "views": 6,
+          "views": 7,
           "likes": 1
         }
       ],
@@ -7903,7 +7933,7 @@
           "likes": 5
         }
       ],
-      "views": 8,
+      "views": 9,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -8064,36 +8094,6 @@
       "language": "EN"
     },
     {
-      "id": "vVGaq8CF7qs",
-      "title": "戲腔一開頭皮發麻🔥 深夜雨中紅袖泣血斷腸｜《鳳笙歌》青鸞",
-      "kind": "long",
-      "url": "https://youtu.be/vVGaq8CF7qs",
-      "thumb": "https://i.ytimg.com/vi/vVGaq8CF7qs/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/vVGaq8CF7qs/hqdefault.jpg",
-      "date": "2026-12-23",
-      "duration": "3:49",
-      "badge": "青鸞 Qingluan",
-      "shorts": [
-        {
-          "id": "cFUb_arLuvY",
-          "label": "Chorus Short",
-          "url": "https://youtube.com/shorts/cFUb_arLuvY",
-          "thumb": "https://i.ytimg.com/vi/cFUb_arLuvY/hqdefault.jpg",
-          "views": 317,
-          "likes": 6
-        }
-      ],
-      "views": 100,
-      "likes": 0,
-      "channel_slug": "star_isle_music",
-      "channel_handle": "@StarIsleMusic4K",
-      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
-      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
-      "channel_accent": "#f59e0b",
-      "universe": "music",
-      "language": "ZH"
-    },
-    {
       "id": "Egs-q7m65S8",
       "title": "全美航空1549號雙引擎熄火？哈德遜河迫降208秒黑匣還原",
       "kind": "long",
@@ -8185,6 +8185,36 @@
     }
   ],
   "featured_megas": [
+    {
+      "id": "Tp68habvSyo",
+      "title": "深夜雨夜開車聽到破防🌧️ 90年代港風粵語1小時BGM｜《維港秋雨》",
+      "kind": "mega",
+      "url": "https://youtu.be/Tp68habvSyo",
+      "thumb": "https://i.ytimg.com/vi/Tp68habvSyo/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/Tp68habvSyo/hqdefault.jpg",
+      "date": "2026-12-26",
+      "duration": "~60 min",
+      "badge": "1-Hr BGM",
+      "shorts": [
+        {
+          "id": "3rA55_s1HIo",
+          "label": "Short",
+          "url": "https://youtube.com/shorts/3rA55_s1HIo",
+          "thumb": "https://i.ytimg.com/vi/3rA55_s1HIo/hqdefault.jpg",
+          "views": 1,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "star_isle_music",
+      "channel_handle": "@StarIsleMusic4K",
+      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
+      "channel_accent": "#f59e0b",
+      "universe": "music",
+      "language": "ZH"
+    },
     {
       "id": "h3YqLWiWgHE",
       "title": "2 Hours of Cosmos & Ancient History for Deep Sleep (Vol. 1)",
@@ -8848,6 +8878,22 @@
   ],
   "featured_shorts": [
     {
+      "id": "3rA55_s1HIo",
+      "label": "Short",
+      "url": "https://youtube.com/shorts/3rA55_s1HIo",
+      "thumb": "https://i.ytimg.com/vi/3rA55_s1HIo/hqdefault.jpg",
+      "views": 1,
+      "likes": 0,
+      "parent_title": "深夜雨夜開車聽到破防🌧️ 90年代港風粵語1小時BGM｜《維港秋雨》",
+      "date": "2026-12-26",
+      "channel_handle": "@StarIsleMusic4K",
+      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
+      "channel_accent": "#f59e0b",
+      "universe": "music",
+      "language": "ZH"
+    },
+    {
       "id": "9TXWuUB3IsE",
       "label": "4K Short",
       "url": "https://youtube.com/shorts/9TXWuUB3IsE",
@@ -9020,7 +9066,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/2dW2IHreS_c",
       "thumb": "https://i.ytimg.com/vi/2dW2IHreS_c/hqdefault.jpg",
-      "views": 9,
+      "views": 11,
       "likes": 0,
       "parent_title": "Local Whisper + Pyannote: Private Meeting AI Stack TCO?",
       "date": "2026-12-24",
@@ -9052,7 +9098,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/EsIWX3B4LuM",
       "thumb": "https://i.ytimg.com/vi/EsIWX3B4LuM/hqdefault.jpg",
-      "views": 6,
+      "views": 7,
       "likes": 1,
       "parent_title": "Silent Sleep Apnea: How Night Oxygen Dips Raise Stroke Risk?",
       "date": "2026-12-24",
@@ -9103,22 +9149,6 @@
       "views": 0,
       "likes": 0,
       "parent_title": "2 Hours of Cosmos & Ancient History for Deep Sleep (Vol. 1)",
-      "date": "2026-12-24",
-      "channel_handle": "@QuietCosmos4K",
-      "channel_name": "Quiet Cosmos 4K",
-      "channel_url": "https://www.youtube.com/@QuietCosmos4K",
-      "channel_accent": "#6366f1",
-      "universe": "science",
-      "language": "EN"
-    },
-    {
-      "id": "uYUDfMT8LVQ",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/uYUDfMT8LVQ",
-      "thumb": "https://i.ytimg.com/vi/uYUDfMT8LVQ/hqdefault.jpg",
-      "views": 0,
-      "likes": 0,
-      "parent_title": "Old Kyoto in Evening Rain (40 Min) — Boring History for Sleep",
       "date": "2026-12-24",
       "channel_handle": "@QuietCosmos4K",
       "channel_name": "Quiet Cosmos 4K",
