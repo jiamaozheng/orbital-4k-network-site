@@ -978,6 +978,12 @@
           ? (stats.active_channels + " 個活躍 4K 頻道")
           : (stats.active_channels + " Active 4K Channels");
       }
+      var firstSub = document.getElementById("mk-active-channels-sub");
+      if (firstSub) {
+        firstSub.textContent = isZh
+          ? "全系列免費真 4K YouTube 頻道矩陣"
+          : "True 4K YouTube Channels";
+      }
       var relEl = document.getElementById("mk-stat-releases");
       if (relEl && stats.total_public_releases) {
         relEl.textContent = Number(stats.total_public_releases).toLocaleString("en-US") + "+ 4K";
@@ -1003,6 +1009,12 @@
         toolsEl.textContent = isZh
           ? (stats.interactive_tools + " 款專屬互動工具")
           : (stats.interactive_tools + " Free Channel Tools");
+      }
+      var toolsSub = document.getElementById("mk-stat-tools-sub");
+      if (toolsSub) {
+        toolsSub.textContent = isZh
+          ? "每頻道專屬互動試算與短網址入口"
+          : "Bespoke Free Tools & Short Domains";
       }
     }
   }

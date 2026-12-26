@@ -219,6 +219,11 @@
     return /^https?:\/\//i.test(s) ? esc(s) : "#";
   }
 
+  function safeHexColor(val, fallback) {
+    const s = String(val == null ? "" : val).trim();
+    return /^#[0-9a-f]{6}$/i.test(s) ? s : (fallback || "#38bdf8");
+  }
+
   function safeHttpsRaw(url) {
     const s = String(url == null ? "" : url).trim();
     if (!s || /[\u0000-\u001f\u007f\s\\]/.test(s) || /^https:\/\/[^/?#]*@/i.test(s)) return "";
@@ -313,14 +318,6 @@
           ? `One clean Sunday morning roundup tailored to the universes you pick — highlighting the week’s top True 4K drops, paired Shorts, and updated interactive calculators across all ${cnt} active channels.`
           : "One clean Sunday morning roundup tailored to the universes you pick — highlighting the week’s top True 4K drops, paired Shorts, and updated interactive calculators across all active channels.");
     }
-    const mkCh = document.getElementById("mk-active-channels");
-    if (mkCh && cnt > 0) {
-      if (state.lang === "zh") {
-        mkCh.textContent = totalRel > 0 ? `${cnt} 個活躍頻道 · ${totalRel}+ 支 4K 影片` : `${cnt} 個活躍頻道`;
-      } else {
-        mkCh.textContent = totalRel > 0 ? `${cnt} Active · ${totalRel}+ 4K Videos` : `${cnt} Active`;
-      }
-    }
     const briefDesc = document.getElementById("briefing-signup-desc");
     if (briefDesc) {
       briefDesc.textContent = state.lang === "zh"
@@ -398,9 +395,9 @@
       const langLbl = state.lang === "zh" ? ch.language_label_zh : ch.language_label_en;
       const sampleId = ch.hero_video ? ch.hero_video.id : "";
       return `
-        <div class="match-card" data-ch-handle="${esc(ch.handle)}" style="--ch-accent:${esc(ch.accent)};">
+        <div class="match-card" data-ch-handle="${esc(ch.handle)}" style="--ch-accent:${safeHexColor(ch.accent)};">
           <div class="match-top">
-            <a class="match-handle" href="${safeHref(ch.youtube_url)}" target="_blank" rel="noopener noreferrer" style="color:${esc(ch.accent)};">${esc(ch.handle)}</a>
+            <a class="match-handle" href="${safeHref(ch.youtube_url)}" target="_blank" rel="noopener noreferrer" style="color:${safeHexColor(ch.accent)};">${esc(ch.handle)}</a>
             <span class="pill">${esc(langLbl)}</span>
           </div>
           <div style="font-size:12.5px;color:#94a3b8;font-weight:600;">${esc(ch.name)}</div>
@@ -540,7 +537,7 @@
           : `data-open-video="${esc(tv.id)}" data-ch-slug="${esc(ch.slug)}"`)
         : "";
       return `
-        <article class="pop-ch-card" data-ch-handle="${esc(ch.handle)}" style="--ch-accent:${esc(ch.accent)};">
+        <article class="pop-ch-card" data-ch-handle="${esc(ch.handle)}" style="--ch-accent:${safeHexColor(ch.accent)};">
           <div class="pop-ch-thumb" ${openAttrs}>
             <span class="rank-badge ${rkCls}">#${rk}</span>
             ${tv ? ytThumbTag(tv, tv.title) : ""}
@@ -602,7 +599,7 @@
       const cad = state.lang === "zh" ? ch.cadence_zh : ch.cadence_en;
       const langLbl = state.lang === "zh" ? ch.language_label_zh : ch.language_label_en;
       return `
-        <article class="ch-card" id="channel-${esc(ch.slug)}" data-ch-handle="${esc(ch.handle)}" style="--ch-accent:${esc(ch.accent)};">
+        <article class="ch-card" id="channel-${esc(ch.slug)}" data-ch-handle="${esc(ch.handle)}" style="--ch-accent:${safeHexColor(ch.accent)};">
           <div class="ch-thumb" ${hv ? `data-open-video="${esc(hv.id)}" data-ch-slug="${esc(ch.slug)}"` : ""}>
             ${hv ? ytThumbTag(hv, hv.title) : ""}
             <div class="ch-thumb-overlay">
@@ -741,8 +738,8 @@
             ${isToday ? `<span style="color:#38bdf8;font-size:10.5px;">${esc(t("today_lbl"))}</span>` : `<span style="color:#64748b;font-size:11px;">${slots.length}</span>`}
           </div>
           ${slots.map((ch) => `
-            <a class="day-slot" style="--ch-accent:${esc(ch.accent)};" href="${safeHref(ch.youtube_url)}" target="_blank" rel="noopener noreferrer">
-              <strong style="color:${esc(ch.accent)};">${esc(ch.handle)}</strong>
+            <a class="day-slot" style="--ch-accent:${safeHexColor(ch.accent)};" href="${safeHref(ch.youtube_url)}" target="_blank" rel="noopener noreferrer">
+              <strong style="color:${safeHexColor(ch.accent)};">${esc(ch.handle)}</strong>
               <span>${esc(ch.schedule_time_cst)}</span>
             </a>
           `).join("")}
@@ -999,7 +996,7 @@
           try { vHost = new URL(siteMeta.url).hostname.replace(/^www\./i, ""); } catch (_) {}
         }
       }
-      return `<a class="btn-stream btn-stream-hub" href="./channels/${safeSlug}/#tool" style="border-color:${esc(ch.accent || "#38bdf8")}55;"><span>${esc(ch.handle || ch.name)}</span>${vHost ? `<small style="opacity:0.8;">· ${esc(vHost)}</small>` : ""}</a>`;
+      return `<a class="btn-stream btn-stream-hub" href="./channels/${safeSlug}/#tool" style="border-color:${safeHexColor(ch.accent)}55;"><span>${esc(ch.handle || ch.name)}</span>${vHost ? `<small style="opacity:0.8;">· ${esc(vHost)}</small>` : ""}</a>`;
     }).filter(Boolean).join("");
     if (items) {
       box.innerHTML = `<div class="all-tools-hdr">${esc(hdr)}</div><div class="all-tools-links">${items}</div>`;
