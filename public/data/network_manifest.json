@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T13:38:46Z",
+  "generated_at": "2026-12-26T13:42:52Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -20,9 +20,9 @@
   "stats": {
     "active_channels": 17,
     "long_videos": 324,
-    "shorts": 421,
+    "shorts": 422,
     "mega_movies_and_mixes": 23,
-    "total_public_releases": 745,
+    "total_public_releases": 746,
     "total_channel_views": 72839,
     "total_subscribers": 112,
     "interactive_tools": 17,
@@ -160,7 +160,7 @@
             "likes": 2
           }
         ],
-        "views": 24,
+        "views": 26,
         "likes": 0
       },
       "videos": [
@@ -200,7 +200,7 @@
               "likes": 2
             }
           ],
-          "views": 24,
+          "views": 26,
           "likes": 0
         },
         {
@@ -1232,7 +1232,7 @@
             "label": "Short 1",
             "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
             "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-            "views": 754,
+            "views": 755,
             "likes": 16
           }
         ],
@@ -1256,7 +1256,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
               "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-              "views": 754,
+              "views": 755,
               "likes": 16
             }
           ],
@@ -3119,7 +3119,7 @@
               "likes": 0
             }
           ],
-          "views": 48,
+          "views": 50,
           "likes": 0
         },
         {
@@ -3161,7 +3161,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/m9s0HdiyibU",
               "thumb": "https://i.ytimg.com/vi/m9s0HdiyibU/hqdefault.jpg",
-              "views": 32,
+              "views": 33,
               "likes": 0
             }
           ],
@@ -3691,7 +3691,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/u4MzkBask4s",
             "thumb": "https://i.ytimg.com/vi/u4MzkBask4s/hqdefault.jpg",
-            "views": 29,
+            "views": 35,
             "likes": 0
           }
         ],
@@ -3715,7 +3715,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/u4MzkBask4s",
               "thumb": "https://i.ytimg.com/vi/u4MzkBask4s/hqdefault.jpg",
-              "views": 29,
+              "views": 35,
               "likes": 0
             }
           ],
@@ -3995,7 +3995,7 @@
               "likes": 1
             }
           ],
-          "views": 70,
+          "views": 69,
           "likes": 0
         },
         {
@@ -4161,7 +4161,7 @@
               "likes": 0
             }
           ],
-          "views": 5,
+          "views": 4,
           "likes": 0
         },
         {
@@ -4686,7 +4686,7 @@
             "label": "Short",
             "url": "https://youtube.com/shorts/3rA55_s1HIo",
             "thumb": "https://i.ytimg.com/vi/3rA55_s1HIo/hqdefault.jpg",
-            "views": 44,
+            "views": 51,
             "likes": 1
           }
         ],
@@ -4710,7 +4710,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/3rA55_s1HIo",
               "thumb": "https://i.ytimg.com/vi/3rA55_s1HIo/hqdefault.jpg",
-              "views": 44,
+              "views": 51,
               "likes": 1
             }
           ],
@@ -5781,9 +5781,9 @@
         "硬核調查"
       ],
       "long_count": 15,
-      "shorts_count": 14,
+      "shorts_count": 15,
       "mega_count": 0,
-      "total_releases": 29,
+      "total_releases": 30,
       "channel_views": 3175,
       "subscribers": 5,
       "hero_video": {
@@ -5796,7 +5796,16 @@
         "date": "2026-12-26",
         "duration": "9:58",
         "badge": "4K Deep Dive",
-        "shorts": [],
+        "shorts": [
+          {
+            "id": "WzTuY4qexVY",
+            "label": "4K Short",
+            "url": "https://youtube.com/shorts/WzTuY4qexVY",
+            "thumb": "https://i.ytimg.com/vi/WzTuY4qexVY/hqdefault.jpg",
+            "views": 0,
+            "likes": 0
+          }
+        ],
         "views": 0,
         "likes": 0
       },
@@ -5811,7 +5820,16 @@
           "date": "2026-12-26",
           "duration": "9:58",
           "badge": "4K Deep Dive",
-          "shorts": [],
+          "shorts": [
+            {
+              "id": "WzTuY4qexVY",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/WzTuY4qexVY",
+              "thumb": "https://i.ytimg.com/vi/WzTuY4qexVY/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
           "views": 0,
           "likes": 0
         },
@@ -5831,7 +5849,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/xLiXteBlOKg",
               "thumb": "https://i.ytimg.com/vi/xLiXteBlOKg/hqdefault.jpg",
-              "views": 154,
+              "views": 156,
               "likes": 3
             }
           ],
@@ -6708,7 +6726,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/5PfViVEby4E",
             "thumb": "https://i.ytimg.com/vi/5PfViVEby4E/hqdefault.jpg",
-            "views": 296,
+            "views": 294,
             "likes": 4
           }
         ],
@@ -6732,7 +6750,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/5PfViVEby4E",
               "thumb": "https://i.ytimg.com/vi/5PfViVEby4E/hqdefault.jpg",
-              "views": 296,
+              "views": 294,
               "likes": 4
             }
           ],
@@ -6918,7 +6936,7 @@
           "label": "比尼亚加拉高近一倍！94米黄石大峡谷瀑布与野牛群 #shorts",
           "title": "比尼亚加拉高近一倍！94米黄石大峡谷瀑布与野牛群 #shorts",
           "date": "2026-12-26",
-          "views": 214,
+          "views": 215,
           "likes": 2,
           "url": "https://youtube.com/shorts/Pr0k_9ILGKM",
           "thumb": "https://i.ytimg.com/vi/Pr0k_9ILGKM/hqdefault.jpg"
@@ -7511,7 +7529,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/3rA55_s1HIo",
           "thumb": "https://i.ytimg.com/vi/3rA55_s1HIo/hqdefault.jpg",
-          "views": 44,
+          "views": 51,
           "likes": 1
         }
       ],
@@ -7535,7 +7553,16 @@
       "date": "2026-12-26",
       "duration": "9:58",
       "badge": "4K Deep Dive",
-      "shorts": [],
+      "shorts": [
+        {
+          "id": "WzTuY4qexVY",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/WzTuY4qexVY",
+          "thumb": "https://i.ytimg.com/vi/WzTuY4qexVY/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
       "views": 0,
       "likes": 0,
       "channel_slug": "blackbox_files",
@@ -7664,7 +7691,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/u4MzkBask4s",
           "thumb": "https://i.ytimg.com/vi/u4MzkBask4s/hqdefault.jpg",
-          "views": 29,
+          "views": 35,
           "likes": 0
         }
       ],
@@ -7784,7 +7811,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/5PfViVEby4E",
           "thumb": "https://i.ytimg.com/vi/5PfViVEby4E/hqdefault.jpg",
-          "views": 296,
+          "views": 294,
           "likes": 4
         }
       ],
@@ -8045,7 +8072,7 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
           "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-          "views": 754,
+          "views": 755,
           "likes": 16
         }
       ],
@@ -8135,7 +8162,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/xLiXteBlOKg",
           "thumb": "https://i.ytimg.com/vi/xLiXteBlOKg/hqdefault.jpg",
-          "views": 154,
+          "views": 156,
           "likes": 3
         }
       ],
@@ -8197,7 +8224,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/3rA55_s1HIo",
           "thumb": "https://i.ytimg.com/vi/3rA55_s1HIo/hqdefault.jpg",
-          "views": 44,
+          "views": 51,
           "likes": 1
         }
       ],
@@ -8878,7 +8905,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/3rA55_s1HIo",
       "thumb": "https://i.ytimg.com/vi/3rA55_s1HIo/hqdefault.jpg",
-      "views": 44,
+      "views": 51,
       "likes": 1,
       "parent_title": "深夜雨夜開車聽到破防🌧️ 90年代港風粵語1小時BGM｜《維港秋雨》",
       "date": "2026-12-26",
@@ -8887,6 +8914,22 @@
       "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
       "channel_accent": "#f59e0b",
       "universe": "music",
+      "language": "ZH"
+    },
+    {
+      "id": "WzTuY4qexVY",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/WzTuY4qexVY",
+      "thumb": "https://i.ytimg.com/vi/WzTuY4qexVY/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "韓亞214號103節撞堤：波音777自動油門休眠HOLD為何沒喚醒？",
+      "date": "2026-12-26",
+      "channel_handle": "@BlackBoxFiles4K",
+      "channel_name": "黑匣檔案 4K",
+      "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
+      "channel_accent": "#64748b",
+      "universe": "science",
       "language": "ZH"
     },
     {
@@ -8954,7 +8997,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/u4MzkBask4s",
       "thumb": "https://i.ytimg.com/vi/u4MzkBask4s/hqdefault.jpg",
-      "views": 29,
+      "views": 35,
       "likes": 0,
       "parent_title": "版稅被抽70%反賺22億歐元？Spotify連漲三輪竟衝破3億訂戶",
       "date": "2026-12-25",
@@ -9018,7 +9061,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/5PfViVEby4E",
       "thumb": "https://i.ytimg.com/vi/5PfViVEby4E/hqdefault.jpg",
-      "views": 296,
+      "views": 294,
       "likes": 4,
       "parent_title": "When 2 AM Rain Turns Into 90s R&B | Slow Burn at 2 AM",
       "date": "2026-12-25",
@@ -9134,22 +9177,6 @@
       "channel_name": "Signal Zero 4K",
       "channel_url": "https://www.youtube.com/@SignalZero4K",
       "channel_accent": "#f59e0b",
-      "universe": "science",
-      "language": "EN"
-    },
-    {
-      "id": "Tg1EwxY0qvg",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/Tg1EwxY0qvg",
-      "thumb": "https://i.ytimg.com/vi/Tg1EwxY0qvg/hqdefault.jpg",
-      "views": 0,
-      "likes": 0,
-      "parent_title": "2 Hours of Cosmos & Ancient History for Deep Sleep (Vol. 1)",
-      "date": "2026-12-24",
-      "channel_handle": "@QuietCosmos4K",
-      "channel_name": "Quiet Cosmos 4K",
-      "channel_url": "https://www.youtube.com/@QuietCosmos4K",
-      "channel_accent": "#6366f1",
       "universe": "science",
       "language": "EN"
     }
