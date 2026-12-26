@@ -36,7 +36,7 @@
   function updateRetirement() {
     var out = document.getElementById("ret-output");
     if (!out) return;
-    var port = Math.max(0, numVal("ret-portfolio", 750000));
+    var port = Math.min(1e9, Math.max(0, numVal("ret-portfolio", 750000)));
     var yld = Math.min(50, Math.max(0, numVal("ret-yield", 4.2))) / 100;
     var tax = Math.min(60, Math.max(0, numVal("ret-tax", 22))) / 100;
     var grossDiv = port * yld;
@@ -97,34 +97,37 @@
   function updateTax706() {
     var out = document.getElementById("tax-output");
     if (!out) return;
-    var hold = Math.max(0, numVal("tax-holdings", 300000));
+    var hold = Math.min(1e9, Math.max(0, numVal("tax-holdings", 300000)));
     var yld = Math.min(50, Math.max(0, numVal("tax-yield", 2.5))) / 100;
     var taxableEstate = Math.max(0, hold - 60000);
     var estEstateTax = taxableEstate * 0.40;
     var usDivTax = hold * yld * 0.30;
     var ieDivTax = hold * yld * 0.15;
     var annualDivSave = usDivTax - ieDivTax;
-    out.textContent = "";
-    var rows = [
-      ["US Estate Tax Exposure (> $60K @ up to 40%): ", fmtUsd(estEstateTax) + " (vs $0 on Irish UCITS ETFs)"],
-      ["Annual US 30% Dividend Withholding: ", fmtUsd(usDivTax) + "/yr"],
-      ["Annual Irish UCITS 15% Withholding: ", fmtUsd(ieDivTax) + "/yr (Saves " + fmtUsd(annualDivSave) + "/yr)"],
-    ];
-    rows.forEach(function (pair, idx) {
-      var div = document.createElement("div");
-      div.appendChild(document.createTextNode(pair[0]));
-      var st = document.createElement(idx === 0 && estEstateTax > 0 ? "span" : "strong");
-      if (idx === 0 && estEstateTax > 0) st.className = "warn";
-      st.textContent = pair[1];
-      div.appendChild(st);
-      out.appendChild(div);
-    });
+    var isZh = currentSiteLang() === "zh";
+    var hans = isZhHans();
+    var rows = isZh
+      ? (hans ? [
+          ["美国遗产税曝险（>$60K 部分最高 40%）：", fmtUsd(estEstateTax) + "（爱尔兰 UCITS ETF 为 $0）", estEstateTax > 0],
+          ["美股 ETF 每年 30% 股息预扣税：", fmtUsd(usDivTax) + "/年", false],
+          ["爱尔兰 UCITS 15% 预扣税：", fmtUsd(ieDivTax) + "/年（每年省下 " + fmtUsd(annualDivSave) + "）", false],
+        ] : [
+          ["美國遺產稅曝險（>$60K 部分最高 40%）：", fmtUsd(estEstateTax) + "（愛爾蘭 UCITS ETF 為 $0）", estEstateTax > 0],
+          ["美股 ETF 每年 30% 股息預扣稅：", fmtUsd(usDivTax) + "/年", false],
+          ["愛爾蘭 UCITS 15% 預扣稅：", fmtUsd(ieDivTax) + "/年（每年省下 " + fmtUsd(annualDivSave) + "）", false],
+        ])
+      : [
+          ["US Estate Tax Exposure (> $60K @ up to 40%): ", fmtUsd(estEstateTax) + " (vs $0 on Irish UCITS ETFs)", estEstateTax > 0],
+          ["Annual US 30% Dividend Withholding: ", fmtUsd(usDivTax) + "/yr", false],
+          ["Annual Irish UCITS 15% Withholding: ", fmtUsd(ieDivTax) + "/yr (Saves " + fmtUsd(annualDivSave) + "/yr)", false],
+        ];
+    renderOutputRows(out, rows);
   }
 
   function updateCatalyst() {
     var out = document.getElementById("cat-output");
     if (!out) return;
-    var start = Math.max(0, numVal("cat-start", 25000));
+    var start = Math.min(1e9, Math.max(0, numVal("cat-start", 25000)));
     var yrs = Math.max(1, Math.min(20, Math.round(numVal("cat-years", 5))));
     var cagr = Math.min(1.0, Math.max(-0.5, numVal("cat-cagr", 22) / 100));
     var bearRate = Math.max(-0.5, cagr - 0.12);
@@ -152,9 +155,9 @@
   function updateBiomarker() {
     var out = document.getElementById("bio-output");
     if (!out) return;
-    var apob = Math.max(0, numVal("bio-apob", 95));
-    var cac = Math.max(0, numVal("bio-cac", 0));
-    var ferr = Math.max(0, numVal("bio-ferritin", 140));
+    var apob = Math.min(1000, Math.max(0, numVal("bio-apob", 95)));
+    var cac = Math.min(5000, Math.max(0, numVal("bio-cac", 0)));
+    var ferr = Math.min(5000, Math.max(0, numVal("bio-ferritin", 140)));
     var apobTxt = apob < 70 ? "Optimal preventive range (<70 mg/dL)" : apob <= 90 ? "Moderate / standard range (70–90)" : "Elevated ApoB (>90 — discuss lipid workup)";
     var cacTxt = cac === 0 ? "CAC 0 (Very low 10-yr calcified plaque)" : cac < 100 ? "Mild plaque (1–99)" : "Moderate-to-high plaque (>=100 — cardiology review)";
     var ferrTxt = ferr < 30 ? "Low iron stores (<30)" : ferr <= 150 ? "Common longevity study range (30–150)" : "Elevated ferritin (>150 — evaluate iron/inflammation)";
@@ -186,28 +189,42 @@
     var total = lodging + fuelCost + dining;
     var perDay = total / days;
     var isZh = currentSiteLang() === "zh";
+    var hans = isZhHans();
     var benchNote = isZh
-      ? (total <= 1400
-          ? "接近我们中国 12 天高铁慢游 $1,282 实测档位！"
-          : total <= 3800
-            ? "高性价比家庭自驾甜点区间（约 $160–$315/天）"
-            : "跨州长途 22 州史诗级大环线预算档位")
+      ? (hans
+          ? (total <= 1400
+              ? "接近我们中国 12 天高铁慢游 $1,282 实测档位！"
+              : total <= 3800
+                ? "高性价比家庭自驾甜点区间（约 $160–$315/天）"
+                : "跨州长途 22 州史诗级大环线预算档位")
+          : (total <= 1400
+              ? "接近我們中國 12 天高鐵慢遊 $1,282 實測檔位！"
+              : total <= 3800
+                ? "高性價比家庭自駕甜點區間（約 $160–$315/天）"
+                : "跨州長途 22 州史詩級大環線預算檔位"))
       : (total <= 1400
           ? "Matches our $1,282 12-day China rail budget tier!"
           : total <= 3800
             ? "Mid-range family road-trip sweet spot (~$160–$315/day)"
             : "Long-haul transcontinental 22-state epic budget tier");
-    renderOutputRows(out, isZh ? [
-      ["预计住宿（" + Math.max(0, days - 1) + " 晚）+ 餐饮门票：", fmtUsd(lodging + dining) + "（住宿 " + fmtUsd(lodging) + " + 餐饮 " + fmtUsd(dining) + "）"],
-      ["预计油费 / 交通（" + Math.round(miles).toLocaleString("en-US") + " 英里 @ 28 mpg）：", fmtUsd(fuelCost)],
-      ["行程总预算估算：", fmtUsd(total) + "（日均 " + fmtUsd(perDay) + "/天）"],
-      ["实拍行程对标：", benchNote],
-    ] : [
-      ["Est. Lodging (" + Math.max(0, days - 1) + " nights) + Meals: ", fmtUsd(lodging + dining) + " (" + fmtUsd(lodging) + " hotels + " + fmtUsd(dining) + " food)"],
-      ["Est. Fuel / Transit (" + Math.round(miles).toLocaleString("en-US") + " mi @ 28 mpg): ", fmtUsd(fuelCost)],
-      ["Total Estimated Trip Budget: ", fmtUsd(total) + " (" + fmtUsd(perDay) + "/day)"],
-      ["Real-Trip Benchmark: ", benchNote],
-    ]);
+    renderOutputRows(out, isZh
+      ? (hans ? [
+          ["预计住宿（" + Math.max(0, days - 1) + " 晚）+ 餐饮门票：", fmtUsd(lodging + dining) + "（住宿 " + fmtUsd(lodging) + " + 餐饮 " + fmtUsd(dining) + "）"],
+          ["预计油费 / 交通（" + Math.round(miles).toLocaleString("en-US") + " 英里 @ 28 mpg）：", fmtUsd(fuelCost)],
+          ["行程总预算估算：", fmtUsd(total) + "（日均 " + fmtUsd(perDay) + "/天）"],
+          ["实拍行程对标：", benchNote],
+        ] : [
+          ["預計住宿（" + Math.max(0, days - 1) + " 晚）+ 餐飲門票：", fmtUsd(lodging + dining) + "（住宿 " + fmtUsd(lodging) + " + 餐飲 " + fmtUsd(dining) + "）"],
+          ["預計油費 / 交通（" + Math.round(miles).toLocaleString("en-US") + " 英里 @ 28 mpg）：", fmtUsd(fuelCost)],
+          ["行程總預算估算：", fmtUsd(total) + "（日均 " + fmtUsd(perDay) + "/天）"],
+          ["實拍行程對標：", benchNote],
+        ])
+      : [
+          ["Est. Lodging (" + Math.max(0, days - 1) + " nights) + Meals: ", fmtUsd(lodging + dining) + " (" + fmtUsd(lodging) + " hotels + " + fmtUsd(dining) + " food)"],
+          ["Est. Fuel / Transit (" + Math.round(miles).toLocaleString("en-US") + " mi @ 28 mpg): ", fmtUsd(fuelCost)],
+          ["Total Estimated Trip Budget: ", fmtUsd(total) + " (" + fmtUsd(perDay) + "/day)"],
+          ["Real-Trip Benchmark: ", benchNote],
+        ]);
   }
 
   function updateMarginMoat() {
@@ -281,7 +298,7 @@
     var mins = Math.max(15, Math.min(240, Math.round(numVal("xx-mins", 90))));
     var taste = strVal("xx-taste", "standalone");
     var sub = strVal("xx-sub", "zh");
-    var count = Math.max(1, Math.floor(mins / 30));
+    var count = Math.floor(mins / 30);
     var route = taste === "mega"
       ? "《凡塵斷劍錄》第一季 5 集無縫合輯大電影（Vol.1 → Vol.3，連貫爽看無片頭打斷）"
       : taste === "mystery"
@@ -290,9 +307,12 @@
     var subTip = sub === "en"
       ? "開啟 YouTube CC 英文字幕（精準零漂移對齊中文原聲與古風術語）"
       : "中文原聲搭配 4K 零漂移繁／簡雙語字幕，電視大螢幕觀影更震撼";
+    var planTxt = count < 1
+      ? "時間較短：先看 2–3 支配套 4K 豎屏高燃短片，或先看最新 30 分鐘電影前兩幕"
+      : ("可完整暢看 " + count + " 部 30+ 分鐘真 4K 修仙大片");
     renderOutputRows(out, [
       ["推薦片單與入坑路線：", route],
-      ["今晚時長配置（" + mins + " 分鐘）：", "可完整暢看 " + count + " 部 30+ 分鐘真 4K 修仙大片"],
+      ["今晚時長配置（" + mins + " 分鐘）：", planTxt],
       ["字幕與畫質建議：", subTip],
     ]);
   }
@@ -365,7 +385,7 @@
         ? "銀河系可能存在少數孤島文明，但光年距離阻隔了即時對話"
         : "高度孤獨區間：生命誕生或跨星際存續可能是極低機率奇蹟";
     renderOutputRows(out, [
-      ["Drake 估算銀河系同時存在文明數 (N)：", N >= 10 ? Math.round(N).toLocaleString("en-US") + " 個" : N.toFixed(2) + " 個"],
+      ["Drake 估算銀河系同時存在文明數 (N)：", N >= 10 ? Math.round(N).toLocaleString("en-US") + " 個" : (N < 0.01 ? "< 0.01 個" : N.toFixed(2) + " 個")],
       ["最近鄰居平均距離（直徑 10 萬光年）：", sepTxt],
       ["費米悖論解讀：", verdict, N >= 100],
     ]);
@@ -483,7 +503,9 @@
       });
       if (badge) {
         var isZh = currentSiteLang() === "zh";
-        badge.textContent = isZh ? ("顯示 " + shown + " / " + total + " 支影片") : ("Showing " + shown + " of " + total);
+        badge.textContent = isZh
+          ? (isZhHans() ? ("显示 " + shown + " / " + total + " 支视频") : ("顯示 " + shown + " / " + total + " 支影片"))
+          : ("Showing " + shown + " of " + total);
       }
       if (emptyEl) {
         emptyEl.hidden = shown > 0;
@@ -499,7 +521,7 @@
         var orig = btn.getAttribute("data-orig-label") || btn.textContent || "Copy Link";
         btn.setAttribute("data-orig-label", orig);
         var isZh = currentSiteLang() === "zh";
-        var okMsg = isZh ? "✅ 已複製短網址" : "✅ Short Link Copied!";
+        var okMsg = isZh ? (isZhHans() ? "✅ 已复制短网址" : "✅ 已複製短網址") : "✅ Short Link Copied!";
         function onOk() {
           btn.textContent = okMsg;
           setTimeout(function () { btn.textContent = orig; }, 2200);
@@ -590,6 +612,10 @@
   function currentSiteLang() {
     var htmlLang = String(document.documentElement.lang || "").toLowerCase();
     return htmlLang.startsWith("zh") ? "zh" : "en";
+  }
+
+  function isZhHans() {
+    return String(document.documentElement.lang || "").toLowerCase().indexOf("hans") !== -1;
   }
 
   function syncUniverseChipUI() {
@@ -687,9 +713,10 @@
   }
 
   function defaultButtonLabel(entryPoint, isZh) {
-    if (entryPoint === "hero" || entryPoint === "channel") return isZh ? "免費訂閱 →" : "Join Free →";
-    if (entryPoint === "sponsors") return isZh ? "免費訂閱週日簡報 →" : "Join Free Dispatch →";
-    return isZh ? "免費訂閱週日 4K 簡報 →" : "Get Sunday 4K Dispatch →";
+    var hans = isZh && isZhHans();
+    if (entryPoint === "hero" || entryPoint === "channel") return isZh ? (hans ? "免费订阅 →" : "免費訂閱 →") : "Join Free →";
+    if (entryPoint === "sponsors") return isZh ? (hans ? "免费订阅周日简报 →" : "免費訂閱週日簡報 →") : "Join Free Dispatch →";
+    return isZh ? (hans ? "免费订阅周日 4K 简报 →" : "免費訂閱週日 4K 簡報 →") : "Get Sunday 4K Dispatch →";
   }
 
   function wireBriefingSignup() {
@@ -711,14 +738,15 @@
         ev.preventDefault();
         if (inFlight) return;
         var isZh = currentSiteLang() === "zh";
+        var hans = isZh && isZhHans();
         var email = String(inp.value || "").trim().toLowerCase();
         if (!email || email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email) || email.indexOf("..") !== -1) {
-          setStatus(st, "is-err", isZh ? "請輸入有效的電子信箱地址。" : "Please enter a valid email address.");
+          setStatus(st, "is-err", isZh ? (hans ? "请输入有效的电子邮箱地址。" : "請輸入有效的電子信箱地址。") : "Please enter a valid email address.");
           return;
         }
         var ep = String(window.__ORBITAL_NEWSLETTER_ENDPOINT__ || DEFAULT_NEWSLETTER_ENDPOINT || "").trim();
         if (!ep || !/^https:\/\//i.test(ep)) {
-          setStatus(st, "is-err", isZh ? "訂閱服務暫時無法連線，請稍後再試或來信 hello@dsaieee.com。" : "Signup endpoint unavailable — please retry shortly or email hello@dsaieee.com.");
+          setStatus(st, "is-err", isZh ? (hans ? "订阅服务暂时无法连接，请稍后再试或来信 hello@dsaieee.com。" : "訂閱服務暫時無法連線，請稍後再試或來信 hello@dsaieee.com。") : "Signup endpoint unavailable — please retry shortly or email hello@dsaieee.com.");
           return;
         }
 
@@ -734,9 +762,9 @@
         inFlight = true;
         if (submitBtn) {
           submitBtn.disabled = true;
-          submitBtn.textContent = isZh ? "訂閱中…" : "Subscribing…";
+          submitBtn.textContent = isZh ? (hans ? "订阅中…" : "訂閱中…") : "Subscribing…";
         }
-        setStatus(st, "", isZh ? "正在為您建立週日 4K 精選訂閱…" : "Subscribing to the Sunday 4K Dispatch…");
+        setStatus(st, "", isZh ? (hans ? "正在为您建立周日 4K 精选订阅…" : "正在為您建立週日 4K 精選訂閱…") : "Subscribing to the Sunday 4K Dispatch…");
 
         var ctrl = typeof AbortController === "function" ? new AbortController() : null;
         var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 10000) : null;
@@ -991,7 +1019,11 @@
             pgrid.appendChild(a);
           });
           if (pgrid.childNodes.length > 0) {
-            if (ftc) ftc.textContent = mon.ftc_disclosure_en || "";
+            if (ftc) {
+              ftc.textContent = isZh
+                ? (isZhHans() ? (mon.ftc_disclosure_zh_hans || mon.ftc_disclosure_en || "") : (mon.ftc_disclosure_zh_hant || mon.ftc_disclosure_en || ""))
+                : (mon.ftc_disclosure_en || "");
+            }
             wrap.hidden = false;
           }
         }
@@ -1000,30 +1032,6 @@
   }
 
   document.addEventListener("DOMContentLoaded", function () {
-    ["ret-portfolio", "ret-yield", "ret-tax"].forEach(function (id) {
-      var el = document.getElementById(id);
-      if (el) el.addEventListener("input", updateRetirement);
-    });
-    ["ai-params", "ai-quant", "ai-ctx"].forEach(function (id) {
-      var el = document.getElementById(id);
-      if (el) el.addEventListener("change", updateLocalAi);
-    });
-    ["tax-holdings", "tax-yield"].forEach(function (id) {
-      var el = document.getElementById(id);
-      if (el) el.addEventListener("input", updateTax706);
-    });
-    ["cat-start", "cat-years", "cat-cagr"].forEach(function (id) {
-      var el = document.getElementById(id);
-      if (el) el.addEventListener("input", updateCatalyst);
-    });
-    ["bio-apob", "bio-cac", "bio-ferritin"].forEach(function (id) {
-      var el = document.getElementById(id);
-      if (el) el.addEventListener("input", updateBiomarker);
-    });
-    ["trv-days", "trv-hotel", "trv-miles", "trv-food"].forEach(function (id) {
-      var el = document.getElementById(id);
-      if (el) el.addEventListener("input", updateTravelBudget);
-    });
     function bindTool(ids, fn) {
       ids.forEach(function (id) {
         var el = document.getElementById(id);
@@ -1033,6 +1041,12 @@
         }
       });
     }
+    bindTool(["ret-portfolio", "ret-yield", "ret-tax"], updateRetirement);
+    bindTool(["ai-params", "ai-quant", "ai-ctx"], updateLocalAi);
+    bindTool(["tax-holdings", "tax-yield"], updateTax706);
+    bindTool(["cat-start", "cat-years", "cat-cagr"], updateCatalyst);
+    bindTool(["bio-apob", "bio-cac", "bio-ferritin"], updateBiomarker);
+    bindTool(["trv-days", "trv-hotel", "trv-miles", "trv-food"], updateTravelBudget);
     bindTool(["mm-retail", "mm-cogs", "mm-ind"], updateMarginMoat);
     bindTool(["bm-annual", "bm-margin", "bm-years"], updateBizMoat);
     bindTool(["bp-mins", "bp-screen", "bp-mood"], updateBingePlanner);
@@ -1044,6 +1058,10 @@
     bindTool(["sp-sensor", "sp-target", "sp-mach"], updateSignalPhysics);
     bindTool(["sw-wake", "sw-latency", "sw-cycles"], updateSleepWinddown);
     bindTool(["sq-age", "sq-hours", "sq-bed"], updateScreenQuickcheck);
+    window.addEventListener("orbital:langchange", function () {
+      updateTax706();
+      updateTravelBudget();
+    });
 
     updateRetirement();
     updateLocalAi();

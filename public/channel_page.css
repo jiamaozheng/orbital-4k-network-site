@@ -17,6 +17,8 @@
 
 * { box-sizing: border-box; }
 
+[hidden] { display: none !important; }
+
 body {
   margin: 0;
   background: radial-gradient(1200px 600px at 15% -10%, rgba(56, 189, 248, 0.08), transparent 60%),
@@ -327,7 +329,10 @@ h1 {
   margin-bottom: 8px;
 }
 
-.card-panel h3 {
+.card-panel h2,
+.card-panel h3,
+.sponsor-bar h2,
+.sponsor-bar h3 {
   margin: 0 0 6px;
   font-size: 18px;
 }

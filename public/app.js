@@ -270,6 +270,9 @@
 
   function applyStaticI18n() {
     document.documentElement.lang = state.lang === "zh" ? "zh-Hant" : "en";
+    try {
+      window.dispatchEvent(new CustomEvent("orbital:langchange", { detail: { lang: document.documentElement.lang } }));
+    } catch (_) {}
     document.querySelectorAll("[data-i18n]").forEach((el) => {
       const k = el.getAttribute("data-i18n");
       if (k && I18N[state.lang] && I18N[state.lang][k]) {

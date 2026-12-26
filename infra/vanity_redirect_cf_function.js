@@ -13,14 +13,24 @@ function safeEncodeComponent(val) {
 function handler(event) {
   var req = event.request;
   var hostHeader = (req.headers && req.headers.host && req.headers.host.value) ? req.headers.host.value : "";
-  var host = hostHeader.toLowerCase().replace(/:\d+$/, "");
+  var host = hostHeader.toLowerCase().replace(/:\d+$/, "").replace(/\.$/, "");
   var routes = {
     "retire.dsaieee.com": "/channels/clearyield_math/",
     "ai.dsaieee.com": "/channels/localstack_ai/",
     "longevity.dsaieee.com": "/channels/clearspan_longevity/",
     "travel.dsaieee.com": "/channels/star_isle_travel/",
     "tesla.dsaieee.com": "/channels/cyber_orbit/",
-    "alpha.dsaieee.com": "/channels/silicon_alpha_zh/"
+    "alpha.dsaieee.com": "/channels/silicon_alpha_zh/",
+    "margins.dsaieee.com": "/channels/margin_autopsy/",
+    "biz.dsaieee.com": "/channels/biz_autopsy_zh/",
+    "scifi.dsaieee.com": "/channels/scifi_cinema/",
+    "xianxia.dsaieee.com": "/channels/immortal_cinema/",
+    "music.dsaieee.com": "/channels/star_isle_music/",
+    "velvet.dsaieee.com": "/channels/velvet_rain_music_4k/",
+    "singularity.dsaieee.com": "/channels/mystery_files/",
+    "blackbox.dsaieee.com": "/channels/blackbox_files/",
+    "signal.dsaieee.com": "/channels/signal_zero/",
+    "sleep.dsaieee.com": "/channels/quiet_cosmos/"
   };
   var basePath = Object.prototype.hasOwnProperty.call(routes, host) ? routes[host] : "/";
   var uri = req.uri || "/";

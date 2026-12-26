@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T02:46:45Z",
+  "generated_at": "2026-12-26T03:01:40Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -390,12 +390,12 @@
       "vanity_url": "https://scifi.dsaieee.com",
       "tool_key": "binge_planner",
       "toolkit_title_en": "4K Sci-Fi Movie Night & Mega-Cut Binge Alerts",
+      "sponsor_pitch_en": "Present your brand at the opening title card of 30–120m 4K Smart-TV sci-fi features (85% living-room TV watch time).",
       "toolkit_bullets_en": [
         "Twice-weekly 30+ minute standalone 4K space-combat features mastered for living-room TVs",
         "Interactive movie-night runtime & Smart-TV 4K audio/display planner",
         "Zero-spoiler premiere notifications & 2-hour anthology Mega-Cut drops every Sunday"
-      ],
-      "sponsor_pitch_en": "Present your brand at the opening title card of 30–120m 4K Smart-TV sci-fi features (85% living-room TV watch time)."
+      ]
     },
     {
       "slug": "immortal_cinema",
@@ -1167,12 +1167,19 @@
       "vanity_url": "https://xianxia.dsaieee.com",
       "tool_key": "xianxia_guide",
       "toolkit_title_en": "4K Xianxia Standalone Movie & Anthology Drop Alerts",
+      "toolkit_title_zh": "4K 修仙大電影與合輯連播追更提醒",
+      "sponsor_pitch_en": "Partner on 30–120m 4K Chinese Xianxia cinema features & Smart-TV anthologies reaching global Mandarin drama fans.",
+      "sponsor_pitch_zh": "合作冠名 30–120 分鐘真 4K 東方修仙大電影與電視大螢幕合輯，精準觸達全球華語玄幻劇迷。",
       "toolkit_bullets_en": [
         "Twice-weekly 30+ minute 4K Eastern Xianxia standalone movies with English subtitles",
         "Complete Season 1 5-episode Mega-Movie arcs built for weekend big-screen binging",
         "Interactive binge-route planner & zero-spoiler premiere highlights every Sunday"
       ],
-      "sponsor_pitch_en": "Partner on 30–120m 4K Chinese Xianxia cinema features & Smart-TV anthologies reaching global Mandarin drama fans."
+      "toolkit_bullets_zh": [
+        "每週兩部 30+ 分鐘真 4K 獨立東方修仙大電影（附精校中英字幕）",
+        "第一季《凡塵斷劍錄》每五集無縫合輯大電影，週末一次爽看",
+        "內建追劇路線規劃器，每週日精選最新首播不劇透直達"
+      ]
     },
     {
       "slug": "cyber_orbit",
@@ -1756,15 +1763,137 @@
           "likes": 0
         }
       ],
+      "shorts": [
+        {
+          "id": "g32sJLk11AQ",
+          "label": "3 Bottlenecks That Could Stall Musk in 202",
+          "title": "3 Bottlenecks That Could Stall Musk in 2027?",
+          "date": "2026-12-08",
+          "views": 187,
+          "likes": 0,
+          "url": "https://youtube.com/shorts/g32sJLk11AQ",
+          "thumb": "https://i.ytimg.com/vi/g32sJLk11AQ/hqdefault.jpg"
+        },
+        {
+          "id": "pH7UZIUlJLg",
+          "label": "SpaceX Makes More From AI Compute Than Sta",
+          "title": "SpaceX Makes More From AI Compute Than Starlink?",
+          "date": "2026-12-07",
+          "views": 171,
+          "likes": 0,
+          "url": "https://youtube.com/shorts/pH7UZIUlJLg",
+          "thumb": "https://i.ytimg.com/vi/pH7UZIUlJLg/hqdefault.jpg"
+        },
+        {
+          "id": "XOsTAoQpUrY",
+          "label": "Tesla's 80% Bet: Can 1M Robots & 5s Cars S",
+          "title": "Tesla's 80% Bet: Can 1M Robots & 5s Cars Scale?",
+          "date": "2026-12-06",
+          "views": 174,
+          "likes": 0,
+          "url": "https://youtube.com/shorts/XOsTAoQpUrY",
+          "thumb": "https://i.ytimg.com/vi/XOsTAoQpUrY/hqdefault.jpg"
+        },
+        {
+          "id": "e7O6Fo2gHFI",
+          "label": "SpaceX $105B Unlock vs DXYZ 33% Discount: ",
+          "title": "SpaceX $105B Unlock vs DXYZ 33% Discount: Real Math",
+          "date": "2026-12-05",
+          "views": 8,
+          "likes": 0,
+          "url": "https://youtube.com/shorts/e7O6Fo2gHFI",
+          "thumb": "https://i.ytimg.com/vi/e7O6Fo2gHFI/hqdefault.jpg"
+        },
+        {
+          "id": "LMAQknVjk-w",
+          "label": "Why AST SpaceMobile Needs a $1.3B Rocket v",
+          "title": "Why AST SpaceMobile Needs a $1.3B Rocket vs. SpaceX",
+          "date": "2026-12-05",
+          "views": 7,
+          "likes": 0,
+          "url": "https://youtube.com/shorts/LMAQknVjk-w",
+          "thumb": "https://i.ytimg.com/vi/LMAQknVjk-w/hqdefault.jpg"
+        },
+        {
+          "id": "HT8_UvaVg20",
+          "label": "Why Morgan Stanley Lifted TSLA to $440 Aft",
+          "title": "Why Morgan Stanley Lifted TSLA to $440 After AGM",
+          "date": "2026-12-05",
+          "views": 2,
+          "likes": 0,
+          "url": "https://youtube.com/shorts/HT8_UvaVg20",
+          "thumb": "https://i.ytimg.com/vi/HT8_UvaVg20/hqdefault.jpg"
+        },
+        {
+          "id": "g66Intn2Esk",
+          "label": "How Tesla Built a 50 GWh Megapack Plant in",
+          "title": "How Tesla Built a 50 GWh Megapack Plant in 16 Months",
+          "date": "2026-12-05",
+          "views": 28,
+          "likes": 0,
+          "url": "https://youtube.com/shorts/g66Intn2Esk",
+          "thumb": "https://i.ytimg.com/vi/g66Intn2Esk/hqdefault.jpg"
+        },
+        {
+          "id": "6G5Fo6jrtzw",
+          "label": "Why AT&T Is Fighting SpaceX's $8B Starlink",
+          "title": "Why AT&T Is Fighting SpaceX's $8B Starlink Mobile",
+          "date": "2026-12-04",
+          "views": 4,
+          "likes": 0,
+          "url": "https://youtube.com/shorts/6G5Fo6jrtzw",
+          "thumb": "https://i.ytimg.com/vi/6G5Fo6jrtzw/hqdefault.jpg"
+        },
+        {
+          "id": "Gj59Y7tLSjU",
+          "label": "Waymo's $140B AMD Bet vs. Tesla's $30K Cyb",
+          "title": "Waymo's $140B AMD Bet vs. Tesla's $30K Cybercab",
+          "date": "2026-12-04",
+          "views": 0,
+          "likes": 0,
+          "url": "https://youtube.com/shorts/Gj59Y7tLSjU",
+          "thumb": "https://i.ytimg.com/vi/Gj59Y7tLSjU/hqdefault.jpg"
+        },
+        {
+          "id": "u0qFCiPKm2E",
+          "label": "Why China's Robot Export Ban Hits Optimus ",
+          "title": "Why China's Robot Export Ban Hits Optimus & Unitree",
+          "date": "2026-12-03",
+          "views": 1,
+          "likes": 0,
+          "url": "https://youtube.com/shorts/u0qFCiPKm2E",
+          "thumb": "https://i.ytimg.com/vi/u0qFCiPKm2E/hqdefault.jpg"
+        },
+        {
+          "id": "iFfxFla8Pao",
+          "label": "Why ISS Opposed Tesla's Chair Before a $3.",
+          "title": "Why ISS Opposed Tesla's Chair Before a $3.5T Merger",
+          "date": "2026-12-03",
+          "views": 0,
+          "likes": 0,
+          "url": "https://youtube.com/shorts/iFfxFla8Pao",
+          "thumb": "https://i.ytimg.com/vi/iFfxFla8Pao/hqdefault.jpg"
+        },
+        {
+          "id": "T2jYlXlxfKY",
+          "label": "Why SpaceX Won 1M AI Satellites as Rivals ",
+          "title": "Why SpaceX Won 1M AI Satellites as Rivals Stall",
+          "date": "2026-12-02",
+          "views": 0,
+          "likes": 0,
+          "url": "https://youtube.com/shorts/T2jYlXlxfKY",
+          "thumb": "https://i.ytimg.com/vi/T2jYlXlxfKY/hqdefault.jpg"
+        }
+      ],
       "vanity_url": "https://tesla.dsaieee.com",
       "tool_key": "catalyst",
       "toolkit_title_en": "Weekly TSLA & SpaceX Catalyst Watchlist",
+      "sponsor_pitch_en": "Sponsor high-intent EV, space-tech, fintech & developer hardware spots inside 10–22m 4K briefings.",
       "toolkit_bullets_en": [
         "FCC Starlink launch filings, Starship flight milestones & Megapack margin tracking",
         "Interactive 2030 Robotaxi & Energy bull/base/bear compounding calculator",
         "Every Mon/Wed 4K deep briefing + Sat 16–22m stock deep dive delivered Sunday"
-      ],
-      "sponsor_pitch_en": "Sponsor high-intent EV, space-tech, fintech & developer hardware spots inside 10–22m 4K briefings."
+      ]
     },
     {
       "slug": "margin_autopsy",
@@ -2354,12 +2483,12 @@
       "vanity_url": "https://margins.dsaieee.com",
       "tool_key": "margin_moat",
       "toolkit_title_en": "10-K Monopoly Margin & Pricing-Power Autopsy Brief",
+      "sponsor_pitch_en": "Reach analytical U.S. business, investing & economics viewers inside high-retention 10-K forensic documentaries.",
       "toolkit_bullets_en": [
         "Interactive gross-margin & hidden markup calculator for everyday consumer bills",
         "Forensic SEC 10-K filings on private-equity roll-ups & duopoly pricing power",
         "Every Wed/Sun 4K business investigation + companion data sheets every Sunday"
-      ],
-      "sponsor_pitch_en": "Reach analytical U.S. business, investing & economics viewers inside high-retention 10-K forensic documentaries."
+      ]
     },
     {
       "slug": "clearyield_math",
@@ -2789,12 +2918,12 @@
       "vanity_url": "https://retire.dsaieee.com",
       "tool_key": "retirement",
       "toolkit_title_en": "Free U.S. Retirement Tax-Trap & Cash-Flow Toolkit",
+      "sponsor_pitch_en": "Reach high-intent Tier-1 U.S. retirement planners, wealth platforms, tax software & ETF issuers.",
       "toolkit_bullets_en": [
         "IRS Age-73 RMD divisor (26.5), Widow's Single-Filer Trap & IRMAA cliff thresholds",
         "SCHD / DGRO / JEPQ / SGOV after-tax dividend withdrawal stress tests",
         "New Mon/Wed/Fri 4K retirement math deep dives + updated calculators every Sunday"
-      ],
-      "sponsor_pitch_en": "Reach high-intent Tier-1 U.S. retirement planners, wealth platforms, tax software & ETF issuers."
+      ]
     },
     {
       "slug": "localstack_ai",
@@ -3178,12 +3307,12 @@
       "vanity_url": "https://ai.dsaieee.com",
       "tool_key": "localai",
       "toolkit_title_en": "Self-Hosted Local AI Hardware & Blueprint Kit",
+      "sponsor_pitch_en": "Reach desktop-heavy AI engineers, DevOps builders & self-hosters buying GPUs, RAM, and developer tools.",
       "toolkit_bullets_en": [
         "Exact Q4/Q6/Q8/FP16 VRAM + KV-cache sizing for Llama, Qwen & DeepSeek",
         "Mac Mini M4 / Mac Studio vs RTX 5090 vs Cloud GPU break-even math",
         "Weekly local-first Docker, Ollama, Whisper & n8n automation episodes"
-      ],
-      "sponsor_pitch_en": "Reach desktop-heavy AI engineers, DevOps builders & self-hosters buying GPUs, RAM, and developer tools."
+      ]
     },
     {
       "slug": "silicon_alpha_zh",
@@ -3497,12 +3626,19 @@
       "vanity_url": "https://alpha.dsaieee.com",
       "tool_key": "tax706na",
       "toolkit_title_en": "Non-US Investor 706-NA & Irish UCITS ETF Guide",
+      "toolkit_title_zh": "非美籍投資人 706-NA 遺產稅與愛爾蘭 ETF 算帳工具包",
+      "sponsor_pitch_en": "Connect with global Chinese-speaking U.S. stock & ETF investors, brokerages, and financial data platforms.",
+      "sponsor_pitch_zh": "觸達全球高淨值華語美股與 ETF 投資人，適合券商、財經數據平台與跨境資產工具合作。",
       "toolkit_bullets_en": [
         "Instant IRS 706-NA $60K estate-tax exposure vs $0 Irish UCITS ETF check",
         "15% Irish dividend withholding vs 30% US withholding annual compounding gap",
         "Mon/Thu institutional big-tech & ETF ledger breakdowns in Traditional Chinese"
       ],
-      "sponsor_pitch_en": "Connect with global Chinese-speaking U.S. stock & ETF investors, brokerages, and financial data platforms."
+      "toolkit_bullets_zh": [
+        "即時試算非美籍 6 萬美元免稅額 40% 遺產稅曝險 vs 愛爾蘭 UCITS 零遺產稅",
+        "15% vs 30% 美股股息預扣稅長期複利差額對照表",
+        "每週一／四繁中真 4K 美股財報與高息 ETF 機構級算帳，週日一封彙整"
+      ]
     },
     {
       "slug": "biz_autopsy_zh",
@@ -3909,12 +4045,19 @@
       "vanity_url": "https://biz.dsaieee.com",
       "tool_key": "biz_moat",
       "toolkit_title_en": "Global Business Moat & Pricing-Power Autopsy Brief",
+      "toolkit_title_zh": "商業護城河與隱形暴利算帳簡報",
+      "sponsor_pitch_en": "Reach high-income Chinese-speaking executives, founders & investors in deep-dive business documentaries.",
+      "sponsor_pitch_zh": "精準觸達全球華語創業者、企業管理者與投資觀眾，提供原生口播與置頂連結合作。",
       "toolkit_bullets_en": [
         "Interactive pricing-power & 10-year household monopoly transfer calculator",
         "Deep 10-K breakdowns of luxury, software, healthcare & consumer conglomerates",
         "Tue/Fri/Sun Traditional Chinese 4K business documentaries summarized every Sunday"
       ],
-      "sponsor_pitch_en": "Reach high-income Chinese-speaking executives, founders & investors in deep-dive business documentaries."
+      "toolkit_bullets_zh": [
+        "互動試算日常消費背後的毛利抽成與 10 年隱形財富轉移",
+        "拆解全球巨頭 SEC 財報、訂閱制鎖死與寡頭定價策略",
+        "每週二／五／日繁中真 4K 深度商業紀錄片，每週日精選直達"
+      ]
     },
     {
       "slug": "clearspan_longevity",
@@ -4321,12 +4464,12 @@
       "vanity_url": "https://longevity.dsaieee.com",
       "tool_key": "biomarker",
       "toolkit_title_en": "Peer-Reviewed Biomarker & Doctor-Visit Prep Sheet",
+      "sponsor_pitch_en": "Partner with evidence-first diagnostics, wearables, lab-testing & preventive health brands (strict clinical disclosure).",
       "toolkit_bullets_en": [
         "Educational clinical reference ranges for ApoB, Lp(a), CAC, and Ferritin",
         "VO2 max, sleep apnea hypoxic burden & metabolic trial summaries (no hype)",
         "Tue/Thu/Sun 4K peer-reviewed healthspan studies delivered in one Sunday brief"
-      ],
-      "sponsor_pitch_en": "Partner with evidence-first diagnostics, wearables, lab-testing & preventive health brands (strict clinical disclosure)."
+      ]
     },
     {
       "slug": "digital_childhood",
@@ -4481,12 +4624,12 @@
       "website_label_zh": "官方網站 & 免費家庭工具包",
       "tool_key": "screen_quickcheck",
       "toolkit_title_en": "Free 14-Day Family Screen Reset & Pediatric Brief",
+      "sponsor_pitch_en": "Partner with kid-safe hardware, parental control, educational & family wellness brands (strict child-safety standards).",
       "toolkit_bullets_en": [
         "Quick 3-signal family screen-hygiene snapshot right on this page",
         "Full interactive age-by-age playbooks & printable pledges at healthydigitalchildhood.org",
         "Tue/Fri peer-reviewed NIH & pediatric brain science 4K breakdowns"
-      ],
-      "sponsor_pitch_en": "Partner with kid-safe hardware, parental control, educational & family wellness brands (strict child-safety standards)."
+      ]
     },
     {
       "slug": "star_isle_music",
@@ -5134,12 +5277,19 @@
       "vanity_url": "https://music.dsaieee.com",
       "tool_key": "music_mood_zh",
       "toolkit_title_en": "Weekend 1-Hr Cantopop & Guofeng 4K Playlist Alerts",
+      "toolkit_title_zh": "週末 1 小時粵語／國風 4K 無間斷歌單通知",
+      "sponsor_pitch_en": "License original 4K Cantopop & Guofeng BGM or sponsor 1-hour weekend study/drive mixes reaching global Chinese listeners.",
+      "sponsor_pitch_zh": "提供原創 4K 粵語與國風金曲商業授權，以及週末 1 小時通勤／工作歌單品牌冠名合作。",
       "toolkit_bullets_en": [
         "Interactive mood & work-session matcher across Cantopop, Guofeng Opera & Poetry Rock",
         "Mon–Fri daily original 4K MVs + Sat 1-Hr Cantonese + Sun 1-Hr Guofeng sets",
         "Direct links to Apple Music, Spotify & lossless 4K YouTube playlists every Sunday"
       ],
-      "sponsor_pitch_en": "License original 4K Cantopop & Guofeng BGM or sponsor 1-hour weekend study/drive mixes reaching global Chinese listeners."
+      "toolkit_bullets_zh": [
+        "互動情緒與專注時長配對：一秒找到最適合此刻的粵語港風、國風戲腔或古詩搖滾",
+        "週一至五每日新歌 4K MV ＋ 週六粵語 1 小時純享 ＋ 週日國風 1 小時純享",
+        "每週日送達新歌歌單與 Apple Music / Spotify 串流直達連結"
+      ]
     },
     {
       "slug": "mystery_files",
@@ -5545,12 +5695,19 @@
       "vanity_url": "https://singularity.dsaieee.com",
       "tool_key": "cosmic_scale",
       "toolkit_title_en": "Cosmic Singularity & Fermi Paradox Weekly Dossier",
+      "toolkit_title_zh": "宇宙奇點與費米悖論每週科學檔案",
+      "sponsor_pitch_en": "Reach curious Mandarin-speaking science, astronomy & tech-storytelling audiences across global Chinese markets.",
+      "sponsor_pitch_zh": "觸達熱愛天文、前沿科技與深度說書的全球華語觀眾，適合科技產品、閱讀與學習品牌合作。",
       "toolkit_bullets_en": [
         "Interactive Drake Equation & Milky Way civilization distance estimator",
         "NASA, JWST & peer-reviewed archaeological anomaly source notes",
         "Tue/Fri immersive Traditional Chinese 4K storytelling episodes delivered Sunday"
       ],
-      "sponsor_pitch_en": "Reach curious Mandarin-speaking science, astronomy & tech-storytelling audiences across global Chinese markets."
+      "toolkit_bullets_zh": [
+        "互動式 Drake 德雷克方程式與銀河系地外文明平均距離估算器",
+        "整理每集引用的 NASA、JWST 韋伯望遠鏡與頂刊論文資料來源",
+        "每週二／五 21:05 HKT 繁中真 4K 沉浸科學說書，週日不錯過"
+      ]
     },
     {
       "slug": "blackbox_files",
@@ -5934,12 +6091,19 @@
       "vanity_url": "https://blackbox.dsaieee.com",
       "tool_key": "flight_forensics",
       "toolkit_title_en": "Aviation Black-Box & Forensic Case-File Brief",
+      "toolkit_title_zh": "飛航黑匣子與世紀懸案物理檔案簡報",
+      "sponsor_pitch_en": "Partner inside high-completion aviation, engineering & forensic documentary episodes for global Chinese viewers.",
+      "sponsor_pitch_zh": "在極高完播率的飛航解密與硬核調查紀錄片中植入品牌，精準觸達理性男性與工程科技觀眾。",
       "toolkit_bullets_en": [
         "Interactive dead-stick glide distance & descent-time aviation forensics calculator",
         "NTSB flight-data recorder timelines & physical-evidence reconstructions",
         "Mon/Wed/Sat Traditional Chinese 4K forensic case files delivered every Sunday"
       ],
-      "sponsor_pitch_en": "Partner inside high-completion aviation, engineering & forensic documentary episodes for global Chinese viewers."
+      "toolkit_bullets_zh": [
+        "互動式無動力滑翔距離與剩餘迫降時間飛航物理計算器",
+        "依據 NTSB 黑匣子遙測數據與解密檔案還原關鍵時間線",
+        "每週一／三／六繁中真 4K 硬核調查上線提醒，週日彙整"
+      ]
     },
     {
       "slug": "signal_zero",
@@ -6161,12 +6325,12 @@
       "vanity_url": "https://signal.dsaieee.com",
       "tool_key": "signal_physics",
       "toolkit_title_en": "Declassified Telemetry & Engineering Forensics Brief",
+      "sponsor_pitch_en": "Reach analytical U.S. documentary, aviation, cybersecurity & engineering viewers in data-backed 4K investigations.",
       "toolkit_bullets_en": [
         "Interactive 4/3-Earth radio radar horizon & Mach transit-time estimator",
         "Verified NTSB, FAA, sonar & atmospheric anomaly timelines — zero pseudoscience",
         "Thu/Sun True 4K investigative episodes summarized in one clean Sunday dispatch"
-      ],
-      "sponsor_pitch_en": "Reach analytical U.S. documentary, aviation, cybersecurity & engineering viewers in data-backed 4K investigations."
+      ]
     },
     {
       "slug": "quiet_cosmos",
@@ -6435,12 +6599,12 @@
       "vanity_url": "https://sleep.dsaieee.com",
       "tool_key": "sleep_winddown",
       "toolkit_title_en": "Bedtime Sleep-Cycle Planner & New Calm 4K Releases",
+      "sponsor_pitch_en": "Partner with sleep-tech, mattress, wearable & calm-wellness brands via gentle opening title-card mentions only.",
       "toolkit_bullets_en": [
         "90-minute ultradian sleep-cycle bedtime calculator matched to 30–45m calm docs",
         "Zero abrupt volume spikes — mastered at gentle -14 LUFS for uninterrupted rest",
         "Mon/Wed/Fri 18:45 CT bedtime premieres rounded up calmly every Sunday"
-      ],
-      "sponsor_pitch_en": "Partner with sleep-tech, mattress, wearable & calm-wellness brands via gentle opening title-card mentions only."
+      ]
     },
     {
       "slug": "velvet_rain_music_4k",
@@ -6529,12 +6693,12 @@
       "vanity_url": "https://velvet.dsaieee.com",
       "tool_key": "music_mood_en",
       "toolkit_title_en": "Late-Night 90s R&B & Rainy Jazz-Soul Session Drops",
+      "sponsor_pitch_en": "Partner with audio gear, headphones, coffee, desk-setup & ambient lifestyle brands inside daily 4K R&B & Jazz-Soul sessions.",
       "toolkit_bullets_en": [
         "Interactive vibe & duration matcher for late-night driving, deep coding & midnight study",
         "Daily 18:00 CT original 4K MVs + paired 4K Chorus Shorts + weekend 1-Hr rainy mixes",
         "Fresh 4K sessions & upcoming streaming links bundled cleanly every Sunday"
-      ],
-      "sponsor_pitch_en": "Partner with audio gear, headphones, coffee, desk-setup & ambient lifestyle brands inside daily 4K R&B & Jazz-Soul sessions."
+      ]
     },
     {
       "slug": "star_isle_travel",
@@ -6544,10 +6708,10 @@
       "universe": "travel",
       "language": "ZH",
       "language_label_en": "Mandarin · 4K Travel Documentaries",
-      "language_label_zh": "中文真人講述 · 4K 旅行紀實",
+      "language_label_zh": "简体中文真人讲述 · 4K 旅行纪实",
       "accent": "#0ea5e9",
       "cadence_en": "2026 U.S. 22-State Series · Dec 23–31 · 18:05 CT · 4K Episodes + Paired Shorts",
-      "cadence_zh": "2026 美國22州大環線 · 12/23–12/31 18:05 CT 連播 · 4K 紀實正片 + 豎屏短片",
+      "cadence_zh": "2026 美国22州大环线 · 12/23–12/31 18:05 CT 连播 · 4K 纪实正片 + 竖屏短片",
       "schedule_dows": [
         2,
         3,
@@ -6557,12 +6721,12 @@
       ],
       "schedule_time_cst": "18:05 CT",
       "pitch_en": "Unfiltered 4K travel documentaries across China's high-speed rail corridors and a 21,600 km 22-state American road trip with real continuous GPS satellite maps and real human narration.",
-      "pitch_zh": "全程零濾鏡 4K 實拍中國 12 天高鐵慢遊與美國 22 州兩萬公里大環線，結合 13,000+ 連續 GPS 實景衛星地圖與真人講述。",
+      "pitch_zh": "全程零滤镜 4K 实拍中国 12 天高铁慢游与美国 22 州两万公里大环线，结合 13,000+ 连续 GPS 实景卫星地图与真人讲述。",
       "tags": [
         "4K旅行",
-        "美國22州",
-        "黃石公園",
-        "實景衛星地圖"
+        "美国22州",
+        "黄石公园",
+        "实景卫星地图"
       ],
       "long_count": 8,
       "shorts_count": 8,
@@ -6698,15 +6862,104 @@
           "likes": 0
         }
       ],
+      "shorts": [
+        {
+          "id": "Pr0k_9ILGKM",
+          "label": "比尼亚加拉高近一倍！94米黄石大峡谷瀑布与野牛群 #shorts",
+          "title": "比尼亚加拉高近一倍！94米黄石大峡谷瀑布与野牛群 #shorts",
+          "date": "2026-12-26",
+          "views": 140,
+          "likes": 2,
+          "url": "https://youtube.com/shorts/Pr0k_9ILGKM",
+          "thumb": "https://i.ytimg.com/vi/Pr0k_9ILGKM/hqdefault.jpg"
+        },
+        {
+          "id": "eaEivkoCGDo",
+          "label": "黄石公园封神画面！老忠实泉与大棱镜彩虹热泉实拍 #shorts",
+          "title": "黄石公园封神画面！老忠实泉与大棱镜彩虹热泉实拍 #shorts",
+          "date": "2026-12-26",
+          "views": 136,
+          "likes": 1,
+          "url": "https://youtube.com/shorts/eaEivkoCGDo",
+          "thumb": "https://i.ytimg.com/vi/eaEivkoCGDo/hqdefault.jpg"
+        },
+        {
+          "id": "zGD9LUZcYGE",
+          "label": "40分钟直通浦东机场！淳杨线环湖＋上海市域机场线实测 #shorts",
+          "title": "40分钟直通浦东机场！淳杨线环湖＋上海市域机场线实测 #shorts",
+          "date": "2026-12-25",
+          "views": 90,
+          "likes": 1,
+          "url": "https://youtube.com/shorts/zGD9LUZcYGE",
+          "thumb": "https://i.ytimg.com/vi/zGD9LUZcYGE/hqdefault.jpg"
+        },
+        {
+          "id": "yJ-BHUu1jNc",
+          "label": "$31/晚住洲际含双早！千岛湖有机鱼头汤＋4K全景实拍 #shorts",
+          "title": "$31/晚住洲际含双早！千岛湖有机鱼头汤＋4K全景实拍 #shorts",
+          "date": "2026-12-25",
+          "views": 16,
+          "likes": 0,
+          "url": "https://youtube.com/shorts/yJ-BHUu1jNc",
+          "thumb": "https://i.ytimg.com/vi/yJ-BHUu1jNc/hqdefault.jpg"
+        },
+        {
+          "id": "xHiQX2KOnLM",
+          "label": "冬日杭州$50酒店早餐＋电梯送餐机器人！独享水墨华家池 #shorts",
+          "title": "冬日杭州$50酒店早餐＋电梯送餐机器人！独享水墨华家池 #shorts",
+          "date": "2026-12-25",
+          "views": 13,
+          "likes": 0,
+          "url": "https://youtube.com/shorts/xHiQX2KOnLM",
+          "thumb": "https://i.ytimg.com/vi/xHiQX2KOnLM/hqdefault.jpg"
+        },
+        {
+          "id": "L-FnMWNpJ7s",
+          "label": "芝加哥向西！密苏里河金黄日落到2724米大角山峡谷 #shorts",
+          "title": "芝加哥向西！密苏里河金黄日落到2724米大角山峡谷 #shorts",
+          "date": "2026-12-25",
+          "views": 90,
+          "likes": 1,
+          "url": "https://youtube.com/shorts/L-FnMWNpJ7s",
+          "thumb": "https://i.ytimg.com/vi/L-FnMWNpJ7s/hqdefault.jpg"
+        },
+        {
+          "id": "3ID5051lAeo",
+          "label": "尼亚加拉每秒2500吨瀑布双彩虹！航拍佛蒙特绿山与神秘狗狗山教堂 #shorts",
+          "title": "尼亚加拉每秒2500吨瀑布双彩虹！航拍佛蒙特绿山与神秘狗狗山教堂 #shorts",
+          "date": "2026-12-24",
+          "views": 147,
+          "likes": 2,
+          "url": "https://youtube.com/shorts/3ID5051lAeo",
+          "thumb": "https://i.ytimg.com/vi/3ID5051lAeo/hqdefault.jpg"
+        },
+        {
+          "id": "fM4jrRAUv_g",
+          "label": "$31/晚住洲际！芝加哥飞中国12天$1,282真实花费 #shorts",
+          "title": "$31/晚住洲际！芝加哥飞中国12天$1,282真实花费 #shorts",
+          "date": "2026-12-23",
+          "views": 93,
+          "likes": 3,
+          "url": "https://youtube.com/shorts/fM4jrRAUv_g",
+          "thumb": "https://i.ytimg.com/vi/fM4jrRAUv_g/hqdefault.jpg"
+        }
+      ],
       "vanity_url": "https://travel.dsaieee.com",
       "tool_key": "travel",
       "toolkit_title_en": "Transparent 4K Road-Trip & Rail Budget Planner",
+      "toolkit_title_zh": "透明 4K 自驾与高铁旅行预算工具包",
+      "sponsor_pitch_en": "Sponsor authentic 4K travel gear, eSIM, hotel booking & family road-trip integrations.",
+      "sponsor_pitch_zh": "合作植入真实 4K 旅行装备、境外 eSIM、酒店预订与亲子自驾周边，零滤镜高信任度转化。",
       "toolkit_bullets_en": [
         "Real itemized cost benchmarks ($1,282 12-day China rail trip & 21,600 km 22-state US loop)",
         "Estimate daily hotel, fuel/rail, and meal budgets for your next family road trip",
         "Continuous ESRI satellite GPS maps & honest hotel/route tips in every 4K episode"
       ],
-      "sponsor_pitch_en": "Sponsor authentic 4K travel gear, eSIM, hotel booking & family road-trip integrations."
+      "toolkit_bullets_zh": [
+        "真实账单对标：中国 12 天高铁慢游 $1,282 实测与美国 22 州两万公里自驾开销",
+        "即时估算住宿、油费/高铁票与餐饮门票日均预算，规划全家无坑行程",
+        "每集自带连续卫星 GPS 路线图与真实酒店/路况避坑，每周日精选送达"
+      ]
     }
   ],
   "popular_channels": [
