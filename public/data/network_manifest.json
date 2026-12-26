@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T17:56:22Z",
+  "generated_at": "2026-12-26T18:26:22Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -32,7 +32,7 @@
       "中文",
       "粵語"
     ],
-    "guardrail_tests_count": 104
+    "guardrail_tests_count": 105
   },
   "universes": [
     {
@@ -649,7 +649,7 @@
               "likes": 0
             }
           ],
-          "views": 31,
+          "views": 32,
           "likes": 0
         },
         {
@@ -863,7 +863,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/zJGYkBncP9s",
               "thumb": "https://i.ytimg.com/vi/zJGYkBncP9s/hqdefault.jpg",
-              "views": 132,
+              "views": 131,
               "likes": 5
             }
           ],
@@ -1124,7 +1124,7 @@
               "likes": 7
             }
           ],
-          "views": 77,
+          "views": 76,
           "likes": 2
         },
         {
@@ -1236,7 +1236,7 @@
             "likes": 0
           }
         ],
-        "views": 1,
+        "views": 3,
         "likes": 0
       },
       "videos": [
@@ -1260,7 +1260,7 @@
               "likes": 0
             }
           ],
-          "views": 1,
+          "views": 3,
           "likes": 0
         },
         {
@@ -2180,7 +2180,7 @@
               "likes": 0
             }
           ],
-          "views": 22,
+          "views": 23,
           "likes": 0
         },
         {
@@ -4544,7 +4544,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/UwHBPOeA2jY",
             "thumb": "https://i.ytimg.com/vi/UwHBPOeA2jY/hqdefault.jpg",
-            "views": 1,
+            "views": 2,
             "likes": 0
           }
         ],
@@ -4568,7 +4568,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/UwHBPOeA2jY",
               "thumb": "https://i.ytimg.com/vi/UwHBPOeA2jY/hqdefault.jpg",
-              "views": 1,
+              "views": 2,
               "likes": 0
             }
           ],
@@ -4713,7 +4713,7 @@
             "likes": 3
           }
         ],
-        "views": 0,
+        "views": 4,
         "likes": 0
       },
       "videos": [
@@ -4737,7 +4737,7 @@
               "likes": 3
             }
           ],
-          "views": 0,
+          "views": 4,
           "likes": 0
         },
         {
@@ -5336,7 +5336,7 @@
           "label": "李白千古名篇一開口直接燃炸了🔥【沈墨】煙嗓搖滾《將進酒》『天生我材必有用』4K動態M",
           "title": "李白千古名篇一開口直接燃炸了🔥【沈墨】煙嗓搖滾《將進酒》『天生我材必有用』4K動態MV #將進酒 #古詩新唱 #Shorts",
           "date": "2026-11-20",
-          "views": 1061,
+          "views": 1060,
           "likes": 13,
           "url": "https://youtube.com/shorts/pfgWQpWSIBU",
           "thumb": "https://i.ytimg.com/vi/pfgWQpWSIBU/hqdefault.jpg"
@@ -5825,7 +5825,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/WzTuY4qexVY",
             "thumb": "https://i.ytimg.com/vi/WzTuY4qexVY/hqdefault.jpg",
-            "views": 177,
+            "views": 184,
             "likes": 0
           }
         ],
@@ -5849,7 +5849,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/WzTuY4qexVY",
               "thumb": "https://i.ytimg.com/vi/WzTuY4qexVY/hqdefault.jpg",
-              "views": 177,
+              "views": 184,
               "likes": 0
             }
           ],
@@ -6243,7 +6243,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/LR2TO1Cp3Bk",
             "thumb": "https://i.ytimg.com/vi/LR2TO1Cp3Bk/hqdefault.jpg",
-            "views": 2,
+            "views": 0,
             "likes": 0
           }
         ],
@@ -6267,7 +6267,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/LR2TO1Cp3Bk",
               "thumb": "https://i.ytimg.com/vi/LR2TO1Cp3Bk/hqdefault.jpg",
-              "views": 2,
+              "views": 0,
               "likes": 0
             }
           ],
@@ -6545,7 +6545,7 @@
               "likes": 0
             }
           ],
-          "views": 1,
+          "views": 2,
           "likes": 0
         },
         {
@@ -7469,7 +7469,7 @@
       "thumb": "https://i.ytimg.com/vi/pfgWQpWSIBU/hqdefault.jpg",
       "parent_title": "李白千古名篇一開口直接燃炸了🔥【沈墨】煙嗓搖滾《將進酒》『天生我材必有用』4K動態MV #將進酒 #古詩新唱 #Shorts",
       "date": "2026-11-20",
-      "views": 1061,
+      "views": 1060,
       "likes": 13,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -7556,7 +7556,7 @@
           "likes": 3
         }
       ],
-      "views": 0,
+      "views": 4,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -7586,7 +7586,7 @@
           "likes": 0
         }
       ],
-      "views": 1,
+      "views": 3,
       "likes": 0,
       "channel_slug": "cyber_orbit",
       "channel_handle": "@CyberAndOrbit",
@@ -7642,7 +7642,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/WzTuY4qexVY",
           "thumb": "https://i.ytimg.com/vi/WzTuY4qexVY/hqdefault.jpg",
-          "views": 177,
+          "views": 184,
           "likes": 0
         }
       ],
@@ -7804,7 +7804,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/UwHBPOeA2jY",
           "thumb": "https://i.ytimg.com/vi/UwHBPOeA2jY/hqdefault.jpg",
-          "views": 1,
+          "views": 2,
           "likes": 0
         }
       ],
@@ -8095,7 +8095,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/LR2TO1Cp3Bk",
           "thumb": "https://i.ytimg.com/vi/LR2TO1Cp3Bk/hqdefault.jpg",
-          "views": 2,
+          "views": 0,
           "likes": 0
         }
       ],
@@ -8129,7 +8129,7 @@
           "likes": 0
         }
       ],
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "channel_slug": "quiet_cosmos",
       "channel_handle": "@QuietCosmos4K",
@@ -8251,7 +8251,7 @@
           "likes": 3
         }
       ],
-      "views": 0,
+      "views": 4,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -8851,7 +8851,7 @@
           "likes": 0
         }
       ],
-      "views": 77,
+      "views": 78,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -8976,7 +8976,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/WzTuY4qexVY",
       "thumb": "https://i.ytimg.com/vi/WzTuY4qexVY/hqdefault.jpg",
-      "views": 177,
+      "views": 184,
       "likes": 0,
       "parent_title": "韓亞214號103節撞堤：波音777自動油門休眠HOLD為何沒喚醒？",
       "date": "2026-12-26",
@@ -9068,7 +9068,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/UwHBPOeA2jY",
       "thumb": "https://i.ytimg.com/vi/UwHBPOeA2jY/hqdefault.jpg",
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "parent_title": "The 14-Day Family Screen Reset: What Changes in Kids' Mood?",
       "date": "2026-12-25",
