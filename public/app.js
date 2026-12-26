@@ -978,6 +978,35 @@
     if (html) box.innerHTML = html;
   }
 
+  function renderAllChannelToolsStrip() {
+    const box = document.getElementById("all-channel-tools-strip");
+    const d = state.data;
+    if (!box || !d || !Array.isArray(d.channels) || !d.channels.length) return;
+    const isZh = state.lang === "zh";
+    const hdr = isZh
+      ? `🛠️ 全部 ${d.channels.length} 個頻道專屬互動工具與短網址直達`
+      : `🛠️ All ${d.channels.length} Channel Hubs, Free Tools & Short Domains`;
+    const items = d.channels.map((ch) => {
+      const safeSlug = String(ch.slug || "").replace(/[^a-z0-9_-]/gi, "");
+      if (!safeSlug) return "";
+      const vanityRaw = safeHttpsRaw(ch.vanity_url);
+      let vHost = "";
+      if (vanityRaw) {
+        try { vHost = new URL(vanityRaw).hostname.replace(/^www\./i, ""); } catch (_) {}
+      } else {
+        const siteMeta = companionSiteMeta(ch);
+        if (siteMeta) {
+          try { vHost = new URL(siteMeta.url).hostname.replace(/^www\./i, ""); } catch (_) {}
+        }
+      }
+      return `<a class="btn-stream btn-stream-hub" href="./channels/${safeSlug}/#tool" style="border-color:${esc(ch.accent || "#38bdf8")}55;"><span>${esc(ch.handle || ch.name)}</span>${vHost ? `<small style="opacity:0.8;">· ${esc(vHost)}</small>` : ""}</a>`;
+    }).filter(Boolean).join("");
+    if (items) {
+      box.innerHTML = `<div class="all-tools-hdr">${esc(hdr)}</div><div class="all-tools-links">${items}</div>`;
+      box.hidden = false;
+    }
+  }
+
   function renderAll() {
     applyStaticI18n();
     if (!state.data) return;
@@ -988,6 +1017,7 @@
     renderScreeningRoom();
     renderSchedule();
     renderCraft();
+    renderAllChannelToolsStrip();
     renderTvPlaylists();
     if (state.data && state.data.generated_at) {
       document.getElementById("footer-updated").textContent = `Catalog synced: ${state.data.generated_at.replace("T", " ").replace("Z", " UTC")}`;

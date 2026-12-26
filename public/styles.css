@@ -700,6 +700,25 @@ section[id], #briefing-signup { scroll-margin-top: 84px; }
   background: rgba(56, 189, 248, 0.24);
   color: #fff;
 }
+.all-tools-directory {
+  margin-top: 22px;
+  padding: 18px 20px;
+  border-radius: 16px;
+  background: rgba(15, 23, 42, 0.72);
+  border: 1px solid rgba(56, 189, 248, 0.25);
+}
+.all-tools-directory[hidden] { display: none; }
+.all-tools-hdr {
+  font-size: 13.5px;
+  font-weight: 800;
+  color: #e2e8f0;
+  margin-bottom: 12px;
+}
+.all-tools-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
 
 /* SCREENING ROOM */
 .tab-switch {

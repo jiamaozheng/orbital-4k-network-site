@@ -980,13 +980,37 @@
         var isZh = String(document.documentElement.lang || "").toLowerCase().startsWith("zh");
         var grid = document.getElementById("mk-stats-grid");
         if (grid && stats.active_channels) {
-          var firstStrong = grid.querySelector(".mk-stat strong");
-          var curTxt = firstStrong ? String(firstStrong.textContent || "").trim() : "";
-          if (firstStrong && (!curTxt || curTxt === "Live Network")) {
-            var rel = Number(stats.total_public_releases || 0);
+          var firstStrong = document.getElementById("mk-active-channels") || grid.querySelector(".mk-stat strong");
+          if (firstStrong) {
             firstStrong.textContent = isZh
-              ? (rel > 0 ? stats.active_channels + " 個活躍頻道 · " + rel + "+ 支 4K 影片" : stats.active_channels + " 個活躍頻道")
-              : (rel > 0 ? stats.active_channels + " Active · " + rel + "+ 4K Videos" : stats.active_channels + " Active");
+              ? (stats.active_channels + " 個活躍 4K 頻道")
+              : (stats.active_channels + " Active 4K Channels");
+          }
+          var relEl = document.getElementById("mk-stat-releases");
+          if (relEl && stats.total_public_releases) {
+            relEl.textContent = Number(stats.total_public_releases).toLocaleString("en-US") + "+ 4K";
+            var relSub = document.getElementById("mk-stat-releases-sub");
+            if (relSub && stats.long_videos) {
+              relSub.textContent = isZh
+                ? (stats.long_videos + " 部長片與大電影 · " + Number(stats.shorts || 0) + " 支 4K 短片")
+                : (stats.long_videos + " 4K Features & Mixes · " + Number(stats.shorts || 0) + " 4K Shorts");
+            }
+          }
+          var langEl = document.getElementById("mk-stat-langs");
+          if (langEl && Array.isArray(stats.languages) && stats.languages.length) {
+            langEl.textContent = stats.languages.join(" · ");
+            var langSub = document.getElementById("mk-stat-langs-sub");
+            if (langSub && stats.universes) {
+              langSub.textContent = isZh
+                ? ("橫跨 " + stats.universes + " 大垂直內容宇宙")
+                : ("Across " + stats.universes + " Curated Content Universes");
+            }
+          }
+          var toolsEl = document.getElementById("mk-stat-tools");
+          if (toolsEl && stats.interactive_tools) {
+            toolsEl.textContent = isZh
+              ? (stats.interactive_tools + " 款專屬互動工具")
+              : (stats.interactive_tools + " Free Channel Tools");
           }
         }
         if (stats.active_channels) {
