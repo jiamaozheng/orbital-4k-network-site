@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T00:22:07Z",
+  "generated_at": "2026-12-26T00:24:15Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -19,10 +19,10 @@
   },
   "stats": {
     "active_channels": 17,
-    "long_videos": 311,
-    "shorts": 367,
+    "long_videos": 312,
+    "shorts": 368,
     "mega_movies_and_mixes": 22,
-    "total_public_releases": 678,
+    "total_public_releases": 680,
     "universes": 6,
     "languages": [
       "English",
@@ -2846,7 +2846,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/c0EDICWcGbA",
               "thumb": "https://i.ytimg.com/vi/c0EDICWcGbA/hqdefault.jpg",
-              "views": 28,
+              "views": 27,
               "likes": 0
             }
           ],
@@ -3489,7 +3489,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/u4MzkBask4s",
             "thumb": "https://i.ytimg.com/vi/u4MzkBask4s/hqdefault.jpg",
-            "views": 14,
+            "views": 15,
             "likes": 0
           }
         ],
@@ -3513,7 +3513,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/u4MzkBask4s",
               "thumb": "https://i.ytimg.com/vi/u4MzkBask4s/hqdefault.jpg",
-              "views": 14,
+              "views": 15,
               "likes": 0
             }
           ],
@@ -4451,7 +4451,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/ELNf5kvTNyc",
             "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-            "views": 744,
+            "views": 746,
             "likes": 3
           }
         ],
@@ -4475,7 +4475,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/ELNf5kvTNyc",
               "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-              "views": 744,
+              "views": 746,
               "likes": 3
             }
           ],
@@ -6398,27 +6398,41 @@
         "黃石公園",
         "實景衛星地圖"
       ],
-      "long_count": 7,
-      "shorts_count": 7,
+      "long_count": 8,
+      "shorts_count": 8,
       "mega_count": 0,
-      "total_releases": 14,
+      "total_releases": 16,
       "channel_views": 941,
       "subscribers": 4,
       "hero_video": {
-        "id": "B5rHKztBsZg",
-        "title": "94米黄石大峡谷瀑布＋拉马尔谷野生野牛群实拍｜黄石4K",
+        "id": "DjE3mGIzfVw",
+        "title": "黄石封神实拍！老忠实泉、大棱镜彩虹与2600米垭口｜4K",
         "kind": "long",
-        "url": "https://youtu.be/B5rHKztBsZg",
-        "thumb": "https://i.ytimg.com/vi/B5rHKztBsZg/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/B5rHKztBsZg/hqdefault.jpg",
+        "url": "https://youtu.be/DjE3mGIzfVw",
+        "thumb": "https://i.ytimg.com/vi/DjE3mGIzfVw/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/DjE3mGIzfVw/hqdefault.jpg",
         "date": "2026-12-26",
-        "duration": "12:18",
+        "duration": "12:40",
         "badge": "4K Release",
         "shorts": [],
         "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "DjE3mGIzfVw",
+          "title": "黄石封神实拍！老忠实泉、大棱镜彩虹与2600米垭口｜4K",
+          "kind": "long",
+          "url": "https://youtu.be/DjE3mGIzfVw",
+          "thumb": "https://i.ytimg.com/vi/DjE3mGIzfVw/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/DjE3mGIzfVw/hqdefault.jpg",
+          "date": "2026-12-26",
+          "duration": "12:40",
+          "badge": "4K Release",
+          "shorts": [],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "B5rHKztBsZg",
           "title": "94米黄石大峡谷瀑布＋拉马尔谷野生野牛群实拍｜黄石4K",
@@ -7022,6 +7036,27 @@
   ],
   "featured_videos": [
     {
+      "id": "DjE3mGIzfVw",
+      "title": "黄石封神实拍！老忠实泉、大棱镜彩虹与2600米垭口｜4K",
+      "kind": "long",
+      "url": "https://youtu.be/DjE3mGIzfVw",
+      "thumb": "https://i.ytimg.com/vi/DjE3mGIzfVw/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/DjE3mGIzfVw/hqdefault.jpg",
+      "date": "2026-12-26",
+      "duration": "12:40",
+      "badge": "4K Release",
+      "shorts": [],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "star_isle_travel",
+      "channel_handle": "@StarIsleTravel4K",
+      "channel_name": "星屿行记 4K · Star Isle Travel 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleTravel4K",
+      "channel_accent": "#0ea5e9",
+      "universe": "travel",
+      "language": "ZH"
+    },
+    {
       "id": "B5rHKztBsZg",
       "title": "94米黄石大峡谷瀑布＋拉马尔谷野生野牛群实拍｜黄石4K",
       "kind": "long",
@@ -7088,7 +7123,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/u4MzkBask4s",
           "thumb": "https://i.ytimg.com/vi/u4MzkBask4s/hqdefault.jpg",
-          "views": 14,
+          "views": 15,
           "likes": 0
         }
       ],
@@ -7148,7 +7183,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/ELNf5kvTNyc",
           "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-          "views": 744,
+          "views": 746,
           "likes": 3
         }
       ],
@@ -7454,27 +7489,6 @@
       "language": "EN"
     },
     {
-      "id": "Knqj32QMW2c",
-      "title": "尼亚加拉双彩虹奇观！航拍佛蒙特绿山与狗狗山教堂｜美国4K",
-      "kind": "long",
-      "url": "https://youtu.be/Knqj32QMW2c",
-      "thumb": "https://i.ytimg.com/vi/Knqj32QMW2c/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/Knqj32QMW2c/hqdefault.jpg",
-      "date": "2026-12-24",
-      "duration": "13:43",
-      "badge": "4K Release",
-      "shorts": [],
-      "views": 24,
-      "likes": 0,
-      "channel_slug": "star_isle_travel",
-      "channel_handle": "@StarIsleTravel4K",
-      "channel_name": "星屿行记 4K · Star Isle Travel 4K",
-      "channel_url": "https://www.youtube.com/@StarIsleTravel4K",
-      "channel_accent": "#0ea5e9",
-      "universe": "travel",
-      "language": "ZH"
-    },
-    {
       "id": "QwUpcmjfklU",
       "title": "SpaceX Starship Caught Both Stages: Why SPCX Dropped?",
       "kind": "long",
@@ -7640,7 +7654,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/c0EDICWcGbA",
           "thumb": "https://i.ytimg.com/vi/c0EDICWcGbA/hqdefault.jpg",
-          "views": 28,
+          "views": 27,
           "likes": 0
         }
       ],
@@ -8379,6 +8393,20 @@
   ],
   "featured_shorts": [
     {
+      "id": "Pr0k_9ILGKM",
+      "label": "比尼亚加拉高近一倍！94米黄石大峡谷瀑布与野牛群 #shorts",
+      "url": "https://youtube.com/shorts/Pr0k_9ILGKM",
+      "thumb": "https://i.ytimg.com/vi/Pr0k_9ILGKM/hqdefault.jpg",
+      "parent_title": "比尼亚加拉高近一倍！94米黄石大峡谷瀑布与野牛群 #shorts",
+      "date": "2026-12-26",
+      "channel_handle": "@StarIsleTravel4K",
+      "channel_name": "星屿行记 4K · Star Isle Travel 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleTravel4K",
+      "channel_accent": "#0ea5e9",
+      "universe": "travel",
+      "language": "ZH"
+    },
+    {
       "id": "eaEivkoCGDo",
       "label": "黄石公园封神画面！老忠实泉与大棱镜彩虹热泉实拍 #shorts",
       "url": "https://youtube.com/shorts/eaEivkoCGDo",
@@ -8413,7 +8441,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/u4MzkBask4s",
       "thumb": "https://i.ytimg.com/vi/u4MzkBask4s/hqdefault.jpg",
-      "views": 14,
+      "views": 15,
       "likes": 0,
       "parent_title": "版稅被抽70%反賺22億歐元？Spotify連漲三輪竟衝破3億訂戶",
       "date": "2026-12-25",
@@ -8445,7 +8473,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/ELNf5kvTNyc",
       "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-      "views": 744,
+      "views": 746,
       "likes": 3,
       "parent_title": "雨打維港霓虹淚光裡憶舊人｜90年代港風粵語《維港秋雨》蘇晚",
       "date": "2026-12-25",
@@ -8508,20 +8536,6 @@
       "url": "https://youtube.com/shorts/yJ-BHUu1jNc",
       "thumb": "https://i.ytimg.com/vi/yJ-BHUu1jNc/hqdefault.jpg",
       "parent_title": "$31/晚住洲际含双早！千岛湖有机鱼头汤＋4K全景实拍 #shorts",
-      "date": "2026-12-25",
-      "channel_handle": "@StarIsleTravel4K",
-      "channel_name": "星屿行记 4K · Star Isle Travel 4K",
-      "channel_url": "https://www.youtube.com/@StarIsleTravel4K",
-      "channel_accent": "#0ea5e9",
-      "universe": "travel",
-      "language": "ZH"
-    },
-    {
-      "id": "xHiQX2KOnLM",
-      "label": "冬日杭州$50酒店早餐＋电梯送餐机器人！独享水墨华家池 #shorts",
-      "url": "https://youtube.com/shorts/xHiQX2KOnLM",
-      "thumb": "https://i.ytimg.com/vi/xHiQX2KOnLM/hqdefault.jpg",
-      "parent_title": "冬日杭州$50酒店早餐＋电梯送餐机器人！独享水墨华家池 #shorts",
       "date": "2026-12-25",
       "channel_handle": "@StarIsleTravel4K",
       "channel_name": "星屿行记 4K · Star Isle Travel 4K",
