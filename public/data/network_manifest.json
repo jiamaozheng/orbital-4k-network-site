@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T14:08:19Z",
+  "generated_at": "2026-12-26T15:08:18Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -19,8 +19,8 @@
   },
   "stats": {
     "active_channels": 17,
-    "long_videos": 325,
-    "shorts": 423,
+    "long_videos": 326,
+    "shorts": 422,
     "mega_movies_and_mixes": 23,
     "total_public_releases": 748,
     "total_channel_views": 72839,
@@ -457,7 +457,7 @@
             "label": "Short B",
             "url": "https://youtube.com/shorts/dTb1aSA88sc",
             "thumb": "https://i.ytimg.com/vi/dTb1aSA88sc/hqdefault.jpg",
-            "views": 189,
+            "views": 190,
             "likes": 1
           },
           {
@@ -469,7 +469,7 @@
             "likes": 1
           }
         ],
-        "views": 10,
+        "views": 12,
         "likes": 0
       },
       "videos": [
@@ -497,7 +497,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/dTb1aSA88sc",
               "thumb": "https://i.ytimg.com/vi/dTb1aSA88sc/hqdefault.jpg",
-              "views": 189,
+              "views": 190,
               "likes": 1
             },
             {
@@ -509,7 +509,7 @@
               "likes": 1
             }
           ],
-          "views": 10,
+          "views": 12,
           "likes": 0
         },
         {
@@ -528,7 +528,7 @@
               "label": "Mega Short",
               "url": "https://youtube.com/shorts/H10jGa0vebc",
               "thumb": "https://i.ytimg.com/vi/H10jGa0vebc/hqdefault.jpg",
-              "views": 41,
+              "views": 42,
               "likes": 0
             }
           ],
@@ -559,7 +559,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/K_5FBHI3rSU",
               "thumb": "https://i.ytimg.com/vi/K_5FBHI3rSU/hqdefault.jpg",
-              "views": 269,
+              "views": 272,
               "likes": 2
             },
             {
@@ -676,7 +676,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/TJ_sBblFfj4",
               "thumb": "https://i.ytimg.com/vi/TJ_sBblFfj4/hqdefault.jpg",
-              "views": 233,
+              "views": 234,
               "likes": 1
             },
             {
@@ -688,7 +688,7 @@
               "likes": 0
             }
           ],
-          "views": 20,
+          "views": 21,
           "likes": 0
         },
         {
@@ -769,7 +769,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/H5H48pgGfss",
               "thumb": "https://i.ytimg.com/vi/H5H48pgGfss/hqdefault.jpg",
-              "views": 92,
+              "views": 93,
               "likes": 2
             },
             {
@@ -863,7 +863,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/zJGYkBncP9s",
               "thumb": "https://i.ytimg.com/vi/zJGYkBncP9s/hqdefault.jpg",
-              "views": 130,
+              "views": 131,
               "likes": 5
             }
           ],
@@ -1034,7 +1034,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/tCVC9hrB25o",
               "thumb": "https://i.ytimg.com/vi/tCVC9hrB25o/hqdefault.jpg",
-              "views": 581,
+              "views": 582,
               "likes": 10
             },
             {
@@ -1210,36 +1210,59 @@
         "Starship",
         "Deep Dive"
       ],
-      "long_count": 65,
-      "shorts_count": 123,
+      "long_count": 66,
+      "shorts_count": 122,
       "mega_count": 0,
       "total_releases": 188,
       "channel_views": 27239,
       "subscribers": 44,
       "hero_video": {
-        "id": "QwUpcmjfklU",
-        "title": "SpaceX Starship Caught Both Stages: Why SPCX Dropped?",
+        "id": "S41yJVs7X6g",
+        "title": "TSLA $394 vs SPCX $155: Why Big Feats Barely Moved",
         "kind": "long",
-        "url": "https://youtu.be/QwUpcmjfklU",
-        "thumb": "https://i.ytimg.com/vi/QwUpcmjfklU/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/QwUpcmjfklU/hqdefault.jpg",
-        "date": "2026-12-23",
-        "duration": "13:13",
-        "badge": "4K Deep Briefing",
+        "url": "https://youtu.be/S41yJVs7X6g",
+        "thumb": "https://i.ytimg.com/vi/S41yJVs7X6g/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/S41yJVs7X6g/hqdefault.jpg",
+        "date": "2026-12-26",
+        "duration": "20:39",
+        "badge": "Weekly Stock Deep Dive",
         "shorts": [
           {
-            "id": "Rbs5sDVHPo0",
+            "id": "Gvn-p9T4Rzw",
             "label": "Short 1",
-            "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
-            "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-            "views": 755,
-            "likes": 16
+            "url": "https://youtube.com/shorts/Gvn-p9T4Rzw",
+            "thumb": "https://i.ytimg.com/vi/Gvn-p9T4Rzw/hqdefault.jpg",
+            "views": 0,
+            "likes": 0
           }
         ],
-        "views": 51,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "S41yJVs7X6g",
+          "title": "TSLA $394 vs SPCX $155: Why Big Feats Barely Moved",
+          "kind": "long",
+          "url": "https://youtu.be/S41yJVs7X6g",
+          "thumb": "https://i.ytimg.com/vi/S41yJVs7X6g/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/S41yJVs7X6g/hqdefault.jpg",
+          "date": "2026-12-26",
+          "duration": "20:39",
+          "badge": "Weekly Stock Deep Dive",
+          "shorts": [
+            {
+              "id": "Gvn-p9T4Rzw",
+              "label": "Short 1",
+              "url": "https://youtube.com/shorts/Gvn-p9T4Rzw",
+              "thumb": "https://i.ytimg.com/vi/Gvn-p9T4Rzw/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "QwUpcmjfklU",
           "title": "SpaceX Starship Caught Both Stages: Why SPCX Dropped?",
@@ -1741,29 +1764,6 @@
           ],
           "views": 577,
           "likes": 3
-        },
-        {
-          "id": "Eq-dXZP5jWg",
-          "title": "Why Tesla Pulled AI5 From Cars—And Cut AI4.5 RAM",
-          "kind": "long",
-          "url": "https://youtu.be/Eq-dXZP5jWg",
-          "thumb": "https://i.ytimg.com/vi/Eq-dXZP5jWg/maxresdefault.jpg",
-          "thumb_fallback": "https://i.ytimg.com/vi/Eq-dXZP5jWg/hqdefault.jpg",
-          "date": "2026-11-23",
-          "duration": "12:26",
-          "badge": "4K Deep Briefing",
-          "shorts": [
-            {
-              "id": "AmPZNWzQCkE",
-              "label": "Short 1",
-              "url": "https://youtube.com/shorts/AmPZNWzQCkE",
-              "thumb": "https://i.ytimg.com/vi/AmPZNWzQCkE/hqdefault.jpg",
-              "views": 8,
-              "likes": 0
-            }
-          ],
-          "views": 257,
-          "likes": 0
         }
       ],
       "shorts": [
@@ -2976,7 +2976,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/RjAcymSA89U",
             "thumb": "https://i.ytimg.com/vi/RjAcymSA89U/hqdefault.jpg",
-            "views": 8,
+            "views": 14,
             "likes": 0
           }
         ],
@@ -3000,7 +3000,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/RjAcymSA89U",
               "thumb": "https://i.ytimg.com/vi/RjAcymSA89U/hqdefault.jpg",
-              "views": 8,
+              "views": 14,
               "likes": 0
             }
           ],
@@ -4709,7 +4709,7 @@
             "label": "Short",
             "url": "https://youtube.com/shorts/3rA55_s1HIo",
             "thumb": "https://i.ytimg.com/vi/3rA55_s1HIo/hqdefault.jpg",
-            "views": 91,
+            "views": 160,
             "likes": 2
           }
         ],
@@ -4733,7 +4733,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/3rA55_s1HIo",
               "thumb": "https://i.ytimg.com/vi/3rA55_s1HIo/hqdefault.jpg",
-              "views": 91,
+              "views": 160,
               "likes": 2
             }
           ],
@@ -4756,7 +4756,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/ELNf5kvTNyc",
               "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-              "views": 913,
+              "views": 909,
               "likes": 3
             }
           ],
@@ -4779,7 +4779,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/3kIr8MOAHSo",
               "thumb": "https://i.ytimg.com/vi/3kIr8MOAHSo/hqdefault.jpg",
-              "views": 910,
+              "views": 922,
               "likes": 5
             }
           ],
@@ -4806,7 +4806,7 @@
               "likes": 6
             }
           ],
-          "views": 100,
+          "views": 101,
           "likes": 0
         },
         {
@@ -5825,7 +5825,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/WzTuY4qexVY",
             "thumb": "https://i.ytimg.com/vi/WzTuY4qexVY/hqdefault.jpg",
-            "views": 15,
+            "views": 16,
             "likes": 0
           }
         ],
@@ -5849,7 +5849,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/WzTuY4qexVY",
               "thumb": "https://i.ytimg.com/vi/WzTuY4qexVY/hqdefault.jpg",
-              "views": 15,
+              "views": 16,
               "likes": 0
             }
           ],
@@ -6125,7 +6125,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/iosJ6WHrkRI",
               "thumb": "https://i.ytimg.com/vi/iosJ6WHrkRI/hqdefault.jpg",
-              "views": 924,
+              "views": 925,
               "likes": 12
             }
           ],
@@ -6893,7 +6893,7 @@
           "duration": "13:43",
           "badge": "4K Release",
           "shorts": [],
-          "views": 24,
+          "views": 25,
           "likes": 0
         },
         {
@@ -7485,7 +7485,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/iosJ6WHrkRI",
       "thumb": "https://i.ytimg.com/vi/iosJ6WHrkRI/hqdefault.jpg",
-      "views": 924,
+      "views": 925,
       "likes": 12,
       "parent_title": "F-16戰機升空攔截「幽靈航班」！機長離奇失蹤、全機121人沉睡，太陽神522號黑匣揭開空服員最後14分鐘！",
       "date": "2026-11-28",
@@ -7552,7 +7552,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/3rA55_s1HIo",
           "thumb": "https://i.ytimg.com/vi/3rA55_s1HIo/hqdefault.jpg",
-          "views": 91,
+          "views": 160,
           "likes": 2
         }
       ],
@@ -7565,6 +7565,36 @@
       "channel_accent": "#f59e0b",
       "universe": "music",
       "language": "ZH"
+    },
+    {
+      "id": "S41yJVs7X6g",
+      "title": "TSLA $394 vs SPCX $155: Why Big Feats Barely Moved",
+      "kind": "long",
+      "url": "https://youtu.be/S41yJVs7X6g",
+      "thumb": "https://i.ytimg.com/vi/S41yJVs7X6g/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/S41yJVs7X6g/hqdefault.jpg",
+      "date": "2026-12-26",
+      "duration": "20:39",
+      "badge": "Weekly Stock Deep Dive",
+      "shorts": [
+        {
+          "id": "Gvn-p9T4Rzw",
+          "label": "Short 1",
+          "url": "https://youtube.com/shorts/Gvn-p9T4Rzw",
+          "thumb": "https://i.ytimg.com/vi/Gvn-p9T4Rzw/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "cyber_orbit",
+      "channel_handle": "@CyberAndOrbit",
+      "channel_name": "Cyber & Orbit",
+      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
+      "channel_accent": "#38bdf8",
+      "universe": "tech",
+      "language": "EN"
     },
     {
       "id": "Zpj1D8USKnU",
@@ -7582,7 +7612,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/RjAcymSA89U",
           "thumb": "https://i.ytimg.com/vi/RjAcymSA89U/hqdefault.jpg",
-          "views": 8,
+          "views": 14,
           "likes": 0
         }
       ],
@@ -7612,7 +7642,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/WzTuY4qexVY",
           "thumb": "https://i.ytimg.com/vi/WzTuY4qexVY/hqdefault.jpg",
-          "views": 15,
+          "views": 16,
           "likes": 0
         }
       ],
@@ -7804,7 +7834,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/ELNf5kvTNyc",
           "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-          "views": 913,
+          "views": 909,
           "likes": 3
         }
       ],
@@ -8035,7 +8065,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/3kIr8MOAHSo",
           "thumb": "https://i.ytimg.com/vi/3kIr8MOAHSo/hqdefault.jpg",
-          "views": 910,
+          "views": 922,
           "likes": 5
         }
       ],
@@ -8198,36 +8228,6 @@
       "channel_accent": "#10b981",
       "universe": "finance",
       "language": "EN"
-    },
-    {
-      "id": "Egs-q7m65S8",
-      "title": "全美航空1549號雙引擎熄火？哈德遜河迫降208秒黑匣還原",
-      "kind": "long",
-      "url": "https://youtu.be/Egs-q7m65S8",
-      "thumb": "https://i.ytimg.com/vi/Egs-q7m65S8/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/Egs-q7m65S8/hqdefault.jpg",
-      "date": "2026-12-23",
-      "duration": "9:29",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "xLiXteBlOKg",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/xLiXteBlOKg",
-          "thumb": "https://i.ytimg.com/vi/xLiXteBlOKg/hqdefault.jpg",
-          "views": 156,
-          "likes": 3
-        }
-      ],
-      "views": 4,
-      "likes": 0,
-      "channel_slug": "blackbox_files",
-      "channel_handle": "@BlackBoxFiles4K",
-      "channel_name": "黑匣檔案 4K",
-      "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
-      "channel_accent": "#64748b",
-      "universe": "science",
-      "language": "ZH"
     }
   ],
   "featured_megas": [
@@ -8247,7 +8247,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/3rA55_s1HIo",
           "thumb": "https://i.ytimg.com/vi/3rA55_s1HIo/hqdefault.jpg",
-          "views": 91,
+          "views": 160,
           "likes": 2
         }
       ],
@@ -8487,7 +8487,7 @@
           "label": "Mega Short",
           "url": "https://youtube.com/shorts/H10jGa0vebc",
           "thumb": "https://i.ytimg.com/vi/H10jGa0vebc/hqdefault.jpg",
-          "views": 41,
+          "views": 42,
           "likes": 0
         }
       ],
@@ -8924,11 +8924,27 @@
   ],
   "featured_shorts": [
     {
+      "id": "Gvn-p9T4Rzw",
+      "label": "Short 1",
+      "url": "https://youtube.com/shorts/Gvn-p9T4Rzw",
+      "thumb": "https://i.ytimg.com/vi/Gvn-p9T4Rzw/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "TSLA $394 vs SPCX $155: Why Big Feats Barely Moved",
+      "date": "2026-12-26",
+      "channel_handle": "@CyberAndOrbit",
+      "channel_name": "Cyber & Orbit",
+      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
+      "channel_accent": "#38bdf8",
+      "universe": "tech",
+      "language": "EN"
+    },
+    {
       "id": "RjAcymSA89U",
       "label": "4K Short",
       "url": "https://youtube.com/shorts/RjAcymSA89U",
       "thumb": "https://i.ytimg.com/vi/RjAcymSA89U/hqdefault.jpg",
-      "views": 8,
+      "views": 14,
       "likes": 0,
       "parent_title": "Tailscale + Caddy + Local AI: Private Agents on Your Phone?",
       "date": "2026-12-26",
@@ -8944,7 +8960,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/3rA55_s1HIo",
       "thumb": "https://i.ytimg.com/vi/3rA55_s1HIo/hqdefault.jpg",
-      "views": 91,
+      "views": 160,
       "likes": 2,
       "parent_title": "深夜雨夜開車聽到破防🌧️ 90年代港風粵語1小時BGM｜《維港秋雨》",
       "date": "2026-12-26",
@@ -8960,7 +8976,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/WzTuY4qexVY",
       "thumb": "https://i.ytimg.com/vi/WzTuY4qexVY/hqdefault.jpg",
-      "views": 15,
+      "views": 16,
       "likes": 0,
       "parent_title": "韓亞214號103節撞堤：波音777自動油門休眠HOLD為何沒喚醒？",
       "date": "2026-12-26",
@@ -9068,7 +9084,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/ELNf5kvTNyc",
       "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-      "views": 913,
+      "views": 909,
       "likes": 3,
       "parent_title": "雨打維港霓虹淚光裡憶舊人｜90年代港風粵語《維港秋雨》蘇晚",
       "date": "2026-12-25",
@@ -9186,22 +9202,6 @@
       "channel_accent": "#14b8a6",
       "universe": "science",
       "language": "EN"
-    },
-    {
-      "id": "3kIr8MOAHSo",
-      "label": "Chorus Short",
-      "url": "https://youtube.com/shorts/3kIr8MOAHSo",
-      "thumb": "https://i.ytimg.com/vi/3kIr8MOAHSo/hqdefault.jpg",
-      "views": 910,
-      "likes": 5,
-      "parent_title": "雨夜維港重逢｜90年代港風粵語男女深情對唱《星海長情》蘇晚×陸辰",
-      "date": "2026-12-24",
-      "channel_handle": "@StarIsleMusic4K",
-      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
-      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
-      "channel_accent": "#f59e0b",
-      "universe": "music",
-      "language": "ZH"
     }
   ]
 }
