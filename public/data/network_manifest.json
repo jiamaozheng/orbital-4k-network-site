@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T13:50:43Z",
+  "generated_at": "2026-12-26T13:53:19Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -20,9 +20,9 @@
   "stats": {
     "active_channels": 17,
     "long_videos": 325,
-    "shorts": 422,
+    "shorts": 423,
     "mega_movies_and_mixes": 23,
-    "total_public_releases": 747,
+    "total_public_releases": 748,
     "total_channel_views": 72839,
     "total_subscribers": 112,
     "interactive_tools": 17,
@@ -160,7 +160,7 @@
             "likes": 2
           }
         ],
-        "views": 26,
+        "views": 25,
         "likes": 0
       },
       "videos": [
@@ -200,7 +200,7 @@
               "likes": 2
             }
           ],
-          "views": 26,
+          "views": 25,
           "likes": 0
         },
         {
@@ -528,7 +528,7 @@
               "label": "Mega Short",
               "url": "https://youtube.com/shorts/H10jGa0vebc",
               "thumb": "https://i.ytimg.com/vi/H10jGa0vebc/hqdefault.jpg",
-              "views": 41,
+              "views": 42,
               "likes": 0
             }
           ],
@@ -1034,7 +1034,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/tCVC9hrB25o",
               "thumb": "https://i.ytimg.com/vi/tCVC9hrB25o/hqdefault.jpg",
-              "views": 582,
+              "views": 581,
               "likes": 10
             },
             {
@@ -1232,7 +1232,7 @@
             "label": "Short 1",
             "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
             "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-            "views": 755,
+            "views": 754,
             "likes": 16
           }
         ],
@@ -1256,7 +1256,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
               "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-              "views": 755,
+              "views": 754,
               "likes": 16
             }
           ],
@@ -2955,9 +2955,9 @@
         "Self-Hosting"
       ],
       "long_count": 15,
-      "shorts_count": 14,
+      "shorts_count": 15,
       "mega_count": 0,
-      "total_releases": 29,
+      "total_releases": 30,
       "channel_views": 1364,
       "subscribers": 3,
       "hero_video": {
@@ -2970,7 +2970,16 @@
         "date": "2026-12-26",
         "duration": "11:09",
         "badge": "4K Deep Dive",
-        "shorts": [],
+        "shorts": [
+          {
+            "id": "RjAcymSA89U",
+            "label": "4K Short",
+            "url": "https://youtube.com/shorts/RjAcymSA89U",
+            "thumb": "https://i.ytimg.com/vi/RjAcymSA89U/hqdefault.jpg",
+            "views": 0,
+            "likes": 0
+          }
+        ],
         "views": 0,
         "likes": 0
       },
@@ -2985,7 +2994,16 @@
           "date": "2026-12-26",
           "duration": "11:09",
           "badge": "4K Deep Dive",
-          "shorts": [],
+          "shorts": [
+            {
+              "id": "RjAcymSA89U",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/RjAcymSA89U",
+              "thumb": "https://i.ytimg.com/vi/RjAcymSA89U/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
           "views": 0,
           "likes": 0
         },
@@ -3005,7 +3023,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/2dW2IHreS_c",
               "thumb": "https://i.ytimg.com/vi/2dW2IHreS_c/hqdefault.jpg",
-              "views": 11,
+              "views": 10,
               "likes": 0
             }
           ],
@@ -3581,7 +3599,7 @@
               "likes": 0
             }
           ],
-          "views": 17,
+          "views": 18,
           "likes": 1
         },
         {
@@ -3696,7 +3714,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/u4MzkBask4s",
             "thumb": "https://i.ytimg.com/vi/u4MzkBask4s/hqdefault.jpg",
-            "views": 31,
+            "views": 35,
             "likes": 0
           }
         ],
@@ -3720,7 +3738,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/u4MzkBask4s",
               "thumb": "https://i.ytimg.com/vi/u4MzkBask4s/hqdefault.jpg",
-              "views": 31,
+              "views": 35,
               "likes": 0
             }
           ],
@@ -4000,7 +4018,7 @@
               "likes": 1
             }
           ],
-          "views": 69,
+          "views": 70,
           "likes": 0
         },
         {
@@ -4691,7 +4709,7 @@
             "label": "Short",
             "url": "https://youtube.com/shorts/3rA55_s1HIo",
             "thumb": "https://i.ytimg.com/vi/3rA55_s1HIo/hqdefault.jpg",
-            "views": 61,
+            "views": 64,
             "likes": 2
           }
         ],
@@ -4715,7 +4733,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/3rA55_s1HIo",
               "thumb": "https://i.ytimg.com/vi/3rA55_s1HIo/hqdefault.jpg",
-              "views": 61,
+              "views": 64,
               "likes": 2
             }
           ],
@@ -4738,7 +4756,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/ELNf5kvTNyc",
               "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-              "views": 910,
+              "views": 913,
               "likes": 3
             }
           ],
@@ -5318,7 +5336,7 @@
           "label": "李白千古名篇一開口直接燃炸了🔥【沈墨】煙嗓搖滾《將進酒》『天生我材必有用』4K動態M",
           "title": "李白千古名篇一開口直接燃炸了🔥【沈墨】煙嗓搖滾《將進酒》『天生我材必有用』4K動態MV #將進酒 #古詩新唱 #Shorts",
           "date": "2026-11-20",
-          "views": 1057,
+          "views": 1059,
           "likes": 13,
           "url": "https://youtube.com/shorts/pfgWQpWSIBU",
           "thumb": "https://i.ytimg.com/vi/pfgWQpWSIBU/hqdefault.jpg"
@@ -5807,7 +5825,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/WzTuY4qexVY",
             "thumb": "https://i.ytimg.com/vi/WzTuY4qexVY/hqdefault.jpg",
-            "views": 1,
+            "views": 4,
             "likes": 0
           }
         ],
@@ -5831,7 +5849,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/WzTuY4qexVY",
               "thumb": "https://i.ytimg.com/vi/WzTuY4qexVY/hqdefault.jpg",
-              "views": 1,
+              "views": 4,
               "likes": 0
             }
           ],
@@ -6107,7 +6125,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/iosJ6WHrkRI",
               "thumb": "https://i.ytimg.com/vi/iosJ6WHrkRI/hqdefault.jpg",
-              "views": 924,
+              "views": 925,
               "likes": 12
             }
           ],
@@ -7451,7 +7469,7 @@
       "thumb": "https://i.ytimg.com/vi/pfgWQpWSIBU/hqdefault.jpg",
       "parent_title": "李白千古名篇一開口直接燃炸了🔥【沈墨】煙嗓搖滾《將進酒》『天生我材必有用』4K動態MV #將進酒 #古詩新唱 #Shorts",
       "date": "2026-11-20",
-      "views": 1057,
+      "views": 1059,
       "likes": 13,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -7467,7 +7485,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/iosJ6WHrkRI",
       "thumb": "https://i.ytimg.com/vi/iosJ6WHrkRI/hqdefault.jpg",
-      "views": 924,
+      "views": 925,
       "likes": 12,
       "parent_title": "F-16戰機升空攔截「幽靈航班」！機長離奇失蹤、全機121人沉睡，太陽神522號黑匣揭開空服員最後14分鐘！",
       "date": "2026-11-28",
@@ -7534,7 +7552,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/3rA55_s1HIo",
           "thumb": "https://i.ytimg.com/vi/3rA55_s1HIo/hqdefault.jpg",
-          "views": 61,
+          "views": 64,
           "likes": 2
         }
       ],
@@ -7558,7 +7576,16 @@
       "date": "2026-12-26",
       "duration": "11:09",
       "badge": "4K Deep Dive",
-      "shorts": [],
+      "shorts": [
+        {
+          "id": "RjAcymSA89U",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/RjAcymSA89U",
+          "thumb": "https://i.ytimg.com/vi/RjAcymSA89U/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
       "views": 0,
       "likes": 0,
       "channel_slug": "localstack_ai",
@@ -7585,7 +7612,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/WzTuY4qexVY",
           "thumb": "https://i.ytimg.com/vi/WzTuY4qexVY/hqdefault.jpg",
-          "views": 1,
+          "views": 4,
           "likes": 0
         }
       ],
@@ -7717,7 +7744,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/u4MzkBask4s",
           "thumb": "https://i.ytimg.com/vi/u4MzkBask4s/hqdefault.jpg",
-          "views": 31,
+          "views": 35,
           "likes": 0
         }
       ],
@@ -7777,7 +7804,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/ELNf5kvTNyc",
           "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-          "views": 910,
+          "views": 913,
           "likes": 3
         }
       ],
@@ -7918,7 +7945,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/2dW2IHreS_c",
           "thumb": "https://i.ytimg.com/vi/2dW2IHreS_c/hqdefault.jpg",
-          "views": 11,
+          "views": 10,
           "likes": 0
         }
       ],
@@ -8098,7 +8125,7 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
           "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-          "views": 755,
+          "views": 754,
           "likes": 16
         }
       ],
@@ -8220,7 +8247,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/3rA55_s1HIo",
           "thumb": "https://i.ytimg.com/vi/3rA55_s1HIo/hqdefault.jpg",
-          "views": 61,
+          "views": 64,
           "likes": 2
         }
       ],
@@ -8460,7 +8487,7 @@
           "label": "Mega Short",
           "url": "https://youtube.com/shorts/H10jGa0vebc",
           "thumb": "https://i.ytimg.com/vi/H10jGa0vebc/hqdefault.jpg",
-          "views": 41,
+          "views": 42,
           "likes": 0
         }
       ],
@@ -8897,11 +8924,27 @@
   ],
   "featured_shorts": [
     {
+      "id": "RjAcymSA89U",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/RjAcymSA89U",
+      "thumb": "https://i.ytimg.com/vi/RjAcymSA89U/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "Tailscale + Caddy + Local AI: Private Agents on Your Phone?",
+      "date": "2026-12-26",
+      "channel_handle": "@LocalStackAI",
+      "channel_name": "LocalStack AI",
+      "channel_url": "https://www.youtube.com/@LocalStackAI",
+      "channel_accent": "#6366f1",
+      "universe": "tech",
+      "language": "EN"
+    },
+    {
       "id": "3rA55_s1HIo",
       "label": "Short",
       "url": "https://youtube.com/shorts/3rA55_s1HIo",
       "thumb": "https://i.ytimg.com/vi/3rA55_s1HIo/hqdefault.jpg",
-      "views": 61,
+      "views": 64,
       "likes": 2,
       "parent_title": "深夜雨夜開車聽到破防🌧️ 90年代港風粵語1小時BGM｜《維港秋雨》",
       "date": "2026-12-26",
@@ -8917,7 +8960,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/WzTuY4qexVY",
       "thumb": "https://i.ytimg.com/vi/WzTuY4qexVY/hqdefault.jpg",
-      "views": 1,
+      "views": 4,
       "likes": 0,
       "parent_title": "韓亞214號103節撞堤：波音777自動油門休眠HOLD為何沒喚醒？",
       "date": "2026-12-26",
@@ -8993,7 +9036,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/u4MzkBask4s",
       "thumb": "https://i.ytimg.com/vi/u4MzkBask4s/hqdefault.jpg",
-      "views": 31,
+      "views": 35,
       "likes": 0,
       "parent_title": "版稅被抽70%反賺22億歐元？Spotify連漲三輪竟衝破3億訂戶",
       "date": "2026-12-25",
@@ -9025,7 +9068,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/ELNf5kvTNyc",
       "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-      "views": 910,
+      "views": 913,
       "likes": 3,
       "parent_title": "雨打維港霓虹淚光裡憶舊人｜90年代港風粵語《維港秋雨》蘇晚",
       "date": "2026-12-25",
@@ -9101,7 +9144,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/2dW2IHreS_c",
       "thumb": "https://i.ytimg.com/vi/2dW2IHreS_c/hqdefault.jpg",
-      "views": 11,
+      "views": 10,
       "likes": 0,
       "parent_title": "Local Whisper + Pyannote: Private Meeting AI Stack TCO?",
       "date": "2026-12-24",
@@ -9159,22 +9202,6 @@
       "channel_accent": "#f59e0b",
       "universe": "music",
       "language": "ZH"
-    },
-    {
-      "id": "LR2TO1Cp3Bk",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/LR2TO1Cp3Bk",
-      "thumb": "https://i.ytimg.com/vi/LR2TO1Cp3Bk/hqdefault.jpg",
-      "views": 2,
-      "likes": 0,
-      "parent_title": "Texas 2021 Grid Collapse: 4 Minutes From Total System Failure",
-      "date": "2026-12-24",
-      "channel_handle": "@SignalZero4K",
-      "channel_name": "Signal Zero 4K",
-      "channel_url": "https://www.youtube.com/@SignalZero4K",
-      "channel_accent": "#f59e0b",
-      "universe": "science",
-      "language": "EN"
     }
   ]
 }
