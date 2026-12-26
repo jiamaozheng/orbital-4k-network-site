@@ -154,6 +154,57 @@
     });
   }
 
+  function updateTravelBudget() {
+    var out = document.getElementById("trv-output");
+    if (!out) return;
+    var days = Math.max(1, Math.min(60, Math.round(numVal("trv-days", 12))));
+    var hotel = Math.max(0, Math.min(1500, numVal("trv-hotel", 95)));
+    var miles = Math.max(0, Math.min(25000, numVal("trv-miles", 3000)));
+    var food = Math.max(0, Math.min(500, numVal("trv-food", 65)));
+    var lodging = Math.max(0, days - 1) * hotel;
+    var fuelCost = (miles / 28) * 3.45;
+    var dining = days * food;
+    var total = lodging + fuelCost + dining;
+    var perDay = total / days;
+    var benchNote = total <= 1400
+      ? "Matches our $1,282 12-day China rail budget tier!"
+      : total <= 3800
+        ? "Mid-range family road-trip sweet spot (~$160–$315/day)"
+        : "Long-haul transcontinental 22-state epic budget tier";
+    out.textContent = "";
+    [
+      ["Est. Lodging (" + Math.max(0, days - 1) + " nights) + Meals: ", fmtUsd(lodging + dining) + " (" + fmtUsd(lodging) + " hotels + " + fmtUsd(dining) + " food)"],
+      ["Est. Fuel / Transit (" + Math.round(miles).toLocaleString("en-US") + " mi @ 28 mpg): ", fmtUsd(fuelCost)],
+      ["Total Estimated Trip Budget: ", fmtUsd(total) + " (" + fmtUsd(perDay) + "/day)"],
+      ["Real-Trip Benchmark: ", benchNote],
+    ].forEach(function (pair) {
+      var div = document.createElement("div");
+      div.appendChild(document.createTextNode(pair[0]));
+      var st = document.createElement("strong");
+      st.textContent = pair[1];
+      div.appendChild(st);
+      out.appendChild(div);
+    });
+  }
+
+  function wireLiteYoutubeEmbeds() {
+    document.querySelectorAll("[data-yt-embed-id]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var vid = String(btn.getAttribute("data-yt-embed-id") || "").trim();
+        if (!/^[A-Za-z0-9_-]{11}$/.test(vid)) return;
+        var wrap = btn.closest(".yt-lite");
+        if (!wrap) return;
+        var ifr = document.createElement("iframe");
+        ifr.src = "https://www.youtube-nocookie.com/embed/" + vid + "?autoplay=1&rel=0";
+        ifr.title = String(btn.getAttribute("data-yt-title") || "YouTube 4K video player");
+        ifr.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+        ifr.allowFullscreen = true;
+        wrap.textContent = "";
+        wrap.appendChild(ifr);
+      });
+    });
+  }
+
   function wireCopyEmail() {
     var btn = document.getElementById("mk-copy-email");
     if (!btn) return;
@@ -342,7 +393,10 @@
         }
 
         var useChips = form.getAttribute("data-use-chips") === "1";
-        var universes = useChips ? Array.from(selectedUniverses) : ["all"];
+        var defUni = String(form.getAttribute("data-default-universe") || "").trim().toLowerCase();
+        var universes = useChips
+          ? Array.from(selectedUniverses)
+          : (SPECIFIC_UNIVERSES.indexOf(defUni) !== -1 ? [defUni] : ["all"]);
         if (universes.length === 0) universes = ["all"];
         var hpVal = hpInp ? String(hpInp.value || "") : "";
         var lang = isZh ? "zh" : "en";
@@ -554,7 +608,9 @@
   }
 
   function hydrateManifestMonetization() {
-    fetch("./data/network_manifest.json", { cache: "no-store" })
+    var manifestUrl = (document.body && document.body.getAttribute("data-manifest-url")) || "./data/network_manifest.json";
+    var pageChannelHandle = (document.body && document.body.getAttribute("data-channel-handle")) || "";
+    fetch(manifestUrl, { cache: "no-store" })
       .then(function (r) { return r.ok ? r.json() : null; })
       .then(function (m) {
         if (!m || !m.monetization) return;
@@ -583,6 +639,12 @@
           });
         }
         var partners = Array.isArray(mon.active_partner_links) ? mon.active_partner_links : [];
+        if (pageChannelHandle && partners.length > 0) {
+          var scoped = partners.filter(function (p) {
+            return p && (!p.channel || String(p.channel).toLowerCase() === pageChannelHandle.toLowerCase());
+          });
+          partners = scoped;
+        }
         var wrap = document.getElementById("mk-partners-wrap");
         var pgrid = document.getElementById("mk-partners-grid");
         var ftc = document.getElementById("mk-ftc-note");
@@ -591,11 +653,11 @@
           partners.forEach(function (p) {
             if (!p || !p.url || !/^https:\/\//i.test(String(p.url))) return;
             var a = document.createElement("a");
-            a.className = "btn btn-ghost btn-sm";
+            a.className = "btn btn-ghost btn-sm cta-stream";
             a.href = p.url;
             a.target = "_blank";
             a.rel = "noopener noreferrer sponsored";
-            a.textContent = (p.channel ? p.channel + " · " : "") + p.label + " ↗";
+            a.textContent = (p.channel && !pageChannelHandle ? p.channel + " · " : "") + p.label + " ↗";
             pgrid.appendChild(a);
           });
           if (ftc) ftc.textContent = mon.ftc_disclosure_en || "";
@@ -626,12 +688,18 @@
       var el = document.getElementById(id);
       if (el) el.addEventListener("input", updateBiomarker);
     });
+    ["trv-days", "trv-hotel", "trv-miles", "trv-food"].forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el) el.addEventListener("input", updateTravelBudget);
+    });
 
     updateRetirement();
     updateLocalAi();
     updateTax706();
     updateCatalyst();
     updateBiomarker();
+    updateTravelBudget();
+    wireLiteYoutubeEmbeds();
     wireCopyEmail();
     wireUniverseChips();
     wireToolPreselectLinks();

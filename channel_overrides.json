@@ -104,7 +104,16 @@
       "schedule_time_cst": "08:02 CT",
       "pitch_en": "Institutional-grade Mon/Wed briefings on SpaceX Starship, Tesla FSD & Starlink FCC filings, Sat 16–22m valuation deep dives, plus monthly 30+ min 4K documentaries.",
       "pitch_zh": "每週一／三機構級 Tesla、SpaceX 與星鏈工程深度簡報，週六 16–22 分鐘量化研報，搭配每月 30+ 分鐘 4K 完整紀錄片。",
-      "tags": ["Tesla", "SpaceX", "Starship", "Deep Dive"]
+      "tags": ["Tesla", "SpaceX", "Starship", "Deep Dive"],
+      "vanity_url": "https://tesla.dsaieee.com",
+      "tool_key": "catalyst",
+      "toolkit_title_en": "Weekly TSLA & SpaceX Catalyst Watchlist",
+      "toolkit_bullets_en": [
+        "FCC Starlink launch filings, Starship flight milestones & Megapack margin tracking",
+        "Interactive 2030 Robotaxi & Energy bull/base/bear compounding calculator",
+        "Every Mon/Wed 4K deep briefing + Sat 16–22m stock deep dive delivered Sunday"
+      ],
+      "sponsor_pitch_en": "Sponsor high-intent EV, space-tech, fintech & developer hardware spots inside 10–22m 4K briefings."
     },
     "localstack_ai": {
       "universe": "tech",
@@ -118,7 +127,16 @@
       "schedule_time_cst": "07:25 CT",
       "pitch_en": "Zero-hype benchmarks of local LLMs, Mac Studio / GPU clusters, and self-hosted n8n workflows that cut cloud API bills to $0.",
       "pitch_zh": "硬核實測本地開源大模型、硬體算力對比與 n8n 自動化架構，幫你省下高額雲端 API 帳單。",
-      "tags": ["Local AI", "n8n", "LLMs", "Self-Hosting"]
+      "tags": ["Local AI", "n8n", "LLMs", "Self-Hosting"],
+      "vanity_url": "https://ai.dsaieee.com",
+      "tool_key": "localai",
+      "toolkit_title_en": "Self-Hosted Local AI Hardware & Blueprint Kit",
+      "toolkit_bullets_en": [
+        "Exact Q4/Q6/Q8/FP16 VRAM + KV-cache sizing for Llama, Qwen & DeepSeek",
+        "Mac Mini M4 / Mac Studio vs RTX 5090 vs Cloud GPU break-even math",
+        "Weekly local-first Docker, Ollama, Whisper & n8n automation episodes"
+      ],
+      "sponsor_pitch_en": "Reach desktop-heavy AI engineers, DevOps builders & self-hosters buying GPUs, RAM, and developer tools."
     },
     "margin_autopsy": {
       "universe": "finance",
@@ -146,7 +164,16 @@
       "schedule_time_cst": "07:25 CT",
       "pitch_en": "Stress-tested U.S. retirement math: 4% rule crash tests, tax-bracket traps, Social Security break-evens & dividend cash-flow models.",
       "pitch_zh": "用真實歷史回測拆解美國退休數學：4% 法則壓力測試、稅階陷阱與現金流資產配置。",
-      "tags": ["Retirement", "Dividends", "4% Rule", "Personal Finance"]
+      "tags": ["Retirement", "Dividends", "4% Rule", "Personal Finance"],
+      "vanity_url": "https://retire.dsaieee.com",
+      "tool_key": "retirement",
+      "toolkit_title_en": "Free U.S. Retirement Tax-Trap & Cash-Flow Toolkit",
+      "toolkit_bullets_en": [
+        "IRS Age-73 RMD divisor (26.5), Widow's Single-Filer Trap & IRMAA cliff thresholds",
+        "SCHD / DGRO / JEPQ / SGOV after-tax dividend withdrawal stress tests",
+        "New Mon/Wed/Fri 4K retirement math deep dives + updated calculators every Sunday"
+      ],
+      "sponsor_pitch_en": "Reach high-intent Tier-1 U.S. retirement planners, wealth platforms, tax software & ETF issuers."
     },
     "silicon_alpha_zh": {
       "universe": "finance",
@@ -160,7 +187,16 @@
       "schedule_time_cst": "06:45 CT",
       "pitch_en": "U.S. big-tech earnings math, ETF yield comparisons, and cross-border investing insights in crisp Traditional Chinese.",
       "pitch_zh": "以機構視角拆解美股科技巨頭財報、高股息 ETF 現金流與長期複利算帳。",
-      "tags": ["美股財報", "矽谷視角", "ETF", "長期複利"]
+      "tags": ["美股財報", "矽谷視角", "ETF", "長期複利"],
+      "vanity_url": "https://alpha.dsaieee.com",
+      "tool_key": "tax706na",
+      "toolkit_title_en": "Non-US Investor 706-NA & Irish UCITS ETF Guide",
+      "toolkit_bullets_en": [
+        "Instant IRS 706-NA $60K estate-tax exposure vs $0 Irish UCITS ETF check",
+        "15% Irish dividend withholding vs 30% US withholding annual compounding gap",
+        "Mon/Thu institutional big-tech & ETF ledger breakdowns in Traditional Chinese"
+      ],
+      "sponsor_pitch_en": "Connect with global Chinese-speaking U.S. stock & ETF investors, brokerages, and financial data platforms."
     },
     "biz_autopsy_zh": {
       "universe": "finance",
@@ -188,7 +224,16 @@
       "schedule_time_cst": "07:45 CT",
       "pitch_en": "Evidence-based healthspan deep dives translating clinical trials, VO2 max, ApoB, sleep architecture, and metabolic biomarkers into clear math.",
       "pitch_zh": "翻譯頂尖臨床試驗與生物標誌物數據，講透代謝健康、睡眠結構與科學抗衰。",
-      "tags": ["Longevity", "Biomarkers", "Clinical Science", "Healthspan"]
+      "tags": ["Longevity", "Biomarkers", "Clinical Science", "Healthspan"],
+      "vanity_url": "https://longevity.dsaieee.com",
+      "tool_key": "biomarker",
+      "toolkit_title_en": "Peer-Reviewed Biomarker & Doctor-Visit Prep Sheet",
+      "toolkit_bullets_en": [
+        "Educational clinical reference ranges for ApoB, Lp(a), CAC, and Ferritin",
+        "VO2 max, sleep apnea hypoxic burden & metabolic trial summaries (no hype)",
+        "Tue/Thu/Sun 4K peer-reviewed healthspan studies delivered in one Sunday brief"
+      ],
+      "sponsor_pitch_en": "Partner with evidence-first diagnostics, wearables, lab-testing & preventive health brands (strict clinical disclosure)."
     },
     "digital_childhood": {
       "universe": "science",
@@ -307,7 +352,16 @@
       "schedule_time_cst": "18:05 CT",
       "pitch_en": "Unfiltered 4K travel documentaries across China's high-speed rail corridors and a 21,600 km 22-state American road trip with real continuous GPS satellite maps and real human narration.",
       "pitch_zh": "全程零濾鏡 4K 實拍中國 12 天高鐵慢遊與美國 22 州兩萬公里大環線，結合 13,000+ 連續 GPS 實景衛星地圖與真人講述。",
-      "tags": ["4K旅行", "美國22州", "黃石公園", "實景衛星地圖"]
+      "tags": ["4K旅行", "美國22州", "黃石公園", "實景衛星地圖"],
+      "vanity_url": "https://travel.dsaieee.com",
+      "tool_key": "travel",
+      "toolkit_title_en": "Transparent 4K Road-Trip & Rail Budget Planner",
+      "toolkit_bullets_en": [
+        "Real itemized cost benchmarks ($1,282 12-day China rail trip & 21,600 km 22-state US loop)",
+        "Estimate daily hotel, fuel/rail, and meal budgets for your next family road trip",
+        "Continuous ESRI satellite GPS maps & honest hotel/route tips in every 4K episode"
+      ],
+      "sponsor_pitch_en": "Sponsor authentic 4K travel gear, eSIM, hotel booking & family road-trip integrations."
     }
   }
 }
