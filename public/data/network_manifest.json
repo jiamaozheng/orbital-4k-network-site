@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:26:02Z",
+  "generated_at": "2026-12-27T13:58:28Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -19,10 +19,10 @@
   },
   "stats": {
     "active_channels": 17,
-    "long_videos": 331,
+    "long_videos": 332,
     "shorts": 426,
     "mega_movies_and_mixes": 24,
-    "total_public_releases": 757,
+    "total_public_releases": 758,
     "total_channel_views": 74844,
     "total_subscribers": 115,
     "interactive_tools": 17,
@@ -1236,7 +1236,7 @@
             "likes": 0
           }
         ],
-        "views": 27,
+        "views": 30,
         "likes": 0
       },
       "videos": [
@@ -1260,7 +1260,7 @@
               "likes": 0
             }
           ],
-          "views": 27,
+          "views": 30,
           "likes": 0
         },
         {
@@ -1923,36 +1923,41 @@
         "Private Equity",
         "Economics"
       ],
-      "long_count": 23,
+      "long_count": 24,
       "shorts_count": 23,
       "mega_count": 0,
-      "total_releases": 46,
+      "total_releases": 47,
       "channel_views": 485,
       "subscribers": 0,
       "hero_video": {
-        "id": "i2oymLc4kp4",
-        "title": "Why Otis Sells Elevators Cheap to Lock In 90.8% of Profit?",
+        "id": "d89-dnh_QBU",
+        "title": "Adobe Creative Cloud Cancellation Fees: 95% Margin Trap?",
         "kind": "long",
-        "url": "https://youtu.be/i2oymLc4kp4",
-        "thumb": "https://i.ytimg.com/vi/i2oymLc4kp4/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/i2oymLc4kp4/hqdefault.jpg",
-        "date": "2026-12-23",
-        "duration": "11:25",
+        "url": "https://youtu.be/d89-dnh_QBU",
+        "thumb": "https://i.ytimg.com/vi/d89-dnh_QBU/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/d89-dnh_QBU/hqdefault.jpg",
+        "date": "2026-12-27",
+        "duration": "",
         "badge": "4K Deep Dive",
-        "shorts": [
-          {
-            "id": "AfeeDIgk05I",
-            "label": "4K Short",
-            "url": "https://youtube.com/shorts/AfeeDIgk05I",
-            "thumb": "https://i.ytimg.com/vi/AfeeDIgk05I/hqdefault.jpg",
-            "views": 0,
-            "likes": 0
-          }
-        ],
-        "views": 1,
+        "shorts": [],
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "d89-dnh_QBU",
+          "title": "Adobe Creative Cloud Cancellation Fees: 95% Margin Trap?",
+          "kind": "long",
+          "url": "https://youtu.be/d89-dnh_QBU",
+          "thumb": "https://i.ytimg.com/vi/d89-dnh_QBU/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/d89-dnh_QBU/hqdefault.jpg",
+          "date": "2026-12-27",
+          "duration": "",
+          "badge": "4K Deep Dive",
+          "shorts": [],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "i2oymLc4kp4",
           "title": "Why Otis Sells Elevators Cheap to Lock In 90.8% of Profit?",
@@ -2545,7 +2550,7 @@
             "likes": 0
           }
         ],
-        "views": 20,
+        "views": 25,
         "likes": 1
       },
       "videos": [
@@ -2569,7 +2574,7 @@
               "likes": 0
             }
           ],
-          "views": 20,
+          "views": 25,
           "likes": 1
         },
         {
@@ -2976,7 +2981,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/RjAcymSA89U",
             "thumb": "https://i.ytimg.com/vi/RjAcymSA89U/hqdefault.jpg",
-            "views": 59,
+            "views": 60,
             "likes": 0
           }
         ],
@@ -3000,7 +3005,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/RjAcymSA89U",
               "thumb": "https://i.ytimg.com/vi/RjAcymSA89U/hqdefault.jpg",
-              "views": 59,
+              "views": 60,
               "likes": 0
             }
           ],
@@ -3709,7 +3714,7 @@
         "duration": "11:58",
         "badge": "4K Deep Dive",
         "shorts": [],
-        "views": 0,
+        "views": 1,
         "likes": 0
       },
       "videos": [
@@ -3724,7 +3729,7 @@
           "duration": "11:58",
           "badge": "4K Deep Dive",
           "shorts": [],
-          "views": 0,
+          "views": 1,
           "likes": 0
         },
         {
@@ -3747,7 +3752,7 @@
               "likes": 0
             }
           ],
-          "views": 1,
+          "views": 2,
           "likes": 0
         },
         {
@@ -4714,7 +4719,7 @@
             "label": "Short",
             "url": "https://youtube.com/shorts/Kt54UojLUDo",
             "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-            "views": 35,
+            "views": 96,
             "likes": 1
           }
         ],
@@ -4738,7 +4743,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/Kt54UojLUDo",
               "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-              "views": 35,
+              "views": 96,
               "likes": 1
             }
           ],
@@ -4765,7 +4770,7 @@
               "likes": 3
             }
           ],
-          "views": 64,
+          "views": 93,
           "likes": 0
         },
         {
@@ -4903,7 +4908,7 @@
               "likes": 3
             }
           ],
-          "views": 124,
+          "views": 127,
           "likes": 1
         },
         {
@@ -5834,7 +5839,7 @@
             "likes": 1
           }
         ],
-        "views": 23,
+        "views": 53,
         "likes": 0
       },
       "videos": [
@@ -5858,7 +5863,7 @@
               "likes": 1
             }
           ],
-          "views": 23,
+          "views": 53,
           "likes": 0
         },
         {
@@ -5881,7 +5886,7 @@
               "likes": 3
             }
           ],
-          "views": 5,
+          "views": 8,
           "likes": 0
         },
         {
@@ -6038,7 +6043,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/HBzPhXpRbAA",
               "thumb": "https://i.ytimg.com/vi/HBzPhXpRbAA/hqdefault.jpg",
-              "views": 704,
+              "views": 705,
               "likes": 7
             }
           ],
@@ -6801,7 +6806,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/5PfViVEby4E",
               "thumb": "https://i.ytimg.com/vi/5PfViVEby4E/hqdefault.jpg",
-              "views": 416,
+              "views": 418,
               "likes": 6
             }
           ],
@@ -7015,7 +7020,7 @@
           "label": "21600公里横穿美国22州实拍！亚利桑那荒漠到休斯敦 #shorts",
           "title": "21600公里横穿美国22州实拍！亚利桑那荒漠到休斯敦 #shorts",
           "date": "2026-12-27",
-          "views": 739,
+          "views": 738,
           "likes": 0,
           "url": "https://youtube.com/shorts/Br_vCr3mUSQ",
           "thumb": "https://i.ytimg.com/vi/Br_vCr3mUSQ/hqdefault.jpg"
@@ -7045,7 +7050,7 @@
           "label": "黄石公园封神画面！老忠实泉与大棱镜彩虹热泉实拍 #shorts",
           "title": "黄石公园封神画面！老忠实泉与大棱镜彩虹热泉实拍 #shorts",
           "date": "2026-12-26",
-          "views": 178,
+          "views": 179,
           "likes": 1,
           "url": "https://youtube.com/shorts/eaEivkoCGDo",
           "thumb": "https://i.ytimg.com/vi/eaEivkoCGDo/hqdefault.jpg"
@@ -7628,7 +7633,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/Kt54UojLUDo",
           "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-          "views": 35,
+          "views": 96,
           "likes": 1
         }
       ],
@@ -7643,6 +7648,27 @@
       "language": "ZH"
     },
     {
+      "id": "d89-dnh_QBU",
+      "title": "Adobe Creative Cloud Cancellation Fees: 95% Margin Trap?",
+      "kind": "long",
+      "url": "https://youtu.be/d89-dnh_QBU",
+      "thumb": "https://i.ytimg.com/vi/d89-dnh_QBU/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/d89-dnh_QBU/hqdefault.jpg",
+      "date": "2026-12-27",
+      "duration": "",
+      "badge": "4K Deep Dive",
+      "shorts": [],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "margin_autopsy",
+      "channel_handle": "@MarginAutopsy4K",
+      "channel_name": "Margin Autopsy",
+      "channel_url": "https://www.youtube.com/@MarginAutopsy4K",
+      "channel_accent": "#ef4444",
+      "universe": "finance",
+      "language": "EN"
+    },
+    {
       "id": "oPByjXpQIzU",
       "title": "抓1億共享帳號反賺133億美元？Netflix靠內容攤提甩開迪士尼",
       "kind": "long",
@@ -7653,7 +7679,7 @@
       "duration": "11:58",
       "badge": "4K Deep Dive",
       "shorts": [],
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "channel_slug": "biz_autopsy_zh",
       "channel_handle": "@BizAutopsy4K",
@@ -7755,7 +7781,7 @@
           "likes": 3
         }
       ],
-      "views": 64,
+      "views": 93,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -7785,7 +7811,7 @@
           "likes": 0
         }
       ],
-      "views": 27,
+      "views": 30,
       "likes": 0,
       "channel_slug": "cyber_orbit",
       "channel_handle": "@CyberAndOrbit",
@@ -7811,7 +7837,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/RjAcymSA89U",
           "thumb": "https://i.ytimg.com/vi/RjAcymSA89U/hqdefault.jpg",
-          "views": 59,
+          "views": 60,
           "likes": 0
         }
       ],
@@ -7845,7 +7871,7 @@
           "likes": 1
         }
       ],
-      "views": 23,
+      "views": 53,
       "likes": 0,
       "channel_slug": "blackbox_files",
       "channel_handle": "@BlackBoxFiles4K",
@@ -7926,7 +7952,7 @@
           "likes": 0
         }
       ],
-      "views": 20,
+      "views": 25,
       "likes": 1,
       "channel_slug": "clearyield_math",
       "channel_handle": "@ClearYieldMath",
@@ -7956,7 +7982,7 @@
           "likes": 0
         }
       ],
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "channel_slug": "biz_autopsy_zh",
       "channel_handle": "@BizAutopsy4K",
@@ -8072,7 +8098,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/5PfViVEby4E",
           "thumb": "https://i.ytimg.com/vi/5PfViVEby4E/hqdefault.jpg",
-          "views": 416,
+          "views": 418,
           "likes": 6
         }
       ],
@@ -8265,36 +8291,6 @@
       "channel_accent": "#6366f1",
       "universe": "science",
       "language": "EN"
-    },
-    {
-      "id": "QwUpcmjfklU",
-      "title": "SpaceX Starship Caught Both Stages: Why SPCX Dropped?",
-      "kind": "long",
-      "url": "https://youtu.be/QwUpcmjfklU",
-      "thumb": "https://i.ytimg.com/vi/QwUpcmjfklU/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/QwUpcmjfklU/hqdefault.jpg",
-      "date": "2026-12-23",
-      "duration": "13:13",
-      "badge": "4K Deep Briefing",
-      "shorts": [
-        {
-          "id": "Rbs5sDVHPo0",
-          "label": "Short 1",
-          "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
-          "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-          "views": 755,
-          "likes": 16
-        }
-      ],
-      "views": 59,
-      "likes": 0,
-      "channel_slug": "cyber_orbit",
-      "channel_handle": "@CyberAndOrbit",
-      "channel_name": "Cyber & Orbit",
-      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
-      "channel_accent": "#38bdf8",
-      "universe": "tech",
-      "language": "EN"
     }
   ],
   "featured_megas": [
@@ -8314,7 +8310,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/Kt54UojLUDo",
           "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-          "views": 35,
+          "views": 96,
           "likes": 1
         }
       ],
@@ -8348,7 +8344,7 @@
           "likes": 3
         }
       ],
-      "views": 64,
+      "views": 93,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -8408,7 +8404,7 @@
           "likes": 3
         }
       ],
-      "views": 124,
+      "views": 127,
       "likes": 1,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -9025,7 +9021,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/Kt54UojLUDo",
       "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-      "views": 35,
+      "views": 96,
       "likes": 1,
       "parent_title": "讀書工作一放就沉靜✨ 絕美國風戲腔1小時無損BGM｜《琵琶行》",
       "date": "2026-12-27",
@@ -9101,7 +9097,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/RjAcymSA89U",
       "thumb": "https://i.ytimg.com/vi/RjAcymSA89U/hqdefault.jpg",
-      "views": 59,
+      "views": 60,
       "likes": 0,
       "parent_title": "Tailscale + Caddy + Local AI: Private Agents on Your Phone?",
       "date": "2026-12-26",
@@ -9273,7 +9269,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/5PfViVEby4E",
       "thumb": "https://i.ytimg.com/vi/5PfViVEby4E/hqdefault.jpg",
-      "views": 416,
+      "views": 418,
       "likes": 6,
       "parent_title": "When 2 AM Rain Turns Into 90s R&B | Slow Burn at 2 AM",
       "date": "2026-12-25",
