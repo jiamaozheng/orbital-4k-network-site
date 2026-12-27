@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T00:01:59Z",
+  "generated_at": "2026-12-27T00:05:55Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -20,9 +20,9 @@
   "stats": {
     "active_channels": 17,
     "long_videos": 327,
-    "shorts": 422,
+    "shorts": 424,
     "mega_movies_and_mixes": 23,
-    "total_public_releases": 749,
+    "total_public_releases": 751,
     "total_channel_views": 73545,
     "total_subscribers": 113,
     "interactive_tools": 17,
@@ -6820,9 +6820,9 @@
         "实景卫星地图"
       ],
       "long_count": 9,
-      "shorts_count": 8,
+      "shorts_count": 10,
       "mega_count": 0,
-      "total_releases": 17,
+      "total_releases": 19,
       "channel_views": 999,
       "subscribers": 4,
       "hero_video": {
@@ -6968,6 +6968,26 @@
         }
       ],
       "shorts": [
+        {
+          "id": "Br_vCr3mUSQ",
+          "label": "21600公里横穿美国22州实拍！亚利桑那荒漠到休斯敦 #shorts",
+          "title": "21600公里横穿美国22州实拍！亚利桑那荒漠到休斯敦 #shorts",
+          "date": "2026-12-27",
+          "views": 0,
+          "likes": 0,
+          "url": "https://youtube.com/shorts/Br_vCr3mUSQ",
+          "thumb": "https://i.ytimg.com/vi/Br_vCr3mUSQ/hqdefault.jpg"
+        },
+        {
+          "id": "tkMk822ANMk",
+          "label": "美国最美101海岸公路！太平洋巨浪与两千年巨型红杉 #shorts",
+          "title": "美国最美101海岸公路！太平洋巨浪与两千年巨型红杉 #shorts",
+          "date": "2026-12-27",
+          "views": 0,
+          "likes": 0,
+          "url": "https://youtube.com/shorts/tkMk822ANMk",
+          "thumb": "https://i.ytimg.com/vi/tkMk822ANMk/hqdefault.jpg"
+        },
         {
           "id": "Pr0k_9ILGKM",
           "label": "比尼亚加拉高近一倍！94米黄石大峡谷瀑布与野牛群 #shorts",
@@ -8938,6 +8958,34 @@
   ],
   "featured_shorts": [
     {
+      "id": "Br_vCr3mUSQ",
+      "label": "21600公里横穿美国22州实拍！亚利桑那荒漠到休斯敦 #shorts",
+      "url": "https://youtube.com/shorts/Br_vCr3mUSQ",
+      "thumb": "https://i.ytimg.com/vi/Br_vCr3mUSQ/hqdefault.jpg",
+      "parent_title": "21600公里横穿美国22州实拍！亚利桑那荒漠到休斯敦 #shorts",
+      "date": "2026-12-27",
+      "channel_handle": "@StarIsleTravel4K",
+      "channel_name": "星屿行记 4K · Star Isle Travel 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleTravel4K",
+      "channel_accent": "#0ea5e9",
+      "universe": "travel",
+      "language": "ZH"
+    },
+    {
+      "id": "tkMk822ANMk",
+      "label": "美国最美101海岸公路！太平洋巨浪与两千年巨型红杉 #shorts",
+      "url": "https://youtube.com/shorts/tkMk822ANMk",
+      "thumb": "https://i.ytimg.com/vi/tkMk822ANMk/hqdefault.jpg",
+      "parent_title": "美国最美101海岸公路！太平洋巨浪与两千年巨型红杉 #shorts",
+      "date": "2026-12-27",
+      "channel_handle": "@StarIsleTravel4K",
+      "channel_name": "星屿行记 4K · Star Isle Travel 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleTravel4K",
+      "channel_accent": "#0ea5e9",
+      "universe": "travel",
+      "language": "ZH"
+    },
+    {
       "id": "Gvn-p9T4Rzw",
       "label": "Short 1",
       "url": "https://youtube.com/shorts/Gvn-p9T4Rzw",
@@ -9140,34 +9188,6 @@
       "channel_accent": "#ec4899",
       "universe": "music",
       "language": "EN"
-    },
-    {
-      "id": "zGD9LUZcYGE",
-      "label": "40分钟直通浦东机场！淳杨线环湖＋上海市域机场线实测 #shorts",
-      "url": "https://youtube.com/shorts/zGD9LUZcYGE",
-      "thumb": "https://i.ytimg.com/vi/zGD9LUZcYGE/hqdefault.jpg",
-      "parent_title": "40分钟直通浦东机场！淳杨线环湖＋上海市域机场线实测 #shorts",
-      "date": "2026-12-25",
-      "channel_handle": "@StarIsleTravel4K",
-      "channel_name": "星屿行记 4K · Star Isle Travel 4K",
-      "channel_url": "https://www.youtube.com/@StarIsleTravel4K",
-      "channel_accent": "#0ea5e9",
-      "universe": "travel",
-      "language": "ZH"
-    },
-    {
-      "id": "yJ-BHUu1jNc",
-      "label": "$31/晚住洲际含双早！千岛湖有机鱼头汤＋4K全景实拍 #shorts",
-      "url": "https://youtube.com/shorts/yJ-BHUu1jNc",
-      "thumb": "https://i.ytimg.com/vi/yJ-BHUu1jNc/hqdefault.jpg",
-      "parent_title": "$31/晚住洲际含双早！千岛湖有机鱼头汤＋4K全景实拍 #shorts",
-      "date": "2026-12-25",
-      "channel_handle": "@StarIsleTravel4K",
-      "channel_name": "星屿行记 4K · Star Isle Travel 4K",
-      "channel_url": "https://www.youtube.com/@StarIsleTravel4K",
-      "channel_accent": "#0ea5e9",
-      "universe": "travel",
-      "language": "ZH"
     },
     {
       "id": "2dW2IHreS_c",
