@@ -1074,23 +1074,33 @@
     }
 
     const byUniv = new Map();
+    let totalValidChannels = 0;
     d.channels.forEach((ch) => {
-      if (!ch || !ch.slug) return;
-      const uid = String(ch.universe || "").trim();
-      if (!uid) return;
+      if (!ch) return;
+      const safeSlug = String(ch.slug || "").replace(/[^a-z0-9_-]/gi, "");
+      const uid = String(ch.universe || "").replace(/[^a-z0-9_-]/gi, "");
+      if (!safeSlug || !uid) return;
       if (!byUniv.has(uid)) byUniv.set(uid, []);
       byUniv.get(uid).push(ch);
+      totalValidChannels += 1;
     });
 
-    const activeUniverses = d.universes.filter((u) => u && u.id && (byUniv.get(u.id) || []).length > 0);
+    const activeUniverses = d.universes
+      .map((u) => {
+        if (!u) return null;
+        const safeUid = String(u.id || "").replace(/[^a-z0-9_-]/gi, "");
+        if (!safeUid || !(byUniv.get(safeUid) || []).length) return null;
+        return Object.assign({}, u, { _safeId: safeUid });
+      })
+      .filter(Boolean);
     if (labelEl) {
       labelEl.textContent = activeUniverses.length
         ? (isZh ? `${activeUniverses.length} 大內容宇宙` : `${activeUniverses.length} Universes`)
         : t("nav_universes");
     }
     if (footerAllEl) {
-      footerAllEl.textContent = d.channels.length
-        ? (isZh ? `瀏覽全部 ${d.channels.length} 個頻道 ↓` : `Explore All ${d.channels.length} Channels ↓`)
+      footerAllEl.textContent = totalValidChannels
+        ? (isZh ? `瀏覽全部 ${totalValidChannels} 個頻道 ↓` : `Explore All ${totalValidChannels} Channels ↓`)
         : t("nu_explore_all");
     }
 
@@ -1100,30 +1110,30 @@
       return;
     }
 
-    if (!state.navUniverseId || !activeUniverses.some((u) => u.id === state.navUniverseId)) {
-      state.navUniverseId = activeUniverses[0].id;
+    if (!state.navUniverseId || !activeUniverses.some((u) => u._safeId === state.navUniverseId)) {
+      state.navUniverseId = activeUniverses[0]._safeId;
     }
-    const currentU = activeUniverses.find((u) => u.id === state.navUniverseId) || activeUniverses[0];
+    const currentU = activeUniverses.find((u) => u._safeId === state.navUniverseId) || activeUniverses[0];
 
     tabsEl.innerHTML = activeUniverses.map((u) => {
-      const uid = String(u.id);
-      const isAct = uid === currentU.id;
+      const uid = u._safeId;
+      const isAct = uid === currentU._safeId;
       const uName = isZh ? (u.name_zh || u.name_en || uid) : (u.name_en || u.name_zh || uid);
       const cnt = (byUniv.get(uid) || []).length;
       const accent = safeHexColor(u.accent, "#38bdf8");
-      return `<button class="nu-tab${isAct ? " active" : ""}" id="nu-tab-${esc(uid)}" role="tab" type="button" data-nu-tab="${esc(uid)}" aria-selected="${isAct ? "true" : "false"}" aria-controls="nu-content" tabindex="${isAct ? "0" : "-1"}" style="--u-accent:${accent};">`
+      return `<button class="nu-tab${isAct ? " active" : ""}" id="nu-tab-${uid}" role="tab" type="button" data-nu-tab="${uid}" aria-selected="${isAct ? "true" : "false"}" aria-controls="nu-content" tabindex="${isAct ? "0" : "-1"}" style="--u-accent:${accent};">`
         + `<span class="nu-tab-ico" aria-hidden="true">${esc(u.icon || "📺")}</span>`
         + `<span class="nu-tab-name">${esc(uName)}</span>`
         + `<span class="nu-tab-cnt">${cnt}</span>`
         + `</button>`;
     }).join("");
 
-    const uName = isZh ? (currentU.name_zh || currentU.name_en || currentU.id) : (currentU.name_en || currentU.name_zh || currentU.id);
+    const uName = isZh ? (currentU.name_zh || currentU.name_en || currentU._safeId) : (currentU.name_en || currentU.name_zh || currentU._safeId);
     const uDesc = isZh ? (currentU.desc_zh || currentU.desc_en || "") : (currentU.desc_en || currentU.desc_zh || "");
     const uAccent = safeHexColor(currentU.accent, "#38bdf8");
-    const uChannels = byUniv.get(currentU.id) || [];
+    const uChannels = byUniv.get(currentU._safeId) || [];
 
-    contentEl.setAttribute("aria-labelledby", `nu-tab-${currentU.id}`);
+    contentEl.setAttribute("aria-labelledby", `nu-tab-${currentU._safeId}`);
     const itemsHtml = uChannels.map((ch) => {
       const safeSlug = String(ch.slug || "").replace(/[^a-z0-9_-]/gi, "");
       if (!safeSlug) return "";
@@ -1137,7 +1147,7 @@
         relLabel ? `<span>${esc(relLabel)}</span>` : "",
         langLbl ? `<span>${esc(langLbl)}</span>` : "",
       ].filter(Boolean).join(`<span aria-hidden="true">·</span>`);
-      return `<a class="nu-ch-item" href="./channels/${safeSlug}/" data-nu-channel="${esc(safeSlug)}" style="--ch-accent:${chAccent};">`
+      return `<a class="nu-ch-item" href="./channels/${safeSlug}/" data-nu-channel="${safeSlug}" style="--ch-accent:${chAccent};">`
         + `<span class="nu-ch-main">`
         + `<span class="nu-ch-top"><span class="nu-ch-name">${esc(ch.name || ch.handle || safeSlug)}</span><span class="nu-ch-handle">${esc(ch.handle || "")}</span></span>`
         + (metaParts ? `<span class="nu-ch-meta">${metaParts}</span>` : "")
@@ -1150,7 +1160,7 @@
       + `<div><div class="nu-head-title"><span aria-hidden="true">${esc(currentU.icon || "📺")}</span><span>${esc(uName)}</span></div>`
       + (uDesc ? `<p class="nu-head-desc">${esc(uDesc)}</p>` : "")
       + `</div>`
-      + `<button class="nu-filter-btn" type="button" data-nu-filter="${esc(currentU.id)}">${esc(t("nu_filter_dir"))}</button>`
+      + `<button class="nu-filter-btn" type="button" data-nu-filter="${currentU._safeId}">${esc(t("nu_filter_dir"))}</button>`
       + `</div>`
       + `<div class="nu-ch-list">${itemsHtml || `<p class="nu-empty">${esc(t("nu_empty"))}</p>`}</div>`;
   }

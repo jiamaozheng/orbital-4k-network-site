@@ -108,6 +108,7 @@ body {
   flex-shrink: 0;
 }
 .nav-universes-btn {
+  position: relative;
   display: inline-flex;
   align-items: center;
   gap: 7px;
@@ -122,6 +123,14 @@ body {
   white-space: nowrap;
   cursor: pointer;
   transition: background 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease, transform 0.16s ease;
+}
+.nav-universes.is-open .nav-universes-btn::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: -20px;
+  right: -20px;
+  height: 16px;
 }
 .nav-universes-btn:hover,
 .nav-universes.is-open .nav-universes-btn {
@@ -162,14 +171,6 @@ body {
   border: 1px solid rgba(148, 163, 184, 0.28);
   box-shadow: 0 28px 70px rgba(0, 0, 0, 0.68), 0 0 0 1px rgba(56, 189, 248, 0.14);
   animation: nuPanelIn 0.16s ease-out;
-}
-.nav-universes-panel::before {
-  content: "";
-  position: absolute;
-  top: -14px;
-  left: 0;
-  right: 0;
-  height: 14px;
 }
 @keyframes nuPanelIn {
   from { opacity: 0; transform: translateY(-6px); }
