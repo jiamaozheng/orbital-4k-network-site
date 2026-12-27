@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T14:13:29Z",
+  "generated_at": "2026-12-27T14:15:58Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -19,11 +19,11 @@
   },
   "stats": {
     "active_channels": 17,
-    "long_videos": 332,
+    "long_videos": 333,
     "shorts": 426,
     "mega_movies_and_mixes": 24,
-    "total_public_releases": 758,
-    "total_channel_views": 74844,
+    "total_public_releases": 759,
+    "total_channel_views": 75099,
     "total_subscribers": 115,
     "interactive_tools": 17,
     "universes": 6,
@@ -431,7 +431,7 @@
       "shorts_count": 51,
       "mega_count": 3,
       "total_releases": 70,
-      "channel_views": 7135,
+      "channel_views": 7155,
       "subscribers": 8,
       "hero_video": {
         "id": "bhbPunwcBvg",
@@ -1389,7 +1389,7 @@
               "likes": 0
             }
           ],
-          "views": 26,
+          "views": 24,
           "likes": 0
         },
         {
@@ -2963,7 +2963,7 @@
       "shorts_count": 15,
       "mega_count": 0,
       "total_releases": 30,
-      "channel_views": 1437,
+      "channel_views": 1447,
       "subscribers": 3,
       "hero_video": {
         "id": "Zpj1D8USKnU",
@@ -2981,7 +2981,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/RjAcymSA89U",
             "thumb": "https://i.ytimg.com/vi/RjAcymSA89U/hqdefault.jpg",
-            "views": 60,
+            "views": 61,
             "likes": 0
           }
         ],
@@ -3005,7 +3005,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/RjAcymSA89U",
               "thumb": "https://i.ytimg.com/vi/RjAcymSA89U/hqdefault.jpg",
-              "views": 60,
+              "views": 61,
               "likes": 0
             }
           ],
@@ -4121,36 +4121,41 @@
         "Clinical Science",
         "Healthspan"
       ],
-      "long_count": 15,
+      "long_count": 16,
       "shorts_count": 15,
       "mega_count": 0,
-      "total_releases": 30,
+      "total_releases": 31,
       "channel_views": 538,
       "subscribers": 2,
       "hero_video": {
-        "id": "mQbK13zVcUA",
-        "title": "Silent Sleep Apnea: How Night Oxygen Dips Raise Stroke Risk?",
+        "id": "npVceCefujs",
+        "title": "Serum vs RBC Magnesium: Why Blood Panels Can Look Normal?",
         "kind": "long",
-        "url": "https://youtu.be/mQbK13zVcUA",
-        "thumb": "https://i.ytimg.com/vi/mQbK13zVcUA/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/mQbK13zVcUA/hqdefault.jpg",
-        "date": "2026-12-24",
-        "duration": "12:52",
+        "url": "https://youtu.be/npVceCefujs",
+        "thumb": "https://i.ytimg.com/vi/npVceCefujs/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/npVceCefujs/hqdefault.jpg",
+        "date": "2026-12-27",
+        "duration": "10:48",
         "badge": "4K Deep Dive",
-        "shorts": [
-          {
-            "id": "EsIWX3B4LuM",
-            "label": "4K Short",
-            "url": "https://youtube.com/shorts/EsIWX3B4LuM",
-            "thumb": "https://i.ytimg.com/vi/EsIWX3B4LuM/hqdefault.jpg",
-            "views": 7,
-            "likes": 1
-          }
-        ],
-        "views": 3,
+        "shorts": [],
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "npVceCefujs",
+          "title": "Serum vs RBC Magnesium: Why Blood Panels Can Look Normal?",
+          "kind": "long",
+          "url": "https://youtu.be/npVceCefujs",
+          "thumb": "https://i.ytimg.com/vi/npVceCefujs/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/npVceCefujs/hqdefault.jpg",
+          "date": "2026-12-27",
+          "duration": "10:48",
+          "badge": "4K Deep Dive",
+          "shorts": [],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "mQbK13zVcUA",
           "title": "Silent Sleep Apnea: How Night Oxygen Dips Raise Stroke Risk?",
@@ -4701,7 +4706,7 @@
       "shorts_count": 81,
       "mega_count": 19,
       "total_releases": 162,
-      "channel_views": 23297,
+      "channel_views": 23455,
       "subscribers": 28,
       "hero_video": {
         "id": "esb007vmVuM",
@@ -4719,7 +4724,7 @@
             "label": "Short",
             "url": "https://youtube.com/shorts/Kt54UojLUDo",
             "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-            "views": 116,
+            "views": 124,
             "likes": 2
           }
         ],
@@ -4743,7 +4748,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/Kt54UojLUDo",
               "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-              "views": 116,
+              "views": 124,
               "likes": 2
             }
           ],
@@ -4770,7 +4775,7 @@
               "likes": 3
             }
           ],
-          "views": 93,
+          "views": 91,
           "likes": 0
         },
         {
@@ -5115,7 +5120,7 @@
               "likes": 5
             }
           ],
-          "views": 23,
+          "views": 25,
           "likes": 0
         },
         {
@@ -5253,7 +5258,7 @@
               "likes": 0
             }
           ],
-          "views": 7,
+          "views": 8,
           "likes": 0
         },
         {
@@ -6043,7 +6048,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/HBzPhXpRbAA",
               "thumb": "https://i.ytimg.com/vi/HBzPhXpRbAA/hqdefault.jpg",
-              "views": 705,
+              "views": 704,
               "likes": 7
             }
           ],
@@ -6741,7 +6746,7 @@
       "shorts_count": 2,
       "mega_count": 0,
       "total_releases": 4,
-      "channel_views": 359,
+      "channel_views": 426,
       "subscribers": 1,
       "hero_video": {
         "id": "iMMdAYDHk7s",
@@ -7020,7 +7025,7 @@
           "label": "21600公里横穿美国22州实拍！亚利桑那荒漠到休斯敦 #shorts",
           "title": "21600公里横穿美国22州实拍！亚利桑那荒漠到休斯敦 #shorts",
           "date": "2026-12-27",
-          "views": 738,
+          "views": 739,
           "likes": 0,
           "url": "https://youtube.com/shorts/Br_vCr3mUSQ",
           "thumb": "https://i.ytimg.com/vi/Br_vCr3mUSQ/hqdefault.jpg"
@@ -7184,7 +7189,7 @@
       "cadence_en": "Mon–Fri 1 Rotating 4K MV/Day · Sat Cantonese 1-Hr · Sun Guofeng 1-Hr",
       "cadence_zh": "週一至五每日 1 支輪播 4K MV · 週六粵語 1 小時 · 週日國風 1 小時",
       "total_releases": 162,
-      "channel_views": 23297,
+      "channel_views": 23455,
       "subscribers": 28,
       "top_video": {
         "id": "O9X8GOmDtQg",
@@ -7226,7 +7231,7 @@
       "cadence_en": "Twice Weekly · Mon+Tue AM & Thu/Fri · 2× 30+ Min 4K Standalone Movies + 3 Shorts Each",
       "cadence_zh": "每週雙更 · 週一/二早 & 週四/五 10:15 CT · 2 部 30+ 分鐘 4K 獨立修仙大電影",
       "total_releases": 70,
-      "channel_views": 7135,
+      "channel_views": 7155,
       "subscribers": 8,
       "top_video": {
         "id": "O-YQvmVYpFs",
@@ -7633,7 +7638,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/Kt54UojLUDo",
           "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-          "views": 116,
+          "views": 124,
           "likes": 2
         }
       ],
@@ -7688,6 +7693,27 @@
       "channel_accent": "#f97316",
       "universe": "finance",
       "language": "ZH"
+    },
+    {
+      "id": "npVceCefujs",
+      "title": "Serum vs RBC Magnesium: Why Blood Panels Can Look Normal?",
+      "kind": "long",
+      "url": "https://youtu.be/npVceCefujs",
+      "thumb": "https://i.ytimg.com/vi/npVceCefujs/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/npVceCefujs/hqdefault.jpg",
+      "date": "2026-12-27",
+      "duration": "10:48",
+      "badge": "4K Deep Dive",
+      "shorts": [],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "clearspan_longevity",
+      "channel_handle": "@ClearSpanLongevity",
+      "channel_name": "ClearSpan Longevity",
+      "channel_url": "https://www.youtube.com/@ClearSpanLongevity",
+      "channel_accent": "#14b8a6",
+      "universe": "science",
+      "language": "EN"
     },
     {
       "id": "iMMdAYDHk7s",
@@ -7781,7 +7807,7 @@
           "likes": 3
         }
       ],
-      "views": 93,
+      "views": 91,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -7837,7 +7863,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/RjAcymSA89U",
           "thumb": "https://i.ytimg.com/vi/RjAcymSA89U/hqdefault.jpg",
-          "views": 60,
+          "views": 61,
           "likes": 0
         }
       ],
@@ -8261,36 +8287,6 @@
       "channel_accent": "#f59e0b",
       "universe": "science",
       "language": "EN"
-    },
-    {
-      "id": "jTYMlz0UPzI",
-      "title": "Old Kyoto in Evening Rain (40 Min) — Boring History for Sleep",
-      "kind": "long",
-      "url": "https://youtu.be/jTYMlz0UPzI",
-      "thumb": "https://i.ytimg.com/vi/jTYMlz0UPzI/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/jTYMlz0UPzI/hqdefault.jpg",
-      "date": "2026-12-24",
-      "duration": "40:26",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "uYUDfMT8LVQ",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/uYUDfMT8LVQ",
-          "thumb": "https://i.ytimg.com/vi/uYUDfMT8LVQ/hqdefault.jpg",
-          "views": 0,
-          "likes": 0
-        }
-      ],
-      "views": 2,
-      "likes": 0,
-      "channel_slug": "quiet_cosmos",
-      "channel_handle": "@QuietCosmos4K",
-      "channel_name": "Quiet Cosmos 4K",
-      "channel_url": "https://www.youtube.com/@QuietCosmos4K",
-      "channel_accent": "#6366f1",
-      "universe": "science",
-      "language": "EN"
     }
   ],
   "featured_megas": [
@@ -8310,7 +8306,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/Kt54UojLUDo",
           "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-          "views": 116,
+          "views": 124,
           "likes": 2
         }
       ],
@@ -8344,7 +8340,7 @@
           "likes": 3
         }
       ],
-      "views": 93,
+      "views": 91,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -8524,7 +8520,7 @@
           "likes": 5
         }
       ],
-      "views": 23,
+      "views": 25,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -9021,7 +9017,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/Kt54UojLUDo",
       "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-      "views": 116,
+      "views": 124,
       "likes": 2,
       "parent_title": "讀書工作一放就沉靜✨ 絕美國風戲腔1小時無損BGM｜《琵琶行》",
       "date": "2026-12-27",
@@ -9097,7 +9093,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/RjAcymSA89U",
       "thumb": "https://i.ytimg.com/vi/RjAcymSA89U/hqdefault.jpg",
-      "views": 60,
+      "views": 61,
       "likes": 0,
       "parent_title": "Tailscale + Caddy + Local AI: Private Agents on Your Phone?",
       "date": "2026-12-26",
