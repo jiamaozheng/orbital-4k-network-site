@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:58:28Z",
+  "generated_at": "2026-12-27T14:13:29Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -1937,7 +1937,7 @@
         "thumb": "https://i.ytimg.com/vi/d89-dnh_QBU/maxresdefault.jpg",
         "thumb_fallback": "https://i.ytimg.com/vi/d89-dnh_QBU/hqdefault.jpg",
         "date": "2026-12-27",
-        "duration": "",
+        "duration": "11:16",
         "badge": "4K Deep Dive",
         "shorts": [],
         "views": 0,
@@ -1952,7 +1952,7 @@
           "thumb": "https://i.ytimg.com/vi/d89-dnh_QBU/maxresdefault.jpg",
           "thumb_fallback": "https://i.ytimg.com/vi/d89-dnh_QBU/hqdefault.jpg",
           "date": "2026-12-27",
-          "duration": "",
+          "duration": "11:16",
           "badge": "4K Deep Dive",
           "shorts": [],
           "views": 0,
@@ -4378,7 +4378,7 @@
               "likes": 1
             }
           ],
-          "views": 9,
+          "views": 10,
           "likes": 0
         },
         {
@@ -4719,8 +4719,8 @@
             "label": "Short",
             "url": "https://youtube.com/shorts/Kt54UojLUDo",
             "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-            "views": 96,
-            "likes": 1
+            "views": 116,
+            "likes": 2
           }
         ],
         "views": 1,
@@ -4743,8 +4743,8 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/Kt54UojLUDo",
               "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-              "views": 96,
-              "likes": 1
+              "views": 116,
+              "likes": 2
             }
           ],
           "views": 1,
@@ -5092,7 +5092,7 @@
               "likes": 2
             }
           ],
-          "views": 193,
+          "views": 194,
           "likes": 0
         },
         {
@@ -5207,7 +5207,7 @@
               "likes": 5
             }
           ],
-          "views": 15,
+          "views": 16,
           "likes": 0
         },
         {
@@ -7633,8 +7633,8 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/Kt54UojLUDo",
           "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-          "views": 96,
-          "likes": 1
+          "views": 116,
+          "likes": 2
         }
       ],
       "views": 1,
@@ -7655,7 +7655,7 @@
       "thumb": "https://i.ytimg.com/vi/d89-dnh_QBU/maxresdefault.jpg",
       "thumb_fallback": "https://i.ytimg.com/vi/d89-dnh_QBU/hqdefault.jpg",
       "date": "2026-12-27",
-      "duration": "",
+      "duration": "11:16",
       "badge": "4K Deep Dive",
       "shorts": [],
       "views": 0,
@@ -8310,8 +8310,8 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/Kt54UojLUDo",
           "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-          "views": 96,
-          "likes": 1
+          "views": 116,
+          "likes": 2
         }
       ],
       "views": 1,
@@ -8494,7 +8494,7 @@
           "likes": 2
         }
       ],
-      "views": 193,
+      "views": 194,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -9021,8 +9021,8 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/Kt54UojLUDo",
       "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-      "views": 96,
-      "likes": 1,
+      "views": 116,
+      "likes": 2,
       "parent_title": "讀書工作一放就沉靜✨ 絕美國風戲腔1小時無損BGM｜《琵琶行》",
       "date": "2026-12-27",
       "channel_handle": "@StarIsleMusic4K",
