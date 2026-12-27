@@ -6,6 +6,8 @@
     data: null,
     lang: (navigator.language || "").toLowerCase().startsWith("zh") ? "zh" : "en",
     universe: "all",
+    navUniverseId: "",
+    navMenuOpen: false,
     search: "",
     popularTab: "channels",
     screeningKind: "all",
@@ -15,6 +17,14 @@
 
   const I18N = {
     en: {
+      nav_universes: "Universes",
+      nu_tabs_aria: "Content Universes",
+      nu_explore_all: "Explore All Channels ↓",
+      nu_match_cta: "✨ 10s Channel Match",
+      nu_filter_dir: "Filter in Directory ↓",
+      nu_minisite_cta: "Mini-Site →",
+      nu_loading: "Loading content universes…",
+      nu_empty: "No active channels in this universe yet.",
       nav_matcher: "Find Your Channel",
       nav_popular: "Most Popular",
       nav_channels: "Channels",
@@ -109,6 +119,14 @@
       ],
     },
     zh: {
+      nav_universes: "內容宇宙",
+      nu_tabs_aria: "內容宇宙分類",
+      nu_explore_all: "瀏覽全部頻道 ↓",
+      nu_match_cta: "✨ 10 秒找頻道",
+      nu_filter_dir: "在目錄篩選 ↓",
+      nu_minisite_cta: "專屬專頁 →",
+      nu_loading: "載入內容宇宙中…",
+      nu_empty: "此內容宇宙尚無活躍頻道。",
       nav_matcher: "10秒找頻道",
       nav_popular: "熱門排行",
       nav_channels: "頻道矩陣",
@@ -1004,8 +1022,142 @@
     }
   }
 
+  function _channelHostLabel(ch) {
+    const vanityRaw = safeHttpsRaw(ch && ch.vanity_url);
+    if (vanityRaw) {
+      try { return new URL(vanityRaw).hostname.replace(/^www\./i, ""); } catch (_) {}
+    }
+    const siteMeta = companionSiteMeta(ch);
+    if (siteMeta && siteMeta.url) {
+      try { return new URL(siteMeta.url).hostname.replace(/^www\./i, ""); } catch (_) {}
+    }
+    return "";
+  }
+
+  function setNavUniversesOpen(open, opts) {
+    const wrap = document.getElementById("nav-universes");
+    const btn = document.getElementById("nav-universes-btn");
+    const panel = document.getElementById("nav-universes-panel");
+    if (!wrap || !btn || !panel) return;
+    const next = Boolean(open);
+    state.navMenuOpen = next;
+    wrap.classList.toggle("is-open", next);
+    btn.setAttribute("aria-expanded", next ? "true" : "false");
+    panel.hidden = !next;
+    if (next) {
+      renderUniversesDropdown();
+    } else if (opts && opts.restoreFocus) {
+      btn.focus();
+    }
+  }
+
+  function setActiveNavUniverse(uid) {
+    if (!uid || uid === state.navUniverseId) return;
+    state.navUniverseId = uid;
+    renderUniversesDropdown();
+  }
+
+  function renderUniversesDropdown() {
+    const tabsEl = document.getElementById("nu-tabs");
+    const contentEl = document.getElementById("nu-content");
+    const labelEl = document.getElementById("nav-universes-label");
+    const footerAllEl = document.getElementById("nu-footer-all");
+    if (!tabsEl || !contentEl) return;
+
+    const d = state.data;
+    const isZh = state.lang === "zh";
+    if (!d || !Array.isArray(d.universes) || !Array.isArray(d.channels)) {
+      if (labelEl) labelEl.textContent = t("nav_universes");
+      tabsEl.innerHTML = "";
+      contentEl.innerHTML = `<p class="nu-empty">${esc(t("nu_loading"))}</p>`;
+      return;
+    }
+
+    const byUniv = new Map();
+    d.channels.forEach((ch) => {
+      if (!ch || !ch.slug) return;
+      const uid = String(ch.universe || "").trim();
+      if (!uid) return;
+      if (!byUniv.has(uid)) byUniv.set(uid, []);
+      byUniv.get(uid).push(ch);
+    });
+
+    const activeUniverses = d.universes.filter((u) => u && u.id && (byUniv.get(u.id) || []).length > 0);
+    if (labelEl) {
+      labelEl.textContent = activeUniverses.length
+        ? (isZh ? `${activeUniverses.length} 大內容宇宙` : `${activeUniverses.length} Universes`)
+        : t("nav_universes");
+    }
+    if (footerAllEl) {
+      footerAllEl.textContent = d.channels.length
+        ? (isZh ? `瀏覽全部 ${d.channels.length} 個頻道 ↓` : `Explore All ${d.channels.length} Channels ↓`)
+        : t("nu_explore_all");
+    }
+
+    if (!activeUniverses.length) {
+      tabsEl.innerHTML = "";
+      contentEl.innerHTML = `<p class="nu-empty">${esc(t("nu_empty"))}</p>`;
+      return;
+    }
+
+    if (!state.navUniverseId || !activeUniverses.some((u) => u.id === state.navUniverseId)) {
+      state.navUniverseId = activeUniverses[0].id;
+    }
+    const currentU = activeUniverses.find((u) => u.id === state.navUniverseId) || activeUniverses[0];
+
+    tabsEl.innerHTML = activeUniverses.map((u) => {
+      const uid = String(u.id);
+      const isAct = uid === currentU.id;
+      const uName = isZh ? (u.name_zh || u.name_en || uid) : (u.name_en || u.name_zh || uid);
+      const cnt = (byUniv.get(uid) || []).length;
+      const accent = safeHexColor(u.accent, "#38bdf8");
+      return `<button class="nu-tab${isAct ? " active" : ""}" id="nu-tab-${esc(uid)}" role="tab" type="button" data-nu-tab="${esc(uid)}" aria-selected="${isAct ? "true" : "false"}" aria-controls="nu-content" tabindex="${isAct ? "0" : "-1"}" style="--u-accent:${accent};">`
+        + `<span class="nu-tab-ico" aria-hidden="true">${esc(u.icon || "📺")}</span>`
+        + `<span class="nu-tab-name">${esc(uName)}</span>`
+        + `<span class="nu-tab-cnt">${cnt}</span>`
+        + `</button>`;
+    }).join("");
+
+    const uName = isZh ? (currentU.name_zh || currentU.name_en || currentU.id) : (currentU.name_en || currentU.name_zh || currentU.id);
+    const uDesc = isZh ? (currentU.desc_zh || currentU.desc_en || "") : (currentU.desc_en || currentU.desc_zh || "");
+    const uAccent = safeHexColor(currentU.accent, "#38bdf8");
+    const uChannels = byUniv.get(currentU.id) || [];
+
+    contentEl.setAttribute("aria-labelledby", `nu-tab-${currentU.id}`);
+    const itemsHtml = uChannels.map((ch) => {
+      const safeSlug = String(ch.slug || "").replace(/[^a-z0-9_-]/gi, "");
+      if (!safeSlug) return "";
+      const chAccent = safeHexColor(ch.accent, uAccent);
+      const host = _channelHostLabel(ch);
+      const rel = Number(ch.total_releases || 0);
+      const relLabel = rel > 0 ? `${rel} 4K` : "";
+      const langLbl = isZh ? (ch.language_label_zh || ch.language || "") : (ch.language_label_en || ch.language || "");
+      const metaParts = [
+        host ? `<span class="nu-ch-domain">${esc(host)}</span>` : "",
+        relLabel ? `<span>${esc(relLabel)}</span>` : "",
+        langLbl ? `<span>${esc(langLbl)}</span>` : "",
+      ].filter(Boolean).join(`<span aria-hidden="true">·</span>`);
+      return `<a class="nu-ch-item" href="./channels/${safeSlug}/" data-nu-channel="${esc(safeSlug)}" style="--ch-accent:${chAccent};">`
+        + `<span class="nu-ch-main">`
+        + `<span class="nu-ch-top"><span class="nu-ch-name">${esc(ch.name || ch.handle || safeSlug)}</span><span class="nu-ch-handle">${esc(ch.handle || "")}</span></span>`
+        + (metaParts ? `<span class="nu-ch-meta">${metaParts}</span>` : "")
+        + `</span>`
+        + `<span class="nu-ch-go">${esc(t("nu_minisite_cta"))}</span>`
+        + `</a>`;
+    }).filter(Boolean).join("");
+
+    contentEl.innerHTML = `<div class="nu-head" style="--u-accent:${uAccent};">`
+      + `<div><div class="nu-head-title"><span aria-hidden="true">${esc(currentU.icon || "📺")}</span><span>${esc(uName)}</span></div>`
+      + (uDesc ? `<p class="nu-head-desc">${esc(uDesc)}</p>` : "")
+      + `</div>`
+      + `<button class="nu-filter-btn" type="button" data-nu-filter="${esc(currentU.id)}">${esc(t("nu_filter_dir"))}</button>`
+      + `</div>`
+      + `<div class="nu-ch-list">${itemsHtml || `<p class="nu-empty">${esc(t("nu_empty"))}</p>`}</div>`;
+  }
+
   function renderAll() {
     applyStaticI18n();
+    renderUniversesDropdown();
     if (!state.data) return;
     renderStatsAndHero();
     renderMatcher();
@@ -1041,15 +1193,125 @@
 
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape") {
+        if (state.navMenuOpen) setNavUniversesOpen(false, { restoreFocus: true });
         closeVideoModal();
         closeChannelModal();
-      } else if (e.key === "/" && document.activeElement.tagName !== "INPUT") {
-        e.preventDefault();
-        document.getElementById("channel-search").focus();
+      } else if (e.key === "/") {
+        const ae = document.activeElement;
+        const tag = ae && ae.tagName ? ae.tagName.toUpperCase() : "";
+        if (tag !== "INPUT" && tag !== "TEXTAREA" && tag !== "SELECT" && !(ae && ae.isContentEditable)) {
+          e.preventDefault();
+          const searchInput = document.getElementById("channel-search");
+          if (searchInput) searchInput.focus();
+        }
       }
     });
 
+    const navUnivWrap = document.getElementById("nav-universes");
+    const navUnivBtn = document.getElementById("nav-universes-btn");
+    const navUnivTabs = document.getElementById("nu-tabs");
+    const isFinePointer = () => Boolean(window.matchMedia && window.matchMedia("(hover: hover) and (pointer: fine)").matches);
+    let _nuCloseTimer = null;
+    let _nuOpenedByHoverAt = 0;
+
+    if (navUnivWrap && navUnivBtn) {
+      navUnivWrap.addEventListener("mouseenter", () => {
+        if (!isFinePointer()) return;
+        if (_nuCloseTimer) { clearTimeout(_nuCloseTimer); _nuCloseTimer = null; }
+        if (!state.navMenuOpen) {
+          _nuOpenedByHoverAt = Date.now();
+          setNavUniversesOpen(true);
+        }
+      });
+      navUnivWrap.addEventListener("mouseleave", () => {
+        if (!isFinePointer()) return;
+        if (_nuCloseTimer) clearTimeout(_nuCloseTimer);
+        _nuCloseTimer = setTimeout(() => {
+          _nuCloseTimer = null;
+          setNavUniversesOpen(false);
+        }, 180);
+      });
+      navUnivBtn.addEventListener("click", (ev) => {
+        ev.stopPropagation();
+        if (_nuCloseTimer) { clearTimeout(_nuCloseTimer); _nuCloseTimer = null; }
+        if (state.navMenuOpen && Date.now() - _nuOpenedByHoverAt < 350) {
+          _nuOpenedByHoverAt = 0;
+          return;
+        }
+        _nuOpenedByHoverAt = 0;
+        const next = !state.navMenuOpen;
+        setNavUniversesOpen(next);
+        _trackUi("nav_universes_toggle", { open: next ? "1" : "0" });
+      });
+    }
+    if (navUnivTabs) {
+      navUnivTabs.addEventListener("mouseover", (ev) => {
+        if (!isFinePointer()) return;
+        const tabBtn = ev.target.closest("[data-nu-tab]");
+        if (tabBtn) setActiveNavUniverse(tabBtn.getAttribute("data-nu-tab"));
+      });
+      navUnivTabs.addEventListener("keydown", (ev) => {
+        const tabs = Array.from(navUnivTabs.querySelectorAll("[data-nu-tab]"));
+        if (!tabs.length) return;
+        const idx = tabs.findIndex((b) => b === document.activeElement);
+        let nextIdx = -1;
+        if (ev.key === "ArrowDown" || ev.key === "ArrowRight") nextIdx = (idx + 1 + tabs.length) % tabs.length;
+        else if (ev.key === "ArrowUp" || ev.key === "ArrowLeft") nextIdx = (idx - 1 + tabs.length) % tabs.length;
+        else if (ev.key === "Home") nextIdx = 0;
+        else if (ev.key === "End") nextIdx = tabs.length - 1;
+        if (nextIdx >= 0) {
+          ev.preventDefault();
+          const uid = tabs[nextIdx].getAttribute("data-nu-tab");
+          setActiveNavUniverse(uid);
+          const refreshed = document.getElementById(`nu-tab-${uid}`);
+          if (refreshed) refreshed.focus();
+        }
+      });
+    }
+
     document.addEventListener("click", (e) => {
+      if (state.navMenuOpen && navUnivWrap && !navUnivWrap.contains(e.target)) {
+        setNavUniversesOpen(false);
+      }
+      const nuTabBtn = e.target.closest("[data-nu-tab]");
+      if (nuTabBtn) {
+        const uid = nuTabBtn.getAttribute("data-nu-tab");
+        setActiveNavUniverse(uid);
+        _trackUi("nav_universes_tab", { universe: uid });
+        return;
+      }
+      const nuFilterBtn = e.target.closest("[data-nu-filter]");
+      if (nuFilterBtn) {
+        const uid = nuFilterBtn.getAttribute("data-nu-filter") || "all";
+        state.universe = uid;
+        setNavUniversesOpen(false);
+        renderDirectory();
+        const dirSec = document.getElementById("channels");
+        if (dirSec) dirSec.scrollIntoView({ behavior: "smooth" });
+        _trackUi("nav_universes_filter", { universe: uid });
+        return;
+      }
+      const nuAllBtn = e.target.closest("[data-nu-all]");
+      if (nuAllBtn) {
+        state.universe = "all";
+        setNavUniversesOpen(false);
+        renderDirectory();
+        return;
+      }
+      const nuCloseEl = e.target.closest("[data-nu-close]");
+      if (nuCloseEl) {
+        setNavUniversesOpen(false);
+        return;
+      }
+      const nuChLink = e.target.closest("[data-nu-channel]");
+      if (nuChLink) {
+        _trackUi("nav_universes_minisite_click", {
+          universe: state.navUniverseId || "",
+          channel: nuChLink.getAttribute("data-nu-channel") || "",
+        });
+        setNavUniversesOpen(false);
+        return;
+      }
       const muBtn = e.target.closest("[data-mu]");
       if (muBtn) {
         const id = muBtn.getAttribute("data-mu");
@@ -1137,6 +1399,9 @@
           if (state.universe !== "all" && !activeUnivIds.has(state.universe)) {
             state.universe = "all";
           }
+          if (state.navUniverseId && !activeUnivIds.has(state.navUniverseId)) {
+            state.navUniverseId = "";
+          }
           injectJsonLd(state.data);
           renderAll();
         }
@@ -1189,6 +1454,9 @@
     }
     if (state.universe !== "all" && !activeUnivIds.has(state.universe)) {
       state.universe = "all";
+    }
+    if (state.navUniverseId && !activeUnivIds.has(state.navUniverseId)) {
+      state.navUniverseId = "";
     }
     injectJsonLd(state.data);
     renderAll();

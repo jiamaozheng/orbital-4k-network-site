@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T00:21:12Z",
+  "generated_at": "2026-12-27T00:36:10Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -1236,7 +1236,7 @@
             "likes": 0
           }
         ],
-        "views": 6,
+        "views": 7,
         "likes": 0
       },
       "videos": [
@@ -1260,7 +1260,7 @@
               "likes": 0
             }
           ],
-          "views": 6,
+          "views": 7,
           "likes": 0
         },
         {
@@ -2976,7 +2976,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/RjAcymSA89U",
             "thumb": "https://i.ytimg.com/vi/RjAcymSA89U/hqdefault.jpg",
-            "views": 49,
+            "views": 50,
             "likes": 0
           }
         ],
@@ -3000,7 +3000,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/RjAcymSA89U",
               "thumb": "https://i.ytimg.com/vi/RjAcymSA89U/hqdefault.jpg",
-              "views": 49,
+              "views": 50,
               "likes": 0
             }
           ],
@@ -3027,7 +3027,7 @@
               "likes": 0
             }
           ],
-          "views": 3,
+          "views": 4,
           "likes": 0
         },
         {
@@ -3230,7 +3230,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/Smtqs_qCeMs",
               "thumb": "https://i.ytimg.com/vi/Smtqs_qCeMs/hqdefault.jpg",
-              "views": 111,
+              "views": 112,
               "likes": 1
             }
           ],
@@ -4042,7 +4042,7 @@
             }
           ],
           "views": 12,
-          "likes": 0
+          "likes": 1
         },
         {
           "id": "gFmzZt7YW1I",
@@ -6836,7 +6836,7 @@
         "duration": "13:02",
         "badge": "4K Release",
         "shorts": [],
-        "views": 4,
+        "views": 5,
         "likes": 0
       },
       "videos": [
@@ -6851,7 +6851,7 @@
           "duration": "13:02",
           "badge": "4K Release",
           "shorts": [],
-          "views": 4,
+          "views": 5,
           "likes": 0
         },
         {
@@ -6987,7 +6987,7 @@
           "label": "21600公里横穿美国22州实拍！亚利桑那荒漠到休斯敦 #shorts",
           "title": "21600公里横穿美国22州实拍！亚利桑那荒漠到休斯敦 #shorts",
           "date": "2026-12-27",
-          "views": 104,
+          "views": 140,
           "likes": 0,
           "url": "https://youtube.com/shorts/Br_vCr3mUSQ",
           "thumb": "https://i.ytimg.com/vi/Br_vCr3mUSQ/hqdefault.jpg"
@@ -6997,7 +6997,7 @@
           "label": "美国最美101海岸公路！太平洋巨浪与两千年巨型红杉 #shorts",
           "title": "美国最美101海岸公路！太平洋巨浪与两千年巨型红杉 #shorts",
           "date": "2026-12-27",
-          "views": 36,
+          "views": 43,
           "likes": 0,
           "url": "https://youtube.com/shorts/tkMk822ANMk",
           "thumb": "https://i.ytimg.com/vi/tkMk822ANMk/hqdefault.jpg"
@@ -7595,7 +7595,7 @@
       "duration": "13:02",
       "badge": "4K Release",
       "shorts": [],
-      "views": 4,
+      "views": 5,
       "likes": 0,
       "channel_slug": "star_isle_travel",
       "channel_handle": "@StarIsleTravel4K",
@@ -7676,7 +7676,7 @@
           "likes": 0
         }
       ],
-      "views": 6,
+      "views": 7,
       "likes": 0,
       "channel_slug": "cyber_orbit",
       "channel_handle": "@CyberAndOrbit",
@@ -7702,7 +7702,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/RjAcymSA89U",
           "thumb": "https://i.ytimg.com/vi/RjAcymSA89U/hqdefault.jpg",
-          "views": 49,
+          "views": 50,
           "likes": 0
         }
       ],
@@ -8027,7 +8027,7 @@
           "likes": 0
         }
       ],
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "channel_slug": "localstack_ai",
       "channel_handle": "@LocalStackAI",
@@ -9020,7 +9020,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/RjAcymSA89U",
       "thumb": "https://i.ytimg.com/vi/RjAcymSA89U/hqdefault.jpg",
-      "views": 49,
+      "views": 50,
       "likes": 0,
       "parent_title": "Tailscale + Caddy + Local AI: Private Agents on Your Phone?",
       "date": "2026-12-26",

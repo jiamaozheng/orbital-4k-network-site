@@ -19,10 +19,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;700;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=20261225h" />
+  <link rel="stylesheet" href="./styles.css?v=20261226a" />
   <!-- Google tag (gtag.js) + Unified dsaieee Visitor & Conversion Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-7V1LDWD8G9"></script>
-  <script src="./analytics.js?v=20261225h" defer></script>
+  <script src="./analytics.js?v=20261226a" defer></script>
 </head>
 <body>
   <div class="bg-orb orb-1" aria-hidden="true"></div>
@@ -38,6 +38,23 @@
           <small id="brand-sub">YOUTUBE STUDIO COLLECTIVE</small>
         </span>
       </a>
+      <div class="nav-universes" id="nav-universes">
+        <button class="nav-universes-btn" id="nav-universes-btn" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="nav-universes-panel">
+          <span class="nu-btn-icon" aria-hidden="true">🧭</span>
+          <span id="nav-universes-label" data-i18n="nav_universes">Universes</span>
+          <span class="nu-chevron" aria-hidden="true">▾</span>
+        </button>
+        <div class="nav-universes-panel" id="nav-universes-panel" hidden>
+          <div class="nu-layout">
+            <div class="nu-tabs" id="nu-tabs" role="tablist" aria-label="Content Universes" data-i18n-aria="nu_tabs_aria"></div>
+            <div class="nu-content" id="nu-content" role="tabpanel"></div>
+          </div>
+          <div class="nu-footer">
+            <a class="nu-footer-link" id="nu-footer-all" href="#channels" data-nu-all="1" data-i18n="nu_explore_all">Explore All Channels ↓</a>
+            <a class="nu-footer-link nu-footer-accent" href="#matcher" data-nu-close="1" data-i18n="nu_match_cta">✨ 10s Channel Match</a>
+          </div>
+        </div>
+      </div>
       <nav class="nav-links" aria-label="Primary Navigation">
         <a href="#matcher" data-i18n="nav_matcher">Find Your Channel</a>
         <a href="#popular" data-i18n="nav_popular">Most Popular</a>
@@ -556,7 +573,7 @@
     </div>
   </div>
 
-  <script src="./app.js?v=20261225h" defer></script>
-  <script src="./monetization.js?v=20261225h" defer></script>
+  <script src="./app.js?v=20261226a" defer></script>
+  <script src="./monetization.js?v=20261226a" defer></script>
 </body>
 </html>

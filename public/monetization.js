@@ -1076,6 +1076,107 @@
       .catch(function () {});
   }
 
+  function wireStaticUniversesDropdown() {
+    var wraps = document.querySelectorAll("[data-static-universes-dropdown='1']");
+    if (!wraps.length) return;
+    var isFinePointer = function () {
+      return Boolean(window.matchMedia && window.matchMedia("(hover: hover) and (pointer: fine)").matches);
+    };
+    wraps.forEach(function (wrap) {
+      var btn = wrap.querySelector("[data-static-nu-toggle='1']");
+      var menu = wrap.querySelector("[data-static-nu-menu='1']");
+      var tablist = wrap.querySelector("[data-static-nu-tablist='1']");
+      if (!btn || !menu) return;
+      var isOpen = false;
+      var closeTimer = null;
+      var openedByHoverAt = 0;
+
+      function setOpen(next, restoreFocus) {
+        isOpen = Boolean(next);
+        wrap.classList.toggle("is-open", isOpen);
+        btn.setAttribute("aria-expanded", isOpen ? "true" : "false");
+        menu.hidden = !isOpen;
+        if (!isOpen && restoreFocus) btn.focus();
+      }
+
+      function activateTab(uid, focusTab) {
+        if (!uid) return;
+        var tabs = wrap.querySelectorAll("[data-static-nu-tab]");
+        var panels = wrap.querySelectorAll("[data-static-nu-panel]");
+        var targetTab = null;
+        tabs.forEach(function (t) {
+          var match = t.getAttribute("data-static-nu-tab") === uid;
+          t.classList.toggle("active", match);
+          t.setAttribute("aria-selected", match ? "true" : "false");
+          t.setAttribute("tabindex", match ? "0" : "-1");
+          if (match) targetTab = t;
+        });
+        panels.forEach(function (p) {
+          p.hidden = p.getAttribute("data-static-nu-panel") !== uid;
+        });
+        if (focusTab && targetTab) targetTab.focus();
+      }
+
+      wrap.addEventListener("mouseenter", function () {
+        if (!isFinePointer()) return;
+        if (closeTimer) { clearTimeout(closeTimer); closeTimer = null; }
+        if (!isOpen) {
+          openedByHoverAt = Date.now();
+          setOpen(true, false);
+        }
+      });
+      wrap.addEventListener("mouseleave", function () {
+        if (!isFinePointer()) return;
+        if (closeTimer) clearTimeout(closeTimer);
+        closeTimer = setTimeout(function () {
+          closeTimer = null;
+          setOpen(false, false);
+        }, 180);
+      });
+      btn.addEventListener("click", function (ev) {
+        ev.stopPropagation();
+        if (closeTimer) { clearTimeout(closeTimer); closeTimer = null; }
+        if (isOpen && Date.now() - openedByHoverAt < 350) {
+          openedByHoverAt = 0;
+          return;
+        }
+        openedByHoverAt = 0;
+        setOpen(!isOpen, false);
+      });
+      if (tablist) {
+        tablist.addEventListener("click", function (ev) {
+          var tab = ev.target.closest("[data-static-nu-tab]");
+          if (tab) activateTab(tab.getAttribute("data-static-nu-tab"), false);
+        });
+        tablist.addEventListener("mouseover", function (ev) {
+          if (!isFinePointer()) return;
+          var tab = ev.target.closest("[data-static-nu-tab]");
+          if (tab) activateTab(tab.getAttribute("data-static-nu-tab"), false);
+        });
+        tablist.addEventListener("keydown", function (ev) {
+          var tabs = Array.prototype.slice.call(tablist.querySelectorAll("[data-static-nu-tab]"));
+          if (!tabs.length) return;
+          var idx = tabs.indexOf(document.activeElement);
+          var nextIdx = -1;
+          if (ev.key === "ArrowDown" || ev.key === "ArrowRight") nextIdx = (idx + 1 + tabs.length) % tabs.length;
+          else if (ev.key === "ArrowUp" || ev.key === "ArrowLeft") nextIdx = (idx - 1 + tabs.length) % tabs.length;
+          else if (ev.key === "Home") nextIdx = 0;
+          else if (ev.key === "End") nextIdx = tabs.length - 1;
+          if (nextIdx >= 0) {
+            ev.preventDefault();
+            activateTab(tabs[nextIdx].getAttribute("data-static-nu-tab"), true);
+          }
+        });
+      }
+      document.addEventListener("click", function (ev) {
+        if (isOpen && !wrap.contains(ev.target)) setOpen(false, false);
+      });
+      document.addEventListener("keydown", function (ev) {
+        if (ev.key === "Escape" && isOpen) setOpen(false, true);
+      });
+    });
+  }
+
   document.addEventListener("DOMContentLoaded", function () {
     function bindTool(ids, fn) {
       ids.forEach(function (id) {
@@ -1126,6 +1227,7 @@
     updateSignalPhysics();
     updateSleepWinddown();
     updateScreenQuickcheck();
+    wireStaticUniversesDropdown();
     wireLiteYoutubeEmbeds();
     wireChannelEpisodeSearch();
     wireCopyUrlButtons();
