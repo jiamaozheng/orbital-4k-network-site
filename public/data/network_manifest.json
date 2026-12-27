@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T14:30:58Z",
+  "generated_at": "2026-12-27T14:37:20Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -19,11 +19,11 @@
   },
   "stats": {
     "active_channels": 17,
-    "long_videos": 333,
+    "long_videos": 334,
     "shorts": 426,
     "mega_movies_and_mixes": 24,
-    "total_public_releases": 759,
-    "total_channel_views": 75100,
+    "total_public_releases": 760,
+    "total_channel_views": 75105,
     "total_subscribers": 115,
     "interactive_tools": 17,
     "universes": 6,
@@ -465,7 +465,7 @@
             "label": "Short C",
             "url": "https://youtube.com/shorts/sw_-HpNkCds",
             "thumb": "https://i.ytimg.com/vi/sw_-HpNkCds/hqdefault.jpg",
-            "views": 73,
+            "views": 75,
             "likes": 1
           }
         ],
@@ -505,7 +505,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/sw_-HpNkCds",
               "thumb": "https://i.ytimg.com/vi/sw_-HpNkCds/hqdefault.jpg",
-              "views": 73,
+              "views": 75,
               "likes": 1
             }
           ],
@@ -1143,7 +1143,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/KOsW_gyD-uc",
               "thumb": "https://i.ytimg.com/vi/KOsW_gyD-uc/hqdefault.jpg",
-              "views": 61,
+              "views": 60,
               "likes": 3
             },
             {
@@ -1232,8 +1232,8 @@
             "label": "Short 1",
             "url": "https://youtube.com/shorts/Gvn-p9T4Rzw",
             "thumb": "https://i.ytimg.com/vi/Gvn-p9T4Rzw/hqdefault.jpg",
-            "views": 24,
-            "likes": 0
+            "views": 27,
+            "likes": 1
           }
         ],
         "views": 30,
@@ -1256,8 +1256,8 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/Gvn-p9T4Rzw",
               "thumb": "https://i.ytimg.com/vi/Gvn-p9T4Rzw/hqdefault.jpg",
-              "views": 24,
-              "likes": 0
+              "views": 27,
+              "likes": 1
             }
           ],
           "views": 30,
@@ -2915,7 +2915,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/G7QAKBZJNuA",
               "thumb": "https://i.ytimg.com/vi/G7QAKBZJNuA/hqdefault.jpg",
-              "views": 14,
+              "views": 15,
               "likes": 1
             }
           ],
@@ -3701,7 +3701,7 @@
       "shorts_count": 15,
       "mega_count": 0,
       "total_releases": 31,
-      "channel_views": 1618,
+      "channel_views": 1623,
       "subscribers": 4,
       "hero_video": {
         "id": "oPByjXpQIzU",
@@ -4383,7 +4383,7 @@
               "likes": 1
             }
           ],
-          "views": 10,
+          "views": 9,
           "likes": 0
         },
         {
@@ -4724,12 +4724,12 @@
             "label": "Short",
             "url": "https://youtube.com/shorts/Kt54UojLUDo",
             "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-            "views": 140,
-            "likes": 2
+            "views": 147,
+            "likes": 3
           }
         ],
-        "views": 1,
-        "likes": 1
+        "views": 0,
+        "likes": 0
       },
       "videos": [
         {
@@ -4748,12 +4748,12 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/Kt54UojLUDo",
               "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-              "views": 140,
-              "likes": 2
+              "views": 147,
+              "likes": 3
             }
           ],
-          "views": 1,
-          "likes": 1
+          "views": 0,
+          "likes": 0
         },
         {
           "id": "Tp68habvSyo",
@@ -4794,7 +4794,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/ELNf5kvTNyc",
               "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-              "views": 966,
+              "views": 974,
               "likes": 5
             }
           ],
@@ -5189,7 +5189,7 @@
               "likes": 0
             }
           ],
-          "views": 18,
+          "views": 17,
           "likes": 0
         },
         {
@@ -5212,7 +5212,7 @@
               "likes": 5
             }
           ],
-          "views": 16,
+          "views": 15,
           "likes": 0
         },
         {
@@ -6236,36 +6236,41 @@
         "Science Anomalies",
         "Forensics"
       ],
-      "long_count": 7,
+      "long_count": 8,
       "shorts_count": 7,
       "mega_count": 0,
-      "total_releases": 14,
+      "total_releases": 15,
       "channel_views": 249,
       "subscribers": 1,
       "hero_video": {
-        "id": "GsP6DScEebg",
-        "title": "Texas 2021 Grid Collapse: 4 Minutes From Total System Failure",
+        "id": "TV5Ybl5kgf8",
+        "title": "Apollo 13 Cryo Tank 2: 93 Seconds From Stir to Explosion",
         "kind": "long",
-        "url": "https://youtu.be/GsP6DScEebg",
-        "thumb": "https://i.ytimg.com/vi/GsP6DScEebg/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/GsP6DScEebg/hqdefault.jpg",
-        "date": "2026-12-24",
-        "duration": "10:42",
+        "url": "https://youtu.be/TV5Ybl5kgf8",
+        "thumb": "https://i.ytimg.com/vi/TV5Ybl5kgf8/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/TV5Ybl5kgf8/hqdefault.jpg",
+        "date": "2026-12-27",
+        "duration": "",
         "badge": "4K Deep Dive",
-        "shorts": [
-          {
-            "id": "LR2TO1Cp3Bk",
-            "label": "4K Short",
-            "url": "https://youtube.com/shorts/LR2TO1Cp3Bk",
-            "thumb": "https://i.ytimg.com/vi/LR2TO1Cp3Bk/hqdefault.jpg",
-            "views": 0,
-            "likes": 0
-          }
-        ],
+        "shorts": [],
         "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "TV5Ybl5kgf8",
+          "title": "Apollo 13 Cryo Tank 2: 93 Seconds From Stir to Explosion",
+          "kind": "long",
+          "url": "https://youtu.be/TV5Ybl5kgf8",
+          "thumb": "https://i.ytimg.com/vi/TV5Ybl5kgf8/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/TV5Ybl5kgf8/hqdefault.jpg",
+          "date": "2026-12-27",
+          "duration": "",
+          "badge": "4K Deep Dive",
+          "shorts": [],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "GsP6DScEebg",
           "title": "Texas 2021 Grid Collapse: 4 Minutes From Total System Failure",
@@ -7249,7 +7254,7 @@
             "label": "Short A",
             "url": "https://youtube.com/shorts/KOsW_gyD-uc",
             "thumb": "https://i.ytimg.com/vi/KOsW_gyD-uc/hqdefault.jpg",
-            "views": 61,
+            "views": 60,
             "likes": 3
           },
           {
@@ -7589,7 +7594,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/ELNf5kvTNyc",
       "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-      "views": 966,
+      "views": 974,
       "likes": 5,
       "parent_title": "雨打維港霓虹淚光裡憶舊人｜90年代港風粵語《維港秋雨》蘇晚",
       "date": "2026-12-25",
@@ -7638,12 +7643,12 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/Kt54UojLUDo",
           "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-          "views": 140,
-          "likes": 2
+          "views": 147,
+          "likes": 3
         }
       ],
-      "views": 1,
-      "likes": 1,
+      "views": 0,
+      "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
       "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
@@ -7712,6 +7717,27 @@
       "channel_name": "ClearSpan Longevity",
       "channel_url": "https://www.youtube.com/@ClearSpanLongevity",
       "channel_accent": "#14b8a6",
+      "universe": "science",
+      "language": "EN"
+    },
+    {
+      "id": "TV5Ybl5kgf8",
+      "title": "Apollo 13 Cryo Tank 2: 93 Seconds From Stir to Explosion",
+      "kind": "long",
+      "url": "https://youtu.be/TV5Ybl5kgf8",
+      "thumb": "https://i.ytimg.com/vi/TV5Ybl5kgf8/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/TV5Ybl5kgf8/hqdefault.jpg",
+      "date": "2026-12-27",
+      "duration": "",
+      "badge": "4K Deep Dive",
+      "shorts": [],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "signal_zero",
+      "channel_handle": "@SignalZero4K",
+      "channel_name": "Signal Zero 4K",
+      "channel_url": "https://www.youtube.com/@SignalZero4K",
+      "channel_accent": "#f59e0b",
       "universe": "science",
       "language": "EN"
     },
@@ -7833,8 +7859,8 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/Gvn-p9T4Rzw",
           "thumb": "https://i.ytimg.com/vi/Gvn-p9T4Rzw/hqdefault.jpg",
-          "views": 24,
-          "likes": 0
+          "views": 27,
+          "likes": 1
         }
       ],
       "views": 30,
@@ -8064,7 +8090,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/ELNf5kvTNyc",
           "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-          "views": 966,
+          "views": 974,
           "likes": 5
         }
       ],
@@ -8257,36 +8283,6 @@
       "channel_accent": "#14b8a6",
       "universe": "science",
       "language": "EN"
-    },
-    {
-      "id": "GsP6DScEebg",
-      "title": "Texas 2021 Grid Collapse: 4 Minutes From Total System Failure",
-      "kind": "long",
-      "url": "https://youtu.be/GsP6DScEebg",
-      "thumb": "https://i.ytimg.com/vi/GsP6DScEebg/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/GsP6DScEebg/hqdefault.jpg",
-      "date": "2026-12-24",
-      "duration": "10:42",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "LR2TO1Cp3Bk",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/LR2TO1Cp3Bk",
-          "thumb": "https://i.ytimg.com/vi/LR2TO1Cp3Bk/hqdefault.jpg",
-          "views": 0,
-          "likes": 0
-        }
-      ],
-      "views": 0,
-      "likes": 0,
-      "channel_slug": "signal_zero",
-      "channel_handle": "@SignalZero4K",
-      "channel_name": "Signal Zero 4K",
-      "channel_url": "https://www.youtube.com/@SignalZero4K",
-      "channel_accent": "#f59e0b",
-      "universe": "science",
-      "language": "EN"
     }
   ],
   "featured_megas": [
@@ -8306,12 +8302,12 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/Kt54UojLUDo",
           "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-          "views": 140,
-          "likes": 2
+          "views": 147,
+          "likes": 3
         }
       ],
-      "views": 1,
-      "likes": 1,
+      "views": 0,
+      "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
       "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
@@ -9017,8 +9013,8 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/Kt54UojLUDo",
       "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-      "views": 140,
-      "likes": 2,
+      "views": 147,
+      "likes": 3,
       "parent_title": "讀書工作一放就沉靜✨ 絕美國風戲腔1小時無損BGM｜《琵琶行》",
       "date": "2026-12-27",
       "channel_handle": "@StarIsleMusic4K",
@@ -9077,8 +9073,8 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/Gvn-p9T4Rzw",
       "thumb": "https://i.ytimg.com/vi/Gvn-p9T4Rzw/hqdefault.jpg",
-      "views": 24,
-      "likes": 0,
+      "views": 27,
+      "likes": 1,
       "parent_title": "TSLA $394 vs SPCX $155: Why Big Feats Barely Moved",
       "date": "2026-12-26",
       "channel_handle": "@CyberAndOrbit",
@@ -9233,7 +9229,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/ELNf5kvTNyc",
       "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-      "views": 966,
+      "views": 974,
       "likes": 5,
       "parent_title": "雨打維港霓虹淚光裡憶舊人｜90年代港風粵語《維港秋雨》蘇晚",
       "date": "2026-12-25",
