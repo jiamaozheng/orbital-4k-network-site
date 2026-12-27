@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T02:04:02Z",
+  "generated_at": "2026-12-27T02:34:01Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -23,7 +23,7 @@
     "shorts": 425,
     "mega_movies_and_mixes": 23,
     "total_public_releases": 754,
-    "total_channel_views": 73545,
+    "total_channel_views": 73592,
     "total_subscribers": 114,
     "interactive_tools": 17,
     "universes": 6,
@@ -1214,7 +1214,7 @@
       "shorts_count": 122,
       "mega_count": 0,
       "total_releases": 188,
-      "channel_views": 27254,
+      "channel_views": 27301,
       "subscribers": 44,
       "hero_video": {
         "id": "S41yJVs7X6g",
@@ -1283,7 +1283,7 @@
               "likes": 16
             }
           ],
-          "views": 55,
+          "views": 58,
           "likes": 0
         },
         {
@@ -1306,7 +1306,7 @@
               "likes": 2
             }
           ],
-          "views": 31,
+          "views": 32,
           "likes": 0
         },
         {
@@ -2776,7 +2776,7 @@
               "likes": 1
             }
           ],
-          "views": 1,
+          "views": 3,
           "likes": 0
         },
         {
@@ -2976,7 +2976,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/RjAcymSA89U",
             "thumb": "https://i.ytimg.com/vi/RjAcymSA89U/hqdefault.jpg",
-            "views": 50,
+            "views": 54,
             "likes": 0
           }
         ],
@@ -3000,7 +3000,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/RjAcymSA89U",
               "thumb": "https://i.ytimg.com/vi/RjAcymSA89U/hqdefault.jpg",
-              "views": 50,
+              "views": 54,
               "likes": 0
             }
           ],
@@ -3119,7 +3119,7 @@
               "likes": 1
             }
           ],
-          "views": 30,
+          "views": 31,
           "likes": 0
         },
         {
@@ -6749,7 +6749,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/gDjmuQjMLE4",
             "thumb": "https://i.ytimg.com/vi/gDjmuQjMLE4/hqdefault.jpg",
-            "views": 32,
+            "views": 40,
             "likes": 1
           }
         ],
@@ -6773,7 +6773,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/gDjmuQjMLE4",
               "thumb": "https://i.ytimg.com/vi/gDjmuQjMLE4/hqdefault.jpg",
-              "views": 32,
+              "views": 40,
               "likes": 1
             }
           ],
@@ -7010,7 +7010,7 @@
           "label": "21600公里横穿美国22州实拍！亚利桑那荒漠到休斯敦 #shorts",
           "title": "21600公里横穿美国22州实拍！亚利桑那荒漠到休斯敦 #shorts",
           "date": "2026-12-27",
-          "views": 401,
+          "views": 448,
           "likes": 0,
           "url": "https://youtube.com/shorts/Br_vCr3mUSQ",
           "thumb": "https://i.ytimg.com/vi/Br_vCr3mUSQ/hqdefault.jpg"
@@ -7141,7 +7141,7 @@
       "cadence_en": "Mon / Wed 08:02 CT Deep News + Sat 08:15 CT 16–22m $TSLA / $SPCX + Monthly 30m Doc",
       "cadence_zh": "每週一 / 三 08:02 CT 深度簡報 + 週六 08:15 CT 16–22分研報 + 月度30分紀錄片",
       "total_releases": 188,
-      "channel_views": 27254,
+      "channel_views": 27301,
       "subscribers": 44,
       "top_video": {
         "id": "Ru3UsVn-SJk",
@@ -7623,7 +7623,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/gDjmuQjMLE4",
           "thumb": "https://i.ytimg.com/vi/gDjmuQjMLE4/hqdefault.jpg",
-          "views": 32,
+          "views": 40,
           "likes": 1
         }
       ],
@@ -7755,7 +7755,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/RjAcymSA89U",
           "thumb": "https://i.ytimg.com/vi/RjAcymSA89U/hqdefault.jpg",
-          "views": 50,
+          "views": 54,
           "likes": 0
         }
       ],
@@ -8260,7 +8260,7 @@
           "likes": 16
         }
       ],
-      "views": 55,
+      "views": 58,
       "likes": 0,
       "channel_slug": "cyber_orbit",
       "channel_handle": "@CyberAndOrbit",
@@ -8999,7 +8999,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/gDjmuQjMLE4",
       "thumb": "https://i.ytimg.com/vi/gDjmuQjMLE4/hqdefault.jpg",
-      "views": 32,
+      "views": 40,
       "likes": 1,
       "parent_title": "Warm Sax & Rainy Midnight Jazz-Soul | Last Train on Fifth",
       "date": "2026-12-27",
@@ -9059,7 +9059,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/RjAcymSA89U",
       "thumb": "https://i.ytimg.com/vi/RjAcymSA89U/hqdefault.jpg",
-      "views": 50,
+      "views": 54,
       "likes": 0,
       "parent_title": "Tailscale + Caddy + Local AI: Private Agents on Your Phone?",
       "date": "2026-12-26",
