@@ -939,7 +939,7 @@
     }
 
     document.addEventListener("keydown", function (ev) {
-      if (ev.key === "Escape" && !bar.hidden && !isAnyModalOpen()) {
+      if (ev.key === "Escape" && !ev.defaultPrevented && !bar.hidden && !isAnyModalOpen()) {
         dismissBar(true);
       }
     });
@@ -1091,12 +1091,23 @@
       var closeTimer = null;
       var openedByHoverAt = 0;
 
+      function scrollActiveTabIntoView() {
+        var active = wrap.querySelector("[data-static-nu-tab][aria-selected='true']");
+        if (active && typeof active.scrollIntoView === "function") {
+          try { active.scrollIntoView({ inline: "nearest", block: "nearest" }); } catch (_) {}
+        }
+      }
+
       function setOpen(next, restoreFocus) {
         isOpen = Boolean(next);
         wrap.classList.toggle("is-open", isOpen);
         btn.setAttribute("aria-expanded", isOpen ? "true" : "false");
         menu.hidden = !isOpen;
-        if (!isOpen && restoreFocus) btn.focus();
+        if (isOpen) {
+          scrollActiveTabIntoView();
+        } else if (restoreFocus) {
+          btn.focus();
+        }
       }
 
       function activateTab(uid, focusTab) {
@@ -1114,6 +1125,9 @@
         panels.forEach(function (p) {
           p.hidden = p.getAttribute("data-static-nu-panel") !== uid;
         });
+        if (targetTab && typeof targetTab.scrollIntoView === "function") {
+          try { targetTab.scrollIntoView({ inline: "nearest", block: "nearest" }); } catch (_) {}
+        }
         if (focusTab && targetTab) targetTab.focus();
       }
 
@@ -1131,7 +1145,12 @@
         closeTimer = setTimeout(function () {
           closeTimer = null;
           setOpen(false, false);
-        }, 180);
+        }, 260);
+      });
+      wrap.addEventListener("focusout", function (ev) {
+        if (isOpen && ev.relatedTarget && !wrap.contains(ev.relatedTarget)) {
+          setOpen(false, false);
+        }
       });
       btn.addEventListener("click", function (ev) {
         ev.stopPropagation();
@@ -1172,7 +1191,10 @@
         if (isOpen && !wrap.contains(ev.target)) setOpen(false, false);
       });
       document.addEventListener("keydown", function (ev) {
-        if (ev.key === "Escape" && isOpen) setOpen(false, true);
+        if (ev.key === "Escape" && isOpen) {
+          ev.preventDefault();
+          setOpen(false, true);
+        }
       });
     });
   }
