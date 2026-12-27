@@ -1300,7 +1300,7 @@ section[id], #briefing-signup { scroll-margin-top: 84px; }
   .nav-yt-btn { display: none; }
 }
 
-@media (max-width: 1340px) {
+@media (max-width: 1360px) {
   .nav-links { display: none; }
   .nav-universes { position: static; }
   .nav-universes.is-open .nav-universes-btn::after { height: 28px; }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T00:46:07Z",
+  "generated_at": "2026-12-27T00:49:00Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -19,10 +19,10 @@
   },
   "stats": {
     "active_channels": 17,
-    "long_videos": 328,
-    "shorts": 424,
+    "long_videos": 329,
+    "shorts": 425,
     "mega_movies_and_mixes": 23,
-    "total_public_releases": 752,
+    "total_public_releases": 754,
     "total_channel_views": 73545,
     "total_subscribers": 114,
     "interactive_tools": 17,
@@ -637,7 +637,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/2PoEB6IJy_U",
               "thumb": "https://i.ytimg.com/vi/2PoEB6IJy_U/hqdefault.jpg",
-              "views": 241,
+              "views": 244,
               "likes": 0
             },
             {
@@ -2976,7 +2976,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/RjAcymSA89U",
             "thumb": "https://i.ytimg.com/vi/RjAcymSA89U/hqdefault.jpg",
-            "views": 50,
+            "views": 49,
             "likes": 0
           }
         ],
@@ -3000,7 +3000,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/RjAcymSA89U",
               "thumb": "https://i.ytimg.com/vi/RjAcymSA89U/hqdefault.jpg",
-              "views": 50,
+              "views": 49,
               "likes": 0
             }
           ],
@@ -3230,7 +3230,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/Smtqs_qCeMs",
               "thumb": "https://i.ytimg.com/vi/Smtqs_qCeMs/hqdefault.jpg",
-              "views": 112,
+              "views": 111,
               "likes": 1
             }
           ],
@@ -6727,36 +6727,59 @@
         "4K Music",
         "1-Hr Mixes"
       ],
-      "long_count": 1,
-      "shorts_count": 1,
+      "long_count": 2,
+      "shorts_count": 2,
       "mega_count": 0,
-      "total_releases": 2,
+      "total_releases": 4,
       "channel_views": 274,
       "subscribers": 1,
       "hero_video": {
-        "id": "X8a0KXT2RFU",
-        "title": "When 2 AM Rain Turns Into 90s R&B | Slow Burn at 2 AM",
+        "id": "iMMdAYDHk7s",
+        "title": "Warm Sax & Rainy Midnight Jazz-Soul | Last Train on Fifth",
         "kind": "long",
-        "url": "https://youtu.be/X8a0KXT2RFU",
-        "thumb": "https://i.ytimg.com/vi/X8a0KXT2RFU/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/X8a0KXT2RFU/hqdefault.jpg",
-        "date": "2026-12-25",
-        "duration": "3:25",
-        "badge": "Elena Vance",
+        "url": "https://youtu.be/iMMdAYDHk7s",
+        "thumb": "https://i.ytimg.com/vi/iMMdAYDHk7s/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/iMMdAYDHk7s/hqdefault.jpg",
+        "date": "2026-12-27",
+        "duration": "",
+        "badge": "Marcus Cole",
         "shorts": [
           {
-            "id": "5PfViVEby4E",
+            "id": "gDjmuQjMLE4",
             "label": "Chorus Short",
-            "url": "https://youtube.com/shorts/5PfViVEby4E",
-            "thumb": "https://i.ytimg.com/vi/5PfViVEby4E/hqdefault.jpg",
-            "views": 351,
-            "likes": 4
+            "url": "https://youtube.com/shorts/gDjmuQjMLE4",
+            "thumb": "https://i.ytimg.com/vi/gDjmuQjMLE4/hqdefault.jpg",
+            "views": 0,
+            "likes": 0
           }
         ],
-        "views": 8,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "iMMdAYDHk7s",
+          "title": "Warm Sax & Rainy Midnight Jazz-Soul | Last Train on Fifth",
+          "kind": "long",
+          "url": "https://youtu.be/iMMdAYDHk7s",
+          "thumb": "https://i.ytimg.com/vi/iMMdAYDHk7s/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/iMMdAYDHk7s/hqdefault.jpg",
+          "date": "2026-12-27",
+          "duration": "",
+          "badge": "Marcus Cole",
+          "shorts": [
+            {
+              "id": "gDjmuQjMLE4",
+              "label": "Chorus Short",
+              "url": "https://youtube.com/shorts/gDjmuQjMLE4",
+              "thumb": "https://i.ytimg.com/vi/gDjmuQjMLE4/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "X8a0KXT2RFU",
           "title": "When 2 AM Rain Turns Into 90s R&B | Slow Burn at 2 AM",
@@ -6907,7 +6930,7 @@
           "duration": "13:01",
           "badge": "4K Release",
           "shorts": [],
-          "views": 44,
+          "views": 46,
           "likes": 0
         },
         {
@@ -6987,7 +7010,7 @@
           "label": "21600公里横穿美国22州实拍！亚利桑那荒漠到休斯敦 #shorts",
           "title": "21600公里横穿美国22州实拍！亚利桑那荒漠到休斯敦 #shorts",
           "date": "2026-12-27",
-          "views": 140,
+          "views": 170,
           "likes": 0,
           "url": "https://youtube.com/shorts/Br_vCr3mUSQ",
           "thumb": "https://i.ytimg.com/vi/Br_vCr3mUSQ/hqdefault.jpg"
@@ -6997,7 +7020,7 @@
           "label": "美国最美101海岸公路！太平洋巨浪与两千年巨型红杉 #shorts",
           "title": "美国最美101海岸公路！太平洋巨浪与两千年巨型红杉 #shorts",
           "date": "2026-12-27",
-          "views": 43,
+          "views": 45,
           "likes": 0,
           "url": "https://youtube.com/shorts/tkMk822ANMk",
           "thumb": "https://i.ytimg.com/vi/tkMk822ANMk/hqdefault.jpg"
@@ -7585,6 +7608,36 @@
   ],
   "featured_videos": [
     {
+      "id": "iMMdAYDHk7s",
+      "title": "Warm Sax & Rainy Midnight Jazz-Soul | Last Train on Fifth",
+      "kind": "long",
+      "url": "https://youtu.be/iMMdAYDHk7s",
+      "thumb": "https://i.ytimg.com/vi/iMMdAYDHk7s/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/iMMdAYDHk7s/hqdefault.jpg",
+      "date": "2026-12-27",
+      "duration": "",
+      "badge": "Marcus Cole",
+      "shorts": [
+        {
+          "id": "gDjmuQjMLE4",
+          "label": "Chorus Short",
+          "url": "https://youtube.com/shorts/gDjmuQjMLE4",
+          "thumb": "https://i.ytimg.com/vi/gDjmuQjMLE4/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "velvet_rain_music_4k",
+      "channel_handle": "@VelvetRainMusic4K",
+      "channel_name": "Velvet Rain Music 4K",
+      "channel_url": "https://www.youtube.com/@VelvetRainMusic4K",
+      "channel_accent": "#ec4899",
+      "universe": "music",
+      "language": "EN"
+    },
+    {
       "id": "Pt99jHjtteM",
       "title": "俄勒冈101海岸惊涛×两千年加州巨型红杉林！北美4K自驾",
       "kind": "long",
@@ -7702,7 +7755,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/RjAcymSA89U",
           "thumb": "https://i.ytimg.com/vi/RjAcymSA89U/hqdefault.jpg",
-          "views": 50,
+          "views": 49,
           "likes": 0
         }
       ],
@@ -8244,36 +8297,6 @@
       "channel_name": "Margin Autopsy",
       "channel_url": "https://www.youtube.com/@MarginAutopsy4K",
       "channel_accent": "#ef4444",
-      "universe": "finance",
-      "language": "EN"
-    },
-    {
-      "id": "wIQML8snK8M",
-      "title": "Medicare IRMAA Cliff: Why $1 Over MAGI Triggers a Surcharge?",
-      "kind": "long",
-      "url": "https://youtu.be/wIQML8snK8M",
-      "thumb": "https://i.ytimg.com/vi/wIQML8snK8M/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/wIQML8snK8M/hqdefault.jpg",
-      "date": "2026-12-23",
-      "duration": "9:49",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "QdVeYkRah5A",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/QdVeYkRah5A",
-          "thumb": "https://i.ytimg.com/vi/QdVeYkRah5A/hqdefault.jpg",
-          "views": 1,
-          "likes": 0
-        }
-      ],
-      "views": 2,
-      "likes": 0,
-      "channel_slug": "clearyield_math",
-      "channel_handle": "@ClearYieldMath",
-      "channel_name": "ClearYield Retirement",
-      "channel_url": "https://www.youtube.com/@ClearYieldMath",
-      "channel_accent": "#10b981",
       "universe": "finance",
       "language": "EN"
     }
@@ -8972,6 +8995,22 @@
   ],
   "featured_shorts": [
     {
+      "id": "gDjmuQjMLE4",
+      "label": "Chorus Short",
+      "url": "https://youtube.com/shorts/gDjmuQjMLE4",
+      "thumb": "https://i.ytimg.com/vi/gDjmuQjMLE4/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "Warm Sax & Rainy Midnight Jazz-Soul | Last Train on Fifth",
+      "date": "2026-12-27",
+      "channel_handle": "@VelvetRainMusic4K",
+      "channel_name": "Velvet Rain Music 4K",
+      "channel_url": "https://www.youtube.com/@VelvetRainMusic4K",
+      "channel_accent": "#ec4899",
+      "universe": "music",
+      "language": "EN"
+    },
+    {
       "id": "Br_vCr3mUSQ",
       "label": "21600公里横穿美国22州实拍！亚利桑那荒漠到休斯敦 #shorts",
       "url": "https://youtube.com/shorts/Br_vCr3mUSQ",
@@ -9020,7 +9059,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/RjAcymSA89U",
       "thumb": "https://i.ytimg.com/vi/RjAcymSA89U/hqdefault.jpg",
-      "views": 50,
+      "views": 49,
       "likes": 0,
       "parent_title": "Tailscale + Caddy + Local AI: Private Agents on Your Phone?",
       "date": "2026-12-26",
@@ -9234,22 +9273,6 @@
       "channel_accent": "#22c55e",
       "universe": "finance",
       "language": "ZH"
-    },
-    {
-      "id": "EsIWX3B4LuM",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/EsIWX3B4LuM",
-      "thumb": "https://i.ytimg.com/vi/EsIWX3B4LuM/hqdefault.jpg",
-      "views": 7,
-      "likes": 1,
-      "parent_title": "Silent Sleep Apnea: How Night Oxygen Dips Raise Stroke Risk?",
-      "date": "2026-12-24",
-      "channel_handle": "@ClearSpanLongevity",
-      "channel_name": "ClearSpan Longevity",
-      "channel_url": "https://www.youtube.com/@ClearSpanLongevity",
-      "channel_accent": "#14b8a6",
-      "universe": "science",
-      "language": "EN"
     }
   ]
 }
