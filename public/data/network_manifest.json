@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:03:57Z",
+  "generated_at": "2026-12-27T13:11:03Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -19,10 +19,10 @@
   },
   "stats": {
     "active_channels": 17,
-    "long_videos": 330,
+    "long_videos": 331,
     "shorts": 426,
     "mega_movies_and_mixes": 24,
-    "total_public_releases": 756,
+    "total_public_releases": 757,
     "total_channel_views": 74844,
     "total_subscribers": 115,
     "interactive_tools": 17,
@@ -140,7 +140,7 @@
             "label": "Short A",
             "url": "https://youtube.com/shorts/X3uzU28-0qY",
             "thumb": "https://i.ytimg.com/vi/X3uzU28-0qY/hqdefault.jpg",
-            "views": 28,
+            "views": 29,
             "likes": 1
           },
           {
@@ -160,7 +160,7 @@
             "likes": 2
           }
         ],
-        "views": 30,
+        "views": 29,
         "likes": 0
       },
       "videos": [
@@ -180,7 +180,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/X3uzU28-0qY",
               "thumb": "https://i.ytimg.com/vi/X3uzU28-0qY/hqdefault.jpg",
-              "views": 28,
+              "views": 29,
               "likes": 1
             },
             {
@@ -200,7 +200,7 @@
               "likes": 2
             }
           ],
-          "views": 30,
+          "views": 29,
           "likes": 0
         },
         {
@@ -3692,36 +3692,41 @@
         "暴利真相",
         "深度紀錄片"
       ],
-      "long_count": 15,
+      "long_count": 16,
       "shorts_count": 15,
       "mega_count": 0,
-      "total_releases": 30,
+      "total_releases": 31,
       "channel_views": 1618,
       "subscribers": 4,
       "hero_video": {
-        "id": "iWRgOELJ8Nc",
-        "title": "版稅被抽70%反賺22億歐元？Spotify連漲三輪竟衝破3億訂戶",
+        "id": "oPByjXpQIzU",
+        "title": "抓1億共享帳號反賺133億美元？Netflix靠內容攤提甩開迪士尼",
         "kind": "long",
-        "url": "https://youtu.be/iWRgOELJ8Nc",
-        "thumb": "https://i.ytimg.com/vi/iWRgOELJ8Nc/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/iWRgOELJ8Nc/hqdefault.jpg",
-        "date": "2026-12-25",
-        "duration": "11:06",
+        "url": "https://youtu.be/oPByjXpQIzU",
+        "thumb": "https://i.ytimg.com/vi/oPByjXpQIzU/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/oPByjXpQIzU/hqdefault.jpg",
+        "date": "2026-12-27",
+        "duration": "11:58",
         "badge": "4K Deep Dive",
-        "shorts": [
-          {
-            "id": "u4MzkBask4s",
-            "label": "4K Short",
-            "url": "https://youtube.com/shorts/u4MzkBask4s",
-            "thumb": "https://i.ytimg.com/vi/u4MzkBask4s/hqdefault.jpg",
-            "views": 42,
-            "likes": 0
-          }
-        ],
-        "views": 1,
+        "shorts": [],
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "oPByjXpQIzU",
+          "title": "抓1億共享帳號反賺133億美元？Netflix靠內容攤提甩開迪士尼",
+          "kind": "long",
+          "url": "https://youtu.be/oPByjXpQIzU",
+          "thumb": "https://i.ytimg.com/vi/oPByjXpQIzU/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/oPByjXpQIzU/hqdefault.jpg",
+          "date": "2026-12-27",
+          "duration": "11:58",
+          "badge": "4K Deep Dive",
+          "shorts": [],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "iWRgOELJ8Nc",
           "title": "版稅被抽70%反賺22億歐元？Spotify連漲三輪竟衝破3億訂戶",
@@ -3765,7 +3770,7 @@
               "likes": 0
             }
           ],
-          "views": 0,
+          "views": 1,
           "likes": 0
         },
         {
@@ -4709,7 +4714,7 @@
             "label": "Short",
             "url": "https://youtube.com/shorts/Kt54UojLUDo",
             "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-            "views": 2,
+            "views": 3,
             "likes": 0
           }
         ],
@@ -4733,7 +4738,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/Kt54UojLUDo",
               "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-              "views": 2,
+              "views": 3,
               "likes": 0
             }
           ],
@@ -4779,7 +4784,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/ELNf5kvTNyc",
               "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-              "views": 941,
+              "views": 974,
               "likes": 5
             }
           ],
@@ -5082,7 +5087,7 @@
               "likes": 2
             }
           ],
-          "views": 193,
+          "views": 194,
           "likes": 0
         },
         {
@@ -7574,7 +7579,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/ELNf5kvTNyc",
       "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-      "views": 941,
+      "views": 974,
       "likes": 5,
       "parent_title": "雨打維港霓虹淚光裡憶舊人｜90年代港風粵語《維港秋雨》蘇晚",
       "date": "2026-12-25",
@@ -7623,7 +7628,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/Kt54UojLUDo",
           "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-          "views": 2,
+          "views": 3,
           "likes": 0
         }
       ],
@@ -7635,6 +7640,27 @@
       "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
       "channel_accent": "#f59e0b",
       "universe": "music",
+      "language": "ZH"
+    },
+    {
+      "id": "oPByjXpQIzU",
+      "title": "抓1億共享帳號反賺133億美元？Netflix靠內容攤提甩開迪士尼",
+      "kind": "long",
+      "url": "https://youtu.be/oPByjXpQIzU",
+      "thumb": "https://i.ytimg.com/vi/oPByjXpQIzU/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/oPByjXpQIzU/hqdefault.jpg",
+      "date": "2026-12-27",
+      "duration": "11:58",
+      "badge": "4K Deep Dive",
+      "shorts": [],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "biz_autopsy_zh",
+      "channel_handle": "@BizAutopsy4K",
+      "channel_name": "商業解剖室 BizAutopsy 4K",
+      "channel_url": "https://www.youtube.com/@BizAutopsy4K",
+      "channel_accent": "#f97316",
+      "universe": "finance",
       "language": "ZH"
     },
     {
@@ -7986,7 +8012,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/ELNf5kvTNyc",
           "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-          "views": 941,
+          "views": 974,
           "likes": 5
         }
       ],
@@ -8269,36 +8295,6 @@
       "channel_accent": "#38bdf8",
       "universe": "tech",
       "language": "EN"
-    },
-    {
-      "id": "i2oymLc4kp4",
-      "title": "Why Otis Sells Elevators Cheap to Lock In 90.8% of Profit?",
-      "kind": "long",
-      "url": "https://youtu.be/i2oymLc4kp4",
-      "thumb": "https://i.ytimg.com/vi/i2oymLc4kp4/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/i2oymLc4kp4/hqdefault.jpg",
-      "date": "2026-12-23",
-      "duration": "11:25",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "AfeeDIgk05I",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/AfeeDIgk05I",
-          "thumb": "https://i.ytimg.com/vi/AfeeDIgk05I/hqdefault.jpg",
-          "views": 0,
-          "likes": 0
-        }
-      ],
-      "views": 1,
-      "likes": 0,
-      "channel_slug": "margin_autopsy",
-      "channel_handle": "@MarginAutopsy4K",
-      "channel_name": "Margin Autopsy",
-      "channel_url": "https://www.youtube.com/@MarginAutopsy4K",
-      "channel_accent": "#ef4444",
-      "universe": "finance",
-      "language": "EN"
     }
   ],
   "featured_megas": [
@@ -8318,7 +8314,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/Kt54UojLUDo",
           "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-          "views": 2,
+          "views": 3,
           "likes": 0
         }
       ],
@@ -8502,7 +8498,7 @@
           "likes": 2
         }
       ],
-      "views": 193,
+      "views": 194,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -9029,7 +9025,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/Kt54UojLUDo",
       "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-      "views": 2,
+      "views": 3,
       "likes": 0,
       "parent_title": "讀書工作一放就沉靜✨ 絕美國風戲腔1小時無損BGM｜《琵琶行》",
       "date": "2026-12-27",
@@ -9245,7 +9241,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/ELNf5kvTNyc",
       "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-      "views": 941,
+      "views": 974,
       "likes": 5,
       "parent_title": "雨打維港霓虹淚光裡憶舊人｜90年代港風粵語《維港秋雨》蘇晚",
       "date": "2026-12-25",
