@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T07:37:47Z",
+  "generated_at": "2026-12-28T07:55:32Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -19,10 +19,10 @@
   },
   "stats": {
     "active_channels": 17,
-    "long_videos": 335,
-    "shorts": 432,
+    "long_videos": 342,
+    "shorts": 439,
     "mega_movies_and_mixes": 24,
-    "total_public_releases": 767,
+    "total_public_releases": 781,
     "total_channel_views": 77493,
     "total_subscribers": 118,
     "interactive_tools": 17,
@@ -118,52 +118,59 @@
         "Space Combat",
         "Action"
       ],
-      "long_count": 7,
-      "shorts_count": 15,
+      "long_count": 8,
+      "shorts_count": 16,
       "mega_count": 1,
-      "total_releases": 22,
+      "total_releases": 24,
       "channel_views": 2384,
       "subscribers": 4,
       "hero_video": {
-        "id": "hzz2d53NRf8",
-        "title": "Neptune's Gate: 2 Ships vs 6 Dreadnoughts — Full 4K Sci-Fi Movie",
+        "id": "GO68BkMai8I",
+        "title": "18km Under Europa: 42 Mins to Stop a Blowout | 4K Sci-Fi Movie",
         "kind": "long",
-        "url": "https://youtu.be/hzz2d53NRf8",
-        "thumb": "https://i.ytimg.com/vi/hzz2d53NRf8/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/hzz2d53NRf8/hqdefault.jpg",
-        "date": "2026-12-21",
-        "duration": "31:14",
-        "badge": "Ep 06 · 4K Feature",
+        "url": "https://youtu.be/GO68BkMai8I",
+        "thumb": "https://i.ytimg.com/vi/GO68BkMai8I/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/GO68BkMai8I/hqdefault.jpg",
+        "date": "2026-12-28",
+        "duration": "32:39",
+        "badge": "Ep 07 · 4K Feature",
         "shorts": [
           {
-            "id": "X3uzU28-0qY",
+            "id": "ufOkPp1oifE",
             "label": "Short A",
-            "url": "https://youtube.com/shorts/X3uzU28-0qY",
-            "thumb": "https://i.ytimg.com/vi/X3uzU28-0qY/hqdefault.jpg",
-            "views": 29,
-            "likes": 1
-          },
-          {
-            "id": "8JSv2ujx534",
-            "label": "Short B",
-            "url": "https://youtube.com/shorts/8JSv2ujx534",
-            "thumb": "https://i.ytimg.com/vi/8JSv2ujx534/hqdefault.jpg",
-            "views": 60,
+            "url": "https://youtube.com/shorts/ufOkPp1oifE",
+            "thumb": "https://i.ytimg.com/vi/ufOkPp1oifE/hqdefault.jpg",
+            "views": 0,
             "likes": 0
-          },
-          {
-            "id": "n6Fnbbyxl5I",
-            "label": "Short C",
-            "url": "https://youtube.com/shorts/n6Fnbbyxl5I",
-            "thumb": "https://i.ytimg.com/vi/n6Fnbbyxl5I/hqdefault.jpg",
-            "views": 56,
-            "likes": 2
           }
         ],
-        "views": 39,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "GO68BkMai8I",
+          "title": "18km Under Europa: 42 Mins to Stop a Blowout | 4K Sci-Fi Movie",
+          "kind": "long",
+          "url": "https://youtu.be/GO68BkMai8I",
+          "thumb": "https://i.ytimg.com/vi/GO68BkMai8I/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/GO68BkMai8I/hqdefault.jpg",
+          "date": "2026-12-28",
+          "duration": "32:39",
+          "badge": "Ep 07 · 4K Feature",
+          "shorts": [
+            {
+              "id": "ufOkPp1oifE",
+              "label": "Short A",
+              "url": "https://youtube.com/shorts/ufOkPp1oifE",
+              "thumb": "https://i.ytimg.com/vi/ufOkPp1oifE/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "hzz2d53NRf8",
           "title": "Neptune's Gate: 2 Ships vs 6 Dreadnoughts — Full 4K Sci-Fi Movie",
@@ -672,7 +679,7 @@
               "likes": 0
             }
           ],
-          "views": 33,
+          "views": 32,
           "likes": 0
         },
         {
@@ -1233,10 +1240,10 @@
         "Starship",
         "Deep Dive"
       ],
-      "long_count": 66,
-      "shorts_count": 122,
+      "long_count": 72,
+      "shorts_count": 128,
       "mega_count": 0,
-      "total_releases": 188,
+      "total_releases": 200,
       "channel_views": 27410,
       "subscribers": 44,
       "hero_video": {
@@ -1302,7 +1309,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
               "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-              "views": 756,
+              "views": 757,
               "likes": 16
             }
           ],
@@ -2591,7 +2598,7 @@
             "likes": 0
           }
         ],
-        "views": 126,
+        "views": 124,
         "likes": 1
       },
       "videos": [
@@ -2615,7 +2622,7 @@
               "likes": 0
             }
           ],
-          "views": 126,
+          "views": 124,
           "likes": 1
         },
         {
@@ -2638,7 +2645,7 @@
               "likes": 0
             }
           ],
-          "views": 3,
+          "views": 2,
           "likes": 0
         },
         {
@@ -3760,7 +3767,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/WeasjxZ9PAA",
             "thumb": "https://i.ytimg.com/vi/WeasjxZ9PAA/hqdefault.jpg",
-            "views": 79,
+            "views": 98,
             "likes": 0
           }
         ],
@@ -3784,7 +3791,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/WeasjxZ9PAA",
               "thumb": "https://i.ytimg.com/vi/WeasjxZ9PAA/hqdefault.jpg",
-              "views": 79,
+              "views": 98,
               "likes": 0
             }
           ],
@@ -4037,7 +4044,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/2mh8TNbAQPA",
               "thumb": "https://i.ytimg.com/vi/2mh8TNbAQPA/hqdefault.jpg",
-              "views": 28,
+              "views": 29,
               "likes": 1
             }
           ],
@@ -5917,7 +5924,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/WzTuY4qexVY",
             "thumb": "https://i.ytimg.com/vi/WzTuY4qexVY/hqdefault.jpg",
-            "views": 685,
+            "views": 703,
             "likes": 2
           }
         ],
@@ -5941,7 +5948,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/WzTuY4qexVY",
               "thumb": "https://i.ytimg.com/vi/WzTuY4qexVY/hqdefault.jpg",
-              "views": 685,
+              "views": 703,
               "likes": 2
             }
           ],
@@ -7135,7 +7142,7 @@
           "label": "美国最美101海岸公路！太平洋巨浪与两千年巨型红杉 #shorts",
           "title": "美国最美101海岸公路！太平洋巨浪与两千年巨型红杉 #shorts",
           "date": "2026-12-27",
-          "views": 155,
+          "views": 154,
           "likes": 0,
           "url": "https://youtube.com/shorts/tkMk822ANMk",
           "thumb": "https://i.ytimg.com/vi/tkMk822ANMk/hqdefault.jpg"
@@ -7255,7 +7262,7 @@
       "pitch_zh": "每週一／三機構級 Tesla、SpaceX 與星鏈工程深度簡報，週六 16–22 分鐘量化研報，搭配每月 30+ 分鐘 4K 完整紀錄片。",
       "cadence_en": "Mon / Wed 08:02 CT Deep News + Sat 08:15 CT 16–22m $TSLA / $SPCX + Monthly 30m Doc",
       "cadence_zh": "每週一 / 三 08:02 CT 深度簡報 + 週六 08:15 CT 16–22分研報 + 月度30分紀錄片",
-      "total_releases": 188,
+      "total_releases": 200,
       "channel_views": 27410,
       "subscribers": 44,
       "top_video": {
@@ -7723,6 +7730,36 @@
   ],
   "featured_videos": [
     {
+      "id": "GO68BkMai8I",
+      "title": "18km Under Europa: 42 Mins to Stop a Blowout | 4K Sci-Fi Movie",
+      "kind": "long",
+      "url": "https://youtu.be/GO68BkMai8I",
+      "thumb": "https://i.ytimg.com/vi/GO68BkMai8I/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/GO68BkMai8I/hqdefault.jpg",
+      "date": "2026-12-28",
+      "duration": "32:39",
+      "badge": "Ep 07 · 4K Feature",
+      "shorts": [
+        {
+          "id": "ufOkPp1oifE",
+          "label": "Short A",
+          "url": "https://youtube.com/shorts/ufOkPp1oifE",
+          "thumb": "https://i.ytimg.com/vi/ufOkPp1oifE/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "scifi_cinema",
+      "channel_handle": "@CyberOrbitCinema",
+      "channel_name": "Cyber & Orbit Cinema",
+      "channel_url": "https://www.youtube.com/@CyberOrbitCinema",
+      "channel_accent": "#a855f7",
+      "universe": "cinema",
+      "language": "EN"
+    },
+    {
       "id": "HXsgl9_mZOw",
       "title": "九尾狐破长安鬼市！12书生失踪案｜《百鬼长街》60分钟仙侠电影",
       "kind": "long",
@@ -7836,7 +7873,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/WeasjxZ9PAA",
           "thumb": "https://i.ytimg.com/vi/WeasjxZ9PAA/hqdefault.jpg",
-          "views": 79,
+          "views": 98,
           "likes": 0
         }
       ],
@@ -8088,7 +8125,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/WzTuY4qexVY",
           "thumb": "https://i.ytimg.com/vi/WzTuY4qexVY/hqdefault.jpg",
-          "views": 685,
+          "views": 703,
           "likes": 2
         }
       ],
@@ -8173,7 +8210,7 @@
           "likes": 0
         }
       ],
-      "views": 126,
+      "views": 124,
       "likes": 1,
       "channel_slug": "clearyield_math",
       "channel_handle": "@ClearYieldMath",
@@ -8392,36 +8429,6 @@
       "channel_accent": "#6366f1",
       "universe": "tech",
       "language": "EN"
-    },
-    {
-      "id": "-2PAO-pYw2M",
-      "title": "Palantir 134倍估值撐得住嗎？165%留存對決股權稀釋",
-      "kind": "long",
-      "url": "https://youtu.be/-2PAO-pYw2M",
-      "thumb": "https://i.ytimg.com/vi/-2PAO-pYw2M/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/-2PAO-pYw2M/hqdefault.jpg",
-      "date": "2026-12-24",
-      "duration": "9:41",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "-opfMsR0Zbs",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/-opfMsR0Zbs",
-          "thumb": "https://i.ytimg.com/vi/-opfMsR0Zbs/hqdefault.jpg",
-          "views": 0,
-          "likes": 0
-        }
-      ],
-      "views": 0,
-      "likes": 0,
-      "channel_slug": "silicon_alpha_zh",
-      "channel_handle": "@SiliconAlpha4K",
-      "channel_name": "矽谷美股算帳 SiliconAlpha 4K",
-      "channel_url": "https://www.youtube.com/@SiliconAlpha4K",
-      "channel_accent": "#22c55e",
-      "universe": "finance",
-      "language": "ZH"
     }
   ],
   "featured_megas": [
@@ -9148,6 +9155,22 @@
   ],
   "featured_shorts": [
     {
+      "id": "ufOkPp1oifE",
+      "label": "Short A",
+      "url": "https://youtube.com/shorts/ufOkPp1oifE",
+      "thumb": "https://i.ytimg.com/vi/ufOkPp1oifE/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "18km Under Europa: 42 Mins to Stop a Blowout | 4K Sci-Fi Movie",
+      "date": "2026-12-28",
+      "channel_handle": "@CyberOrbitCinema",
+      "channel_name": "Cyber & Orbit Cinema",
+      "channel_url": "https://www.youtube.com/@CyberOrbitCinema",
+      "channel_accent": "#a855f7",
+      "universe": "cinema",
+      "language": "EN"
+    },
+    {
       "id": "pTjUBUy-hIs",
       "label": "Short A",
       "url": "https://youtube.com/shorts/pTjUBUy-hIs",
@@ -9200,7 +9223,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/WeasjxZ9PAA",
       "thumb": "https://i.ytimg.com/vi/WeasjxZ9PAA/hqdefault.jpg",
-      "views": 79,
+      "views": 98,
       "likes": 0,
       "parent_title": "抓1億共享帳號反賺133億美元？Netflix靠內容攤提甩開迪士尼",
       "date": "2026-12-27",
@@ -9356,7 +9379,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/WzTuY4qexVY",
       "thumb": "https://i.ytimg.com/vi/WzTuY4qexVY/hqdefault.jpg",
-      "views": 685,
+      "views": 703,
       "likes": 2,
       "parent_title": "韓亞214號103節撞堤：波音777自動油門休眠HOLD為何沒喚醒？",
       "date": "2026-12-26",
@@ -9410,22 +9433,6 @@
       "channel_accent": "#0ea5e9",
       "universe": "travel",
       "language": "ZH"
-    },
-    {
-      "id": "YjKspo7xKNI",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/YjKspo7xKNI",
-      "thumb": "https://i.ytimg.com/vi/YjKspo7xKNI/hqdefault.jpg",
-      "views": 5,
-      "likes": 0,
-      "parent_title": "Social Security Tax Torpedo: When 22% Jumps to 40.7% Tax?",
-      "date": "2026-12-25",
-      "channel_handle": "@ClearYieldMath",
-      "channel_name": "ClearYield Retirement",
-      "channel_url": "https://www.youtube.com/@ClearYieldMath",
-      "channel_accent": "#10b981",
-      "universe": "finance",
-      "language": "EN"
     }
   ]
 }
