@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:27:17Z",
+  "generated_at": "2026-12-28T14:39:52Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -19,11 +19,11 @@
   },
   "stats": {
     "active_channels": 17,
-    "long_videos": 339,
-    "shorts": 436,
+    "long_videos": 338,
+    "shorts": 437,
     "mega_movies_and_mixes": 24,
     "total_public_releases": 775,
-    "total_channel_views": 77493,
+    "total_channel_views": 77818,
     "total_subscribers": 119,
     "interactive_tools": 17,
     "universes": 6,
@@ -122,7 +122,7 @@
       "shorts_count": 16,
       "mega_count": 1,
       "total_releases": 24,
-      "channel_views": 2384,
+      "channel_views": 2417,
       "subscribers": 4,
       "hero_video": {
         "id": "GO68BkMai8I",
@@ -438,7 +438,7 @@
       "shorts_count": 54,
       "mega_count": 3,
       "total_releases": 74,
-      "channel_views": 7173,
+      "channel_views": 7456,
       "subscribers": 11,
       "hero_video": {
         "id": "HXsgl9_mZOw",
@@ -464,7 +464,7 @@
             "label": "Short B",
             "url": "https://youtube.com/shorts/I_o1a4cdDUA",
             "thumb": "https://i.ytimg.com/vi/I_o1a4cdDUA/hqdefault.jpg",
-            "views": 236,
+            "views": 265,
             "likes": 0
           },
           {
@@ -472,7 +472,7 @@
             "label": "Short C",
             "url": "https://youtube.com/shorts/kSiM3PotESE",
             "thumb": "https://i.ytimg.com/vi/kSiM3PotESE/hqdefault.jpg",
-            "views": 80,
+            "views": 83,
             "likes": 2
           }
         ],
@@ -504,7 +504,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/I_o1a4cdDUA",
               "thumb": "https://i.ytimg.com/vi/I_o1a4cdDUA/hqdefault.jpg",
-              "views": 236,
+              "views": 265,
               "likes": 0
             },
             {
@@ -512,7 +512,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/kSiM3PotESE",
               "thumb": "https://i.ytimg.com/vi/kSiM3PotESE/hqdefault.jpg",
-              "views": 80,
+              "views": 83,
               "likes": 2
             }
           ],
@@ -551,7 +551,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/sw_-HpNkCds",
               "thumb": "https://i.ytimg.com/vi/sw_-HpNkCds/hqdefault.jpg",
-              "views": 80,
+              "views": 79,
               "likes": 1
             }
           ],
@@ -761,7 +761,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/kH3e1GTWXpM",
               "thumb": "https://i.ytimg.com/vi/kH3e1GTWXpM/hqdefault.jpg",
-              "views": 212,
+              "views": 213,
               "likes": 1
             },
             {
@@ -901,7 +901,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/7kndNAPYlRo",
               "thumb": "https://i.ytimg.com/vi/7kndNAPYlRo/hqdefault.jpg",
-              "views": 87,
+              "views": 88,
               "likes": 3
             },
             {
@@ -1256,36 +1256,59 @@
         "Starship",
         "Deep Dive"
       ],
-      "long_count": 66,
-      "shorts_count": 122,
+      "long_count": 65,
+      "shorts_count": 123,
       "mega_count": 0,
       "total_releases": 188,
       "channel_views": 27410,
       "subscribers": 44,
       "hero_video": {
-        "id": "S41yJVs7X6g",
-        "title": "TSLA $394 vs SPCX $155: Why Big Feats Barely Moved",
+        "id": "rh-F32tOc6o",
+        "title": "Starlink Just Hit 902 Tbps: Can SPCX Reach $300?",
         "kind": "long",
-        "url": "https://youtu.be/S41yJVs7X6g",
-        "thumb": "https://i.ytimg.com/vi/S41yJVs7X6g/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/S41yJVs7X6g/hqdefault.jpg",
-        "date": "2026-12-26",
-        "duration": "20:39",
-        "badge": "Weekly Stock Deep Dive",
+        "url": "https://youtu.be/rh-F32tOc6o",
+        "thumb": "https://i.ytimg.com/vi/rh-F32tOc6o/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/rh-F32tOc6o/hqdefault.jpg",
+        "date": "2026-12-28",
+        "duration": "10:47",
+        "badge": "4K Deep Briefing",
         "shorts": [
           {
-            "id": "Gvn-p9T4Rzw",
+            "id": "ovwltcb9LBo",
             "label": "Short 1",
-            "url": "https://youtube.com/shorts/Gvn-p9T4Rzw",
-            "thumb": "https://i.ytimg.com/vi/Gvn-p9T4Rzw/hqdefault.jpg",
-            "views": 43,
-            "likes": 1
+            "url": "https://youtube.com/shorts/ovwltcb9LBo",
+            "thumb": "https://i.ytimg.com/vi/ovwltcb9LBo/hqdefault.jpg",
+            "views": 0,
+            "likes": 0
           }
         ],
-        "views": 44,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "rh-F32tOc6o",
+          "title": "Starlink Just Hit 902 Tbps: Can SPCX Reach $300?",
+          "kind": "long",
+          "url": "https://youtu.be/rh-F32tOc6o",
+          "thumb": "https://i.ytimg.com/vi/rh-F32tOc6o/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/rh-F32tOc6o/hqdefault.jpg",
+          "date": "2026-12-28",
+          "duration": "10:47",
+          "badge": "4K Deep Briefing",
+          "shorts": [
+            {
+              "id": "ovwltcb9LBo",
+              "label": "Short 1",
+              "url": "https://youtube.com/shorts/ovwltcb9LBo",
+              "thumb": "https://i.ytimg.com/vi/ovwltcb9LBo/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "S41yJVs7X6g",
           "title": "TSLA $394 vs SPCX $155: Why Big Feats Barely Moved",
@@ -1302,7 +1325,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/Gvn-p9T4Rzw",
               "thumb": "https://i.ytimg.com/vi/Gvn-p9T4Rzw/hqdefault.jpg",
-              "views": 43,
+              "views": 48,
               "likes": 1
             }
           ],
@@ -1787,29 +1810,6 @@
           ],
           "views": 154,
           "likes": 1
-        },
-        {
-          "id": "4xobLX3bOg4",
-          "title": "Why Tesla & SpaceX Named 5 Directors for $3.5T Merger",
-          "kind": "long",
-          "url": "https://youtu.be/4xobLX3bOg4",
-          "thumb": "https://i.ytimg.com/vi/4xobLX3bOg4/maxresdefault.jpg",
-          "thumb_fallback": "https://i.ytimg.com/vi/4xobLX3bOg4/hqdefault.jpg",
-          "date": "2026-11-24",
-          "duration": "13:38",
-          "badge": "4K Deep Briefing",
-          "shorts": [
-            {
-              "id": "jP1ew7fY_Tk",
-              "label": "Short 1",
-              "url": "https://youtube.com/shorts/jP1ew7fY_Tk",
-              "thumb": "https://i.ytimg.com/vi/jP1ew7fY_Tk/hqdefault.jpg",
-              "views": 46,
-              "likes": 2
-            }
-          ],
-          "views": 577,
-          "likes": 3
         }
       ],
       "shorts": [
@@ -2610,7 +2610,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/mbogLryQ_vI",
             "thumb": "https://i.ytimg.com/vi/mbogLryQ_vI/hqdefault.jpg",
-            "views": 1,
+            "views": 0,
             "likes": 0
           }
         ],
@@ -2634,7 +2634,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/mbogLryQ_vI",
               "thumb": "https://i.ytimg.com/vi/mbogLryQ_vI/hqdefault.jpg",
-              "views": 1,
+              "views": 0,
               "likes": 0
             }
           ],
@@ -3050,7 +3050,7 @@
       "shorts_count": 15,
       "mega_count": 0,
       "total_releases": 30,
-      "channel_views": 1464,
+      "channel_views": 1473,
       "subscribers": 3,
       "hero_video": {
         "id": "Zpj1D8USKnU",
@@ -3322,7 +3322,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/Smtqs_qCeMs",
               "thumb": "https://i.ytimg.com/vi/Smtqs_qCeMs/hqdefault.jpg",
-              "views": 118,
+              "views": 117,
               "likes": 1
             }
           ],
@@ -3349,7 +3349,7 @@
               "likes": 1
             }
           ],
-          "views": 17,
+          "views": 20,
           "likes": 0
         },
         {
@@ -4852,7 +4852,7 @@
             "label": "Short",
             "url": "https://youtube.com/shorts/Kt54UojLUDo",
             "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-            "views": 361,
+            "views": 368,
             "likes": 3
           }
         ],
@@ -4876,7 +4876,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/Kt54UojLUDo",
               "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-              "views": 361,
+              "views": 368,
               "likes": 3
             }
           ],
@@ -4899,7 +4899,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/3rA55_s1HIo",
               "thumb": "https://i.ytimg.com/vi/3rA55_s1HIo/hqdefault.jpg",
-              "views": 391,
+              "views": 394,
               "likes": 3
             }
           ],
@@ -5968,7 +5968,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/V6GrbUYK1lI",
             "thumb": "https://i.ytimg.com/vi/V6GrbUYK1lI/hqdefault.jpg",
-            "views": 10,
+            "views": 11,
             "likes": 0
           }
         ],
@@ -5992,7 +5992,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/V6GrbUYK1lI",
               "thumb": "https://i.ytimg.com/vi/V6GrbUYK1lI/hqdefault.jpg",
-              "views": 10,
+              "views": 11,
               "likes": 0
             }
           ],
@@ -6015,11 +6015,11 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/WzTuY4qexVY",
               "thumb": "https://i.ytimg.com/vi/WzTuY4qexVY/hqdefault.jpg",
-              "views": 727,
+              "views": 728,
               "likes": 2
             }
           ],
-          "views": 107,
+          "views": 109,
           "likes": 0
         },
         {
@@ -7405,7 +7405,7 @@
       "cadence_en": "Twice Weekly · Mon+Tue AM & Thu/Fri · 2× 30+ Min 4K Standalone Movies + 3 Shorts Each",
       "cadence_zh": "每週雙更 · 週一/二早 & 週四/五 10:00 CT · 2 部 30+ 分鐘 4K 獨立修仙大電影",
       "total_releases": 74,
-      "channel_views": 7173,
+      "channel_views": 7456,
       "subscribers": 11,
       "top_video": {
         "id": "O-YQvmVYpFs",
@@ -7850,7 +7850,7 @@
           "label": "Short B",
           "url": "https://youtube.com/shorts/I_o1a4cdDUA",
           "thumb": "https://i.ytimg.com/vi/I_o1a4cdDUA/hqdefault.jpg",
-          "views": 236,
+          "views": 265,
           "likes": 0
         },
         {
@@ -7858,7 +7858,7 @@
           "label": "Short C",
           "url": "https://youtube.com/shorts/kSiM3PotESE",
           "thumb": "https://i.ytimg.com/vi/kSiM3PotESE/hqdefault.jpg",
-          "views": 80,
+          "views": 83,
           "likes": 2
         }
       ],
@@ -7871,6 +7871,36 @@
       "channel_accent": "#c084fc",
       "universe": "cinema",
       "language": "ZH"
+    },
+    {
+      "id": "rh-F32tOc6o",
+      "title": "Starlink Just Hit 902 Tbps: Can SPCX Reach $300?",
+      "kind": "long",
+      "url": "https://youtu.be/rh-F32tOc6o",
+      "thumb": "https://i.ytimg.com/vi/rh-F32tOc6o/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/rh-F32tOc6o/hqdefault.jpg",
+      "date": "2026-12-28",
+      "duration": "10:47",
+      "badge": "4K Deep Briefing",
+      "shorts": [
+        {
+          "id": "ovwltcb9LBo",
+          "label": "Short 1",
+          "url": "https://youtube.com/shorts/ovwltcb9LBo",
+          "thumb": "https://i.ytimg.com/vi/ovwltcb9LBo/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "cyber_orbit",
+      "channel_handle": "@CyberAndOrbit",
+      "channel_name": "Cyber & Orbit",
+      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
+      "channel_accent": "#38bdf8",
+      "universe": "tech",
+      "language": "EN"
     },
     {
       "id": "6F8g8v28KAQ",
@@ -7888,7 +7918,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/mbogLryQ_vI",
           "thumb": "https://i.ytimg.com/vi/mbogLryQ_vI/hqdefault.jpg",
-          "views": 1,
+          "views": 0,
           "likes": 0
         }
       ],
@@ -7939,7 +7969,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/V6GrbUYK1lI",
           "thumb": "https://i.ytimg.com/vi/V6GrbUYK1lI/hqdefault.jpg",
-          "views": 10,
+          "views": 11,
           "likes": 0
         }
       ],
@@ -7969,7 +7999,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/Kt54UojLUDo",
           "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-          "views": 361,
+          "views": 368,
           "likes": 3
         }
       ],
@@ -8191,7 +8221,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/3rA55_s1HIo",
           "thumb": "https://i.ytimg.com/vi/3rA55_s1HIo/hqdefault.jpg",
-          "views": 391,
+          "views": 394,
           "likes": 3
         }
       ],
@@ -8221,7 +8251,7 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/Gvn-p9T4Rzw",
           "thumb": "https://i.ytimg.com/vi/Gvn-p9T4Rzw/hqdefault.jpg",
-          "views": 43,
+          "views": 48,
           "likes": 1
         }
       ],
@@ -8281,11 +8311,11 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/WzTuY4qexVY",
           "thumb": "https://i.ytimg.com/vi/WzTuY4qexVY/hqdefault.jpg",
-          "views": 727,
+          "views": 728,
           "likes": 2
         }
       ],
-      "views": 107,
+      "views": 109,
       "likes": 0,
       "channel_slug": "blackbox_files",
       "channel_handle": "@BlackBoxFiles4K",
@@ -8465,36 +8495,6 @@
       "channel_accent": "#f59e0b",
       "universe": "music",
       "language": "ZH"
-    },
-    {
-      "id": "Jc20KP6lniw",
-      "title": "圖坦卡門3300年隕鐵匕首為何不鏽？X光實測10.8%鎳源自太空",
-      "kind": "long",
-      "url": "https://youtu.be/Jc20KP6lniw",
-      "thumb": "https://i.ytimg.com/vi/Jc20KP6lniw/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/Jc20KP6lniw/hqdefault.jpg",
-      "date": "2026-12-25",
-      "duration": "11:23",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "jnhsLTDMe60",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/jnhsLTDMe60",
-          "thumb": "https://i.ytimg.com/vi/jnhsLTDMe60/hqdefault.jpg",
-          "views": 1,
-          "likes": 0
-        }
-      ],
-      "views": 0,
-      "likes": 0,
-      "channel_slug": "mystery_files",
-      "channel_handle": "@SingularityFiles4K",
-      "channel_name": "奇點檔案 4K",
-      "channel_url": "https://www.youtube.com/@SingularityFiles4K",
-      "channel_accent": "#06b6d4",
-      "universe": "science",
-      "language": "ZH"
     }
   ],
   "featured_megas": [
@@ -8514,7 +8514,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/Kt54UojLUDo",
           "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-          "views": 361,
+          "views": 368,
           "likes": 3
         }
       ],
@@ -8544,7 +8544,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/3rA55_s1HIo",
           "thumb": "https://i.ytimg.com/vi/3rA55_s1HIo/hqdefault.jpg",
-          "views": 391,
+          "views": 394,
           "likes": 3
         }
       ],
@@ -9257,7 +9257,7 @@
       "label": "Short B",
       "url": "https://youtube.com/shorts/I_o1a4cdDUA",
       "thumb": "https://i.ytimg.com/vi/I_o1a4cdDUA/hqdefault.jpg",
-      "views": 236,
+      "views": 265,
       "likes": 0,
       "parent_title": "九尾狐破长安鬼市！12书生失踪案｜《百鬼长街》60分钟仙侠电影",
       "date": "2026-12-28",
@@ -9273,7 +9273,7 @@
       "label": "Short C",
       "url": "https://youtube.com/shorts/kSiM3PotESE",
       "thumb": "https://i.ytimg.com/vi/kSiM3PotESE/hqdefault.jpg",
-      "views": 80,
+      "views": 83,
       "likes": 2,
       "parent_title": "九尾狐破长安鬼市！12书生失踪案｜《百鬼长街》60分钟仙侠电影",
       "date": "2026-12-28",
@@ -9285,11 +9285,27 @@
       "language": "ZH"
     },
     {
+      "id": "ovwltcb9LBo",
+      "label": "Short 1",
+      "url": "https://youtube.com/shorts/ovwltcb9LBo",
+      "thumb": "https://i.ytimg.com/vi/ovwltcb9LBo/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "Starlink Just Hit 902 Tbps: Can SPCX Reach $300?",
+      "date": "2026-12-28",
+      "channel_handle": "@CyberAndOrbit",
+      "channel_name": "Cyber & Orbit",
+      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
+      "channel_accent": "#38bdf8",
+      "universe": "tech",
+      "language": "EN"
+    },
+    {
       "id": "mbogLryQ_vI",
       "label": "4K Short",
       "url": "https://youtube.com/shorts/mbogLryQ_vI",
       "thumb": "https://i.ytimg.com/vi/mbogLryQ_vI/hqdefault.jpg",
-      "views": 1,
+      "views": 0,
       "likes": 0,
       "parent_title": "Retire at 55 Penalty-Free? Rule of 55 vs SEPP 72t Math",
       "date": "2026-12-28",
@@ -9305,7 +9321,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/V6GrbUYK1lI",
       "thumb": "https://i.ytimg.com/vi/V6GrbUYK1lI/hqdefault.jpg",
-      "views": 10,
+      "views": 11,
       "likes": 0,
       "parent_title": "波音737高空撕飛5.5米屋頂：阿羅哈243號如何敞篷單發迫降？",
       "date": "2026-12-28",
@@ -9369,7 +9385,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/Kt54UojLUDo",
       "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-      "views": 361,
+      "views": 368,
       "likes": 3,
       "parent_title": "讀書工作一放就沉靜✨ 絕美國風戲腔1小時無損BGM｜《琵琶行》",
       "date": "2026-12-27",
@@ -9445,7 +9461,7 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/Gvn-p9T4Rzw",
       "thumb": "https://i.ytimg.com/vi/Gvn-p9T4Rzw/hqdefault.jpg",
-      "views": 43,
+      "views": 48,
       "likes": 1,
       "parent_title": "TSLA $394 vs SPCX $155: Why Big Feats Barely Moved",
       "date": "2026-12-26",
@@ -9477,7 +9493,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/3rA55_s1HIo",
       "thumb": "https://i.ytimg.com/vi/3rA55_s1HIo/hqdefault.jpg",
-      "views": 391,
+      "views": 394,
       "likes": 3,
       "parent_title": "深夜雨夜開車聽到破防🌧️ 90年代港風粵語1小時BGM｜《維港秋雨》",
       "date": "2026-12-26",
@@ -9486,22 +9502,6 @@
       "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
       "channel_accent": "#f59e0b",
       "universe": "music",
-      "language": "ZH"
-    },
-    {
-      "id": "WzTuY4qexVY",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/WzTuY4qexVY",
-      "thumb": "https://i.ytimg.com/vi/WzTuY4qexVY/hqdefault.jpg",
-      "views": 727,
-      "likes": 2,
-      "parent_title": "韓亞214號103節撞堤：波音777自動油門休眠HOLD為何沒喚醒？",
-      "date": "2026-12-26",
-      "channel_handle": "@BlackBoxFiles4K",
-      "channel_name": "黑匣檔案 4K",
-      "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
-      "channel_accent": "#64748b",
-      "universe": "science",
       "language": "ZH"
     }
   ]
