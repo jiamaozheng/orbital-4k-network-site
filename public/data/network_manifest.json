@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T06:22:46Z",
+  "generated_at": "2026-12-28T06:37:46Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -23,7 +23,7 @@
     "shorts": 438,
     "mega_movies_and_mixes": 24,
     "total_public_releases": 779,
-    "total_channel_views": 77493,
+    "total_channel_views": 77409,
     "total_subscribers": 118,
     "interactive_tools": 17,
     "universes": 6,
@@ -262,7 +262,7 @@
               "likes": 0
             }
           ],
-          "views": 332,
+          "views": 333,
           "likes": 1
         },
         {
@@ -457,7 +457,7 @@
             "label": "Short B",
             "url": "https://youtube.com/shorts/I_o1a4cdDUA",
             "thumb": "https://i.ytimg.com/vi/I_o1a4cdDUA/hqdefault.jpg",
-            "views": 0,
+            "views": 11,
             "likes": 0
           }
         ],
@@ -489,7 +489,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/I_o1a4cdDUA",
               "thumb": "https://i.ytimg.com/vi/I_o1a4cdDUA/hqdefault.jpg",
-              "views": 0,
+              "views": 11,
               "likes": 0
             }
           ],
@@ -582,7 +582,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/K_5FBHI3rSU",
               "thumb": "https://i.ytimg.com/vi/K_5FBHI3rSU/hqdefault.jpg",
-              "views": 272,
+              "views": 273,
               "likes": 2
             },
             {
@@ -1302,7 +1302,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/Rbs5sDVHPo0",
               "thumb": "https://i.ytimg.com/vi/Rbs5sDVHPo0/hqdefault.jpg",
-              "views": 757,
+              "views": 756,
               "likes": 16
             }
           ],
@@ -2569,7 +2569,7 @@
       "shorts_count": 16,
       "mega_count": 0,
       "total_releases": 32,
-      "channel_views": 454,
+      "channel_views": 370,
       "subscribers": 3,
       "hero_video": {
         "id": "PBPsK2dfFTg",
@@ -2591,7 +2591,7 @@
             "likes": 0
           }
         ],
-        "views": 115,
+        "views": 124,
         "likes": 1
       },
       "videos": [
@@ -2615,7 +2615,7 @@
               "likes": 0
             }
           ],
-          "views": 115,
+          "views": 124,
           "likes": 1
         },
         {
@@ -2638,7 +2638,7 @@
               "likes": 0
             }
           ],
-          "views": 3,
+          "views": 2,
           "likes": 0
         },
         {
@@ -3022,7 +3022,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/RjAcymSA89U",
             "thumb": "https://i.ytimg.com/vi/RjAcymSA89U/hqdefault.jpg",
-            "views": 74,
+            "views": 75,
             "likes": 0
           }
         ],
@@ -3046,7 +3046,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/RjAcymSA89U",
               "thumb": "https://i.ytimg.com/vi/RjAcymSA89U/hqdefault.jpg",
-              "views": 74,
+              "views": 75,
               "likes": 0
             }
           ],
@@ -3276,7 +3276,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/Smtqs_qCeMs",
               "thumb": "https://i.ytimg.com/vi/Smtqs_qCeMs/hqdefault.jpg",
-              "views": 116,
+              "views": 117,
               "likes": 1
             }
           ],
@@ -3760,11 +3760,11 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/WeasjxZ9PAA",
             "thumb": "https://i.ytimg.com/vi/WeasjxZ9PAA/hqdefault.jpg",
-            "views": 79,
+            "views": 96,
             "likes": 0
           }
         ],
-        "views": 6,
+        "views": 38,
         "likes": 0
       },
       "videos": [
@@ -3784,11 +3784,11 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/WeasjxZ9PAA",
               "thumb": "https://i.ytimg.com/vi/WeasjxZ9PAA/hqdefault.jpg",
-              "views": 79,
+              "views": 96,
               "likes": 0
             }
           ],
-          "views": 6,
+          "views": 38,
           "likes": 0
         },
         {
@@ -3949,7 +3949,7 @@
               "likes": 2
             }
           ],
-          "views": 6,
+          "views": 7,
           "likes": 0
         },
         {
@@ -4801,7 +4801,7 @@
             "label": "Short",
             "url": "https://youtube.com/shorts/Kt54UojLUDo",
             "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-            "views": 348,
+            "views": 349,
             "likes": 3
           }
         ],
@@ -4825,7 +4825,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/Kt54UojLUDo",
               "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-              "views": 348,
+              "views": 349,
               "likes": 3
             }
           ],
@@ -4848,7 +4848,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/3rA55_s1HIo",
               "thumb": "https://i.ytimg.com/vi/3rA55_s1HIo/hqdefault.jpg",
-              "views": 376,
+              "views": 379,
               "likes": 3
             }
           ],
@@ -5151,7 +5151,7 @@
               "likes": 11
             }
           ],
-          "views": 15,
+          "views": 14,
           "likes": 0
         },
         {
@@ -6864,7 +6864,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/gDjmuQjMLE4",
             "thumb": "https://i.ytimg.com/vi/gDjmuQjMLE4/hqdefault.jpg",
-            "views": 94,
+            "views": 96,
             "likes": 1
           }
         ],
@@ -6888,7 +6888,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/gDjmuQjMLE4",
               "thumb": "https://i.ytimg.com/vi/gDjmuQjMLE4/hqdefault.jpg",
-              "views": 94,
+              "views": 96,
               "likes": 1
             }
           ],
@@ -7135,7 +7135,7 @@
           "label": "美国最美101海岸公路！太平洋巨浪与两千年巨型红杉 #shorts",
           "title": "美国最美101海岸公路！太平洋巨浪与两千年巨型红杉 #shorts",
           "date": "2026-12-27",
-          "views": 151,
+          "views": 154,
           "likes": 0,
           "url": "https://youtube.com/shorts/tkMk822ANMk",
           "thumb": "https://i.ytimg.com/vi/tkMk822ANMk/hqdefault.jpg"
@@ -7269,7 +7269,7 @@
         "duration": "5:57:27",
         "badge": "4K Release",
         "shorts": [],
-        "views": 1048,
+        "views": 1047,
         "likes": 3
       }
     },
@@ -7428,7 +7428,7 @@
       "duration": "5:57:27",
       "badge": "4K Release",
       "shorts": [],
-      "views": 1048,
+      "views": 1047,
       "likes": 3,
       "channel_slug": "cyber_orbit",
       "channel_handle": "@CyberAndOrbit",
@@ -7568,7 +7568,7 @@
           "likes": 0
         }
       ],
-      "views": 332,
+      "views": 333,
       "likes": 1,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -7746,7 +7746,7 @@
           "label": "Short B",
           "url": "https://youtube.com/shorts/I_o1a4cdDUA",
           "thumb": "https://i.ytimg.com/vi/I_o1a4cdDUA/hqdefault.jpg",
-          "views": 0,
+          "views": 11,
           "likes": 0
         }
       ],
@@ -7776,7 +7776,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/Kt54UojLUDo",
           "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-          "views": 348,
+          "views": 349,
           "likes": 3
         }
       ],
@@ -7836,11 +7836,11 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/WeasjxZ9PAA",
           "thumb": "https://i.ytimg.com/vi/WeasjxZ9PAA/hqdefault.jpg",
-          "views": 79,
+          "views": 96,
           "likes": 0
         }
       ],
-      "views": 6,
+      "views": 38,
       "likes": 0,
       "channel_slug": "biz_autopsy_zh",
       "channel_handle": "@BizAutopsy4K",
@@ -7926,7 +7926,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/gDjmuQjMLE4",
           "thumb": "https://i.ytimg.com/vi/gDjmuQjMLE4/hqdefault.jpg",
-          "views": 94,
+          "views": 96,
           "likes": 1
         }
       ],
@@ -7998,7 +7998,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/3rA55_s1HIo",
           "thumb": "https://i.ytimg.com/vi/3rA55_s1HIo/hqdefault.jpg",
-          "views": 376,
+          "views": 379,
           "likes": 3
         }
       ],
@@ -8058,7 +8058,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/RjAcymSA89U",
           "thumb": "https://i.ytimg.com/vi/RjAcymSA89U/hqdefault.jpg",
-          "views": 74,
+          "views": 75,
           "likes": 0
         }
       ],
@@ -8173,7 +8173,7 @@
           "likes": 0
         }
       ],
-      "views": 115,
+      "views": 124,
       "likes": 1,
       "channel_slug": "clearyield_math",
       "channel_handle": "@ClearYieldMath",
@@ -8441,7 +8441,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/Kt54UojLUDo",
           "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-          "views": 348,
+          "views": 349,
           "likes": 3
         }
       ],
@@ -8471,7 +8471,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/3rA55_s1HIo",
           "thumb": "https://i.ytimg.com/vi/3rA55_s1HIo/hqdefault.jpg",
-          "views": 376,
+          "views": 379,
           "likes": 3
         }
       ],
@@ -9168,7 +9168,7 @@
       "label": "Short B",
       "url": "https://youtube.com/shorts/I_o1a4cdDUA",
       "thumb": "https://i.ytimg.com/vi/I_o1a4cdDUA/hqdefault.jpg",
-      "views": 0,
+      "views": 11,
       "likes": 0,
       "parent_title": "九尾狐破长安鬼市！12书生失踪案｜《百鬼长街》60分钟仙侠电影",
       "date": "2026-12-28",
@@ -9200,7 +9200,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/WeasjxZ9PAA",
       "thumb": "https://i.ytimg.com/vi/WeasjxZ9PAA/hqdefault.jpg",
-      "views": 79,
+      "views": 96,
       "likes": 0,
       "parent_title": "抓1億共享帳號反賺133億美元？Netflix靠內容攤提甩開迪士尼",
       "date": "2026-12-27",
@@ -9232,7 +9232,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/Kt54UojLUDo",
       "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-      "views": 348,
+      "views": 349,
       "likes": 3,
       "parent_title": "讀書工作一放就沉靜✨ 絕美國風戲腔1小時無損BGM｜《琵琶行》",
       "date": "2026-12-27",
@@ -9264,7 +9264,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/gDjmuQjMLE4",
       "thumb": "https://i.ytimg.com/vi/gDjmuQjMLE4/hqdefault.jpg",
-      "views": 94,
+      "views": 96,
       "likes": 1,
       "parent_title": "Warm Sax & Rainy Midnight Jazz-Soul | Last Train on Fifth",
       "date": "2026-12-27",
@@ -9324,7 +9324,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/RjAcymSA89U",
       "thumb": "https://i.ytimg.com/vi/RjAcymSA89U/hqdefault.jpg",
-      "views": 74,
+      "views": 75,
       "likes": 0,
       "parent_title": "Tailscale + Caddy + Local AI: Private Agents on Your Phone?",
       "date": "2026-12-26",
@@ -9340,7 +9340,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/3rA55_s1HIo",
       "thumb": "https://i.ytimg.com/vi/3rA55_s1HIo/hqdefault.jpg",
-      "views": 376,
+      "views": 379,
       "likes": 3,
       "parent_title": "深夜雨夜開車聽到破防🌧️ 90年代港風粵語1小時BGM｜《維港秋雨》",
       "date": "2026-12-26",
