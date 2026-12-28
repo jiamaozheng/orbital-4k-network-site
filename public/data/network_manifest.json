@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T16:28:13Z",
+  "generated_at": "2026-12-28T16:58:13Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -23,7 +23,7 @@
     "shorts": 438,
     "mega_movies_and_mixes": 24,
     "total_public_releases": 776,
-    "total_channel_views": 77837,
+    "total_channel_views": 78229,
     "total_subscribers": 120,
     "interactive_tools": 17,
     "universes": 6,
@@ -122,7 +122,7 @@
       "shorts_count": 16,
       "mega_count": 1,
       "total_releases": 24,
-      "channel_views": 2384,
+      "channel_views": 2417,
       "subscribers": 4,
       "hero_video": {
         "id": "GO68BkMai8I",
@@ -144,7 +144,7 @@
             "likes": 0
           }
         ],
-        "views": 52,
+        "views": 55,
         "likes": 0
       },
       "videos": [
@@ -168,7 +168,7 @@
               "likes": 0
             }
           ],
-          "views": 52,
+          "views": 55,
           "likes": 0
         },
         {
@@ -464,19 +464,19 @@
             "label": "Short B",
             "url": "https://youtube.com/shorts/I_o1a4cdDUA",
             "thumb": "https://i.ytimg.com/vi/I_o1a4cdDUA/hqdefault.jpg",
-            "views": 312,
-            "likes": 1
+            "views": 324,
+            "likes": 0
           },
           {
             "id": "kSiM3PotESE",
             "label": "Short C",
             "url": "https://youtube.com/shorts/kSiM3PotESE",
             "thumb": "https://i.ytimg.com/vi/kSiM3PotESE/hqdefault.jpg",
-            "views": 80,
+            "views": 83,
             "likes": 2
           }
         ],
-        "views": 3,
+        "views": 4,
         "likes": 0
       },
       "videos": [
@@ -504,19 +504,19 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/I_o1a4cdDUA",
               "thumb": "https://i.ytimg.com/vi/I_o1a4cdDUA/hqdefault.jpg",
-              "views": 312,
-              "likes": 1
+              "views": 324,
+              "likes": 0
             },
             {
               "id": "kSiM3PotESE",
               "label": "Short C",
               "url": "https://youtube.com/shorts/kSiM3PotESE",
               "thumb": "https://i.ytimg.com/vi/kSiM3PotESE/hqdefault.jpg",
-              "views": 80,
+              "views": 83,
               "likes": 2
             }
           ],
-          "views": 3,
+          "views": 4,
           "likes": 0
         },
         {
@@ -1278,11 +1278,11 @@
             "label": "Short 1",
             "url": "https://youtube.com/shorts/ovwltcb9LBo",
             "thumb": "https://i.ytimg.com/vi/ovwltcb9LBo/hqdefault.jpg",
-            "views": 96,
-            "likes": 2
+            "views": 136,
+            "likes": 3
           }
         ],
-        "views": 0,
+        "views": 1,
         "likes": 0
       },
       "videos": [
@@ -1302,11 +1302,11 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/ovwltcb9LBo",
               "thumb": "https://i.ytimg.com/vi/ovwltcb9LBo/hqdefault.jpg",
-              "views": 96,
-              "likes": 2
+              "views": 136,
+              "likes": 3
             }
           ],
-          "views": 0,
+          "views": 1,
           "likes": 0
         },
         {
@@ -1325,7 +1325,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/Gvn-p9T4Rzw",
               "thumb": "https://i.ytimg.com/vi/Gvn-p9T4Rzw/hqdefault.jpg",
-              "views": 48,
+              "views": 43,
               "likes": 1
             }
           ],
@@ -1555,7 +1555,7 @@
               "likes": 0
             }
           ],
-          "views": 6,
+          "views": 5,
           "likes": 0
         },
         {
@@ -2226,7 +2226,7 @@
               "likes": 0
             }
           ],
-          "views": 8,
+          "views": 7,
           "likes": 0
         },
         {
@@ -2661,7 +2661,7 @@
               "likes": 0
             }
           ],
-          "views": 128,
+          "views": 132,
           "likes": 1
         },
         {
@@ -3050,7 +3050,7 @@
       "shorts_count": 15,
       "mega_count": 0,
       "total_releases": 30,
-      "channel_views": 1464,
+      "channel_views": 1473,
       "subscribers": 3,
       "hero_video": {
         "id": "Zpj1D8USKnU",
@@ -3811,7 +3811,7 @@
       "shorts_count": 16,
       "mega_count": 0,
       "total_releases": 32,
-      "channel_views": 1701,
+      "channel_views": 1807,
       "subscribers": 4,
       "hero_video": {
         "id": "oPByjXpQIzU",
@@ -4552,7 +4552,7 @@
               "likes": 0
             }
           ],
-          "views": 4,
+          "views": 6,
           "likes": 0
         },
         {
@@ -4687,7 +4687,7 @@
       "shorts_count": 4,
       "mega_count": 0,
       "total_releases": 8,
-      "channel_views": 136,
+      "channel_views": 137,
       "subscribers": 0,
       "hero_video": {
         "id": "FqXM5UwQxyk",
@@ -4852,7 +4852,7 @@
       "shorts_count": 81,
       "mega_count": 19,
       "total_releases": 162,
-      "channel_views": 23970,
+      "channel_views": 24128,
       "subscribers": 29,
       "hero_video": {
         "id": "esb007vmVuM",
@@ -4870,7 +4870,7 @@
             "label": "Short",
             "url": "https://youtube.com/shorts/Kt54UojLUDo",
             "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-            "views": 368,
+            "views": 380,
             "likes": 3
           }
         ],
@@ -4894,7 +4894,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/Kt54UojLUDo",
               "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-              "views": 368,
+              "views": 380,
               "likes": 3
             }
           ],
@@ -5968,7 +5968,7 @@
       "shorts_count": 16,
       "mega_count": 0,
       "total_releases": 32,
-      "channel_views": 3949,
+      "channel_views": 4017,
       "subscribers": 5,
       "hero_video": {
         "id": "KK-CJIiOpcg",
@@ -5986,7 +5986,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/V6GrbUYK1lI",
             "thumb": "https://i.ytimg.com/vi/V6GrbUYK1lI/hqdefault.jpg",
-            "views": 200,
+            "views": 216,
             "likes": 2
           }
         ],
@@ -6010,7 +6010,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/V6GrbUYK1lI",
               "thumb": "https://i.ytimg.com/vi/V6GrbUYK1lI/hqdefault.jpg",
-              "views": 200,
+              "views": 216,
               "likes": 2
             }
           ],
@@ -6938,7 +6938,7 @@
       "shorts_count": 2,
       "mega_count": 0,
       "total_releases": 4,
-      "channel_views": 524,
+      "channel_views": 528,
       "subscribers": 1,
       "hero_video": {
         "id": "iMMdAYDHk7s",
@@ -7053,7 +7053,7 @@
       "shorts_count": 10,
       "mega_count": 0,
       "total_releases": 20,
-      "channel_views": 2359,
+      "channel_views": 2372,
       "subscribers": 5,
       "hero_video": {
         "id": "Pt99jHjtteM",
@@ -7381,7 +7381,7 @@
       "cadence_en": "Mon–Fri 1 Rotating 4K MV/Day · Sat Cantonese 1-Hr · Sun Guofeng 1-Hr",
       "cadence_zh": "週一至五每日 1 支輪播 4K MV · 週六粵語 1 小時 · 週日國風 1 小時",
       "total_releases": 162,
-      "channel_views": 23970,
+      "channel_views": 24128,
       "subscribers": 29,
       "top_video": {
         "id": "O9X8GOmDtQg",
@@ -7834,7 +7834,7 @@
           "likes": 0
         }
       ],
-      "views": 52,
+      "views": 55,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -7868,19 +7868,19 @@
           "label": "Short B",
           "url": "https://youtube.com/shorts/I_o1a4cdDUA",
           "thumb": "https://i.ytimg.com/vi/I_o1a4cdDUA/hqdefault.jpg",
-          "views": 312,
-          "likes": 1
+          "views": 324,
+          "likes": 0
         },
         {
           "id": "kSiM3PotESE",
           "label": "Short C",
           "url": "https://youtube.com/shorts/kSiM3PotESE",
           "thumb": "https://i.ytimg.com/vi/kSiM3PotESE/hqdefault.jpg",
-          "views": 80,
+          "views": 83,
           "likes": 2
         }
       ],
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "channel_slug": "immortal_cinema",
       "channel_handle": "@ImmortalCinema4K",
@@ -7906,11 +7906,11 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/ovwltcb9LBo",
           "thumb": "https://i.ytimg.com/vi/ovwltcb9LBo/hqdefault.jpg",
-          "views": 96,
-          "likes": 2
+          "views": 136,
+          "likes": 3
         }
       ],
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "channel_slug": "cyber_orbit",
       "channel_handle": "@CyberAndOrbit",
@@ -7996,7 +7996,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/V6GrbUYK1lI",
           "thumb": "https://i.ytimg.com/vi/V6GrbUYK1lI/hqdefault.jpg",
-          "views": 200,
+          "views": 216,
           "likes": 2
         }
       ],
@@ -8026,7 +8026,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/Kt54UojLUDo",
           "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-          "views": 368,
+          "views": 380,
           "likes": 3
         }
       ],
@@ -8278,7 +8278,7 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/Gvn-p9T4Rzw",
           "thumb": "https://i.ytimg.com/vi/Gvn-p9T4Rzw/hqdefault.jpg",
-          "views": 48,
+          "views": 43,
           "likes": 1
         }
       ],
@@ -8423,7 +8423,7 @@
           "likes": 0
         }
       ],
-      "views": 128,
+      "views": 132,
       "likes": 1,
       "channel_slug": "clearyield_math",
       "channel_handle": "@ClearYieldMath",
@@ -8541,7 +8541,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/Kt54UojLUDo",
           "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-          "views": 368,
+          "views": 380,
           "likes": 3
         }
       ],
@@ -9201,7 +9201,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/eafkg5BGsDI",
           "thumb": "https://i.ytimg.com/vi/eafkg5BGsDI/hqdefault.jpg",
-          "views": 41,
+          "views": 42,
           "likes": 0
         }
       ],
@@ -9284,8 +9284,8 @@
       "label": "Short B",
       "url": "https://youtube.com/shorts/I_o1a4cdDUA",
       "thumb": "https://i.ytimg.com/vi/I_o1a4cdDUA/hqdefault.jpg",
-      "views": 312,
-      "likes": 1,
+      "views": 324,
+      "likes": 0,
       "parent_title": "九尾狐破长安鬼市！12书生失踪案｜《百鬼长街》60分钟仙侠电影",
       "date": "2026-12-28",
       "channel_handle": "@ImmortalCinema4K",
@@ -9300,7 +9300,7 @@
       "label": "Short C",
       "url": "https://youtube.com/shorts/kSiM3PotESE",
       "thumb": "https://i.ytimg.com/vi/kSiM3PotESE/hqdefault.jpg",
-      "views": 80,
+      "views": 83,
       "likes": 2,
       "parent_title": "九尾狐破长安鬼市！12书生失踪案｜《百鬼长街》60分钟仙侠电影",
       "date": "2026-12-28",
@@ -9316,8 +9316,8 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/ovwltcb9LBo",
       "thumb": "https://i.ytimg.com/vi/ovwltcb9LBo/hqdefault.jpg",
-      "views": 96,
-      "likes": 2,
+      "views": 136,
+      "likes": 3,
       "parent_title": "Starlink Just Hit 902 Tbps: Can SPCX Reach $300?",
       "date": "2026-12-28",
       "channel_handle": "@CyberAndOrbit",
@@ -9364,7 +9364,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/V6GrbUYK1lI",
       "thumb": "https://i.ytimg.com/vi/V6GrbUYK1lI/hqdefault.jpg",
-      "views": 200,
+      "views": 216,
       "likes": 2,
       "parent_title": "波音737高空撕飛5.5米屋頂：阿羅哈243號如何敞篷單發迫降？",
       "date": "2026-12-28",
@@ -9428,7 +9428,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/Kt54UojLUDo",
       "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-      "views": 368,
+      "views": 380,
       "likes": 3,
       "parent_title": "讀書工作一放就沉靜✨ 絕美國風戲腔1小時無損BGM｜《琵琶行》",
       "date": "2026-12-27",
@@ -9504,7 +9504,7 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/Gvn-p9T4Rzw",
       "thumb": "https://i.ytimg.com/vi/Gvn-p9T4Rzw/hqdefault.jpg",
-      "views": 48,
+      "views": 43,
       "likes": 1,
       "parent_title": "TSLA $394 vs SPCX $155: Why Big Feats Barely Moved",
       "date": "2026-12-26",
