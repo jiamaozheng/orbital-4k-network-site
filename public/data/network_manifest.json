@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T00:43:09Z",
+  "generated_at": "2026-12-29T01:28:03Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -19,10 +19,10 @@
   },
   "stats": {
     "active_channels": 17,
-    "long_videos": 338,
-    "shorts": 438,
+    "long_videos": 339,
+    "shorts": 439,
     "mega_movies_and_mixes": 24,
-    "total_public_releases": 776,
+    "total_public_releases": 778,
     "total_channel_views": 78232,
     "total_subscribers": 122,
     "interactive_tools": 17,
@@ -476,7 +476,7 @@
             "likes": 3
           }
         ],
-        "views": 4,
+        "views": 6,
         "likes": 0
       },
       "videos": [
@@ -516,7 +516,7 @@
               "likes": 3
             }
           ],
-          "views": 4,
+          "views": 6,
           "likes": 0
         },
         {
@@ -909,7 +909,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/zJGYkBncP9s",
               "thumb": "https://i.ytimg.com/vi/zJGYkBncP9s/hqdefault.jpg",
-              "views": 132,
+              "views": 133,
               "likes": 5
             }
           ],
@@ -1278,7 +1278,7 @@
             "label": "Short 1",
             "url": "https://youtube.com/shorts/ovwltcb9LBo",
             "thumb": "https://i.ytimg.com/vi/ovwltcb9LBo/hqdefault.jpg",
-            "views": 274,
+            "views": 296,
             "likes": 4
           }
         ],
@@ -1302,7 +1302,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/ovwltcb9LBo",
               "thumb": "https://i.ytimg.com/vi/ovwltcb9LBo/hqdefault.jpg",
-              "views": 274,
+              "views": 296,
               "likes": 4
             }
           ],
@@ -1329,7 +1329,7 @@
               "likes": 1
             }
           ],
-          "views": 44,
+          "views": 45,
           "likes": 0
         },
         {
@@ -3483,7 +3483,7 @@
             "likes": 0
           }
         ],
-        "views": 0,
+        "views": 6,
         "likes": 0
       },
       "videos": [
@@ -3507,7 +3507,7 @@
               "likes": 0
             }
           ],
-          "views": 0,
+          "views": 6,
           "likes": 0
         },
         {
@@ -4364,7 +4364,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/G1YXq6g6U2g",
               "thumb": "https://i.ytimg.com/vi/G1YXq6g6U2g/hqdefault.jpg",
-              "views": 7,
+              "views": 8,
               "likes": 0
             }
           ],
@@ -4870,11 +4870,11 @@
             "label": "Short",
             "url": "https://youtube.com/shorts/Kt54UojLUDo",
             "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-            "views": 395,
+            "views": 398,
             "likes": 3
           }
         ],
-        "views": 60,
+        "views": 62,
         "likes": 1
       },
       "videos": [
@@ -4894,11 +4894,11 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/Kt54UojLUDo",
               "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-              "views": 395,
+              "views": 398,
               "likes": 3
             }
           ],
-          "views": 60,
+          "views": 62,
           "likes": 1
         },
         {
@@ -4917,7 +4917,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/3rA55_s1HIo",
               "thumb": "https://i.ytimg.com/vi/3rA55_s1HIo/hqdefault.jpg",
-              "views": 395,
+              "views": 396,
               "likes": 3
             }
           ],
@@ -5335,7 +5335,7 @@
               "likes": 0
             }
           ],
-          "views": 21,
+          "views": 23,
           "likes": 0
         },
         {
@@ -6656,36 +6656,59 @@
         "Deep Space",
         "Astronomy"
       ],
-      "long_count": 9,
-      "shorts_count": 9,
+      "long_count": 10,
+      "shorts_count": 10,
       "mega_count": 1,
-      "total_releases": 18,
+      "total_releases": 20,
       "channel_views": 18,
       "subscribers": 0,
       "hero_video": {
-        "id": "letS3dOSt4k",
-        "title": "Beneath 4 Km of Ocean: The Abyssal Ocean Floor for Sleep",
+        "id": "3FI-mbTQp0M",
+        "title": "Uranus & Its Frozen Moons (40 Min) — Deep Space Sleep Story",
         "kind": "long",
-        "url": "https://youtu.be/letS3dOSt4k",
-        "thumb": "https://i.ytimg.com/vi/letS3dOSt4k/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/letS3dOSt4k/hqdefault.jpg",
-        "date": "2026-12-26",
-        "duration": "44:48",
+        "url": "https://youtu.be/3FI-mbTQp0M",
+        "thumb": "https://i.ytimg.com/vi/3FI-mbTQp0M/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/3FI-mbTQp0M/hqdefault.jpg",
+        "date": "2026-12-29",
+        "duration": "42:04",
         "badge": "4K Deep Dive",
         "shorts": [
           {
-            "id": "9TXWuUB3IsE",
+            "id": "C9AqArMdch8",
             "label": "4K Short",
-            "url": "https://youtube.com/shorts/9TXWuUB3IsE",
-            "thumb": "https://i.ytimg.com/vi/9TXWuUB3IsE/hqdefault.jpg",
+            "url": "https://youtube.com/shorts/C9AqArMdch8",
+            "thumb": "https://i.ytimg.com/vi/C9AqArMdch8/hqdefault.jpg",
             "views": 0,
             "likes": 0
           }
         ],
-        "views": 1,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "3FI-mbTQp0M",
+          "title": "Uranus & Its Frozen Moons (40 Min) — Deep Space Sleep Story",
+          "kind": "long",
+          "url": "https://youtu.be/3FI-mbTQp0M",
+          "thumb": "https://i.ytimg.com/vi/3FI-mbTQp0M/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/3FI-mbTQp0M/hqdefault.jpg",
+          "date": "2026-12-29",
+          "duration": "42:04",
+          "badge": "4K Deep Dive",
+          "shorts": [
+            {
+              "id": "C9AqArMdch8",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/C9AqArMdch8",
+              "thumb": "https://i.ytimg.com/vi/C9AqArMdch8/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "letS3dOSt4k",
           "title": "Beneath 4 Km of Ocean: The Abyssal Ocean Floor for Sleep",
@@ -7815,6 +7838,36 @@
   ],
   "featured_videos": [
     {
+      "id": "3FI-mbTQp0M",
+      "title": "Uranus & Its Frozen Moons (40 Min) — Deep Space Sleep Story",
+      "kind": "long",
+      "url": "https://youtu.be/3FI-mbTQp0M",
+      "thumb": "https://i.ytimg.com/vi/3FI-mbTQp0M/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/3FI-mbTQp0M/hqdefault.jpg",
+      "date": "2026-12-29",
+      "duration": "42:04",
+      "badge": "4K Deep Dive",
+      "shorts": [
+        {
+          "id": "C9AqArMdch8",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/C9AqArMdch8",
+          "thumb": "https://i.ytimg.com/vi/C9AqArMdch8/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "quiet_cosmos",
+      "channel_handle": "@QuietCosmos4K",
+      "channel_name": "Quiet Cosmos 4K",
+      "channel_url": "https://www.youtube.com/@QuietCosmos4K",
+      "channel_accent": "#6366f1",
+      "universe": "science",
+      "language": "EN"
+    },
+    {
       "id": "GO68BkMai8I",
       "title": "18km Under Europa: 42 Mins to Stop a Blowout | 4K Sci-Fi Movie",
       "kind": "long",
@@ -7880,7 +7933,7 @@
           "likes": 3
         }
       ],
-      "views": 4,
+      "views": 6,
       "likes": 0,
       "channel_slug": "immortal_cinema",
       "channel_handle": "@ImmortalCinema4K",
@@ -7906,7 +7959,7 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/ovwltcb9LBo",
           "thumb": "https://i.ytimg.com/vi/ovwltcb9LBo/hqdefault.jpg",
-          "views": 274,
+          "views": 296,
           "likes": 4
         }
       ],
@@ -7970,7 +8023,7 @@
           "likes": 0
         }
       ],
-      "views": 0,
+      "views": 6,
       "likes": 0,
       "channel_slug": "silicon_alpha_zh",
       "channel_handle": "@SiliconAlpha4K",
@@ -8026,11 +8079,11 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/Kt54UojLUDo",
           "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-          "views": 395,
+          "views": 398,
           "likes": 3
         }
       ],
-      "views": 60,
+      "views": 62,
       "likes": 1,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -8248,7 +8301,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/3rA55_s1HIo",
           "thumb": "https://i.ytimg.com/vi/3rA55_s1HIo/hqdefault.jpg",
-          "views": 395,
+          "views": 396,
           "likes": 3
         }
       ],
@@ -8282,7 +8335,7 @@
           "likes": 1
         }
       ],
-      "views": 44,
+      "views": 45,
       "likes": 0,
       "channel_slug": "cyber_orbit",
       "channel_handle": "@CyberAndOrbit",
@@ -8492,36 +8545,6 @@
       "channel_accent": "#22c55e",
       "universe": "science",
       "language": "EN"
-    },
-    {
-      "id": "mBeEFPP1tKA",
-      "title": "雨打維港霓虹淚光裡憶舊人｜90年代港風粵語《維港秋雨》蘇晚",
-      "kind": "long",
-      "url": "https://youtu.be/mBeEFPP1tKA",
-      "thumb": "https://i.ytimg.com/vi/mBeEFPP1tKA/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/mBeEFPP1tKA/hqdefault.jpg",
-      "date": "2026-12-25",
-      "duration": "4:17",
-      "badge": "蘇晚 Su Wan",
-      "shorts": [
-        {
-          "id": "ELNf5kvTNyc",
-          "label": "Chorus Short",
-          "url": "https://youtube.com/shorts/ELNf5kvTNyc",
-          "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-          "views": 989,
-          "likes": 5
-        }
-      ],
-      "views": 72,
-      "likes": 1,
-      "channel_slug": "star_isle_music",
-      "channel_handle": "@StarIsleMusic4K",
-      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
-      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
-      "channel_accent": "#f59e0b",
-      "universe": "music",
-      "language": "ZH"
     }
   ],
   "featured_megas": [
@@ -8541,11 +8564,11 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/Kt54UojLUDo",
           "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-          "views": 395,
+          "views": 398,
           "likes": 3
         }
       ],
-      "views": 60,
+      "views": 62,
       "likes": 1,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -8571,7 +8594,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/3rA55_s1HIo",
           "thumb": "https://i.ytimg.com/vi/3rA55_s1HIo/hqdefault.jpg",
-          "views": 395,
+          "views": 396,
           "likes": 3
         }
       ],
@@ -9248,6 +9271,22 @@
   ],
   "featured_shorts": [
     {
+      "id": "C9AqArMdch8",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/C9AqArMdch8",
+      "thumb": "https://i.ytimg.com/vi/C9AqArMdch8/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "Uranus & Its Frozen Moons (40 Min) — Deep Space Sleep Story",
+      "date": "2026-12-29",
+      "channel_handle": "@QuietCosmos4K",
+      "channel_name": "Quiet Cosmos 4K",
+      "channel_url": "https://www.youtube.com/@QuietCosmos4K",
+      "channel_accent": "#6366f1",
+      "universe": "science",
+      "language": "EN"
+    },
+    {
       "id": "ufOkPp1oifE",
       "label": "Short A",
       "url": "https://youtube.com/shorts/ufOkPp1oifE",
@@ -9316,7 +9355,7 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/ovwltcb9LBo",
       "thumb": "https://i.ytimg.com/vi/ovwltcb9LBo/hqdefault.jpg",
-      "views": 274,
+      "views": 296,
       "likes": 4,
       "parent_title": "Starlink Just Hit 902 Tbps: Can SPCX Reach $300?",
       "date": "2026-12-28",
@@ -9428,7 +9467,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/Kt54UojLUDo",
       "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-      "views": 395,
+      "views": 398,
       "likes": 3,
       "parent_title": "讀書工作一放就沉靜✨ 絕美國風戲腔1小時無損BGM｜《琵琶行》",
       "date": "2026-12-27",
@@ -9512,22 +9551,6 @@
       "channel_name": "Cyber & Orbit",
       "channel_url": "https://www.youtube.com/@CyberAndOrbit",
       "channel_accent": "#38bdf8",
-      "universe": "tech",
-      "language": "EN"
-    },
-    {
-      "id": "RjAcymSA89U",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/RjAcymSA89U",
-      "thumb": "https://i.ytimg.com/vi/RjAcymSA89U/hqdefault.jpg",
-      "views": 79,
-      "likes": 0,
-      "parent_title": "Tailscale + Caddy + Local AI: Private Agents on Your Phone?",
-      "date": "2026-12-26",
-      "channel_handle": "@LocalStackAI",
-      "channel_name": "LocalStack AI",
-      "channel_url": "https://www.youtube.com/@LocalStackAI",
-      "channel_accent": "#6366f1",
       "universe": "tech",
       "language": "EN"
     }
