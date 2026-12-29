@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T12:41:09Z",
+  "generated_at": "2026-12-29T13:11:10Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -19,10 +19,10 @@
   },
   "stats": {
     "active_channels": 17,
-    "long_videos": 339,
+    "long_videos": 340,
     "shorts": 440,
     "mega_movies_and_mixes": 24,
-    "total_public_releases": 779,
+    "total_public_releases": 780,
     "total_channel_views": 79656,
     "total_subscribers": 121,
     "interactive_tools": 17,
@@ -152,7 +152,7 @@
             "likes": 0
           }
         ],
-        "views": 149,
+        "views": 148,
         "likes": 0
       },
       "videos": [
@@ -184,7 +184,7 @@
               "likes": 0
             }
           ],
-          "views": 149,
+          "views": 148,
           "likes": 0
         },
         {
@@ -386,7 +386,7 @@
               "likes": 2
             }
           ],
-          "views": 460,
+          "views": 461,
           "likes": 5
         },
         {
@@ -480,7 +480,7 @@
             "label": "Short B",
             "url": "https://youtube.com/shorts/I_o1a4cdDUA",
             "thumb": "https://i.ytimg.com/vi/I_o1a4cdDUA/hqdefault.jpg",
-            "views": 484,
+            "views": 475,
             "likes": 0
           },
           {
@@ -488,11 +488,11 @@
             "label": "Short C",
             "url": "https://youtube.com/shorts/kSiM3PotESE",
             "thumb": "https://i.ytimg.com/vi/kSiM3PotESE/hqdefault.jpg",
-            "views": 190,
+            "views": 195,
             "likes": 3
           }
         ],
-        "views": 6,
+        "views": 7,
         "likes": 0
       },
       "videos": [
@@ -520,7 +520,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/I_o1a4cdDUA",
               "thumb": "https://i.ytimg.com/vi/I_o1a4cdDUA/hqdefault.jpg",
-              "views": 484,
+              "views": 475,
               "likes": 0
             },
             {
@@ -528,11 +528,11 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/kSiM3PotESE",
               "thumb": "https://i.ytimg.com/vi/kSiM3PotESE/hqdefault.jpg",
-              "views": 190,
+              "views": 195,
               "likes": 3
             }
           ],
-          "views": 6,
+          "views": 7,
           "likes": 0
         },
         {
@@ -3823,36 +3823,41 @@
         "暴利真相",
         "深度紀錄片"
       ],
-      "long_count": 16,
+      "long_count": 17,
       "shorts_count": 16,
       "mega_count": 0,
-      "total_releases": 32,
+      "total_releases": 33,
       "channel_views": 1849,
       "subscribers": 4,
       "hero_video": {
-        "id": "oPByjXpQIzU",
-        "title": "抓1億共享帳號反賺133億美元？Netflix靠內容攤提甩開迪士尼",
+        "id": "JQwg4h8kzmY",
+        "title": "塑膠積木毛利飆到67.8%？樂高單家營收竟超越美泰兒加孩之寶",
         "kind": "long",
-        "url": "https://youtu.be/oPByjXpQIzU",
-        "thumb": "https://i.ytimg.com/vi/oPByjXpQIzU/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/oPByjXpQIzU/hqdefault.jpg",
-        "date": "2026-12-27",
-        "duration": "11:58",
+        "url": "https://youtu.be/JQwg4h8kzmY",
+        "thumb": "https://i.ytimg.com/vi/JQwg4h8kzmY/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/JQwg4h8kzmY/hqdefault.jpg",
+        "date": "2026-12-29",
+        "duration": "12:20",
         "badge": "4K Deep Dive",
-        "shorts": [
-          {
-            "id": "WeasjxZ9PAA",
-            "label": "4K Short",
-            "url": "https://youtube.com/shorts/WeasjxZ9PAA",
-            "thumb": "https://i.ytimg.com/vi/WeasjxZ9PAA/hqdefault.jpg",
-            "views": 137,
-            "likes": 0
-          }
-        ],
-        "views": 97,
+        "shorts": [],
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "JQwg4h8kzmY",
+          "title": "塑膠積木毛利飆到67.8%？樂高單家營收竟超越美泰兒加孩之寶",
+          "kind": "long",
+          "url": "https://youtu.be/JQwg4h8kzmY",
+          "thumb": "https://i.ytimg.com/vi/JQwg4h8kzmY/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/JQwg4h8kzmY/hqdefault.jpg",
+          "date": "2026-12-29",
+          "duration": "12:20",
+          "badge": "4K Deep Dive",
+          "shorts": [],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "oPByjXpQIzU",
           "title": "抓1億共享帳號反賺133億美元？Netflix靠內容攤提甩開迪士尼",
@@ -3869,7 +3874,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/WeasjxZ9PAA",
               "thumb": "https://i.ytimg.com/vi/WeasjxZ9PAA/hqdefault.jpg",
-              "views": 137,
+              "views": 135,
               "likes": 0
             }
           ],
@@ -6002,7 +6007,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/V6GrbUYK1lI",
             "thumb": "https://i.ytimg.com/vi/V6GrbUYK1lI/hqdefault.jpg",
-            "views": 516,
+            "views": 507,
             "likes": 3
           }
         ],
@@ -6026,7 +6031,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/V6GrbUYK1lI",
               "thumb": "https://i.ytimg.com/vi/V6GrbUYK1lI/hqdefault.jpg",
-              "views": 516,
+              "views": 507,
               "likes": 3
             }
           ],
@@ -7621,7 +7626,7 @@
           "likes": 2
         }
       ],
-      "views": 460,
+      "views": 461,
       "likes": 5,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -7854,6 +7859,27 @@
   ],
   "featured_videos": [
     {
+      "id": "JQwg4h8kzmY",
+      "title": "塑膠積木毛利飆到67.8%？樂高單家營收竟超越美泰兒加孩之寶",
+      "kind": "long",
+      "url": "https://youtu.be/JQwg4h8kzmY",
+      "thumb": "https://i.ytimg.com/vi/JQwg4h8kzmY/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/JQwg4h8kzmY/hqdefault.jpg",
+      "date": "2026-12-29",
+      "duration": "12:20",
+      "badge": "4K Deep Dive",
+      "shorts": [],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "biz_autopsy_zh",
+      "channel_handle": "@BizAutopsy4K",
+      "channel_name": "商業解剖室 BizAutopsy 4K",
+      "channel_url": "https://www.youtube.com/@BizAutopsy4K",
+      "channel_accent": "#f97316",
+      "universe": "finance",
+      "language": "ZH"
+    },
+    {
       "id": "3FI-mbTQp0M",
       "title": "Uranus & Its Frozen Moons (40 Min) — Deep Space Sleep Story",
       "kind": "long",
@@ -7911,7 +7937,7 @@
           "likes": 0
         }
       ],
-      "views": 149,
+      "views": 148,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -7945,7 +7971,7 @@
           "label": "Short B",
           "url": "https://youtube.com/shorts/I_o1a4cdDUA",
           "thumb": "https://i.ytimg.com/vi/I_o1a4cdDUA/hqdefault.jpg",
-          "views": 484,
+          "views": 475,
           "likes": 0
         },
         {
@@ -7953,11 +7979,11 @@
           "label": "Short C",
           "url": "https://youtube.com/shorts/kSiM3PotESE",
           "thumb": "https://i.ytimg.com/vi/kSiM3PotESE/hqdefault.jpg",
-          "views": 190,
+          "views": 195,
           "likes": 3
         }
       ],
-      "views": 6,
+      "views": 7,
       "likes": 0,
       "channel_slug": "immortal_cinema",
       "channel_handle": "@ImmortalCinema4K",
@@ -8073,7 +8099,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/V6GrbUYK1lI",
           "thumb": "https://i.ytimg.com/vi/V6GrbUYK1lI/hqdefault.jpg",
-          "views": 516,
+          "views": 507,
           "likes": 3
         }
       ],
@@ -8163,7 +8189,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/WeasjxZ9PAA",
           "thumb": "https://i.ytimg.com/vi/WeasjxZ9PAA/hqdefault.jpg",
-          "views": 137,
+          "views": 135,
           "likes": 0
         }
       ],
@@ -8539,36 +8565,6 @@
       "channel_accent": "#f97316",
       "universe": "finance",
       "language": "ZH"
-    },
-    {
-      "id": "FqXM5UwQxyk",
-      "title": "The 14-Day Family Screen Reset: What Changes in Kids' Mood?",
-      "kind": "long",
-      "url": "https://youtu.be/FqXM5UwQxyk",
-      "thumb": "https://i.ytimg.com/vi/FqXM5UwQxyk/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/FqXM5UwQxyk/hqdefault.jpg",
-      "date": "2026-12-25",
-      "duration": "11:03",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "UwHBPOeA2jY",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/UwHBPOeA2jY",
-          "thumb": "https://i.ytimg.com/vi/UwHBPOeA2jY/hqdefault.jpg",
-          "views": 4,
-          "likes": 0
-        }
-      ],
-      "views": 2,
-      "likes": 0,
-      "channel_slug": "digital_childhood",
-      "channel_handle": "@HealthyDigitalKids4K",
-      "channel_name": "Healthy Digital Childhood",
-      "channel_url": "https://www.youtube.com/@HealthyDigitalKids4K",
-      "channel_accent": "#22c55e",
-      "universe": "science",
-      "language": "EN"
     }
   ],
   "featured_megas": [
@@ -9363,7 +9359,7 @@
       "label": "Short B",
       "url": "https://youtube.com/shorts/I_o1a4cdDUA",
       "thumb": "https://i.ytimg.com/vi/I_o1a4cdDUA/hqdefault.jpg",
-      "views": 484,
+      "views": 475,
       "likes": 0,
       "parent_title": "九尾狐破长安鬼市！12书生失踪案｜《百鬼长街》60分钟仙侠电影",
       "date": "2026-12-28",
@@ -9379,7 +9375,7 @@
       "label": "Short C",
       "url": "https://youtube.com/shorts/kSiM3PotESE",
       "thumb": "https://i.ytimg.com/vi/kSiM3PotESE/hqdefault.jpg",
-      "views": 190,
+      "views": 195,
       "likes": 3,
       "parent_title": "九尾狐破长安鬼市！12书生失踪案｜《百鬼长街》60分钟仙侠电影",
       "date": "2026-12-28",
@@ -9443,7 +9439,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/V6GrbUYK1lI",
       "thumb": "https://i.ytimg.com/vi/V6GrbUYK1lI/hqdefault.jpg",
-      "views": 516,
+      "views": 507,
       "likes": 3,
       "parent_title": "波音737高空撕飛5.5米屋頂：阿羅哈243號如何敞篷單發迫降？",
       "date": "2026-12-28",
@@ -9475,7 +9471,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/WeasjxZ9PAA",
       "thumb": "https://i.ytimg.com/vi/WeasjxZ9PAA/hqdefault.jpg",
-      "views": 137,
+      "views": 135,
       "likes": 0,
       "parent_title": "抓1億共享帳號反賺133億美元？Netflix靠內容攤提甩開迪士尼",
       "date": "2026-12-27",
