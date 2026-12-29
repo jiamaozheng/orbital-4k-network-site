@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T15:01:30Z",
+  "generated_at": "2026-12-29T15:16:01Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -19,11 +19,11 @@
   },
   "stats": {
     "active_channels": 17,
-    "long_videos": 340,
-    "shorts": 397,
+    "long_videos": 343,
+    "shorts": 444,
     "mega_movies_and_mixes": 24,
-    "total_public_releases": 737,
-    "total_channel_views": 79830,
+    "total_public_releases": 787,
+    "total_channel_views": 79992,
     "total_subscribers": 121,
     "interactive_tools": 17,
     "universes": 6,
@@ -480,7 +480,7 @@
             "label": "Short B",
             "url": "https://youtube.com/shorts/I_o1a4cdDUA",
             "thumb": "https://i.ytimg.com/vi/I_o1a4cdDUA/hqdefault.jpg",
-            "views": 487,
+            "views": 484,
             "likes": 0
           },
           {
@@ -492,7 +492,7 @@
             "likes": 3
           }
         ],
-        "views": 6,
+        "views": 7,
         "likes": 0
       },
       "videos": [
@@ -520,7 +520,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/I_o1a4cdDUA",
               "thumb": "https://i.ytimg.com/vi/I_o1a4cdDUA/hqdefault.jpg",
-              "views": 487,
+              "views": 484,
               "likes": 0
             },
             {
@@ -532,7 +532,7 @@
               "likes": 3
             }
           ],
-          "views": 6,
+          "views": 7,
           "likes": 0
         },
         {
@@ -1272,10 +1272,10 @@
         "Starship",
         "Deep Dive"
       ],
-      "long_count": 62,
-      "shorts_count": 76,
+      "long_count": 65,
+      "shorts_count": 123,
       "mega_count": 0,
-      "total_releases": 138,
+      "total_releases": 188,
       "channel_views": 27769,
       "subscribers": 45,
       "hero_video": {
@@ -3845,7 +3845,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/633AcURxGn0",
             "thumb": "https://i.ytimg.com/vi/633AcURxGn0/hqdefault.jpg",
-            "views": 20,
+            "views": 24,
             "likes": 0
           }
         ],
@@ -3869,7 +3869,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/633AcURxGn0",
               "thumb": "https://i.ytimg.com/vi/633AcURxGn0/hqdefault.jpg",
-              "views": 20,
+              "views": 24,
               "likes": 0
             }
           ],
@@ -3892,7 +3892,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/WeasjxZ9PAA",
               "thumb": "https://i.ytimg.com/vi/WeasjxZ9PAA/hqdefault.jpg",
-              "views": 141,
+              "views": 137,
               "likes": 0
             }
           ],
@@ -4955,7 +4955,7 @@
             "label": "Short",
             "url": "https://youtube.com/shorts/Kt54UojLUDo",
             "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-            "views": 411,
+            "views": 414,
             "likes": 3
           }
         ],
@@ -4979,7 +4979,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/Kt54UojLUDo",
               "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-              "views": 411,
+              "views": 414,
               "likes": 3
             }
           ],
@@ -6076,7 +6076,7 @@
       "shorts_count": 16,
       "mega_count": 0,
       "total_releases": 32,
-      "channel_views": 4395,
+      "channel_views": 4557,
       "subscribers": 5,
       "hero_video": {
         "id": "KK-CJIiOpcg",
@@ -7478,31 +7478,22 @@
       "pitch_zh": "每週一／三機構級 Tesla、SpaceX 與星鏈工程深度簡報，週六 16–22 分鐘量化研報，搭配每月 30+ 分鐘 4K 完整紀錄片。",
       "cadence_en": "Mon / Wed 08:02 CT Deep News + Sat 08:15 CT 16–22m $TSLA / $SPCX + Monthly 30m Doc",
       "cadence_zh": "每週一 / 三 08:02 CT 深度簡報 + 週六 08:15 CT 16–22分研報 + 月度30分紀錄片",
-      "total_releases": 138,
+      "total_releases": 188,
       "channel_views": 27769,
       "subscribers": 45,
       "top_video": {
-        "id": "Brm-zfjSBBw",
-        "title": "Tesla + SpaceX $10.7T Merger Math (2027–2030)",
+        "id": "Ru3UsVn-SJk",
+        "title": "We Drove a Cybertruck 13,430 Miles Across 22 States (6 Hours)",
         "kind": "long",
-        "url": "https://youtu.be/Brm-zfjSBBw",
-        "thumb": "https://i.ytimg.com/vi/Brm-zfjSBBw/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/Brm-zfjSBBw/hqdefault.jpg",
-        "date": "2026-11-10",
-        "duration": "15:30",
-        "badge": "4K Deep Briefing",
-        "shorts": [
-          {
-            "id": "fL-staWRtcs",
-            "label": "Short 1",
-            "url": "https://youtube.com/shorts/fL-staWRtcs",
-            "thumb": "https://i.ytimg.com/vi/fL-staWRtcs/hqdefault.jpg",
-            "views": 105,
-            "likes": 3
-          }
-        ],
-        "views": 949,
-        "likes": 8
+        "url": "https://youtu.be/Ru3UsVn-SJk",
+        "thumb": "https://i.ytimg.com/vi/Ru3UsVn-SJk/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/Ru3UsVn-SJk/hqdefault.jpg",
+        "date": "2026-11-03",
+        "duration": "5:57:27",
+        "badge": "4K Release",
+        "shorts": [],
+        "views": 1056,
+        "likes": 3
       }
     },
     {
@@ -7621,7 +7612,7 @@
       "cadence_en": "Mon / Wed / Sat · 07:05 CT (21:05 CST / 20:05 CDT HKT)",
       "cadence_zh": "每週一 / 三 / 六 · 21:05/20:05 HKT (07:05 CT)",
       "total_releases": 32,
-      "channel_views": 4395,
+      "channel_views": 4557,
       "subscribers": 5,
       "top_video": {
         "id": "kRCr7IkVqcc",
@@ -7650,6 +7641,28 @@
   ],
   "popular_videos": [
     {
+      "id": "Ru3UsVn-SJk",
+      "title": "We Drove a Cybertruck 13,430 Miles Across 22 States (6 Hours)",
+      "kind": "long",
+      "url": "https://youtu.be/Ru3UsVn-SJk",
+      "thumb": "https://i.ytimg.com/vi/Ru3UsVn-SJk/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/Ru3UsVn-SJk/hqdefault.jpg",
+      "date": "2026-11-03",
+      "duration": "5:57:27",
+      "badge": "4K Release",
+      "shorts": [],
+      "views": 1056,
+      "likes": 3,
+      "channel_slug": "cyber_orbit",
+      "channel_handle": "@CyberAndOrbit",
+      "channel_name": "Cyber & Orbit",
+      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
+      "channel_accent": "#38bdf8",
+      "universe": "tech",
+      "language": "EN",
+      "rank": 1
+    },
+    {
       "id": "Brm-zfjSBBw",
       "title": "Tesla + SpaceX $10.7T Merger Math (2027–2030)",
       "kind": "long",
@@ -7671,37 +7684,6 @@
       ],
       "views": 949,
       "likes": 8,
-      "channel_slug": "cyber_orbit",
-      "channel_handle": "@CyberAndOrbit",
-      "channel_name": "Cyber & Orbit",
-      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
-      "channel_accent": "#38bdf8",
-      "universe": "tech",
-      "language": "EN",
-      "rank": 1
-    },
-    {
-      "id": "2CJ7Wwid2bo",
-      "title": "Why HSBC Just Priced a $507 SpaceX Buyout of Tesla",
-      "kind": "long",
-      "url": "https://youtu.be/2CJ7Wwid2bo",
-      "thumb": "https://i.ytimg.com/vi/2CJ7Wwid2bo/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/2CJ7Wwid2bo/hqdefault.jpg",
-      "date": "2026-11-20",
-      "duration": "9:37",
-      "badge": "4K Deep Briefing",
-      "shorts": [
-        {
-          "id": "EJSkRivK9CE",
-          "label": "Short 1",
-          "url": "https://youtube.com/shorts/EJSkRivK9CE",
-          "thumb": "https://i.ytimg.com/vi/EJSkRivK9CE/hqdefault.jpg",
-          "views": 42,
-          "likes": 3
-        }
-      ],
-      "views": 859,
-      "likes": 5,
       "channel_slug": "cyber_orbit",
       "channel_handle": "@CyberAndOrbit",
       "channel_name": "Cyber & Orbit",
@@ -7979,7 +7961,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/633AcURxGn0",
           "thumb": "https://i.ytimg.com/vi/633AcURxGn0/hqdefault.jpg",
-          "views": 20,
+          "views": 24,
           "likes": 0
         }
       ],
@@ -8175,7 +8157,7 @@
           "label": "Short B",
           "url": "https://youtube.com/shorts/I_o1a4cdDUA",
           "thumb": "https://i.ytimg.com/vi/I_o1a4cdDUA/hqdefault.jpg",
-          "views": 487,
+          "views": 484,
           "likes": 0
         },
         {
@@ -8187,7 +8169,7 @@
           "likes": 3
         }
       ],
-      "views": 6,
+      "views": 7,
       "likes": 0,
       "channel_slug": "immortal_cinema",
       "channel_handle": "@ImmortalCinema4K",
@@ -8333,7 +8315,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/Kt54UojLUDo",
           "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-          "views": 411,
+          "views": 414,
           "likes": 3
         }
       ],
@@ -8393,7 +8375,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/WeasjxZ9PAA",
           "thumb": "https://i.ytimg.com/vi/WeasjxZ9PAA/hqdefault.jpg",
-          "views": 141,
+          "views": 137,
           "likes": 0
         }
       ],
@@ -8707,7 +8689,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/Kt54UojLUDo",
           "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-          "views": 411,
+          "views": 414,
           "likes": 3
         }
       ],
@@ -9418,7 +9400,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/633AcURxGn0",
       "thumb": "https://i.ytimg.com/vi/633AcURxGn0/hqdefault.jpg",
-      "views": 20,
+      "views": 24,
       "likes": 0,
       "parent_title": "塑膠積木毛利飆到67.8%？樂高單家營收竟超越美泰兒加孩之寶",
       "date": "2026-12-29",
@@ -9546,7 +9528,7 @@
       "label": "Short B",
       "url": "https://youtube.com/shorts/I_o1a4cdDUA",
       "thumb": "https://i.ytimg.com/vi/I_o1a4cdDUA/hqdefault.jpg",
-      "views": 487,
+      "views": 484,
       "likes": 0,
       "parent_title": "九尾狐破长安鬼市！12书生失踪案｜《百鬼长街》60分钟仙侠电影",
       "date": "2026-12-28",
@@ -9658,7 +9640,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/WeasjxZ9PAA",
       "thumb": "https://i.ytimg.com/vi/WeasjxZ9PAA/hqdefault.jpg",
-      "views": 141,
+      "views": 137,
       "likes": 0,
       "parent_title": "抓1億共享帳號反賺133億美元？Netflix靠內容攤提甩開迪士尼",
       "date": "2026-12-27",
@@ -9690,7 +9672,7 @@
       "label": "Short",
       "url": "https://youtube.com/shorts/Kt54UojLUDo",
       "thumb": "https://i.ytimg.com/vi/Kt54UojLUDo/hqdefault.jpg",
-      "views": 411,
+      "views": 414,
       "likes": 3,
       "parent_title": "讀書工作一放就沉靜✨ 絕美國風戲腔1小時無損BGM｜《琵琶行》",
       "date": "2026-12-27",
