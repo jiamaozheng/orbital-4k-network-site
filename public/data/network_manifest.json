@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T17:16:03Z",
+  "generated_at": "2026-12-29T17:46:04Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -32,7 +32,7 @@
       "中文",
       "粵語"
     ],
-    "guardrail_tests_count": 114
+    "guardrail_tests_count": 115
   },
   "universes": [
     {
@@ -808,7 +808,7 @@
               "label": "Mega Short",
               "url": "https://youtube.com/shorts/UEb6JCW-O40",
               "thumb": "https://i.ytimg.com/vi/UEb6JCW-O40/hqdefault.jpg",
-              "views": 45,
+              "views": 46,
               "likes": 1
             }
           ],
@@ -1414,7 +1414,7 @@
               "likes": 0
             }
           ],
-          "views": 800,
+          "views": 802,
           "likes": 2
         },
         {
@@ -3250,7 +3250,7 @@
               "likes": 0
             }
           ],
-          "views": 52,
+          "views": 53,
           "likes": 0
         },
         {
@@ -3338,7 +3338,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/Smtqs_qCeMs",
               "thumb": "https://i.ytimg.com/vi/Smtqs_qCeMs/hqdefault.jpg",
-              "views": 120,
+              "views": 119,
               "likes": 1
             }
           ],
@@ -3845,7 +3845,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/633AcURxGn0",
             "thumb": "https://i.ytimg.com/vi/633AcURxGn0/hqdefault.jpg",
-            "views": 24,
+            "views": 43,
             "likes": 0
           }
         ],
@@ -3869,7 +3869,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/633AcURxGn0",
               "thumb": "https://i.ytimg.com/vi/633AcURxGn0/hqdefault.jpg",
-              "views": 24,
+              "views": 43,
               "likes": 0
             }
           ],
@@ -3892,7 +3892,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/WeasjxZ9PAA",
               "thumb": "https://i.ytimg.com/vi/WeasjxZ9PAA/hqdefault.jpg",
-              "views": 141,
+              "views": 142,
               "likes": 0
             }
           ],
@@ -4767,7 +4767,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/WPvGQsmn3Lk",
             "thumb": "https://i.ytimg.com/vi/WPvGQsmn3Lk/hqdefault.jpg",
-            "views": 7,
+            "views": 12,
             "likes": 0
           }
         ],
@@ -4791,7 +4791,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/WPvGQsmn3Lk",
               "thumb": "https://i.ytimg.com/vi/WPvGQsmn3Lk/hqdefault.jpg",
-              "views": 7,
+              "views": 12,
               "likes": 0
             }
           ],
@@ -6025,7 +6025,7 @@
               "likes": 17
             }
           ],
-          "views": 333,
+          "views": 334,
           "likes": 3
         }
       ],
@@ -6094,7 +6094,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/V6GrbUYK1lI",
             "thumb": "https://i.ytimg.com/vi/V6GrbUYK1lI/hqdefault.jpg",
-            "views": 531,
+            "views": 546,
             "likes": 3
           }
         ],
@@ -6118,7 +6118,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/V6GrbUYK1lI",
               "thumb": "https://i.ytimg.com/vi/V6GrbUYK1lI/hqdefault.jpg",
-              "views": 531,
+              "views": 546,
               "likes": 3
             }
           ],
@@ -6141,11 +6141,11 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/WzTuY4qexVY",
               "thumb": "https://i.ytimg.com/vi/WzTuY4qexVY/hqdefault.jpg",
-              "views": 728,
+              "views": 729,
               "likes": 2
             }
           ],
-          "views": 138,
+          "views": 141,
           "likes": 0
         },
         {
@@ -6628,7 +6628,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/VtZ5bMItFMI",
               "thumb": "https://i.ytimg.com/vi/VtZ5bMItFMI/hqdefault.jpg",
-              "views": 2,
+              "views": 1,
               "likes": 0
             }
           ],
@@ -7338,7 +7338,7 @@
           "duration": "12:49",
           "badge": "4K Release",
           "shorts": [],
-          "views": 52,
+          "views": 53,
           "likes": 0
         }
       ],
@@ -7408,7 +7408,7 @@
           "label": "冬日杭州$50酒店早餐＋电梯送餐机器人！独享水墨华家池 #shorts",
           "title": "冬日杭州$50酒店早餐＋电梯送餐机器人！独享水墨华家池 #shorts",
           "date": "2026-12-25",
-          "views": 17,
+          "views": 18,
           "likes": 0,
           "url": "https://youtube.com/shorts/xHiQX2KOnLM",
           "thumb": "https://i.ytimg.com/vi/xHiQX2KOnLM/hqdefault.jpg"
@@ -7744,7 +7744,7 @@
           "likes": 17
         }
       ],
-      "views": 333,
+      "views": 334,
       "likes": 3,
       "channel_slug": "mystery_files",
       "channel_handle": "@SingularityFiles4K",
@@ -7961,7 +7961,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/633AcURxGn0",
           "thumb": "https://i.ytimg.com/vi/633AcURxGn0/hqdefault.jpg",
-          "views": 24,
+          "views": 43,
           "likes": 0
         }
       ],
@@ -8021,7 +8021,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/WPvGQsmn3Lk",
           "thumb": "https://i.ytimg.com/vi/WPvGQsmn3Lk/hqdefault.jpg",
-          "views": 7,
+          "views": 12,
           "likes": 0
         }
       ],
@@ -8285,7 +8285,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/V6GrbUYK1lI",
           "thumb": "https://i.ytimg.com/vi/V6GrbUYK1lI/hqdefault.jpg",
-          "views": 531,
+          "views": 546,
           "likes": 3
         }
       ],
@@ -8375,7 +8375,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/WeasjxZ9PAA",
           "thumb": "https://i.ytimg.com/vi/WeasjxZ9PAA/hqdefault.jpg",
-          "views": 141,
+          "views": 142,
           "likes": 0
         }
       ],
@@ -8627,11 +8627,11 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/WzTuY4qexVY",
           "thumb": "https://i.ytimg.com/vi/WzTuY4qexVY/hqdefault.jpg",
-          "views": 728,
+          "views": 729,
           "likes": 2
         }
       ],
-      "views": 138,
+      "views": 141,
       "likes": 0,
       "channel_slug": "blackbox_files",
       "channel_handle": "@BlackBoxFiles4K",
@@ -9229,7 +9229,7 @@
           "label": "Mega Short",
           "url": "https://youtube.com/shorts/UEb6JCW-O40",
           "thumb": "https://i.ytimg.com/vi/UEb6JCW-O40/hqdefault.jpg",
-          "views": 45,
+          "views": 46,
           "likes": 1
         }
       ],
@@ -9400,7 +9400,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/633AcURxGn0",
       "thumb": "https://i.ytimg.com/vi/633AcURxGn0/hqdefault.jpg",
-      "views": 24,
+      "views": 43,
       "likes": 0,
       "parent_title": "塑膠積木毛利飆到67.8%？樂高單家營收竟超越美泰兒加孩之寶",
       "date": "2026-12-29",
@@ -9432,7 +9432,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/WPvGQsmn3Lk",
       "thumb": "https://i.ytimg.com/vi/WPvGQsmn3Lk/hqdefault.jpg",
-      "views": 7,
+      "views": 12,
       "likes": 0,
       "parent_title": "When Should Kids Get a First Smartphone? NIH ABCD Brain Data",
       "date": "2026-12-29",
@@ -9608,7 +9608,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/V6GrbUYK1lI",
       "thumb": "https://i.ytimg.com/vi/V6GrbUYK1lI/hqdefault.jpg",
-      "views": 531,
+      "views": 546,
       "likes": 3,
       "parent_title": "波音737高空撕飛5.5米屋頂：阿羅哈243號如何敞篷單發迫降？",
       "date": "2026-12-28",
@@ -9640,7 +9640,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/WeasjxZ9PAA",
       "thumb": "https://i.ytimg.com/vi/WeasjxZ9PAA/hqdefault.jpg",
-      "views": 141,
+      "views": 142,
       "likes": 0,
       "parent_title": "抓1億共享帳號反賺133億美元？Netflix靠內容攤提甩開迪士尼",
       "date": "2026-12-27",
