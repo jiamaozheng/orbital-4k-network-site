@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:29:30Z",
+  "generated_at": "2026-12-29T13:37:53Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -19,10 +19,10 @@
   },
   "stats": {
     "active_channels": 17,
-    "long_videos": 340,
+    "long_videos": 341,
     "shorts": 441,
     "mega_movies_and_mixes": 24,
-    "total_public_releases": 781,
+    "total_public_releases": 782,
     "total_channel_views": 79656,
     "total_subscribers": 121,
     "interactive_tools": 17,
@@ -1088,7 +1088,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/hxJg4gKS1cI",
               "thumb": "https://i.ytimg.com/vi/hxJg4gKS1cI/hqdefault.jpg",
-              "views": 190,
+              "views": 191,
               "likes": 4
             },
             {
@@ -3896,7 +3896,7 @@
               "likes": 0
             }
           ],
-          "views": 99,
+          "views": 97,
           "likes": 0
         },
         {
@@ -5584,36 +5584,41 @@
         "遠古黑科技",
         "科學說書"
       ],
-      "long_count": 15,
+      "long_count": 16,
       "shorts_count": 15,
       "mega_count": 0,
-      "total_releases": 30,
+      "total_releases": 31,
       "channel_views": 4312,
       "subscribers": 5,
       "hero_video": {
-        "id": "Jc20KP6lniw",
-        "title": "圖坦卡門3300年隕鐵匕首為何不鏽？X光實測10.8%鎳源自太空",
+        "id": "gz9uidyfPXk",
+        "title": "龐貝維蘇威火山最後一夜？17分鐘碎屑流如何定格整座古城",
         "kind": "long",
-        "url": "https://youtu.be/Jc20KP6lniw",
-        "thumb": "https://i.ytimg.com/vi/Jc20KP6lniw/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/Jc20KP6lniw/hqdefault.jpg",
-        "date": "2026-12-25",
-        "duration": "11:23",
+        "url": "https://youtu.be/gz9uidyfPXk",
+        "thumb": "https://i.ytimg.com/vi/gz9uidyfPXk/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/gz9uidyfPXk/hqdefault.jpg",
+        "date": "2026-12-29",
+        "duration": "10:24",
         "badge": "4K Deep Dive",
-        "shorts": [
-          {
-            "id": "jnhsLTDMe60",
-            "label": "4K Short",
-            "url": "https://youtube.com/shorts/jnhsLTDMe60",
-            "thumb": "https://i.ytimg.com/vi/jnhsLTDMe60/hqdefault.jpg",
-            "views": 1,
-            "likes": 0
-          }
-        ],
+        "shorts": [],
         "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "gz9uidyfPXk",
+          "title": "龐貝維蘇威火山最後一夜？17分鐘碎屑流如何定格整座古城",
+          "kind": "long",
+          "url": "https://youtu.be/gz9uidyfPXk",
+          "thumb": "https://i.ytimg.com/vi/gz9uidyfPXk/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/gz9uidyfPXk/hqdefault.jpg",
+          "date": "2026-12-29",
+          "duration": "10:24",
+          "badge": "4K Deep Dive",
+          "shorts": [],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "Jc20KP6lniw",
           "title": "圖坦卡門3300年隕鐵匕首為何不鏽？X光實測10.8%鎳源自太空",
@@ -6076,7 +6081,7 @@
               "likes": 2
             }
           ],
-          "views": 130,
+          "views": 129,
           "likes": 0
         },
         {
@@ -7907,6 +7912,27 @@
       "language": "ZH"
     },
     {
+      "id": "gz9uidyfPXk",
+      "title": "龐貝維蘇威火山最後一夜？17分鐘碎屑流如何定格整座古城",
+      "kind": "long",
+      "url": "https://youtu.be/gz9uidyfPXk",
+      "thumb": "https://i.ytimg.com/vi/gz9uidyfPXk/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/gz9uidyfPXk/hqdefault.jpg",
+      "date": "2026-12-29",
+      "duration": "10:24",
+      "badge": "4K Deep Dive",
+      "shorts": [],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "mystery_files",
+      "channel_handle": "@SingularityFiles4K",
+      "channel_name": "奇點檔案 4K",
+      "channel_url": "https://www.youtube.com/@SingularityFiles4K",
+      "channel_accent": "#06b6d4",
+      "universe": "science",
+      "language": "ZH"
+    },
+    {
       "id": "3FI-mbTQp0M",
       "title": "Uranus & Its Frozen Moons (40 Min) — Deep Space Sleep Story",
       "kind": "long",
@@ -8220,7 +8246,7 @@
           "likes": 0
         }
       ],
-      "views": 99,
+      "views": 97,
       "likes": 0,
       "channel_slug": "biz_autopsy_zh",
       "channel_handle": "@BizAutopsy4K",
@@ -8472,7 +8498,7 @@
           "likes": 2
         }
       ],
-      "views": 130,
+      "views": 129,
       "likes": 0,
       "channel_slug": "blackbox_files",
       "channel_handle": "@BlackBoxFiles4K",
@@ -8562,36 +8588,6 @@
       "channel_accent": "#10b981",
       "universe": "finance",
       "language": "EN"
-    },
-    {
-      "id": "iWRgOELJ8Nc",
-      "title": "版稅被抽70%反賺22億歐元？Spotify連漲三輪竟衝破3億訂戶",
-      "kind": "long",
-      "url": "https://youtu.be/iWRgOELJ8Nc",
-      "thumb": "https://i.ytimg.com/vi/iWRgOELJ8Nc/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/iWRgOELJ8Nc/hqdefault.jpg",
-      "date": "2026-12-25",
-      "duration": "11:06",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "u4MzkBask4s",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/u4MzkBask4s",
-          "thumb": "https://i.ytimg.com/vi/u4MzkBask4s/hqdefault.jpg",
-          "views": 42,
-          "likes": 0
-        }
-      ],
-      "views": 3,
-      "likes": 0,
-      "channel_slug": "biz_autopsy_zh",
-      "channel_handle": "@BizAutopsy4K",
-      "channel_name": "商業解剖室 BizAutopsy 4K",
-      "channel_url": "https://www.youtube.com/@BizAutopsy4K",
-      "channel_accent": "#f97316",
-      "universe": "finance",
-      "language": "ZH"
     }
   ],
   "featured_megas": [
