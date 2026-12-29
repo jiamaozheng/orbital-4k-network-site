@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T11:41:08Z",
+  "generated_at": "2026-12-29T12:11:08Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -24,7 +24,7 @@
     "mega_movies_and_mixes": 24,
     "total_public_releases": 779,
     "total_channel_views": 79656,
-    "total_subscribers": 122,
+    "total_subscribers": 121,
     "interactive_tools": 17,
     "universes": 6,
     "languages": [
@@ -152,7 +152,7 @@
             "likes": 0
           }
         ],
-        "views": 148,
+        "views": 149,
         "likes": 0
       },
       "videos": [
@@ -184,7 +184,7 @@
               "likes": 0
             }
           ],
-          "views": 148,
+          "views": 149,
           "likes": 0
         },
         {
@@ -386,7 +386,7 @@
               "likes": 2
             }
           ],
-          "views": 461,
+          "views": 460,
           "likes": 5
         },
         {
@@ -455,7 +455,7 @@
       "mega_count": 3,
       "total_releases": 74,
       "channel_views": 7886,
-      "subscribers": 12,
+      "subscribers": 11,
       "hero_video": {
         "id": "HXsgl9_mZOw",
         "title": "九尾狐破长安鬼市！12书生失踪案｜《百鬼长街》60分钟仙侠电影",
@@ -488,7 +488,7 @@
             "label": "Short C",
             "url": "https://youtube.com/shorts/kSiM3PotESE",
             "thumb": "https://i.ytimg.com/vi/kSiM3PotESE/hqdefault.jpg",
-            "views": 195,
+            "views": 190,
             "likes": 3
           }
         ],
@@ -528,7 +528,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/kSiM3PotESE",
               "thumb": "https://i.ytimg.com/vi/kSiM3PotESE/hqdefault.jpg",
-              "views": 195,
+              "views": 190,
               "likes": 3
             }
           ],
@@ -2903,7 +2903,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/NyWChUg23ds",
               "thumb": "https://i.ytimg.com/vi/NyWChUg23ds/hqdefault.jpg",
-              "views": 83,
+              "views": 81,
               "likes": 1
             }
           ],
@@ -3845,7 +3845,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/WeasjxZ9PAA",
             "thumb": "https://i.ytimg.com/vi/WeasjxZ9PAA/hqdefault.jpg",
-            "views": 136,
+            "views": 135,
             "likes": 0
           }
         ],
@@ -3869,7 +3869,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/WeasjxZ9PAA",
               "thumb": "https://i.ytimg.com/vi/WeasjxZ9PAA/hqdefault.jpg",
-              "views": 136,
+              "views": 135,
               "likes": 0
             }
           ],
@@ -4937,7 +4937,7 @@
               "likes": 3
             }
           ],
-          "views": 240,
+          "views": 239,
           "likes": 0
         },
         {
@@ -6002,7 +6002,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/V6GrbUYK1lI",
             "thumb": "https://i.ytimg.com/vi/V6GrbUYK1lI/hqdefault.jpg",
-            "views": 483,
+            "views": 507,
             "likes": 3
           }
         ],
@@ -6026,7 +6026,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/V6GrbUYK1lI",
               "thumb": "https://i.ytimg.com/vi/V6GrbUYK1lI/hqdefault.jpg",
-              "views": 483,
+              "views": 507,
               "likes": 3
             }
           ],
@@ -7246,7 +7246,7 @@
           "duration": "12:49",
           "badge": "4K Release",
           "shorts": [],
-          "views": 51,
+          "views": 46,
           "likes": 0
         }
       ],
@@ -7463,7 +7463,7 @@
       "cadence_zh": "每週雙更 · 週一/二早 & 週四/五 10:00 CT · 2 部 30+ 分鐘 4K 獨立修仙大電影",
       "total_releases": 74,
       "channel_views": 7886,
-      "subscribers": 12,
+      "subscribers": 11,
       "top_video": {
         "id": "O-YQvmVYpFs",
         "title": "替未婚妻取回至尊剑骨却遭当众退婚贬入剑渊！｜凡尘断剑录【第1集】",
@@ -7621,7 +7621,7 @@
           "likes": 2
         }
       ],
-      "views": 461,
+      "views": 460,
       "likes": 5,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -7911,7 +7911,7 @@
           "likes": 0
         }
       ],
-      "views": 148,
+      "views": 149,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -7953,7 +7953,7 @@
           "label": "Short C",
           "url": "https://youtube.com/shorts/kSiM3PotESE",
           "thumb": "https://i.ytimg.com/vi/kSiM3PotESE/hqdefault.jpg",
-          "views": 195,
+          "views": 190,
           "likes": 3
         }
       ],
@@ -8073,7 +8073,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/V6GrbUYK1lI",
           "thumb": "https://i.ytimg.com/vi/V6GrbUYK1lI/hqdefault.jpg",
-          "views": 483,
+          "views": 507,
           "likes": 3
         }
       ],
@@ -8163,7 +8163,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/WeasjxZ9PAA",
           "thumb": "https://i.ytimg.com/vi/WeasjxZ9PAA/hqdefault.jpg",
-          "views": 136,
+          "views": 135,
           "likes": 0
         }
       ],
@@ -8329,7 +8329,7 @@
           "likes": 3
         }
       ],
-      "views": 240,
+      "views": 239,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -8622,7 +8622,7 @@
           "likes": 3
         }
       ],
-      "views": 240,
+      "views": 239,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -9379,7 +9379,7 @@
       "label": "Short C",
       "url": "https://youtube.com/shorts/kSiM3PotESE",
       "thumb": "https://i.ytimg.com/vi/kSiM3PotESE/hqdefault.jpg",
-      "views": 195,
+      "views": 190,
       "likes": 3,
       "parent_title": "九尾狐破长安鬼市！12书生失踪案｜《百鬼长街》60分钟仙侠电影",
       "date": "2026-12-28",
@@ -9443,7 +9443,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/V6GrbUYK1lI",
       "thumb": "https://i.ytimg.com/vi/V6GrbUYK1lI/hqdefault.jpg",
-      "views": 483,
+      "views": 507,
       "likes": 3,
       "parent_title": "波音737高空撕飛5.5米屋頂：阿羅哈243號如何敞篷單發迫降？",
       "date": "2026-12-28",
@@ -9475,7 +9475,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/WeasjxZ9PAA",
       "thumb": "https://i.ytimg.com/vi/WeasjxZ9PAA/hqdefault.jpg",
-      "views": 136,
+      "views": 135,
       "likes": 0,
       "parent_title": "抓1億共享帳號反賺133億美元？Netflix靠內容攤提甩開迪士尼",
       "date": "2026-12-27",
