@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:57:50Z",
+  "generated_at": "2026-12-30T14:05:10Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -19,10 +19,10 @@
   },
   "stats": {
     "active_channels": 17,
-    "long_videos": 347,
+    "long_videos": 348,
     "shorts": 449,
     "mega_movies_and_mixes": 24,
-    "total_public_releases": 796,
+    "total_public_releases": 797,
     "total_channel_views": 80790,
     "total_subscribers": 122,
     "interactive_tools": 17,
@@ -160,7 +160,7 @@
             "likes": 0
           }
         ],
-        "views": 174,
+        "views": 170,
         "likes": 0
       },
       "videos": [
@@ -200,7 +200,7 @@
               "likes": 0
             }
           ],
-          "views": 174,
+          "views": 170,
           "likes": 0
         },
         {
@@ -328,7 +328,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/YW5kzBiCtWY",
               "thumb": "https://i.ytimg.com/vi/YW5kzBiCtWY/hqdefault.jpg",
-              "views": 78,
+              "views": 79,
               "likes": 1
             },
             {
@@ -567,7 +567,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/Bzdo0FrY2nM",
               "thumb": "https://i.ytimg.com/vi/Bzdo0FrY2nM/hqdefault.jpg",
-              "views": 78,
+              "views": 82,
               "likes": 1
             },
             {
@@ -894,7 +894,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/K3TiIgI0GfA",
               "thumb": "https://i.ytimg.com/vi/K3TiIgI0GfA/hqdefault.jpg",
-              "views": 44,
+              "views": 46,
               "likes": 2
             },
             {
@@ -2620,36 +2620,41 @@
         "4% Rule",
         "Personal Finance"
       ],
-      "long_count": 17,
+      "long_count": 18,
       "shorts_count": 17,
       "mega_count": 0,
-      "total_releases": 34,
+      "total_releases": 35,
       "channel_views": 500,
       "subscribers": 3,
       "hero_video": {
-        "id": "6F8g8v28KAQ",
-        "title": "Retire at 55 Penalty-Free? Rule of 55 vs SEPP 72t Math",
+        "id": "TU1W1a4ITUw",
+        "title": "50% Spousal Benefit Rule: Why Waiting to 70 Pays $0 Extra?",
         "kind": "long",
-        "url": "https://youtu.be/6F8g8v28KAQ",
-        "thumb": "https://i.ytimg.com/vi/6F8g8v28KAQ/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/6F8g8v28KAQ/hqdefault.jpg",
-        "date": "2026-12-28",
-        "duration": "11:25",
+        "url": "https://youtu.be/TU1W1a4ITUw",
+        "thumb": "https://i.ytimg.com/vi/TU1W1a4ITUw/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/TU1W1a4ITUw/hqdefault.jpg",
+        "date": "2026-12-30",
+        "duration": "12:34",
         "badge": "4K Deep Dive",
-        "shorts": [
-          {
-            "id": "mbogLryQ_vI",
-            "label": "4K Short",
-            "url": "https://youtube.com/shorts/mbogLryQ_vI",
-            "thumb": "https://i.ytimg.com/vi/mbogLryQ_vI/hqdefault.jpg",
-            "views": 6,
-            "likes": 0
-          }
-        ],
+        "shorts": [],
         "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "TU1W1a4ITUw",
+          "title": "50% Spousal Benefit Rule: Why Waiting to 70 Pays $0 Extra?",
+          "kind": "long",
+          "url": "https://youtu.be/TU1W1a4ITUw",
+          "thumb": "https://i.ytimg.com/vi/TU1W1a4ITUw/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/TU1W1a4ITUw/hqdefault.jpg",
+          "date": "2026-12-30",
+          "duration": "12:34",
+          "badge": "4K Deep Dive",
+          "shorts": [],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "6F8g8v28KAQ",
           "title": "Retire at 55 Penalty-Free? Rule of 55 vs SEPP 72t Math",
@@ -4806,7 +4811,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/WPvGQsmn3Lk",
             "thumb": "https://i.ytimg.com/vi/WPvGQsmn3Lk/hqdefault.jpg",
-            "views": 23,
+            "views": 26,
             "likes": 0
           }
         ],
@@ -4830,7 +4835,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/WPvGQsmn3Lk",
               "thumb": "https://i.ytimg.com/vi/WPvGQsmn3Lk/hqdefault.jpg",
-              "views": 23,
+              "views": 26,
               "likes": 0
             }
           ],
@@ -4994,11 +4999,11 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/gLwTyNyc14Y",
             "thumb": "https://i.ytimg.com/vi/gLwTyNyc14Y/hqdefault.jpg",
-            "views": 426,
-            "likes": 5
+            "views": 448,
+            "likes": 4
           }
         ],
-        "views": 29,
+        "views": 28,
         "likes": 1
       },
       "videos": [
@@ -5018,11 +5023,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/gLwTyNyc14Y",
               "thumb": "https://i.ytimg.com/vi/gLwTyNyc14Y/hqdefault.jpg",
-              "views": 426,
-              "likes": 5
+              "views": 448,
+              "likes": 4
             }
           ],
-          "views": 29,
+          "views": 28,
           "likes": 1
         },
         {
@@ -6133,7 +6138,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/n7bcciHleIA",
             "thumb": "https://i.ytimg.com/vi/n7bcciHleIA/hqdefault.jpg",
-            "views": 3,
+            "views": 5,
             "likes": 0
           }
         ],
@@ -6157,7 +6162,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/n7bcciHleIA",
               "thumb": "https://i.ytimg.com/vi/n7bcciHleIA/hqdefault.jpg",
-              "views": 3,
+              "views": 5,
               "likes": 0
             }
           ],
@@ -6180,7 +6185,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/V6GrbUYK1lI",
               "thumb": "https://i.ytimg.com/vi/V6GrbUYK1lI/hqdefault.jpg",
-              "views": 697,
+              "views": 685,
               "likes": 3
             }
           ],
@@ -8031,6 +8036,27 @@
   ],
   "featured_videos": [
     {
+      "id": "TU1W1a4ITUw",
+      "title": "50% Spousal Benefit Rule: Why Waiting to 70 Pays $0 Extra?",
+      "kind": "long",
+      "url": "https://youtu.be/TU1W1a4ITUw",
+      "thumb": "https://i.ytimg.com/vi/TU1W1a4ITUw/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/TU1W1a4ITUw/hqdefault.jpg",
+      "date": "2026-12-30",
+      "duration": "12:34",
+      "badge": "4K Deep Dive",
+      "shorts": [],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "clearyield_math",
+      "channel_handle": "@ClearYieldMath",
+      "channel_name": "ClearYield Retirement",
+      "channel_url": "https://www.youtube.com/@ClearYieldMath",
+      "channel_accent": "#10b981",
+      "universe": "finance",
+      "language": "EN"
+    },
+    {
       "id": "33HCZQhN0nQ",
       "title": "Open WebUI + LiteLLM + Ollama: Self-Hosted Team AI Gateway?",
       "kind": "long",
@@ -8076,11 +8102,11 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/gLwTyNyc14Y",
           "thumb": "https://i.ytimg.com/vi/gLwTyNyc14Y/hqdefault.jpg",
-          "views": 426,
-          "likes": 5
+          "views": 448,
+          "likes": 4
         }
       ],
-      "views": 29,
+      "views": 28,
       "likes": 1,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -8106,7 +8132,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/n7bcciHleIA",
           "thumb": "https://i.ytimg.com/vi/n7bcciHleIA/hqdefault.jpg",
-          "views": 3,
+          "views": 5,
           "likes": 0
         }
       ],
@@ -8256,7 +8282,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/WPvGQsmn3Lk",
           "thumb": "https://i.ytimg.com/vi/WPvGQsmn3Lk/hqdefault.jpg",
-          "views": 23,
+          "views": 26,
           "likes": 0
         }
       ],
@@ -8366,7 +8392,7 @@
           "likes": 0
         }
       ],
-      "views": 174,
+      "views": 170,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -8528,7 +8554,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/V6GrbUYK1lI",
           "thumb": "https://i.ytimg.com/vi/V6GrbUYK1lI/hqdefault.jpg",
-          "views": 697,
+          "views": 685,
           "likes": 3
         }
       ],
@@ -8734,27 +8760,6 @@
       "badge": "4K Release",
       "shorts": [],
       "views": 11,
-      "likes": 0,
-      "channel_slug": "star_isle_travel",
-      "channel_handle": "@StarIsleTravel4K",
-      "channel_name": "星屿行记 4K · Star Isle Travel 4K",
-      "channel_url": "https://www.youtube.com/@StarIsleTravel4K",
-      "channel_accent": "#0ea5e9",
-      "universe": "travel",
-      "language": "ZH"
-    },
-    {
-      "id": "kkfSv2Z4-Mw",
-      "title": "21600公里横穿美国22州大结局！荒漠到休斯敦终极复盘",
-      "kind": "long",
-      "url": "https://youtu.be/kkfSv2Z4-Mw",
-      "thumb": "https://i.ytimg.com/vi/kkfSv2Z4-Mw/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/kkfSv2Z4-Mw/hqdefault.jpg",
-      "date": "2026-12-27",
-      "duration": "12:52",
-      "badge": "4K Release",
-      "shorts": [],
-      "views": 17,
       "likes": 0,
       "channel_slug": "star_isle_travel",
       "channel_handle": "@StarIsleTravel4K",
@@ -9509,8 +9514,8 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/gLwTyNyc14Y",
       "thumb": "https://i.ytimg.com/vi/gLwTyNyc14Y/hqdefault.jpg",
-      "views": 426,
-      "likes": 5,
+      "views": 448,
+      "likes": 4,
       "parent_title": "桐油紙傘下素手輕彈琵琶訴盡離別思念｜《錦字書》青鸞",
       "date": "2026-12-30",
       "channel_handle": "@StarIsleMusic4K",
@@ -9525,7 +9530,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/n7bcciHleIA",
       "thumb": "https://i.ytimg.com/vi/n7bcciHleIA/hqdefault.jpg",
-      "views": 3,
+      "views": 5,
       "likes": 0,
       "parent_title": "愛沙尼亞號35分鐘沉沒波羅的海：55噸船首艙門為何半夜撕裂？",
       "date": "2026-12-30",
@@ -9605,7 +9610,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/WPvGQsmn3Lk",
       "thumb": "https://i.ytimg.com/vi/WPvGQsmn3Lk/hqdefault.jpg",
-      "views": 23,
+      "views": 26,
       "likes": 0,
       "parent_title": "When Should Kids Get a First Smartphone? NIH ABCD Brain Data",
       "date": "2026-12-29",
