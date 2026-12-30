@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T03:39:48Z",
+  "generated_at": "2026-12-30T03:54:48Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -23,7 +23,7 @@
     "shorts": 445,
     "mega_movies_and_mixes": 24,
     "total_public_releases": 789,
-    "total_channel_views": 80451,
+    "total_channel_views": 80626,
     "total_subscribers": 121,
     "interactive_tools": 17,
     "universes": 6,
@@ -122,7 +122,7 @@
       "shorts_count": 17,
       "mega_count": 1,
       "total_releases": 25,
-      "channel_views": 2567,
+      "channel_views": 2641,
       "subscribers": 5,
       "hero_video": {
         "id": "GO68BkMai8I",
@@ -140,7 +140,7 @@
             "label": "Short A",
             "url": "https://youtube.com/shorts/ufOkPp1oifE",
             "thumb": "https://i.ytimg.com/vi/ufOkPp1oifE/hqdefault.jpg",
-            "views": 5,
+            "views": 6,
             "likes": 0
           },
           {
@@ -148,7 +148,7 @@
             "label": "Short B",
             "url": "https://youtube.com/shorts/sWcChbtwJZQ",
             "thumb": "https://i.ytimg.com/vi/sWcChbtwJZQ/hqdefault.jpg",
-            "views": 56,
+            "views": 60,
             "likes": 0
           }
         ],
@@ -172,7 +172,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/ufOkPp1oifE",
               "thumb": "https://i.ytimg.com/vi/ufOkPp1oifE/hqdefault.jpg",
-              "views": 5,
+              "views": 6,
               "likes": 0
             },
             {
@@ -180,7 +180,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/sWcChbtwJZQ",
               "thumb": "https://i.ytimg.com/vi/sWcChbtwJZQ/hqdefault.jpg",
-              "views": 56,
+              "views": 60,
               "likes": 0
             }
           ],
@@ -472,7 +472,7 @@
             "label": "Short A",
             "url": "https://youtube.com/shorts/pTjUBUy-hIs",
             "thumb": "https://i.ytimg.com/vi/pTjUBUy-hIs/hqdefault.jpg",
-            "views": 167,
+            "views": 173,
             "likes": 6
           },
           {
@@ -488,7 +488,7 @@
             "label": "Short C",
             "url": "https://youtube.com/shorts/kSiM3PotESE",
             "thumb": "https://i.ytimg.com/vi/kSiM3PotESE/hqdefault.jpg",
-            "views": 234,
+            "views": 236,
             "likes": 3
           }
         ],
@@ -512,7 +512,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/pTjUBUy-hIs",
               "thumb": "https://i.ytimg.com/vi/pTjUBUy-hIs/hqdefault.jpg",
-              "views": 167,
+              "views": 173,
               "likes": 6
             },
             {
@@ -528,7 +528,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/kSiM3PotESE",
               "thumb": "https://i.ytimg.com/vi/kSiM3PotESE/hqdefault.jpg",
-              "views": 234,
+              "views": 236,
               "likes": 3
             }
           ],
@@ -594,7 +594,7 @@
               "likes": 0
             }
           ],
-          "views": 7,
+          "views": 6,
           "likes": 0
         },
         {
@@ -738,7 +738,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/TJ_sBblFfj4",
               "thumb": "https://i.ytimg.com/vi/TJ_sBblFfj4/hqdefault.jpg",
-              "views": 236,
+              "views": 237,
               "likes": 1
             },
             {
@@ -1147,7 +1147,7 @@
               "likes": 4
             }
           ],
-          "views": 29,
+          "views": 28,
           "likes": 1
         },
         {
@@ -1294,7 +1294,7 @@
             "label": "Short 1",
             "url": "https://youtube.com/shorts/QRbOGxoy4lg",
             "thumb": "https://i.ytimg.com/vi/QRbOGxoy4lg/hqdefault.jpg",
-            "views": 191,
+            "views": 181,
             "likes": 2
           }
         ],
@@ -1318,7 +1318,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/QRbOGxoy4lg",
               "thumb": "https://i.ytimg.com/vi/QRbOGxoy4lg/hqdefault.jpg",
-              "views": 191,
+              "views": 181,
               "likes": 2
             }
           ],
@@ -1341,7 +1341,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/ovwltcb9LBo",
               "thumb": "https://i.ytimg.com/vi/ovwltcb9LBo/hqdefault.jpg",
-              "views": 329,
+              "views": 334,
               "likes": 4
             }
           ],
@@ -1989,7 +1989,7 @@
       "shorts_count": 24,
       "mega_count": 0,
       "total_releases": 48,
-      "channel_views": 491,
+      "channel_views": 492,
       "subscribers": 0,
       "hero_video": {
         "id": "d89-dnh_QBU",
@@ -2626,7 +2626,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/mbogLryQ_vI",
             "thumb": "https://i.ytimg.com/vi/mbogLryQ_vI/hqdefault.jpg",
-            "views": 5,
+            "views": 6,
             "likes": 0
           }
         ],
@@ -2650,7 +2650,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/mbogLryQ_vI",
               "thumb": "https://i.ytimg.com/vi/mbogLryQ_vI/hqdefault.jpg",
-              "views": 5,
+              "views": 6,
               "likes": 0
             }
           ],
@@ -3181,7 +3181,7 @@
               "likes": 0
             }
           ],
-          "views": 10,
+          "views": 11,
           "likes": 0
         },
         {
@@ -3434,7 +3434,7 @@
               "likes": 0
             }
           ],
-          "views": 48,
+          "views": 49,
           "likes": 2
         }
       ],
@@ -3827,7 +3827,7 @@
       "shorts_count": 17,
       "mega_count": 0,
       "total_releases": 34,
-      "channel_views": 1866,
+      "channel_views": 1957,
       "subscribers": 4,
       "hero_video": {
         "id": "JQwg4h8kzmY",
@@ -4310,7 +4310,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/shon6BVsct0",
             "thumb": "https://i.ytimg.com/vi/shon6BVsct0/hqdefault.jpg",
-            "views": 7,
+            "views": 8,
             "likes": 1
           }
         ],
@@ -4334,7 +4334,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/shon6BVsct0",
               "thumb": "https://i.ytimg.com/vi/shon6BVsct0/hqdefault.jpg",
-              "views": 7,
+              "views": 8,
               "likes": 1
             }
           ],
@@ -4430,7 +4430,7 @@
               "likes": 0
             }
           ],
-          "views": 19,
+          "views": 18,
           "likes": 0
         },
         {
@@ -6517,7 +6517,7 @@
       "shorts_count": 8,
       "mega_count": 0,
       "total_releases": 16,
-      "channel_views": 252,
+      "channel_views": 251,
       "subscribers": 1,
       "hero_video": {
         "id": "TV5Ybl5kgf8",
@@ -7079,7 +7079,7 @@
         "thumb": "https://i.ytimg.com/vi/1VBKscy5_lk/maxresdefault.jpg",
         "thumb_fallback": "https://i.ytimg.com/vi/1VBKscy5_lk/hqdefault.jpg",
         "date": "2026-12-30",
-        "duration": "",
+        "duration": "3:21",
         "badge": "Elena Vance x Marcus Cole",
         "shorts": [
           {
@@ -7087,7 +7087,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/2vF84X2jhP8",
             "thumb": "https://i.ytimg.com/vi/2vF84X2jhP8/hqdefault.jpg",
-            "views": 0,
+            "views": 1,
             "likes": 0
           }
         ],
@@ -7103,7 +7103,7 @@
           "thumb": "https://i.ytimg.com/vi/1VBKscy5_lk/maxresdefault.jpg",
           "thumb_fallback": "https://i.ytimg.com/vi/1VBKscy5_lk/hqdefault.jpg",
           "date": "2026-12-30",
-          "duration": "",
+          "duration": "3:21",
           "badge": "Elena Vance x Marcus Cole",
           "shorts": [
             {
@@ -7111,7 +7111,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/2vF84X2jhP8",
               "thumb": "https://i.ytimg.com/vi/2vF84X2jhP8/hqdefault.jpg",
-              "views": 0,
+              "views": 1,
               "likes": 0
             }
           ],
@@ -7207,7 +7207,7 @@
       "shorts_count": 10,
       "mega_count": 0,
       "total_releases": 20,
-      "channel_views": 2403,
+      "channel_views": 2413,
       "subscribers": 5,
       "hero_video": {
         "id": "Pt99jHjtteM",
@@ -7976,7 +7976,7 @@
       "thumb": "https://i.ytimg.com/vi/1VBKscy5_lk/maxresdefault.jpg",
       "thumb_fallback": "https://i.ytimg.com/vi/1VBKscy5_lk/hqdefault.jpg",
       "date": "2026-12-30",
-      "duration": "",
+      "duration": "3:21",
       "badge": "Elena Vance x Marcus Cole",
       "shorts": [
         {
@@ -7984,7 +7984,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/2vF84X2jhP8",
           "thumb": "https://i.ytimg.com/vi/2vF84X2jhP8/hqdefault.jpg",
-          "views": 0,
+          "views": 1,
           "likes": 0
         }
       ],
@@ -8014,7 +8014,7 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/QRbOGxoy4lg",
           "thumb": "https://i.ytimg.com/vi/QRbOGxoy4lg/hqdefault.jpg",
-          "views": 191,
+          "views": 181,
           "likes": 2
         }
       ],
@@ -8074,7 +8074,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/shon6BVsct0",
           "thumb": "https://i.ytimg.com/vi/shon6BVsct0/hqdefault.jpg",
-          "views": 7,
+          "views": 8,
           "likes": 1
         }
       ],
@@ -8194,7 +8194,7 @@
           "label": "Short A",
           "url": "https://youtube.com/shorts/ufOkPp1oifE",
           "thumb": "https://i.ytimg.com/vi/ufOkPp1oifE/hqdefault.jpg",
-          "views": 5,
+          "views": 6,
           "likes": 0
         },
         {
@@ -8202,7 +8202,7 @@
           "label": "Short B",
           "url": "https://youtube.com/shorts/sWcChbtwJZQ",
           "thumb": "https://i.ytimg.com/vi/sWcChbtwJZQ/hqdefault.jpg",
-          "views": 56,
+          "views": 60,
           "likes": 0
         }
       ],
@@ -8232,7 +8232,7 @@
           "label": "Short A",
           "url": "https://youtube.com/shorts/pTjUBUy-hIs",
           "thumb": "https://i.ytimg.com/vi/pTjUBUy-hIs/hqdefault.jpg",
-          "views": 167,
+          "views": 173,
           "likes": 6
         },
         {
@@ -8248,7 +8248,7 @@
           "label": "Short C",
           "url": "https://youtube.com/shorts/kSiM3PotESE",
           "thumb": "https://i.ytimg.com/vi/kSiM3PotESE/hqdefault.jpg",
-          "views": 234,
+          "views": 236,
           "likes": 3
         }
       ],
@@ -8278,7 +8278,7 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/ovwltcb9LBo",
           "thumb": "https://i.ytimg.com/vi/ovwltcb9LBo/hqdefault.jpg",
-          "views": 329,
+          "views": 334,
           "likes": 4
         }
       ],
@@ -8308,7 +8308,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/mbogLryQ_vI",
           "thumb": "https://i.ytimg.com/vi/mbogLryQ_vI/hqdefault.jpg",
-          "views": 5,
+          "views": 6,
           "likes": 0
         }
       ],
@@ -8986,7 +8986,7 @@
           "likes": 0
         }
       ],
-      "views": 7,
+      "views": 6,
       "likes": 0,
       "channel_slug": "immortal_cinema",
       "channel_handle": "@ImmortalCinema4K",
@@ -9423,7 +9423,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/2vF84X2jhP8",
       "thumb": "https://i.ytimg.com/vi/2vF84X2jhP8/hqdefault.jpg",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "parent_title": "Two Voices, One Rainy 90s R&B Duet | Stay Through the Downpour",
       "date": "2026-12-30",
@@ -9439,7 +9439,7 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/QRbOGxoy4lg",
       "thumb": "https://i.ytimg.com/vi/QRbOGxoy4lg/hqdefault.jpg",
-      "views": 191,
+      "views": 181,
       "likes": 2,
       "parent_title": "NHTSA Expands Tesla Door Probe to 3.7M Cars: Recall?",
       "date": "2026-12-29",
@@ -9471,7 +9471,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/shon6BVsct0",
       "thumb": "https://i.ytimg.com/vi/shon6BVsct0/hqdefault.jpg",
-      "views": 7,
+      "views": 8,
       "likes": 1,
       "parent_title": "Overnight Resting Heart Rate: What Long-Term Studies Show?",
       "date": "2026-12-29",
@@ -9535,7 +9535,7 @@
       "label": "Short A",
       "url": "https://youtube.com/shorts/ufOkPp1oifE",
       "thumb": "https://i.ytimg.com/vi/ufOkPp1oifE/hqdefault.jpg",
-      "views": 5,
+      "views": 6,
       "likes": 0,
       "parent_title": "18km Under Europa: 42 Mins to Stop a Blowout | 4K Sci-Fi Movie",
       "date": "2026-12-28",
@@ -9551,7 +9551,7 @@
       "label": "Short B",
       "url": "https://youtube.com/shorts/sWcChbtwJZQ",
       "thumb": "https://i.ytimg.com/vi/sWcChbtwJZQ/hqdefault.jpg",
-      "views": 56,
+      "views": 60,
       "likes": 0,
       "parent_title": "18km Under Europa: 42 Mins to Stop a Blowout | 4K Sci-Fi Movie",
       "date": "2026-12-28",
@@ -9567,7 +9567,7 @@
       "label": "Short A",
       "url": "https://youtube.com/shorts/pTjUBUy-hIs",
       "thumb": "https://i.ytimg.com/vi/pTjUBUy-hIs/hqdefault.jpg",
-      "views": 167,
+      "views": 173,
       "likes": 6,
       "parent_title": "九尾狐破长安鬼市！12书生失踪案｜《百鬼长街》60分钟仙侠电影",
       "date": "2026-12-28",
@@ -9599,7 +9599,7 @@
       "label": "Short C",
       "url": "https://youtube.com/shorts/kSiM3PotESE",
       "thumb": "https://i.ytimg.com/vi/kSiM3PotESE/hqdefault.jpg",
-      "views": 234,
+      "views": 236,
       "likes": 3,
       "parent_title": "九尾狐破长安鬼市！12书生失踪案｜《百鬼长街》60分钟仙侠电影",
       "date": "2026-12-28",
@@ -9615,7 +9615,7 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/ovwltcb9LBo",
       "thumb": "https://i.ytimg.com/vi/ovwltcb9LBo/hqdefault.jpg",
-      "views": 329,
+      "views": 334,
       "likes": 4,
       "parent_title": "Starlink Just Hit 902 Tbps: Can SPCX Reach $300?",
       "date": "2026-12-28",
@@ -9631,7 +9631,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/mbogLryQ_vI",
       "thumb": "https://i.ytimg.com/vi/mbogLryQ_vI/hqdefault.jpg",
-      "views": 5,
+      "views": 6,
       "likes": 0,
       "parent_title": "Retire at 55 Penalty-Free? Rule of 55 vs SEPP 72t Math",
       "date": "2026-12-28",
