@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T04:26:18Z",
+  "generated_at": "2026-12-30T04:30:14Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -19,10 +19,10 @@
   },
   "stats": {
     "active_channels": 17,
-    "long_videos": 344,
+    "long_videos": 345,
     "shorts": 445,
     "mega_movies_and_mixes": 24,
-    "total_public_releases": 789,
+    "total_public_releases": 790,
     "total_channel_views": 80790,
     "total_subscribers": 121,
     "interactive_tools": 17,
@@ -148,7 +148,7 @@
             "label": "Short B",
             "url": "https://youtube.com/shorts/sWcChbtwJZQ",
             "thumb": "https://i.ytimg.com/vi/sWcChbtwJZQ/hqdefault.jpg",
-            "views": 58,
+            "views": 60,
             "likes": 0
           }
         ],
@@ -180,7 +180,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/sWcChbtwJZQ",
               "thumb": "https://i.ytimg.com/vi/sWcChbtwJZQ/hqdefault.jpg",
-              "views": 58,
+              "views": 60,
               "likes": 0
             }
           ],
@@ -2626,7 +2626,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/mbogLryQ_vI",
             "thumb": "https://i.ytimg.com/vi/mbogLryQ_vI/hqdefault.jpg",
-            "views": 5,
+            "views": 6,
             "likes": 0
           }
         ],
@@ -2650,7 +2650,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/mbogLryQ_vI",
               "thumb": "https://i.ytimg.com/vi/mbogLryQ_vI/hqdefault.jpg",
-              "views": 5,
+              "views": 6,
               "likes": 0
             }
           ],
@@ -3062,36 +3062,41 @@
         "LLMs",
         "Self-Hosting"
       ],
-      "long_count": 15,
+      "long_count": 16,
       "shorts_count": 15,
       "mega_count": 0,
-      "total_releases": 30,
+      "total_releases": 31,
       "channel_views": 1498,
       "subscribers": 3,
       "hero_video": {
-        "id": "Zpj1D8USKnU",
-        "title": "Tailscale + Caddy + Local AI: Private Agents on Your Phone?",
+        "id": "33HCZQhN0nQ",
+        "title": "Open WebUI + LiteLLM + Ollama: Self-Hosted Team AI Gateway?",
         "kind": "long",
-        "url": "https://youtu.be/Zpj1D8USKnU",
-        "thumb": "https://i.ytimg.com/vi/Zpj1D8USKnU/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/Zpj1D8USKnU/hqdefault.jpg",
-        "date": "2026-12-26",
-        "duration": "11:09",
+        "url": "https://youtu.be/33HCZQhN0nQ",
+        "thumb": "https://i.ytimg.com/vi/33HCZQhN0nQ/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/33HCZQhN0nQ/hqdefault.jpg",
+        "date": "2026-12-30",
+        "duration": "10:49",
         "badge": "4K Deep Dive",
-        "shorts": [
-          {
-            "id": "RjAcymSA89U",
-            "label": "4K Short",
-            "url": "https://youtube.com/shorts/RjAcymSA89U",
-            "thumb": "https://i.ytimg.com/vi/RjAcymSA89U/hqdefault.jpg",
-            "views": 82,
-            "likes": 0
-          }
-        ],
+        "shorts": [],
         "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "33HCZQhN0nQ",
+          "title": "Open WebUI + LiteLLM + Ollama: Self-Hosted Team AI Gateway?",
+          "kind": "long",
+          "url": "https://youtu.be/33HCZQhN0nQ",
+          "thumb": "https://i.ytimg.com/vi/33HCZQhN0nQ/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/33HCZQhN0nQ/hqdefault.jpg",
+          "date": "2026-12-30",
+          "duration": "10:49",
+          "badge": "4K Deep Dive",
+          "shorts": [],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "Zpj1D8USKnU",
           "title": "Tailscale + Caddy + Local AI: Private Agents on Your Phone?",
@@ -6094,7 +6099,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/V6GrbUYK1lI",
             "thumb": "https://i.ytimg.com/vi/V6GrbUYK1lI/hqdefault.jpg",
-            "views": 621,
+            "views": 611,
             "likes": 3
           }
         ],
@@ -6118,7 +6123,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/V6GrbUYK1lI",
               "thumb": "https://i.ytimg.com/vi/V6GrbUYK1lI/hqdefault.jpg",
-              "views": 621,
+              "views": 611,
               "likes": 3
             }
           ],
@@ -7361,7 +7366,7 @@
           "duration": "12:49",
           "badge": "4K Release",
           "shorts": [],
-          "views": 58,
+          "views": 57,
           "likes": 0
         }
       ],
@@ -7969,6 +7974,27 @@
   ],
   "featured_videos": [
     {
+      "id": "33HCZQhN0nQ",
+      "title": "Open WebUI + LiteLLM + Ollama: Self-Hosted Team AI Gateway?",
+      "kind": "long",
+      "url": "https://youtu.be/33HCZQhN0nQ",
+      "thumb": "https://i.ytimg.com/vi/33HCZQhN0nQ/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/33HCZQhN0nQ/hqdefault.jpg",
+      "date": "2026-12-30",
+      "duration": "10:49",
+      "badge": "4K Deep Dive",
+      "shorts": [],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "localstack_ai",
+      "channel_handle": "@LocalStackAI",
+      "channel_name": "LocalStack AI",
+      "channel_url": "https://www.youtube.com/@LocalStackAI",
+      "channel_accent": "#6366f1",
+      "universe": "tech",
+      "language": "EN"
+    },
+    {
       "id": "1VBKscy5_lk",
       "title": "Two Voices, One Rainy 90s R&B Duet | Stay Through the Downpour",
       "kind": "long",
@@ -8202,7 +8228,7 @@
           "label": "Short B",
           "url": "https://youtube.com/shorts/sWcChbtwJZQ",
           "thumb": "https://i.ytimg.com/vi/sWcChbtwJZQ/hqdefault.jpg",
-          "views": 58,
+          "views": 60,
           "likes": 0
         }
       ],
@@ -8308,7 +8334,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/mbogLryQ_vI",
           "thumb": "https://i.ytimg.com/vi/mbogLryQ_vI/hqdefault.jpg",
-          "views": 5,
+          "views": 6,
           "likes": 0
         }
       ],
@@ -8368,7 +8394,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/V6GrbUYK1lI",
           "thumb": "https://i.ytimg.com/vi/V6GrbUYK1lI/hqdefault.jpg",
-          "views": 621,
+          "views": 611,
           "likes": 3
         }
       ],
@@ -8661,36 +8687,6 @@
       "channel_name": "Cyber & Orbit",
       "channel_url": "https://www.youtube.com/@CyberAndOrbit",
       "channel_accent": "#38bdf8",
-      "universe": "tech",
-      "language": "EN"
-    },
-    {
-      "id": "Zpj1D8USKnU",
-      "title": "Tailscale + Caddy + Local AI: Private Agents on Your Phone?",
-      "kind": "long",
-      "url": "https://youtu.be/Zpj1D8USKnU",
-      "thumb": "https://i.ytimg.com/vi/Zpj1D8USKnU/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/Zpj1D8USKnU/hqdefault.jpg",
-      "date": "2026-12-26",
-      "duration": "11:09",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "RjAcymSA89U",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/RjAcymSA89U",
-          "thumb": "https://i.ytimg.com/vi/RjAcymSA89U/hqdefault.jpg",
-          "views": 82,
-          "likes": 0
-        }
-      ],
-      "views": 0,
-      "likes": 0,
-      "channel_slug": "localstack_ai",
-      "channel_handle": "@LocalStackAI",
-      "channel_name": "LocalStack AI",
-      "channel_url": "https://www.youtube.com/@LocalStackAI",
-      "channel_accent": "#6366f1",
       "universe": "tech",
       "language": "EN"
     }
@@ -9551,7 +9547,7 @@
       "label": "Short B",
       "url": "https://youtube.com/shorts/sWcChbtwJZQ",
       "thumb": "https://i.ytimg.com/vi/sWcChbtwJZQ/hqdefault.jpg",
-      "views": 58,
+      "views": 60,
       "likes": 0,
       "parent_title": "18km Under Europa: 42 Mins to Stop a Blowout | 4K Sci-Fi Movie",
       "date": "2026-12-28",
@@ -9631,7 +9627,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/mbogLryQ_vI",
       "thumb": "https://i.ytimg.com/vi/mbogLryQ_vI/hqdefault.jpg",
-      "views": 5,
+      "views": 6,
       "likes": 0,
       "parent_title": "Retire at 55 Penalty-Free? Rule of 55 vs SEPP 72t Math",
       "date": "2026-12-28",
@@ -9663,7 +9659,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/V6GrbUYK1lI",
       "thumb": "https://i.ytimg.com/vi/V6GrbUYK1lI/hqdefault.jpg",
-      "views": 621,
+      "views": 611,
       "likes": 3,
       "parent_title": "波音737高空撕飛5.5米屋頂：阿羅哈243號如何敞篷單發迫降？",
       "date": "2026-12-28",
