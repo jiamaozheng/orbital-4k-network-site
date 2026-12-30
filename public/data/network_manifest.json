@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T03:21:06Z",
+  "generated_at": "2026-12-30T03:39:48Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -19,11 +19,11 @@
   },
   "stats": {
     "active_channels": 17,
-    "long_videos": 343,
-    "shorts": 444,
+    "long_videos": 344,
+    "shorts": 445,
     "mega_movies_and_mixes": 24,
-    "total_public_releases": 787,
-    "total_channel_views": 80442,
+    "total_public_releases": 789,
+    "total_channel_views": 80451,
     "total_subscribers": 121,
     "interactive_tools": 17,
     "universes": 6,
@@ -122,7 +122,7 @@
       "shorts_count": 17,
       "mega_count": 1,
       "total_releases": 25,
-      "channel_views": 2641,
+      "channel_views": 2567,
       "subscribers": 5,
       "hero_video": {
         "id": "GO68BkMai8I",
@@ -488,7 +488,7 @@
             "label": "Short C",
             "url": "https://youtube.com/shorts/kSiM3PotESE",
             "thumb": "https://i.ytimg.com/vi/kSiM3PotESE/hqdefault.jpg",
-            "views": 236,
+            "views": 234,
             "likes": 3
           }
         ],
@@ -528,7 +528,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/kSiM3PotESE",
               "thumb": "https://i.ytimg.com/vi/kSiM3PotESE/hqdefault.jpg",
-              "views": 236,
+              "views": 234,
               "likes": 3
             }
           ],
@@ -1147,7 +1147,7 @@
               "likes": 4
             }
           ],
-          "views": 28,
+          "views": 29,
           "likes": 1
         },
         {
@@ -1294,8 +1294,8 @@
             "label": "Short 1",
             "url": "https://youtube.com/shorts/QRbOGxoy4lg",
             "thumb": "https://i.ytimg.com/vi/QRbOGxoy4lg/hqdefault.jpg",
-            "views": 148,
-            "likes": 1
+            "views": 191,
+            "likes": 2
           }
         ],
         "views": 5,
@@ -1318,8 +1318,8 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/QRbOGxoy4lg",
               "thumb": "https://i.ytimg.com/vi/QRbOGxoy4lg/hqdefault.jpg",
-              "views": 148,
-              "likes": 1
+              "views": 191,
+              "likes": 2
             }
           ],
           "views": 5,
@@ -3066,7 +3066,7 @@
       "shorts_count": 15,
       "mega_count": 0,
       "total_releases": 30,
-      "channel_views": 1486,
+      "channel_views": 1498,
       "subscribers": 3,
       "hero_video": {
         "id": "Zpj1D8USKnU",
@@ -3845,7 +3845,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/633AcURxGn0",
             "thumb": "https://i.ytimg.com/vi/633AcURxGn0/hqdefault.jpg",
-            "views": 61,
+            "views": 70,
             "likes": 0
           }
         ],
@@ -3869,7 +3869,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/633AcURxGn0",
               "thumb": "https://i.ytimg.com/vi/633AcURxGn0/hqdefault.jpg",
-              "views": 61,
+              "views": 70,
               "likes": 0
             }
           ],
@@ -4430,7 +4430,7 @@
               "likes": 0
             }
           ],
-          "views": 18,
+          "views": 19,
           "likes": 0
         },
         {
@@ -4937,7 +4937,7 @@
       "shorts_count": 81,
       "mega_count": 19,
       "total_releases": 162,
-      "channel_views": 24299,
+      "channel_views": 24366,
       "subscribers": 29,
       "hero_video": {
         "id": "esb007vmVuM",
@@ -5634,7 +5634,7 @@
       "shorts_count": 16,
       "mega_count": 0,
       "total_releases": 32,
-      "channel_views": 4313,
+      "channel_views": 4317,
       "subscribers": 5,
       "hero_video": {
         "id": "gz9uidyfPXk",
@@ -7065,36 +7065,59 @@
         "4K Music",
         "1-Hr Mixes"
       ],
-      "long_count": 2,
-      "shorts_count": 2,
+      "long_count": 3,
+      "shorts_count": 3,
       "mega_count": 0,
-      "total_releases": 4,
+      "total_releases": 6,
       "channel_views": 533,
       "subscribers": 1,
       "hero_video": {
-        "id": "iMMdAYDHk7s",
-        "title": "Warm Sax & Rainy Midnight Jazz-Soul | Last Train on Fifth",
+        "id": "1VBKscy5_lk",
+        "title": "Two Voices, One Rainy 90s R&B Duet | Stay Through the Downpour",
         "kind": "long",
-        "url": "https://youtu.be/iMMdAYDHk7s",
-        "thumb": "https://i.ytimg.com/vi/iMMdAYDHk7s/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/iMMdAYDHk7s/hqdefault.jpg",
-        "date": "2026-12-27",
-        "duration": "2:58",
-        "badge": "Marcus Cole",
+        "url": "https://youtu.be/1VBKscy5_lk",
+        "thumb": "https://i.ytimg.com/vi/1VBKscy5_lk/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/1VBKscy5_lk/hqdefault.jpg",
+        "date": "2026-12-30",
+        "duration": "",
+        "badge": "Elena Vance x Marcus Cole",
         "shorts": [
           {
-            "id": "gDjmuQjMLE4",
+            "id": "2vF84X2jhP8",
             "label": "Chorus Short",
-            "url": "https://youtube.com/shorts/gDjmuQjMLE4",
-            "thumb": "https://i.ytimg.com/vi/gDjmuQjMLE4/hqdefault.jpg",
-            "views": 96,
-            "likes": 1
+            "url": "https://youtube.com/shorts/2vF84X2jhP8",
+            "thumb": "https://i.ytimg.com/vi/2vF84X2jhP8/hqdefault.jpg",
+            "views": 0,
+            "likes": 0
           }
         ],
-        "views": 6,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "1VBKscy5_lk",
+          "title": "Two Voices, One Rainy 90s R&B Duet | Stay Through the Downpour",
+          "kind": "long",
+          "url": "https://youtu.be/1VBKscy5_lk",
+          "thumb": "https://i.ytimg.com/vi/1VBKscy5_lk/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/1VBKscy5_lk/hqdefault.jpg",
+          "date": "2026-12-30",
+          "duration": "",
+          "badge": "Elena Vance x Marcus Cole",
+          "shorts": [
+            {
+              "id": "2vF84X2jhP8",
+              "label": "Chorus Short",
+              "url": "https://youtube.com/shorts/2vF84X2jhP8",
+              "thumb": "https://i.ytimg.com/vi/2vF84X2jhP8/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "iMMdAYDHk7s",
           "title": "Warm Sax & Rainy Midnight Jazz-Soul | Last Train on Fifth",
@@ -7512,7 +7535,7 @@
       "cadence_en": "Mon–Fri 1 Rotating 4K MV/Day · Sat Cantonese 1-Hr · Sun Guofeng 1-Hr",
       "cadence_zh": "週一至五每日 1 支輪播 4K MV · 週六粵語 1 小時 · 週日國風 1 小時",
       "total_releases": 162,
-      "channel_views": 24299,
+      "channel_views": 24366,
       "subscribers": 29,
       "top_video": {
         "id": "Tp68habvSyo",
@@ -7946,6 +7969,36 @@
   ],
   "featured_videos": [
     {
+      "id": "1VBKscy5_lk",
+      "title": "Two Voices, One Rainy 90s R&B Duet | Stay Through the Downpour",
+      "kind": "long",
+      "url": "https://youtu.be/1VBKscy5_lk",
+      "thumb": "https://i.ytimg.com/vi/1VBKscy5_lk/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/1VBKscy5_lk/hqdefault.jpg",
+      "date": "2026-12-30",
+      "duration": "",
+      "badge": "Elena Vance x Marcus Cole",
+      "shorts": [
+        {
+          "id": "2vF84X2jhP8",
+          "label": "Chorus Short",
+          "url": "https://youtube.com/shorts/2vF84X2jhP8",
+          "thumb": "https://i.ytimg.com/vi/2vF84X2jhP8/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "velvet_rain_music_4k",
+      "channel_handle": "@VelvetRainMusic4K",
+      "channel_name": "Velvet Rain Music 4K",
+      "channel_url": "https://www.youtube.com/@VelvetRainMusic4K",
+      "channel_accent": "#ec4899",
+      "universe": "music",
+      "language": "EN"
+    },
+    {
       "id": "O4nnUHJ_Dgc",
       "title": "NHTSA Expands Tesla Door Probe to 3.7M Cars: Recall?",
       "kind": "long",
@@ -7961,8 +8014,8 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/QRbOGxoy4lg",
           "thumb": "https://i.ytimg.com/vi/QRbOGxoy4lg/hqdefault.jpg",
-          "views": 148,
-          "likes": 1
+          "views": 191,
+          "likes": 2
         }
       ],
       "views": 5,
@@ -7991,7 +8044,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/633AcURxGn0",
           "thumb": "https://i.ytimg.com/vi/633AcURxGn0/hqdefault.jpg",
-          "views": 61,
+          "views": 70,
           "likes": 0
         }
       ],
@@ -8195,7 +8248,7 @@
           "label": "Short C",
           "url": "https://youtube.com/shorts/kSiM3PotESE",
           "thumb": "https://i.ytimg.com/vi/kSiM3PotESE/hqdefault.jpg",
-          "views": 236,
+          "views": 234,
           "likes": 3
         }
       ],
@@ -8640,36 +8693,6 @@
       "channel_accent": "#6366f1",
       "universe": "tech",
       "language": "EN"
-    },
-    {
-      "id": "6I3e-1p78iM",
-      "title": "韓亞214號103節撞堤：波音777自動油門休眠HOLD為何沒喚醒？",
-      "kind": "long",
-      "url": "https://youtu.be/6I3e-1p78iM",
-      "thumb": "https://i.ytimg.com/vi/6I3e-1p78iM/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/6I3e-1p78iM/hqdefault.jpg",
-      "date": "2026-12-26",
-      "duration": "9:58",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "WzTuY4qexVY",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/WzTuY4qexVY",
-          "thumb": "https://i.ytimg.com/vi/WzTuY4qexVY/hqdefault.jpg",
-          "views": 729,
-          "likes": 2
-        }
-      ],
-      "views": 145,
-      "likes": 0,
-      "channel_slug": "blackbox_files",
-      "channel_handle": "@BlackBoxFiles4K",
-      "channel_name": "黑匣檔案 4K",
-      "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
-      "channel_accent": "#64748b",
-      "universe": "science",
-      "language": "ZH"
     }
   ],
   "featured_megas": [
@@ -9396,12 +9419,28 @@
   ],
   "featured_shorts": [
     {
+      "id": "2vF84X2jhP8",
+      "label": "Chorus Short",
+      "url": "https://youtube.com/shorts/2vF84X2jhP8",
+      "thumb": "https://i.ytimg.com/vi/2vF84X2jhP8/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "Two Voices, One Rainy 90s R&B Duet | Stay Through the Downpour",
+      "date": "2026-12-30",
+      "channel_handle": "@VelvetRainMusic4K",
+      "channel_name": "Velvet Rain Music 4K",
+      "channel_url": "https://www.youtube.com/@VelvetRainMusic4K",
+      "channel_accent": "#ec4899",
+      "universe": "music",
+      "language": "EN"
+    },
+    {
       "id": "QRbOGxoy4lg",
       "label": "Short 1",
       "url": "https://youtube.com/shorts/QRbOGxoy4lg",
       "thumb": "https://i.ytimg.com/vi/QRbOGxoy4lg/hqdefault.jpg",
-      "views": 148,
-      "likes": 1,
+      "views": 191,
+      "likes": 2,
       "parent_title": "NHTSA Expands Tesla Door Probe to 3.7M Cars: Recall?",
       "date": "2026-12-29",
       "channel_handle": "@CyberAndOrbit",
@@ -9416,7 +9455,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/633AcURxGn0",
       "thumb": "https://i.ytimg.com/vi/633AcURxGn0/hqdefault.jpg",
-      "views": 61,
+      "views": 70,
       "likes": 0,
       "parent_title": "塑膠積木毛利飆到67.8%？樂高單家營收竟超越美泰兒加孩之寶",
       "date": "2026-12-29",
@@ -9560,7 +9599,7 @@
       "label": "Short C",
       "url": "https://youtube.com/shorts/kSiM3PotESE",
       "thumb": "https://i.ytimg.com/vi/kSiM3PotESE/hqdefault.jpg",
-      "views": 236,
+      "views": 234,
       "likes": 3,
       "parent_title": "九尾狐破长安鬼市！12书生失踪案｜《百鬼长街》60分钟仙侠电影",
       "date": "2026-12-28",
@@ -9666,22 +9705,6 @@
       "channel_accent": "#f97316",
       "universe": "finance",
       "language": "ZH"
-    },
-    {
-      "id": "Ej4NNXOXAC8",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/Ej4NNXOXAC8",
-      "thumb": "https://i.ytimg.com/vi/Ej4NNXOXAC8/hqdefault.jpg",
-      "views": 1,
-      "likes": 0,
-      "parent_title": "Serum vs RBC Magnesium: Why Blood Panels Can Look Normal?",
-      "date": "2026-12-27",
-      "channel_handle": "@ClearSpanLongevity",
-      "channel_name": "ClearSpan Longevity",
-      "channel_url": "https://www.youtube.com/@ClearSpanLongevity",
-      "channel_accent": "#14b8a6",
-      "universe": "science",
-      "language": "EN"
     }
   ]
 }
