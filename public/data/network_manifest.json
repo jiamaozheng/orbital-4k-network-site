@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T14:17:46Z",
+  "generated_at": "2026-12-30T14:20:02Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -20,9 +20,9 @@
   "stats": {
     "active_channels": 17,
     "long_videos": 349,
-    "shorts": 449,
+    "shorts": 450,
     "mega_movies_and_mixes": 24,
-    "total_public_releases": 798,
+    "total_public_releases": 799,
     "total_channel_views": 80790,
     "total_subscribers": 122,
     "interactive_tools": 17,
@@ -156,7 +156,7 @@
             "label": "Short C",
             "url": "https://youtube.com/shorts/3eH-SE4KDLU",
             "thumb": "https://i.ytimg.com/vi/3eH-SE4KDLU/hqdefault.jpg",
-            "views": 445,
+            "views": 447,
             "likes": 0
           }
         ],
@@ -196,7 +196,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/3eH-SE4KDLU",
               "thumb": "https://i.ytimg.com/vi/3eH-SE4KDLU/hqdefault.jpg",
-              "views": 445,
+              "views": 447,
               "likes": 0
             }
           ],
@@ -328,7 +328,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/YW5kzBiCtWY",
               "thumb": "https://i.ytimg.com/vi/YW5kzBiCtWY/hqdefault.jpg",
-              "views": 79,
+              "views": 78,
               "likes": 1
             },
             {
@@ -504,7 +504,7 @@
             "label": "Short C",
             "url": "https://youtube.com/shorts/kSiM3PotESE",
             "thumb": "https://i.ytimg.com/vi/kSiM3PotESE/hqdefault.jpg",
-            "views": 248,
+            "views": 250,
             "likes": 3
           }
         ],
@@ -544,7 +544,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/kSiM3PotESE",
               "thumb": "https://i.ytimg.com/vi/kSiM3PotESE/hqdefault.jpg",
-              "views": 248,
+              "views": 250,
               "likes": 3
             }
           ],
@@ -567,7 +567,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/Bzdo0FrY2nM",
               "thumb": "https://i.ytimg.com/vi/Bzdo0FrY2nM/hqdefault.jpg",
-              "views": 82,
+              "views": 79,
               "likes": 1
             },
             {
@@ -1310,7 +1310,7 @@
             "label": "Short 1",
             "url": "https://youtube.com/shorts/QRbOGxoy4lg",
             "thumb": "https://i.ytimg.com/vi/QRbOGxoy4lg/hqdefault.jpg",
-            "views": 254,
+            "views": 257,
             "likes": 2
           }
         ],
@@ -1334,7 +1334,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/QRbOGxoy4lg",
               "thumb": "https://i.ytimg.com/vi/QRbOGxoy4lg/hqdefault.jpg",
-              "views": 254,
+              "views": 257,
               "likes": 2
             }
           ],
@@ -2286,7 +2286,7 @@
               "likes": 0
             }
           ],
-          "views": 28,
+          "views": 27,
           "likes": 0
         },
         {
@@ -2603,9 +2603,9 @@
         "Personal Finance"
       ],
       "long_count": 18,
-      "shorts_count": 17,
+      "shorts_count": 18,
       "mega_count": 0,
-      "total_releases": 35,
+      "total_releases": 36,
       "channel_views": 500,
       "subscribers": 3,
       "hero_video": {
@@ -2618,7 +2618,16 @@
         "date": "2026-12-30",
         "duration": "12:34",
         "badge": "4K Deep Dive",
-        "shorts": [],
+        "shorts": [
+          {
+            "id": "Ws9evl1OBmU",
+            "label": "4K Short",
+            "url": "https://youtube.com/shorts/Ws9evl1OBmU",
+            "thumb": "https://i.ytimg.com/vi/Ws9evl1OBmU/hqdefault.jpg",
+            "views": 0,
+            "likes": 0
+          }
+        ],
         "views": 0,
         "likes": 0
       },
@@ -2633,7 +2642,16 @@
           "date": "2026-12-30",
           "duration": "12:34",
           "badge": "4K Deep Dive",
-          "shorts": [],
+          "shorts": [
+            {
+              "id": "Ws9evl1OBmU",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/Ws9evl1OBmU",
+              "thumb": "https://i.ytimg.com/vi/Ws9evl1OBmU/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
           "views": 0,
           "likes": 0
         },
@@ -2795,7 +2813,7 @@
               "likes": 1
             }
           ],
-          "views": 7,
+          "views": 9,
           "likes": 0
         },
         {
@@ -3091,7 +3109,7 @@
             "likes": 0
           }
         ],
-        "views": 2,
+        "views": 1,
         "likes": 0
       },
       "videos": [
@@ -3115,7 +3133,7 @@
               "likes": 0
             }
           ],
-          "views": 2,
+          "views": 1,
           "likes": 0
         },
         {
@@ -3180,7 +3198,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/c0EDICWcGbA",
               "thumb": "https://i.ytimg.com/vi/c0EDICWcGbA/hqdefault.jpg",
-              "views": 28,
+              "views": 27,
               "likes": 0
             }
           ],
@@ -3364,11 +3382,11 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/Smtqs_qCeMs",
               "thumb": "https://i.ytimg.com/vi/Smtqs_qCeMs/hqdefault.jpg",
-              "views": 120,
+              "views": 121,
               "likes": 1
             }
           ],
-          "views": 143,
+          "views": 142,
           "likes": 1
         },
         {
@@ -3922,7 +3940,7 @@
               "likes": 0
             }
           ],
-          "views": 123,
+          "views": 119,
           "likes": 0
         },
         {
@@ -4981,7 +4999,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/gLwTyNyc14Y",
             "thumb": "https://i.ytimg.com/vi/gLwTyNyc14Y/hqdefault.jpg",
-            "views": 471,
+            "views": 479,
             "likes": 4
           }
         ],
@@ -5005,7 +5023,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/gLwTyNyc14Y",
               "thumb": "https://i.ytimg.com/vi/gLwTyNyc14Y/hqdefault.jpg",
-              "views": 471,
+              "views": 479,
               "likes": 4
             }
           ],
@@ -5120,7 +5138,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/cFUb_arLuvY",
               "thumb": "https://i.ytimg.com/vi/cFUb_arLuvY/hqdefault.jpg",
-              "views": 318,
+              "views": 319,
               "likes": 6
             }
           ],
@@ -8048,7 +8066,16 @@
       "date": "2026-12-30",
       "duration": "12:34",
       "badge": "4K Deep Dive",
-      "shorts": [],
+      "shorts": [
+        {
+          "id": "Ws9evl1OBmU",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/Ws9evl1OBmU",
+          "thumb": "https://i.ytimg.com/vi/Ws9evl1OBmU/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
       "views": 0,
       "likes": 0,
       "channel_slug": "clearyield_math",
@@ -8079,7 +8106,7 @@
           "likes": 0
         }
       ],
-      "views": 2,
+      "views": 1,
       "likes": 0,
       "channel_slug": "localstack_ai",
       "channel_handle": "@LocalStackAI",
@@ -8105,7 +8132,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/gLwTyNyc14Y",
           "thumb": "https://i.ytimg.com/vi/gLwTyNyc14Y/hqdefault.jpg",
-          "views": 471,
+          "views": 479,
           "likes": 4
         }
       ],
@@ -8195,7 +8222,7 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/QRbOGxoy4lg",
           "thumb": "https://i.ytimg.com/vi/QRbOGxoy4lg/hqdefault.jpg",
-          "views": 254,
+          "views": 257,
           "likes": 2
         }
       ],
@@ -8391,7 +8418,7 @@
           "label": "Short C",
           "url": "https://youtube.com/shorts/3eH-SE4KDLU",
           "thumb": "https://i.ytimg.com/vi/3eH-SE4KDLU/hqdefault.jpg",
-          "views": 445,
+          "views": 447,
           "likes": 0
         }
       ],
@@ -8437,7 +8464,7 @@
           "label": "Short C",
           "url": "https://youtube.com/shorts/kSiM3PotESE",
           "thumb": "https://i.ytimg.com/vi/kSiM3PotESE/hqdefault.jpg",
-          "views": 248,
+          "views": 250,
           "likes": 3
         }
       ],
@@ -8651,7 +8678,7 @@
           "likes": 0
         }
       ],
-      "views": 123,
+      "views": 119,
       "likes": 0,
       "channel_slug": "biz_autopsy_zh",
       "channel_handle": "@BizAutopsy4K",
@@ -9476,6 +9503,22 @@
   ],
   "featured_shorts": [
     {
+      "id": "Ws9evl1OBmU",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/Ws9evl1OBmU",
+      "thumb": "https://i.ytimg.com/vi/Ws9evl1OBmU/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "50% Spousal Benefit Rule: Why Waiting to 70 Pays $0 Extra?",
+      "date": "2026-12-30",
+      "channel_handle": "@ClearYieldMath",
+      "channel_name": "ClearYield Retirement",
+      "channel_url": "https://www.youtube.com/@ClearYieldMath",
+      "channel_accent": "#10b981",
+      "universe": "finance",
+      "language": "EN"
+    },
+    {
       "id": "Ujbe8gAnGvc",
       "label": "4K Short",
       "url": "https://youtube.com/shorts/Ujbe8gAnGvc",
@@ -9496,7 +9539,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/gLwTyNyc14Y",
       "thumb": "https://i.ytimg.com/vi/gLwTyNyc14Y/hqdefault.jpg",
-      "views": 471,
+      "views": 479,
       "likes": 4,
       "parent_title": "桐油紙傘下素手輕彈琵琶訴盡離別思念｜《錦字書》青鸞",
       "date": "2026-12-30",
@@ -9544,7 +9587,7 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/QRbOGxoy4lg",
       "thumb": "https://i.ytimg.com/vi/QRbOGxoy4lg/hqdefault.jpg",
-      "views": 254,
+      "views": 257,
       "likes": 2,
       "parent_title": "NHTSA Expands Tesla Door Probe to 3.7M Cars: Recall?",
       "date": "2026-12-29",
@@ -9672,7 +9715,7 @@
       "label": "Short C",
       "url": "https://youtube.com/shorts/3eH-SE4KDLU",
       "thumb": "https://i.ytimg.com/vi/3eH-SE4KDLU/hqdefault.jpg",
-      "views": 445,
+      "views": 447,
       "likes": 0,
       "parent_title": "18km Under Europa: 42 Mins to Stop a Blowout | 4K Sci-Fi Movie",
       "date": "2026-12-28",
@@ -9720,7 +9763,7 @@
       "label": "Short C",
       "url": "https://youtube.com/shorts/kSiM3PotESE",
       "thumb": "https://i.ytimg.com/vi/kSiM3PotESE/hqdefault.jpg",
-      "views": 248,
+      "views": 250,
       "likes": 3,
       "parent_title": "九尾狐破长安鬼市！12书生失踪案｜《百鬼长街》60分钟仙侠电影",
       "date": "2026-12-28",
@@ -9745,22 +9788,6 @@
       "channel_url": "https://www.youtube.com/@CyberAndOrbit",
       "channel_accent": "#38bdf8",
       "universe": "tech",
-      "language": "EN"
-    },
-    {
-      "id": "mbogLryQ_vI",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/mbogLryQ_vI",
-      "thumb": "https://i.ytimg.com/vi/mbogLryQ_vI/hqdefault.jpg",
-      "views": 6,
-      "likes": 0,
-      "parent_title": "Retire at 55 Penalty-Free? Rule of 55 vs SEPP 72t Math",
-      "date": "2026-12-28",
-      "channel_handle": "@ClearYieldMath",
-      "channel_name": "ClearYield Retirement",
-      "channel_url": "https://www.youtube.com/@ClearYieldMath",
-      "channel_accent": "#10b981",
-      "universe": "finance",
       "language": "EN"
     }
   ]
