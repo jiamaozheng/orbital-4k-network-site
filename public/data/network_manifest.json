@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:34:11Z",
+  "generated_at": "2026-12-30T13:42:49Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -20,9 +20,9 @@
   "stats": {
     "active_channels": 17,
     "long_videos": 347,
-    "shorts": 448,
+    "shorts": 449,
     "mega_movies_and_mixes": 24,
-    "total_public_releases": 795,
+    "total_public_releases": 796,
     "total_channel_views": 80790,
     "total_subscribers": 122,
     "interactive_tools": 17,
@@ -567,7 +567,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/Bzdo0FrY2nM",
               "thumb": "https://i.ytimg.com/vi/Bzdo0FrY2nM/hqdefault.jpg",
-              "views": 78,
+              "views": 79,
               "likes": 1
             },
             {
@@ -1314,7 +1314,7 @@
             "likes": 2
           }
         ],
-        "views": 12,
+        "views": 10,
         "likes": 0
       },
       "videos": [
@@ -1338,7 +1338,7 @@
               "likes": 2
             }
           ],
-          "views": 12,
+          "views": 10,
           "likes": 0
         },
         {
@@ -3935,7 +3935,7 @@
               "likes": 0
             }
           ],
-          "views": 116,
+          "views": 123,
           "likes": 0
         },
         {
@@ -4994,7 +4994,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/gLwTyNyc14Y",
             "thumb": "https://i.ytimg.com/vi/gLwTyNyc14Y/hqdefault.jpg",
-            "views": 392,
+            "views": 397,
             "likes": 5
           }
         ],
@@ -5018,7 +5018,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/gLwTyNyc14Y",
               "thumb": "https://i.ytimg.com/vi/gLwTyNyc14Y/hqdefault.jpg",
-              "views": 392,
+              "views": 397,
               "likes": 5
             }
           ],
@@ -5695,7 +5695,7 @@
             "likes": 0
           }
         ],
-        "views": 4,
+        "views": 3,
         "likes": 0
       },
       "videos": [
@@ -5719,7 +5719,7 @@
               "likes": 0
             }
           ],
-          "views": 4,
+          "views": 3,
           "likes": 0
         },
         {
@@ -6112,9 +6112,9 @@
         "硬核調查"
       ],
       "long_count": 17,
-      "shorts_count": 16,
+      "shorts_count": 17,
       "mega_count": 0,
-      "total_releases": 33,
+      "total_releases": 34,
       "channel_views": 4660,
       "subscribers": 6,
       "hero_video": {
@@ -6127,7 +6127,16 @@
         "date": "2026-12-30",
         "duration": "11:25",
         "badge": "4K Deep Dive",
-        "shorts": [],
+        "shorts": [
+          {
+            "id": "n7bcciHleIA",
+            "label": "4K Short",
+            "url": "https://youtube.com/shorts/n7bcciHleIA",
+            "thumb": "https://i.ytimg.com/vi/n7bcciHleIA/hqdefault.jpg",
+            "views": 0,
+            "likes": 0
+          }
+        ],
         "views": 0,
         "likes": 0
       },
@@ -6142,7 +6151,16 @@
           "date": "2026-12-30",
           "duration": "11:25",
           "badge": "4K Deep Dive",
-          "shorts": [],
+          "shorts": [
+            {
+              "id": "n7bcciHleIA",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/n7bcciHleIA",
+              "thumb": "https://i.ytimg.com/vi/n7bcciHleIA/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
           "views": 0,
           "likes": 0
         },
@@ -7678,7 +7696,7 @@
       "pitch_zh": "調閱 NTSB 飛航黑匣子遙測與解密情報檔案，以物理證據硬核還原全球懸案與世紀謎團。",
       "cadence_en": "Mon / Wed / Sat · 07:05 CT (21:05 CST / 20:05 CDT HKT)",
       "cadence_zh": "每週一 / 三 / 六 · 21:05/20:05 HKT (07:05 CT)",
-      "total_releases": 33,
+      "total_releases": 34,
       "channel_views": 4660,
       "subscribers": 6,
       "top_video": {
@@ -8058,7 +8076,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/gLwTyNyc14Y",
           "thumb": "https://i.ytimg.com/vi/gLwTyNyc14Y/hqdefault.jpg",
-          "views": 392,
+          "views": 397,
           "likes": 5
         }
       ],
@@ -8082,7 +8100,16 @@
       "date": "2026-12-30",
       "duration": "11:25",
       "badge": "4K Deep Dive",
-      "shorts": [],
+      "shorts": [
+        {
+          "id": "n7bcciHleIA",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/n7bcciHleIA",
+          "thumb": "https://i.ytimg.com/vi/n7bcciHleIA/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
       "views": 0,
       "likes": 0,
       "channel_slug": "blackbox_files",
@@ -8143,7 +8170,7 @@
           "likes": 2
         }
       ],
-      "views": 12,
+      "views": 10,
       "likes": 0,
       "channel_slug": "cyber_orbit",
       "channel_handle": "@CyberAndOrbit",
@@ -8263,7 +8290,7 @@
           "likes": 0
         }
       ],
-      "views": 4,
+      "views": 3,
       "likes": 0,
       "channel_slug": "mystery_files",
       "channel_handle": "@SingularityFiles4K",
@@ -8595,7 +8622,7 @@
           "likes": 0
         }
       ],
-      "views": 116,
+      "views": 123,
       "likes": 0,
       "channel_slug": "biz_autopsy_zh",
       "channel_handle": "@BizAutopsy4K",
@@ -9482,7 +9509,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/gLwTyNyc14Y",
       "thumb": "https://i.ytimg.com/vi/gLwTyNyc14Y/hqdefault.jpg",
-      "views": 392,
+      "views": 397,
       "likes": 5,
       "parent_title": "桐油紙傘下素手輕彈琵琶訴盡離別思念｜《錦字書》青鸞",
       "date": "2026-12-30",
@@ -9491,6 +9518,22 @@
       "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
       "channel_accent": "#f59e0b",
       "universe": "music",
+      "language": "ZH"
+    },
+    {
+      "id": "n7bcciHleIA",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/n7bcciHleIA",
+      "thumb": "https://i.ytimg.com/vi/n7bcciHleIA/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "愛沙尼亞號35分鐘沉沒波羅的海：55噸船首艙門為何半夜撕裂？",
+      "date": "2026-12-30",
+      "channel_handle": "@BlackBoxFiles4K",
+      "channel_name": "黑匣檔案 4K",
+      "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
+      "channel_accent": "#64748b",
+      "universe": "science",
       "language": "ZH"
     },
     {
@@ -9732,22 +9775,6 @@
       "channel_accent": "#10b981",
       "universe": "finance",
       "language": "EN"
-    },
-    {
-      "id": "rGjN5kFW0i0",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/rGjN5kFW0i0",
-      "thumb": "https://i.ytimg.com/vi/rGjN5kFW0i0/hqdefault.jpg",
-      "views": 0,
-      "likes": 0,
-      "parent_title": "ASML高數值孔徑EUV為何難有對手？57.5%毛利與維護現金流",
-      "date": "2026-12-28",
-      "channel_handle": "@SiliconAlpha4K",
-      "channel_name": "矽谷美股算帳 SiliconAlpha 4K",
-      "channel_url": "https://www.youtube.com/@SiliconAlpha4K",
-      "channel_accent": "#22c55e",
-      "universe": "finance",
-      "language": "ZH"
     }
   ]
 }
