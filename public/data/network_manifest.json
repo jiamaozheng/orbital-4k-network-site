@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T14:05:10Z",
+  "generated_at": "2026-12-30T14:17:46Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -19,10 +19,10 @@
   },
   "stats": {
     "active_channels": 17,
-    "long_videos": 348,
+    "long_videos": 349,
     "shorts": 449,
     "mega_movies_and_mixes": 24,
-    "total_public_releases": 797,
+    "total_public_releases": 798,
     "total_channel_views": 80790,
     "total_subscribers": 122,
     "interactive_tools": 17,
@@ -160,7 +160,7 @@
             "likes": 0
           }
         ],
-        "views": 170,
+        "views": 169,
         "likes": 0
       },
       "videos": [
@@ -200,7 +200,7 @@
               "likes": 0
             }
           ],
-          "views": 170,
+          "views": 169,
           "likes": 0
         },
         {
@@ -504,7 +504,7 @@
             "label": "Short C",
             "url": "https://youtube.com/shorts/kSiM3PotESE",
             "thumb": "https://i.ytimg.com/vi/kSiM3PotESE/hqdefault.jpg",
-            "views": 250,
+            "views": 248,
             "likes": 3
           }
         ],
@@ -544,7 +544,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/kSiM3PotESE",
               "thumb": "https://i.ytimg.com/vi/kSiM3PotESE/hqdefault.jpg",
-              "views": 250,
+              "views": 248,
               "likes": 3
             }
           ],
@@ -894,7 +894,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/K3TiIgI0GfA",
               "thumb": "https://i.ytimg.com/vi/K3TiIgI0GfA/hqdefault.jpg",
-              "views": 46,
+              "views": 44,
               "likes": 2
             },
             {
@@ -1310,7 +1310,7 @@
             "label": "Short 1",
             "url": "https://youtube.com/shorts/QRbOGxoy4lg",
             "thumb": "https://i.ytimg.com/vi/QRbOGxoy4lg/hqdefault.jpg",
-            "views": 245,
+            "views": 254,
             "likes": 2
           }
         ],
@@ -1334,7 +1334,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/QRbOGxoy4lg",
               "thumb": "https://i.ytimg.com/vi/QRbOGxoy4lg/hqdefault.jpg",
-              "views": 245,
+              "views": 254,
               "likes": 2
             }
           ],
@@ -2001,36 +2001,41 @@
         "Private Equity",
         "Economics"
       ],
-      "long_count": 24,
+      "long_count": 25,
       "shorts_count": 24,
       "mega_count": 0,
-      "total_releases": 48,
+      "total_releases": 49,
       "channel_views": 492,
       "subscribers": 0,
       "hero_video": {
-        "id": "d89-dnh_QBU",
-        "title": "Adobe Creative Cloud Cancellation Fees: 95% Margin Trap?",
+        "id": "ywAA1-DAH1A",
+        "title": "Copart vs IAA: Wrecked Cars Built a 35.4% Margin Duopoly?",
         "kind": "long",
-        "url": "https://youtu.be/d89-dnh_QBU",
-        "thumb": "https://i.ytimg.com/vi/d89-dnh_QBU/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/d89-dnh_QBU/hqdefault.jpg",
-        "date": "2026-12-27",
-        "duration": "11:16",
+        "url": "https://youtu.be/ywAA1-DAH1A",
+        "thumb": "https://i.ytimg.com/vi/ywAA1-DAH1A/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/ywAA1-DAH1A/hqdefault.jpg",
+        "date": "2026-12-30",
+        "duration": "",
         "badge": "4K Deep Dive",
-        "shorts": [
-          {
-            "id": "ZMwahqU1RKs",
-            "label": "4K Short",
-            "url": "https://youtube.com/shorts/ZMwahqU1RKs",
-            "thumb": "https://i.ytimg.com/vi/ZMwahqU1RKs/hqdefault.jpg",
-            "views": 0,
-            "likes": 0
-          }
-        ],
+        "shorts": [],
         "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "ywAA1-DAH1A",
+          "title": "Copart vs IAA: Wrecked Cars Built a 35.4% Margin Duopoly?",
+          "kind": "long",
+          "url": "https://youtu.be/ywAA1-DAH1A",
+          "thumb": "https://i.ytimg.com/vi/ywAA1-DAH1A/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/ywAA1-DAH1A/hqdefault.jpg",
+          "date": "2026-12-30",
+          "duration": "",
+          "badge": "4K Deep Dive",
+          "shorts": [],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "d89-dnh_QBU",
           "title": "Adobe Creative Cloud Cancellation Fees: 95% Margin Trap?",
@@ -2281,7 +2286,7 @@
               "likes": 0
             }
           ],
-          "views": 27,
+          "views": 28,
           "likes": 0
         },
         {
@@ -2558,29 +2563,6 @@
             }
           ],
           "views": 9,
-          "likes": 0
-        },
-        {
-          "id": "-dbiU8ErnQQ",
-          "title": "Why Private Equity Is Quietly Buying Every Vet, Dentist & Plumber in America",
-          "kind": "long",
-          "url": "https://youtu.be/-dbiU8ErnQQ",
-          "thumb": "https://i.ytimg.com/vi/-dbiU8ErnQQ/maxresdefault.jpg",
-          "thumb_fallback": "https://i.ytimg.com/vi/-dbiU8ErnQQ/hqdefault.jpg",
-          "date": "2026-11-22",
-          "duration": "11:17",
-          "badge": "4K Deep Dive",
-          "shorts": [
-            {
-              "id": "4Lgm7Wq3rFY",
-              "label": "4K Short",
-              "url": "https://youtube.com/shorts/4Lgm7Wq3rFY",
-              "thumb": "https://i.ytimg.com/vi/4Lgm7Wq3rFY/hqdefault.jpg",
-              "views": 5,
-              "likes": 1
-            }
-          ],
-          "views": 3,
           "likes": 0
         }
       ],
@@ -3382,11 +3364,11 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/Smtqs_qCeMs",
               "thumb": "https://i.ytimg.com/vi/Smtqs_qCeMs/hqdefault.jpg",
-              "views": 121,
+              "views": 120,
               "likes": 1
             }
           ],
-          "views": 142,
+          "views": 143,
           "likes": 1
         },
         {
@@ -4811,7 +4793,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/WPvGQsmn3Lk",
             "thumb": "https://i.ytimg.com/vi/WPvGQsmn3Lk/hqdefault.jpg",
-            "views": 26,
+            "views": 23,
             "likes": 0
           }
         ],
@@ -4835,7 +4817,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/WPvGQsmn3Lk",
               "thumb": "https://i.ytimg.com/vi/WPvGQsmn3Lk/hqdefault.jpg",
-              "views": 26,
+              "views": 23,
               "likes": 0
             }
           ],
@@ -4999,7 +4981,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/gLwTyNyc14Y",
             "thumb": "https://i.ytimg.com/vi/gLwTyNyc14Y/hqdefault.jpg",
-            "views": 448,
+            "views": 471,
             "likes": 4
           }
         ],
@@ -5023,7 +5005,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/gLwTyNyc14Y",
               "thumb": "https://i.ytimg.com/vi/gLwTyNyc14Y/hqdefault.jpg",
-              "views": 448,
+              "views": 471,
               "likes": 4
             }
           ],
@@ -5119,7 +5101,7 @@
               "likes": 5
             }
           ],
-          "views": 13,
+          "views": 14,
           "likes": 0
         },
         {
@@ -6185,7 +6167,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/V6GrbUYK1lI",
               "thumb": "https://i.ytimg.com/vi/V6GrbUYK1lI/hqdefault.jpg",
-              "views": 685,
+              "views": 697,
               "likes": 3
             }
           ],
@@ -8036,6 +8018,27 @@
   ],
   "featured_videos": [
     {
+      "id": "ywAA1-DAH1A",
+      "title": "Copart vs IAA: Wrecked Cars Built a 35.4% Margin Duopoly?",
+      "kind": "long",
+      "url": "https://youtu.be/ywAA1-DAH1A",
+      "thumb": "https://i.ytimg.com/vi/ywAA1-DAH1A/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/ywAA1-DAH1A/hqdefault.jpg",
+      "date": "2026-12-30",
+      "duration": "",
+      "badge": "4K Deep Dive",
+      "shorts": [],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "margin_autopsy",
+      "channel_handle": "@MarginAutopsy4K",
+      "channel_name": "Margin Autopsy",
+      "channel_url": "https://www.youtube.com/@MarginAutopsy4K",
+      "channel_accent": "#ef4444",
+      "universe": "finance",
+      "language": "EN"
+    },
+    {
       "id": "TU1W1a4ITUw",
       "title": "50% Spousal Benefit Rule: Why Waiting to 70 Pays $0 Extra?",
       "kind": "long",
@@ -8102,7 +8105,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/gLwTyNyc14Y",
           "thumb": "https://i.ytimg.com/vi/gLwTyNyc14Y/hqdefault.jpg",
-          "views": 448,
+          "views": 471,
           "likes": 4
         }
       ],
@@ -8192,7 +8195,7 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/QRbOGxoy4lg",
           "thumb": "https://i.ytimg.com/vi/QRbOGxoy4lg/hqdefault.jpg",
-          "views": 245,
+          "views": 254,
           "likes": 2
         }
       ],
@@ -8282,7 +8285,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/WPvGQsmn3Lk",
           "thumb": "https://i.ytimg.com/vi/WPvGQsmn3Lk/hqdefault.jpg",
-          "views": 26,
+          "views": 23,
           "likes": 0
         }
       ],
@@ -8392,7 +8395,7 @@
           "likes": 0
         }
       ],
-      "views": 170,
+      "views": 169,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -8434,7 +8437,7 @@
           "label": "Short C",
           "url": "https://youtube.com/shorts/kSiM3PotESE",
           "thumb": "https://i.ytimg.com/vi/kSiM3PotESE/hqdefault.jpg",
-          "views": 250,
+          "views": 248,
           "likes": 3
         }
       ],
@@ -8554,7 +8557,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/V6GrbUYK1lI",
           "thumb": "https://i.ytimg.com/vi/V6GrbUYK1lI/hqdefault.jpg",
-          "views": 685,
+          "views": 697,
           "likes": 3
         }
       ],
@@ -8747,27 +8750,6 @@
       "channel_accent": "#ec4899",
       "universe": "music",
       "language": "EN"
-    },
-    {
-      "id": "Pt99jHjtteM",
-      "title": "俄勒冈101海岸惊涛×两千年加州巨型红杉林！北美4K自驾",
-      "kind": "long",
-      "url": "https://youtu.be/Pt99jHjtteM",
-      "thumb": "https://i.ytimg.com/vi/Pt99jHjtteM/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/Pt99jHjtteM/hqdefault.jpg",
-      "date": "2026-12-27",
-      "duration": "13:02",
-      "badge": "4K Release",
-      "shorts": [],
-      "views": 11,
-      "likes": 0,
-      "channel_slug": "star_isle_travel",
-      "channel_handle": "@StarIsleTravel4K",
-      "channel_name": "星屿行记 4K · Star Isle Travel 4K",
-      "channel_url": "https://www.youtube.com/@StarIsleTravel4K",
-      "channel_accent": "#0ea5e9",
-      "universe": "travel",
-      "language": "ZH"
     }
   ],
   "featured_megas": [
@@ -9514,7 +9496,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/gLwTyNyc14Y",
       "thumb": "https://i.ytimg.com/vi/gLwTyNyc14Y/hqdefault.jpg",
-      "views": 448,
+      "views": 471,
       "likes": 4,
       "parent_title": "桐油紙傘下素手輕彈琵琶訴盡離別思念｜《錦字書》青鸞",
       "date": "2026-12-30",
@@ -9562,7 +9544,7 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/QRbOGxoy4lg",
       "thumb": "https://i.ytimg.com/vi/QRbOGxoy4lg/hqdefault.jpg",
-      "views": 245,
+      "views": 254,
       "likes": 2,
       "parent_title": "NHTSA Expands Tesla Door Probe to 3.7M Cars: Recall?",
       "date": "2026-12-29",
@@ -9610,7 +9592,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/WPvGQsmn3Lk",
       "thumb": "https://i.ytimg.com/vi/WPvGQsmn3Lk/hqdefault.jpg",
-      "views": 26,
+      "views": 23,
       "likes": 0,
       "parent_title": "When Should Kids Get a First Smartphone? NIH ABCD Brain Data",
       "date": "2026-12-29",
@@ -9738,7 +9720,7 @@
       "label": "Short C",
       "url": "https://youtube.com/shorts/kSiM3PotESE",
       "thumb": "https://i.ytimg.com/vi/kSiM3PotESE/hqdefault.jpg",
-      "views": 250,
+      "views": 248,
       "likes": 3,
       "parent_title": "九尾狐破长安鬼市！12书生失踪案｜《百鬼长街》60分钟仙侠电影",
       "date": "2026-12-28",
