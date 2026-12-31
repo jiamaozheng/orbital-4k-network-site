@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T16:59:42Z",
+  "generated_at": "2026-12-31T17:05:03Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -20,9 +20,9 @@
   "stats": {
     "active_channels": 17,
     "long_videos": 358,
-    "shorts": 463,
+    "shorts": 464,
     "mega_movies_and_mixes": 25,
-    "total_public_releases": 821,
+    "total_public_releases": 822,
     "total_channel_views": 83908,
     "total_subscribers": 123,
     "interactive_tools": 17,
@@ -467,9 +467,9 @@
         "中文原聲"
       ],
       "long_count": 21,
-      "shorts_count": 57,
+      "shorts_count": 58,
       "mega_count": 3,
-      "total_releases": 78,
+      "total_releases": 79,
       "channel_views": 8287,
       "subscribers": 12,
       "hero_video": {
@@ -504,7 +504,15 @@
             "label": "Short C",
             "url": "https://youtube.com/shorts/AKScUcXx1f8",
             "thumb": "https://i.ytimg.com/vi/AKScUcXx1f8/hqdefault.jpg",
-            "views": 0,
+            "views": 2,
+            "likes": 0
+          },
+          {
+            "id": "H5iEGBM3Pdo",
+            "label": "Micro-Drama",
+            "url": "https://youtube.com/shorts/H5iEGBM3Pdo",
+            "thumb": "https://i.ytimg.com/vi/H5iEGBM3Pdo/hqdefault.jpg",
+            "views": 1,
             "likes": 0
           }
         ],
@@ -544,7 +552,15 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/AKScUcXx1f8",
               "thumb": "https://i.ytimg.com/vi/AKScUcXx1f8/hqdefault.jpg",
-              "views": 0,
+              "views": 2,
+              "likes": 0
+            },
+            {
+              "id": "H5iEGBM3Pdo",
+              "label": "Micro-Drama",
+              "url": "https://youtube.com/shorts/H5iEGBM3Pdo",
+              "thumb": "https://i.ytimg.com/vi/H5iEGBM3Pdo/hqdefault.jpg",
+              "views": 1,
               "likes": 0
             }
           ],
@@ -1349,7 +1365,7 @@
             "label": "Short 1",
             "url": "https://youtube.com/shorts/mDm9i5Yjv7A",
             "thumb": "https://i.ytimg.com/vi/mDm9i5Yjv7A/hqdefault.jpg",
-            "views": 30,
+            "views": 32,
             "likes": 0
           }
         ],
@@ -1373,7 +1389,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/mDm9i5Yjv7A",
               "thumb": "https://i.ytimg.com/vi/mDm9i5Yjv7A/hqdefault.jpg",
-              "views": 30,
+              "views": 32,
               "likes": 0
             }
           ],
@@ -2681,7 +2697,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/Ws9evl1OBmU",
             "thumb": "https://i.ytimg.com/vi/Ws9evl1OBmU/hqdefault.jpg",
-            "views": 38,
+            "views": 39,
             "likes": 1
           }
         ],
@@ -2705,7 +2721,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/Ws9evl1OBmU",
               "thumb": "https://i.ytimg.com/vi/Ws9evl1OBmU/hqdefault.jpg",
-              "views": 38,
+              "views": 39,
               "likes": 1
             }
           ],
@@ -3162,7 +3178,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/ZydHhajm-mI",
             "thumb": "https://i.ytimg.com/vi/ZydHhajm-mI/hqdefault.jpg",
-            "views": 2,
+            "views": 4,
             "likes": 0
           }
         ],
@@ -3186,7 +3202,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/ZydHhajm-mI",
               "thumb": "https://i.ytimg.com/vi/ZydHhajm-mI/hqdefault.jpg",
-              "views": 2,
+              "views": 4,
               "likes": 0
             }
           ],
@@ -3305,7 +3321,7 @@
               "likes": 0
             }
           ],
-          "views": 11,
+          "views": 12,
           "likes": 0
         },
         {
@@ -3462,7 +3478,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/Smtqs_qCeMs",
               "thumb": "https://i.ytimg.com/vi/Smtqs_qCeMs/hqdefault.jpg",
-              "views": 125,
+              "views": 124,
               "likes": 1
             }
           ],
@@ -5176,7 +5192,7 @@
               "likes": 5
             }
           ],
-          "views": 68,
+          "views": 67,
           "likes": 3
         },
         {
@@ -6311,7 +6327,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/V6GrbUYK1lI",
               "thumb": "https://i.ytimg.com/vi/V6GrbUYK1lI/hqdefault.jpg",
-              "views": 703,
+              "views": 702,
               "likes": 3
             }
           ],
@@ -7870,7 +7886,7 @@
       "pitch_zh": "每週雙更 30+ 分鐘 4K 獨立東方修仙電影（附第一季《凡塵斷劍錄》完整大電影合輯）。",
       "cadence_en": "Twice Weekly · Mon+Tue AM & Thu/Fri · 2× 30+ Min 4K Standalone Movies + 3 Shorts Each",
       "cadence_zh": "每週雙更 · 週一/二早 & 週四/五 10:00 CT · 2 部 30+ 分鐘 4K 獨立修仙大電影",
-      "total_releases": 78,
+      "total_releases": 79,
       "channel_views": 8287,
       "subscribers": 12,
       "top_video": {
@@ -8333,7 +8349,15 @@
           "label": "Short C",
           "url": "https://youtube.com/shorts/AKScUcXx1f8",
           "thumb": "https://i.ytimg.com/vi/AKScUcXx1f8/hqdefault.jpg",
-          "views": 0,
+          "views": 2,
+          "likes": 0
+        },
+        {
+          "id": "H5iEGBM3Pdo",
+          "label": "Micro-Drama",
+          "url": "https://youtube.com/shorts/H5iEGBM3Pdo",
+          "thumb": "https://i.ytimg.com/vi/H5iEGBM3Pdo/hqdefault.jpg",
+          "views": 1,
           "likes": 0
         }
       ],
@@ -8363,7 +8387,7 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/mDm9i5Yjv7A",
           "thumb": "https://i.ytimg.com/vi/mDm9i5Yjv7A/hqdefault.jpg",
-          "views": 30,
+          "views": 32,
           "likes": 0
         }
       ],
@@ -8393,7 +8417,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/ZydHhajm-mI",
           "thumb": "https://i.ytimg.com/vi/ZydHhajm-mI/hqdefault.jpg",
-          "views": 2,
+          "views": 4,
           "likes": 0
         }
       ],
@@ -8633,7 +8657,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/Ws9evl1OBmU",
           "thumb": "https://i.ytimg.com/vi/Ws9evl1OBmU/hqdefault.jpg",
-          "views": 38,
+          "views": 39,
           "likes": 1
         }
       ],
@@ -8697,7 +8721,7 @@
           "likes": 5
         }
       ],
-      "views": 68,
+      "views": 67,
       "likes": 3,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -9800,7 +9824,23 @@
       "label": "Short C",
       "url": "https://youtube.com/shorts/AKScUcXx1f8",
       "thumb": "https://i.ytimg.com/vi/AKScUcXx1f8/hqdefault.jpg",
-      "views": 0,
+      "views": 2,
+      "likes": 0,
+      "parent_title": "暴雨捞起镇海龙棺！｜《镇海龙棺》30分钟仙侠电影",
+      "date": "2026-12-31",
+      "channel_handle": "@ImmortalCinema4K",
+      "channel_name": "万剑仙侠剧场 · Immortal Cinema 4K",
+      "channel_url": "https://www.youtube.com/@ImmortalCinema4K",
+      "channel_accent": "#c084fc",
+      "universe": "cinema",
+      "language": "ZH"
+    },
+    {
+      "id": "H5iEGBM3Pdo",
+      "label": "Micro-Drama",
+      "url": "https://youtube.com/shorts/H5iEGBM3Pdo",
+      "thumb": "https://i.ytimg.com/vi/H5iEGBM3Pdo/hqdefault.jpg",
+      "views": 1,
       "likes": 0,
       "parent_title": "暴雨捞起镇海龙棺！｜《镇海龙棺》30分钟仙侠电影",
       "date": "2026-12-31",
@@ -9816,7 +9856,7 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/mDm9i5Yjv7A",
       "thumb": "https://i.ytimg.com/vi/mDm9i5Yjv7A/hqdefault.jpg",
-      "views": 30,
+      "views": 32,
       "likes": 0,
       "parent_title": "TSLA $383 vs. 481,871 Cars: Will Megapack Save Q4?",
       "date": "2026-12-31",
@@ -9832,7 +9872,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/ZydHhajm-mI",
       "thumb": "https://i.ytimg.com/vi/ZydHhajm-mI/hqdefault.jpg",
-      "views": 2,
+      "views": 4,
       "likes": 0,
       "parent_title": "4x Mac Mini M4 Cluster vs Single GPU: Real 70B Speed Math?",
       "date": "2026-12-31",
@@ -9976,7 +10016,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/Ws9evl1OBmU",
       "thumb": "https://i.ytimg.com/vi/Ws9evl1OBmU/hqdefault.jpg",
-      "views": 38,
+      "views": 39,
       "likes": 1,
       "parent_title": "50% Spousal Benefit Rule: Why Waiting to 70 Pays $0 Extra?",
       "date": "2026-12-30",
@@ -10034,22 +10074,6 @@
       "channel_accent": "#64748b",
       "universe": "science",
       "language": "ZH"
-    },
-    {
-      "id": "2vF84X2jhP8",
-      "label": "Chorus Short",
-      "url": "https://youtube.com/shorts/2vF84X2jhP8",
-      "thumb": "https://i.ytimg.com/vi/2vF84X2jhP8/hqdefault.jpg",
-      "views": 1,
-      "likes": 0,
-      "parent_title": "Two Voices, One Rainy 90s R&B Duet | Stay Through the Downpour",
-      "date": "2026-12-30",
-      "channel_handle": "@VelvetRainMusic4K",
-      "channel_name": "Velvet Rain Music 4K",
-      "channel_url": "https://www.youtube.com/@VelvetRainMusic4K",
-      "channel_accent": "#ec4899",
-      "universe": "music",
-      "language": "EN"
     }
   ]
 }
