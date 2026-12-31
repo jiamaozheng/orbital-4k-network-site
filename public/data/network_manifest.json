@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:19:51Z",
+  "generated_at": "2026-12-31T13:23:33Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -20,9 +20,9 @@
   "stats": {
     "active_channels": 17,
     "long_videos": 355,
-    "shorts": 459,
+    "shorts": 460,
     "mega_movies_and_mixes": 25,
-    "total_public_releases": 814,
+    "total_public_releases": 815,
     "total_channel_views": 83516,
     "total_subscribers": 123,
     "interactive_tools": 17,
@@ -156,7 +156,7 @@
             "label": "Short C",
             "url": "https://youtube.com/shorts/3eH-SE4KDLU",
             "thumb": "https://i.ytimg.com/vi/3eH-SE4KDLU/hqdefault.jpg",
-            "views": 633,
+            "views": 621,
             "likes": 0
           }
         ],
@@ -196,7 +196,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/3eH-SE4KDLU",
               "thumb": "https://i.ytimg.com/vi/3eH-SE4KDLU/hqdefault.jpg",
-              "views": 633,
+              "views": 621,
               "likes": 0
             }
           ],
@@ -508,7 +508,7 @@
             "likes": 0
           }
         ],
-        "views": 1,
+        "views": 2,
         "likes": 0
       },
       "videos": [
@@ -548,7 +548,7 @@
               "likes": 0
             }
           ],
-          "views": 1,
+          "views": 2,
           "likes": 0
         },
         {
@@ -1349,7 +1349,7 @@
             "label": "Short 1",
             "url": "https://youtube.com/shorts/mDm9i5Yjv7A",
             "thumb": "https://i.ytimg.com/vi/mDm9i5Yjv7A/hqdefault.jpg",
-            "views": 25,
+            "views": 30,
             "likes": 0
           }
         ],
@@ -1373,7 +1373,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/mDm9i5Yjv7A",
               "thumb": "https://i.ytimg.com/vi/mDm9i5Yjv7A/hqdefault.jpg",
-              "views": 25,
+              "views": 30,
               "likes": 0
             }
           ],
@@ -3575,9 +3575,9 @@
         "長期複利"
       ],
       "long_count": 13,
-      "shorts_count": 12,
+      "shorts_count": 13,
       "mega_count": 0,
-      "total_releases": 25,
+      "total_releases": 26,
       "channel_views": 376,
       "subscribers": 2,
       "hero_video": {
@@ -3590,7 +3590,16 @@
         "date": "2026-12-31",
         "duration": "10:09",
         "badge": "4K Deep Dive",
-        "shorts": [],
+        "shorts": [
+          {
+            "id": "wpUzZUxOqL0",
+            "label": "4K Short",
+            "url": "https://youtube.com/shorts/wpUzZUxOqL0",
+            "thumb": "https://i.ytimg.com/vi/wpUzZUxOqL0/hqdefault.jpg",
+            "views": 0,
+            "likes": 0
+          }
+        ],
         "views": 0,
         "likes": 0
       },
@@ -3605,7 +3614,16 @@
           "date": "2026-12-31",
           "duration": "10:09",
           "badge": "4K Deep Dive",
-          "shorts": [],
+          "shorts": [
+            {
+              "id": "wpUzZUxOqL0",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/wpUzZUxOqL0",
+              "thumb": "https://i.ytimg.com/vi/wpUzZUxOqL0/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
           "views": 0,
           "likes": 0
         },
@@ -3951,7 +3969,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/633AcURxGn0",
             "thumb": "https://i.ytimg.com/vi/633AcURxGn0/hqdefault.jpg",
-            "views": 91,
+            "views": 92,
             "likes": 1
           }
         ],
@@ -3975,7 +3993,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/633AcURxGn0",
               "thumb": "https://i.ytimg.com/vi/633AcURxGn0/hqdefault.jpg",
-              "views": 91,
+              "views": 92,
               "likes": 1
             }
           ],
@@ -5061,7 +5079,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/0vlRyb9ks1U",
             "thumb": "https://i.ytimg.com/vi/0vlRyb9ks1U/hqdefault.jpg",
-            "views": 330,
+            "views": 343,
             "likes": 3
           }
         ],
@@ -5085,7 +5103,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/0vlRyb9ks1U",
               "thumb": "https://i.ytimg.com/vi/0vlRyb9ks1U/hqdefault.jpg",
-              "views": 330,
+              "views": 343,
               "likes": 3
             }
           ],
@@ -5154,7 +5172,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/3rA55_s1HIo",
               "thumb": "https://i.ytimg.com/vi/3rA55_s1HIo/hqdefault.jpg",
-              "views": 404,
+              "views": 405,
               "likes": 3
             }
           ],
@@ -6200,7 +6218,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/n7bcciHleIA",
             "thumb": "https://i.ytimg.com/vi/n7bcciHleIA/hqdefault.jpg",
-            "views": 428,
+            "views": 439,
             "likes": 0
           }
         ],
@@ -6224,7 +6242,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/n7bcciHleIA",
               "thumb": "https://i.ytimg.com/vi/n7bcciHleIA/hqdefault.jpg",
-              "views": 428,
+              "views": 439,
               "likes": 0
             }
           ],
@@ -7760,7 +7778,7 @@
             "label": "Short",
             "url": "https://youtube.com/shorts/3rA55_s1HIo",
             "thumb": "https://i.ytimg.com/vi/3rA55_s1HIo/hqdefault.jpg",
-            "views": 404,
+            "views": 405,
             "likes": 3
           }
         ],
@@ -8057,7 +8075,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/3rA55_s1HIo",
           "thumb": "https://i.ytimg.com/vi/3rA55_s1HIo/hqdefault.jpg",
-          "views": 404,
+          "views": 405,
           "likes": 3
         }
       ],
@@ -8250,7 +8268,7 @@
           "likes": 0
         }
       ],
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "channel_slug": "immortal_cinema",
       "channel_handle": "@ImmortalCinema4K",
@@ -8276,7 +8294,7 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/mDm9i5Yjv7A",
           "thumb": "https://i.ytimg.com/vi/mDm9i5Yjv7A/hqdefault.jpg",
-          "views": 25,
+          "views": 30,
           "likes": 0
         }
       ],
@@ -8300,7 +8318,16 @@
       "date": "2026-12-31",
       "duration": "10:09",
       "badge": "4K Deep Dive",
-      "shorts": [],
+      "shorts": [
+        {
+          "id": "wpUzZUxOqL0",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/wpUzZUxOqL0",
+          "thumb": "https://i.ytimg.com/vi/wpUzZUxOqL0/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
       "views": 0,
       "likes": 0,
       "channel_slug": "silicon_alpha_zh",
@@ -8327,7 +8354,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/0vlRyb9ks1U",
           "thumb": "https://i.ytimg.com/vi/0vlRyb9ks1U/hqdefault.jpg",
-          "views": 330,
+          "views": 343,
           "likes": 3
         }
       ],
@@ -8537,7 +8564,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/n7bcciHleIA",
           "thumb": "https://i.ytimg.com/vi/n7bcciHleIA/hqdefault.jpg",
-          "views": 428,
+          "views": 439,
           "likes": 0
         }
       ],
@@ -8627,7 +8654,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/633AcURxGn0",
           "thumb": "https://i.ytimg.com/vi/633AcURxGn0/hqdefault.jpg",
-          "views": 91,
+          "views": 92,
           "likes": 1
         }
       ],
@@ -8793,7 +8820,7 @@
           "label": "Short C",
           "url": "https://youtube.com/shorts/3eH-SE4KDLU",
           "thumb": "https://i.ytimg.com/vi/3eH-SE4KDLU/hqdefault.jpg",
-          "views": 633,
+          "views": 621,
           "likes": 0
         }
       ],
@@ -9021,7 +9048,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/3rA55_s1HIo",
           "thumb": "https://i.ytimg.com/vi/3rA55_s1HIo/hqdefault.jpg",
-          "views": 404,
+          "views": 405,
           "likes": 3
         }
       ],
@@ -9720,7 +9747,7 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/mDm9i5Yjv7A",
       "thumb": "https://i.ytimg.com/vi/mDm9i5Yjv7A/hqdefault.jpg",
-      "views": 25,
+      "views": 30,
       "likes": 0,
       "parent_title": "TSLA $383 vs. 481,871 Cars: Will Megapack Save Q4?",
       "date": "2026-12-31",
@@ -9732,11 +9759,27 @@
       "language": "EN"
     },
     {
+      "id": "wpUzZUxOqL0",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/wpUzZUxOqL0",
+      "thumb": "https://i.ytimg.com/vi/wpUzZUxOqL0/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "Oracle握6380億訂單卻狂燒現金？2630億表外租約與負債壓力",
+      "date": "2026-12-31",
+      "channel_handle": "@SiliconAlpha4K",
+      "channel_name": "矽谷美股算帳 SiliconAlpha 4K",
+      "channel_url": "https://www.youtube.com/@SiliconAlpha4K",
+      "channel_accent": "#22c55e",
+      "universe": "finance",
+      "language": "ZH"
+    },
+    {
       "id": "0vlRyb9ks1U",
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/0vlRyb9ks1U",
       "thumb": "https://i.ytimg.com/vi/0vlRyb9ks1U/hqdefault.jpg",
-      "views": 330,
+      "views": 343,
       "likes": 3,
       "parent_title": "雨夜維港半山舊夢思念蔓延｜90年代港風粵語男女深情對唱《半山煙雨》蘇晚 × 陸辰",
       "date": "2026-12-31",
@@ -9864,7 +9907,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/n7bcciHleIA",
       "thumb": "https://i.ytimg.com/vi/n7bcciHleIA/hqdefault.jpg",
-      "views": 428,
+      "views": 439,
       "likes": 0,
       "parent_title": "愛沙尼亞號35分鐘沉沒波羅的海：55噸船首艙門為何半夜撕裂？",
       "date": "2026-12-30",
@@ -9912,7 +9955,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/633AcURxGn0",
       "thumb": "https://i.ytimg.com/vi/633AcURxGn0/hqdefault.jpg",
-      "views": 91,
+      "views": 92,
       "likes": 1,
       "parent_title": "塑膠積木毛利飆到67.8%？樂高單家營收竟超越美泰兒加孩之寶",
       "date": "2026-12-29",
@@ -9936,22 +9979,6 @@
       "channel_name": "ClearSpan Longevity",
       "channel_url": "https://www.youtube.com/@ClearSpanLongevity",
       "channel_accent": "#14b8a6",
-      "universe": "science",
-      "language": "EN"
-    },
-    {
-      "id": "WPvGQsmn3Lk",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/WPvGQsmn3Lk",
-      "thumb": "https://i.ytimg.com/vi/WPvGQsmn3Lk/hqdefault.jpg",
-      "views": 34,
-      "likes": 0,
-      "parent_title": "When Should Kids Get a First Smartphone? NIH ABCD Brain Data",
-      "date": "2026-12-29",
-      "channel_handle": "@HealthyDigitalKids4K",
-      "channel_name": "Healthy Digital Childhood",
-      "channel_url": "https://www.youtube.com/@HealthyDigitalKids4K",
-      "channel_accent": "#22c55e",
       "universe": "science",
       "language": "EN"
     }
