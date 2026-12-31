@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:20:04Z",
+  "generated_at": "2026-12-31T18:50:04Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -23,7 +23,7 @@
     "shorts": 464,
     "mega_movies_and_mixes": 25,
     "total_public_releases": 822,
-    "total_channel_views": 83908,
+    "total_channel_views": 83754,
     "total_subscribers": 123,
     "interactive_tools": 17,
     "universes": 6,
@@ -488,7 +488,7 @@
             "label": "Short A",
             "url": "https://youtube.com/shorts/6r1M8_0beaY",
             "thumb": "https://i.ytimg.com/vi/6r1M8_0beaY/hqdefault.jpg",
-            "views": 27,
+            "views": 26,
             "likes": 0
           },
           {
@@ -496,7 +496,7 @@
             "label": "Short B",
             "url": "https://youtube.com/shorts/v-cTdm_04AY",
             "thumb": "https://i.ytimg.com/vi/v-cTdm_04AY/hqdefault.jpg",
-            "views": 117,
+            "views": 124,
             "likes": 0
           },
           {
@@ -504,7 +504,7 @@
             "label": "Short C",
             "url": "https://youtube.com/shorts/AKScUcXx1f8",
             "thumb": "https://i.ytimg.com/vi/AKScUcXx1f8/hqdefault.jpg",
-            "views": 2,
+            "views": 7,
             "likes": 0
           },
           {
@@ -516,7 +516,7 @@
             "likes": 0
           }
         ],
-        "views": 6,
+        "views": 9,
         "likes": 0
       },
       "videos": [
@@ -536,7 +536,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/6r1M8_0beaY",
               "thumb": "https://i.ytimg.com/vi/6r1M8_0beaY/hqdefault.jpg",
-              "views": 27,
+              "views": 26,
               "likes": 0
             },
             {
@@ -544,7 +544,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/v-cTdm_04AY",
               "thumb": "https://i.ytimg.com/vi/v-cTdm_04AY/hqdefault.jpg",
-              "views": 117,
+              "views": 124,
               "likes": 0
             },
             {
@@ -552,7 +552,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/AKScUcXx1f8",
               "thumb": "https://i.ytimg.com/vi/AKScUcXx1f8/hqdefault.jpg",
-              "views": 2,
+              "views": 7,
               "likes": 0
             },
             {
@@ -564,7 +564,7 @@
               "likes": 0
             }
           ],
-          "views": 6,
+          "views": 9,
           "likes": 0
         },
         {
@@ -3367,7 +3367,7 @@
               "likes": 1
             }
           ],
-          "views": 33,
+          "views": 34,
           "likes": 0
         },
         {
@@ -3639,7 +3639,7 @@
             "likes": 0
           }
         ],
-        "views": 0,
+        "views": 1,
         "likes": 0
       },
       "videos": [
@@ -3663,7 +3663,7 @@
               "likes": 0
             }
           ],
-          "views": 0,
+          "views": 1,
           "likes": 0
         },
         {
@@ -4082,7 +4082,7 @@
               "likes": 0
             }
           ],
-          "views": 5,
+          "views": 4,
           "likes": 0
         },
         {
@@ -4477,7 +4477,7 @@
             "likes": 0
           }
         ],
-        "views": 2,
+        "views": 3,
         "likes": 0
       },
       "videos": [
@@ -4501,7 +4501,7 @@
               "likes": 0
             }
           ],
-          "views": 2,
+          "views": 3,
           "likes": 0
         },
         {
@@ -5141,7 +5141,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/0vlRyb9ks1U",
             "thumb": "https://i.ytimg.com/vi/0vlRyb9ks1U/hqdefault.jpg",
-            "views": 546,
+            "views": 672,
             "likes": 2
           }
         ],
@@ -5165,7 +5165,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/0vlRyb9ks1U",
               "thumb": "https://i.ytimg.com/vi/0vlRyb9ks1U/hqdefault.jpg",
-              "views": 546,
+              "views": 672,
               "likes": 2
             }
           ],
@@ -5192,7 +5192,7 @@
               "likes": 5
             }
           ],
-          "views": 67,
+          "views": 68,
           "likes": 3
         },
         {
@@ -5395,7 +5395,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/wEeYE00dXM4",
               "thumb": "https://i.ytimg.com/vi/wEeYE00dXM4/hqdefault.jpg",
-              "views": 395,
+              "views": 396,
               "likes": 4
             }
           ],
@@ -6262,7 +6262,7 @@
       "shorts_count": 17,
       "mega_count": 0,
       "total_releases": 34,
-      "channel_views": 5218,
+      "channel_views": 5064,
       "subscribers": 6,
       "hero_video": {
         "id": "43pDxKFgHiw",
@@ -6327,7 +6327,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/V6GrbUYK1lI",
               "thumb": "https://i.ytimg.com/vi/V6GrbUYK1lI/hqdefault.jpg",
-              "views": 702,
+              "views": 703,
               "likes": 3
             }
           ],
@@ -7945,7 +7945,7 @@
       "cadence_en": "Mon / Wed / Sat · 07:05 CT (21:05 CST / 20:05 CDT HKT)",
       "cadence_zh": "每週一 / 三 / 六 · 21:05/20:05 HKT (07:05 CT)",
       "total_releases": 34,
-      "channel_views": 5218,
+      "channel_views": 5064,
       "subscribers": 6,
       "top_video": {
         "id": "kRCr7IkVqcc",
@@ -8333,7 +8333,7 @@
           "label": "Short A",
           "url": "https://youtube.com/shorts/6r1M8_0beaY",
           "thumb": "https://i.ytimg.com/vi/6r1M8_0beaY/hqdefault.jpg",
-          "views": 27,
+          "views": 26,
           "likes": 0
         },
         {
@@ -8341,7 +8341,7 @@
           "label": "Short B",
           "url": "https://youtube.com/shorts/v-cTdm_04AY",
           "thumb": "https://i.ytimg.com/vi/v-cTdm_04AY/hqdefault.jpg",
-          "views": 117,
+          "views": 124,
           "likes": 0
         },
         {
@@ -8349,7 +8349,7 @@
           "label": "Short C",
           "url": "https://youtube.com/shorts/AKScUcXx1f8",
           "thumb": "https://i.ytimg.com/vi/AKScUcXx1f8/hqdefault.jpg",
-          "views": 2,
+          "views": 7,
           "likes": 0
         },
         {
@@ -8361,7 +8361,7 @@
           "likes": 0
         }
       ],
-      "views": 6,
+      "views": 9,
       "likes": 0,
       "channel_slug": "immortal_cinema",
       "channel_handle": "@ImmortalCinema4K",
@@ -8451,7 +8451,7 @@
           "likes": 0
         }
       ],
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "channel_slug": "silicon_alpha_zh",
       "channel_handle": "@SiliconAlpha4K",
@@ -8481,7 +8481,7 @@
           "likes": 0
         }
       ],
-      "views": 2,
+      "views": 3,
       "likes": 0,
       "channel_slug": "clearspan_longevity",
       "channel_handle": "@ClearSpanLongevity",
@@ -8507,7 +8507,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/0vlRyb9ks1U",
           "thumb": "https://i.ytimg.com/vi/0vlRyb9ks1U/hqdefault.jpg",
-          "views": 546,
+          "views": 672,
           "likes": 2
         }
       ],
@@ -8721,7 +8721,7 @@
           "likes": 5
         }
       ],
-      "views": 67,
+      "views": 68,
       "likes": 3,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -9231,7 +9231,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/wEeYE00dXM4",
           "thumb": "https://i.ytimg.com/vi/wEeYE00dXM4/hqdefault.jpg",
-          "views": 395,
+          "views": 396,
           "likes": 4
         }
       ],
@@ -9792,7 +9792,7 @@
       "label": "Short A",
       "url": "https://youtube.com/shorts/6r1M8_0beaY",
       "thumb": "https://i.ytimg.com/vi/6r1M8_0beaY/hqdefault.jpg",
-      "views": 27,
+      "views": 26,
       "likes": 0,
       "parent_title": "暴雨捞起镇海龙棺！｜《镇海龙棺》30分钟仙侠电影",
       "date": "2026-12-31",
@@ -9808,7 +9808,7 @@
       "label": "Short B",
       "url": "https://youtube.com/shorts/v-cTdm_04AY",
       "thumb": "https://i.ytimg.com/vi/v-cTdm_04AY/hqdefault.jpg",
-      "views": 117,
+      "views": 124,
       "likes": 0,
       "parent_title": "暴雨捞起镇海龙棺！｜《镇海龙棺》30分钟仙侠电影",
       "date": "2026-12-31",
@@ -9824,7 +9824,7 @@
       "label": "Short C",
       "url": "https://youtube.com/shorts/AKScUcXx1f8",
       "thumb": "https://i.ytimg.com/vi/AKScUcXx1f8/hqdefault.jpg",
-      "views": 2,
+      "views": 7,
       "likes": 0,
       "parent_title": "暴雨捞起镇海龙棺！｜《镇海龙棺》30分钟仙侠电影",
       "date": "2026-12-31",
@@ -9920,7 +9920,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/0vlRyb9ks1U",
       "thumb": "https://i.ytimg.com/vi/0vlRyb9ks1U/hqdefault.jpg",
-      "views": 546,
+      "views": 672,
       "likes": 2,
       "parent_title": "雨夜維港半山舊夢思念蔓延｜90年代港風粵語男女深情對唱《半山煙雨》蘇晚 × 陸辰",
       "date": "2026-12-31",
