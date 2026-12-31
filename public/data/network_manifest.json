@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T14:38:49Z",
+  "generated_at": "2026-12-31T15:00:01Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -19,11 +19,11 @@
   },
   "stats": {
     "active_channels": 17,
-    "long_videos": 357,
+    "long_videos": 358,
     "shorts": 462,
     "mega_movies_and_mixes": 25,
-    "total_public_releases": 819,
-    "total_channel_views": 83523,
+    "total_public_releases": 820,
+    "total_channel_views": 83682,
     "total_subscribers": 123,
     "interactive_tools": 17,
     "universes": 6,
@@ -156,7 +156,7 @@
             "label": "Short C",
             "url": "https://youtube.com/shorts/3eH-SE4KDLU",
             "thumb": "https://i.ytimg.com/vi/3eH-SE4KDLU/hqdefault.jpg",
-            "views": 636,
+            "views": 637,
             "likes": 0
           }
         ],
@@ -196,7 +196,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/3eH-SE4KDLU",
               "thumb": "https://i.ytimg.com/vi/3eH-SE4KDLU/hqdefault.jpg",
-              "views": 636,
+              "views": 637,
               "likes": 0
             }
           ],
@@ -496,7 +496,7 @@
             "label": "Short B",
             "url": "https://youtube.com/shorts/v-cTdm_04AY",
             "thumb": "https://i.ytimg.com/vi/v-cTdm_04AY/hqdefault.jpg",
-            "views": 113,
+            "views": 117,
             "likes": 0
           },
           {
@@ -504,11 +504,11 @@
             "label": "Short C",
             "url": "https://youtube.com/shorts/AKScUcXx1f8",
             "thumb": "https://i.ytimg.com/vi/AKScUcXx1f8/hqdefault.jpg",
-            "views": 2,
+            "views": 0,
             "likes": 0
           }
         ],
-        "views": 2,
+        "views": 1,
         "likes": 0
       },
       "videos": [
@@ -536,7 +536,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/v-cTdm_04AY",
               "thumb": "https://i.ytimg.com/vi/v-cTdm_04AY/hqdefault.jpg",
-              "views": 113,
+              "views": 117,
               "likes": 0
             },
             {
@@ -544,11 +544,11 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/AKScUcXx1f8",
               "thumb": "https://i.ytimg.com/vi/AKScUcXx1f8/hqdefault.jpg",
-              "views": 2,
+              "views": 0,
               "likes": 0
             }
           ],
-          "views": 2,
+          "views": 1,
           "likes": 0
         },
         {
@@ -1331,7 +1331,7 @@
       "shorts_count": 124,
       "mega_count": 0,
       "total_releases": 189,
-      "channel_views": 28240,
+      "channel_views": 28337,
       "subscribers": 44,
       "hero_video": {
         "id": "gdBa0U11VYs",
@@ -2663,7 +2663,7 @@
       "shorts_count": 18,
       "mega_count": 0,
       "total_releases": 36,
-      "channel_views": 533,
+      "channel_views": 546,
       "subscribers": 3,
       "hero_video": {
         "id": "TU1W1a4ITUw",
@@ -2681,7 +2681,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/Ws9evl1OBmU",
             "thumb": "https://i.ytimg.com/vi/Ws9evl1OBmU/hqdefault.jpg",
-            "views": 36,
+            "views": 38,
             "likes": 1
           }
         ],
@@ -2705,7 +2705,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/Ws9evl1OBmU",
               "thumb": "https://i.ytimg.com/vi/Ws9evl1OBmU/hqdefault.jpg",
-              "views": 36,
+              "views": 38,
               "likes": 1
             }
           ],
@@ -2889,7 +2889,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/exeeC5nCjpc",
               "thumb": "https://i.ytimg.com/vi/exeeC5nCjpc/hqdefault.jpg",
-              "views": 33,
+              "views": 34,
               "likes": 1
             }
           ],
@@ -3974,7 +3974,7 @@
       "shorts_count": 17,
       "mega_count": 0,
       "total_releases": 34,
-      "channel_views": 2075,
+      "channel_views": 2081,
       "subscribers": 4,
       "hero_video": {
         "id": "JQwg4h8kzmY",
@@ -5107,7 +5107,7 @@
       "shorts_count": 83,
       "mega_count": 19,
       "total_releases": 166,
-      "channel_views": 25328,
+      "channel_views": 25368,
       "subscribers": 29,
       "hero_video": {
         "id": "47ZfqgNQs9w",
@@ -5125,8 +5125,8 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/0vlRyb9ks1U",
             "thumb": "https://i.ytimg.com/vi/0vlRyb9ks1U/hqdefault.jpg",
-            "views": 526,
-            "likes": 3
+            "views": 546,
+            "likes": 2
           }
         ],
         "views": 0,
@@ -5149,8 +5149,8 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/0vlRyb9ks1U",
               "thumb": "https://i.ytimg.com/vi/0vlRyb9ks1U/hqdefault.jpg",
-              "views": 526,
-              "likes": 3
+              "views": 546,
+              "likes": 2
             }
           ],
           "views": 0,
@@ -5172,11 +5172,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/gLwTyNyc14Y",
               "thumb": "https://i.ytimg.com/vi/gLwTyNyc14Y/hqdefault.jpg",
-              "views": 858,
+              "views": 860,
               "likes": 5
             }
           ],
-          "views": 65,
+          "views": 68,
           "likes": 3
         },
         {
@@ -5218,7 +5218,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/3rA55_s1HIo",
               "thumb": "https://i.ytimg.com/vi/3rA55_s1HIo/hqdefault.jpg",
-              "views": 405,
+              "views": 406,
               "likes": 3
             }
           ],
@@ -5590,7 +5590,7 @@
               "likes": 0
             }
           ],
-          "views": 23,
+          "views": 22,
           "likes": 0
         },
         {
@@ -6053,7 +6053,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/wPp3N9DaUgo",
               "thumb": "https://i.ytimg.com/vi/wPp3N9DaUgo/hqdefault.jpg",
-              "views": 1,
+              "views": 0,
               "likes": 0
             }
           ],
@@ -6264,7 +6264,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/n7bcciHleIA",
             "thumb": "https://i.ytimg.com/vi/n7bcciHleIA/hqdefault.jpg",
-            "views": 439,
+            "views": 428,
             "likes": 0
           }
         ],
@@ -6288,7 +6288,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/n7bcciHleIA",
               "thumb": "https://i.ytimg.com/vi/n7bcciHleIA/hqdefault.jpg",
-              "views": 439,
+              "views": 428,
               "likes": 0
             }
           ],
@@ -6706,36 +6706,41 @@
         "Science Anomalies",
         "Forensics"
       ],
-      "long_count": 8,
+      "long_count": 9,
       "shorts_count": 8,
       "mega_count": 0,
-      "total_releases": 16,
+      "total_releases": 17,
       "channel_views": 251,
       "subscribers": 1,
       "hero_video": {
-        "id": "TV5Ybl5kgf8",
-        "title": "Apollo 13 Cryo Tank 2: 93 Seconds From Stir to Explosion",
+        "id": "YEa9WsoCwDA",
+        "title": "Therac-25 Bug: 8 Seconds of Fast Typing, 25,000-Rad Overdose",
         "kind": "long",
-        "url": "https://youtu.be/TV5Ybl5kgf8",
-        "thumb": "https://i.ytimg.com/vi/TV5Ybl5kgf8/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/TV5Ybl5kgf8/hqdefault.jpg",
-        "date": "2026-12-27",
-        "duration": "10:34",
+        "url": "https://youtu.be/YEa9WsoCwDA",
+        "thumb": "https://i.ytimg.com/vi/YEa9WsoCwDA/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/YEa9WsoCwDA/hqdefault.jpg",
+        "date": "2026-12-31",
+        "duration": "",
         "badge": "4K Deep Dive",
-        "shorts": [
-          {
-            "id": "jnSSsENJEeo",
-            "label": "4K Short",
-            "url": "https://youtube.com/shorts/jnSSsENJEeo",
-            "thumb": "https://i.ytimg.com/vi/jnSSsENJEeo/hqdefault.jpg",
-            "views": 0,
-            "likes": 0
-          }
-        ],
+        "shorts": [],
         "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "YEa9WsoCwDA",
+          "title": "Therac-25 Bug: 8 Seconds of Fast Typing, 25,000-Rad Overdose",
+          "kind": "long",
+          "url": "https://youtu.be/YEa9WsoCwDA",
+          "thumb": "https://i.ytimg.com/vi/YEa9WsoCwDA/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/YEa9WsoCwDA/hqdefault.jpg",
+          "date": "2026-12-31",
+          "duration": "",
+          "badge": "4K Deep Dive",
+          "shorts": [],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "TV5Ybl5kgf8",
           "title": "Apollo 13 Cryo Tank 2: 93 Seconds From Stir to Explosion",
@@ -6961,7 +6966,7 @@
       "shorts_count": 12,
       "mega_count": 2,
       "total_releases": 24,
-      "channel_views": 19,
+      "channel_views": 22,
       "subscribers": 0,
       "hero_video": {
         "id": "pt7xZjNWUoU",
@@ -7764,7 +7769,7 @@
       "cadence_en": "Mon / Wed 08:02 CT Deep News + Sat 08:15 CT 16–22m $TSLA / $SPCX + Monthly 30m Doc",
       "cadence_zh": "每週一 / 三 08:02 CT 深度簡報 + 週六 08:15 CT 16–22分研報 + 月度30分紀錄片",
       "total_releases": 189,
-      "channel_views": 28240,
+      "channel_views": 28337,
       "subscribers": 44,
       "top_video": {
         "id": "Brm-zfjSBBw",
@@ -7806,7 +7811,7 @@
       "cadence_en": "Mon–Fri 1 Rotating 4K MV/Day · Sat Cantonese 1-Hr · Sun Guofeng 1-Hr",
       "cadence_zh": "週一至五每日 1 支輪播 4K MV · 週六粵語 1 小時 · 週日國風 1 小時",
       "total_releases": 166,
-      "channel_views": 25328,
+      "channel_views": 25368,
       "subscribers": 29,
       "top_video": {
         "id": "Tp68habvSyo",
@@ -7824,7 +7829,7 @@
             "label": "Short",
             "url": "https://youtube.com/shorts/3rA55_s1HIo",
             "thumb": "https://i.ytimg.com/vi/3rA55_s1HIo/hqdefault.jpg",
-            "views": 405,
+            "views": 406,
             "likes": 3
           }
         ],
@@ -8121,7 +8126,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/3rA55_s1HIo",
           "thumb": "https://i.ytimg.com/vi/3rA55_s1HIo/hqdefault.jpg",
-          "views": 405,
+          "views": 406,
           "likes": 3
         }
       ],
@@ -8302,7 +8307,7 @@
           "label": "Short B",
           "url": "https://youtube.com/shorts/v-cTdm_04AY",
           "thumb": "https://i.ytimg.com/vi/v-cTdm_04AY/hqdefault.jpg",
-          "views": 113,
+          "views": 117,
           "likes": 0
         },
         {
@@ -8310,11 +8315,11 @@
           "label": "Short C",
           "url": "https://youtube.com/shorts/AKScUcXx1f8",
           "thumb": "https://i.ytimg.com/vi/AKScUcXx1f8/hqdefault.jpg",
-          "views": 2,
+          "views": 0,
           "likes": 0
         }
       ],
-      "views": 2,
+      "views": 1,
       "likes": 0,
       "channel_slug": "immortal_cinema",
       "channel_handle": "@ImmortalCinema4K",
@@ -8460,8 +8465,8 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/0vlRyb9ks1U",
           "thumb": "https://i.ytimg.com/vi/0vlRyb9ks1U/hqdefault.jpg",
-          "views": 526,
-          "likes": 3
+          "views": 546,
+          "likes": 2
         }
       ],
       "views": 0,
@@ -8473,6 +8478,27 @@
       "channel_accent": "#f59e0b",
       "universe": "music",
       "language": "ZH"
+    },
+    {
+      "id": "YEa9WsoCwDA",
+      "title": "Therac-25 Bug: 8 Seconds of Fast Typing, 25,000-Rad Overdose",
+      "kind": "long",
+      "url": "https://youtu.be/YEa9WsoCwDA",
+      "thumb": "https://i.ytimg.com/vi/YEa9WsoCwDA/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/YEa9WsoCwDA/hqdefault.jpg",
+      "date": "2026-12-31",
+      "duration": "",
+      "badge": "4K Deep Dive",
+      "shorts": [],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "signal_zero",
+      "channel_handle": "@SignalZero4K",
+      "channel_name": "Signal Zero 4K",
+      "channel_url": "https://www.youtube.com/@SignalZero4K",
+      "channel_accent": "#f59e0b",
+      "universe": "science",
+      "language": "EN"
     },
     {
       "id": "mY0HtM9v5ag",
@@ -8580,7 +8606,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/Ws9evl1OBmU",
           "thumb": "https://i.ytimg.com/vi/Ws9evl1OBmU/hqdefault.jpg",
-          "views": 36,
+          "views": 38,
           "likes": 1
         }
       ],
@@ -8640,11 +8666,11 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/gLwTyNyc14Y",
           "thumb": "https://i.ytimg.com/vi/gLwTyNyc14Y/hqdefault.jpg",
-          "views": 858,
+          "views": 860,
           "likes": 5
         }
       ],
-      "views": 65,
+      "views": 68,
       "likes": 3,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -8670,7 +8696,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/n7bcciHleIA",
           "thumb": "https://i.ytimg.com/vi/n7bcciHleIA/hqdefault.jpg",
-          "views": 439,
+          "views": 428,
           "likes": 0
         }
       ],
@@ -8926,7 +8952,7 @@
           "label": "Short C",
           "url": "https://youtube.com/shorts/3eH-SE4KDLU",
           "thumb": "https://i.ytimg.com/vi/3eH-SE4KDLU/hqdefault.jpg",
-          "views": 636,
+          "views": 637,
           "likes": 0
         }
       ],
@@ -8985,36 +9011,6 @@
       "channel_accent": "#c084fc",
       "universe": "cinema",
       "language": "ZH"
-    },
-    {
-      "id": "rh-F32tOc6o",
-      "title": "Starlink Just Hit 902 Tbps: Can SPCX Reach $300?",
-      "kind": "long",
-      "url": "https://youtu.be/rh-F32tOc6o",
-      "thumb": "https://i.ytimg.com/vi/rh-F32tOc6o/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/rh-F32tOc6o/hqdefault.jpg",
-      "date": "2026-12-28",
-      "duration": "10:47",
-      "badge": "4K Deep Briefing",
-      "shorts": [
-        {
-          "id": "ovwltcb9LBo",
-          "label": "Short 1",
-          "url": "https://youtube.com/shorts/ovwltcb9LBo",
-          "thumb": "https://i.ytimg.com/vi/ovwltcb9LBo/hqdefault.jpg",
-          "views": 342,
-          "likes": 4
-        }
-      ],
-      "views": 80,
-      "likes": 0,
-      "channel_slug": "cyber_orbit",
-      "channel_handle": "@CyberAndOrbit",
-      "channel_name": "Cyber & Orbit",
-      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
-      "channel_accent": "#38bdf8",
-      "universe": "tech",
-      "language": "EN"
     }
   ],
   "featured_megas": [
@@ -9094,7 +9090,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/3rA55_s1HIo",
           "thumb": "https://i.ytimg.com/vi/3rA55_s1HIo/hqdefault.jpg",
-          "views": 405,
+          "views": 406,
           "likes": 3
         }
       ],
@@ -9308,7 +9304,7 @@
           "likes": 0
         }
       ],
-      "views": 23,
+      "views": 22,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -9668,7 +9664,7 @@
           "likes": 1
         }
       ],
-      "views": 73,
+      "views": 74,
       "likes": 1,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -9761,7 +9757,7 @@
       "label": "Short B",
       "url": "https://youtube.com/shorts/v-cTdm_04AY",
       "thumb": "https://i.ytimg.com/vi/v-cTdm_04AY/hqdefault.jpg",
-      "views": 113,
+      "views": 117,
       "likes": 0,
       "parent_title": "暴雨捞起镇海龙棺！｜《镇海龙棺》30分钟仙侠电影",
       "date": "2026-12-31",
@@ -9777,7 +9773,7 @@
       "label": "Short C",
       "url": "https://youtube.com/shorts/AKScUcXx1f8",
       "thumb": "https://i.ytimg.com/vi/AKScUcXx1f8/hqdefault.jpg",
-      "views": 2,
+      "views": 0,
       "likes": 0,
       "parent_title": "暴雨捞起镇海龙棺！｜《镇海龙棺》30分钟仙侠电影",
       "date": "2026-12-31",
@@ -9857,8 +9853,8 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/0vlRyb9ks1U",
       "thumb": "https://i.ytimg.com/vi/0vlRyb9ks1U/hqdefault.jpg",
-      "views": 526,
-      "likes": 3,
+      "views": 546,
+      "likes": 2,
       "parent_title": "雨夜維港半山舊夢思念蔓延｜90年代港風粵語男女深情對唱《半山煙雨》蘇晚 × 陸辰",
       "date": "2026-12-31",
       "channel_handle": "@StarIsleMusic4K",
@@ -9937,7 +9933,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/Ws9evl1OBmU",
       "thumb": "https://i.ytimg.com/vi/Ws9evl1OBmU/hqdefault.jpg",
-      "views": 36,
+      "views": 38,
       "likes": 1,
       "parent_title": "50% Spousal Benefit Rule: Why Waiting to 70 Pays $0 Extra?",
       "date": "2026-12-30",
@@ -9969,7 +9965,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/gLwTyNyc14Y",
       "thumb": "https://i.ytimg.com/vi/gLwTyNyc14Y/hqdefault.jpg",
-      "views": 858,
+      "views": 860,
       "likes": 5,
       "parent_title": "桐油紙傘下素手輕彈琵琶訴盡離別思念｜《錦字書》青鸞",
       "date": "2026-12-30",
@@ -9985,7 +9981,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/n7bcciHleIA",
       "thumb": "https://i.ytimg.com/vi/n7bcciHleIA/hqdefault.jpg",
-      "views": 439,
+      "views": 428,
       "likes": 0,
       "parent_title": "愛沙尼亞號35分鐘沉沒波羅的海：55噸船首艙門為何半夜撕裂？",
       "date": "2026-12-30",
