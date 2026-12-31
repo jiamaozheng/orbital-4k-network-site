@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T04:28:07Z",
+  "generated_at": "2026-12-31T04:42:57Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -481,17 +481,8 @@
         "thumb_fallback": "https://i.ytimg.com/vi/Uy-32GVFIY0/hqdefault.jpg",
         "date": "2026-12-30",
         "duration": "32:11",
-        "badge": "第18集 · 4K 仙俠",
-        "shorts": [
-          {
-            "id": "7CiAtKZCl-E",
-            "label": "Short A",
-            "url": "https://youtube.com/shorts/7CiAtKZCl-E",
-            "thumb": "https://i.ytimg.com/vi/7CiAtKZCl-E/hqdefault.jpg",
-            "views": 82,
-            "likes": 0
-          }
-        ],
+        "badge": "4K Release",
+        "shorts": [],
         "views": 4,
         "likes": 0
       },
@@ -505,17 +496,8 @@
           "thumb_fallback": "https://i.ytimg.com/vi/Uy-32GVFIY0/hqdefault.jpg",
           "date": "2026-12-30",
           "duration": "32:11",
-          "badge": "第18集 · 4K 仙俠",
-          "shorts": [
-            {
-              "id": "7CiAtKZCl-E",
-              "label": "Short A",
-              "url": "https://youtube.com/shorts/7CiAtKZCl-E",
-              "thumb": "https://i.ytimg.com/vi/7CiAtKZCl-E/hqdefault.jpg",
-              "views": 82,
-              "likes": 0
-            }
-          ],
+          "badge": "4K Release",
+          "shorts": [],
           "views": 4,
           "likes": 0
         },
@@ -1250,6 +1232,18 @@
           ],
           "views": 133,
           "likes": 2
+        }
+      ],
+      "shorts": [
+        {
+          "id": "7CiAtKZCl-E",
+          "label": "三更暴雨捞出镇海龙棺！铜铃一响雾煞袭港｜《镇海龙棺》 #shorts",
+          "title": "三更暴雨捞出镇海龙棺！铜铃一响雾煞袭港｜《镇海龙棺》 #shorts",
+          "date": "2026-12-30",
+          "views": 82,
+          "likes": 0,
+          "url": "https://youtube.com/shorts/7CiAtKZCl-E",
+          "thumb": "https://i.ytimg.com/vi/7CiAtKZCl-E/hqdefault.jpg"
         }
       ],
       "vanity_url": "https://xianxia.dsaieee.com",
@@ -8276,17 +8270,8 @@
       "thumb_fallback": "https://i.ytimg.com/vi/Uy-32GVFIY0/hqdefault.jpg",
       "date": "2026-12-30",
       "duration": "32:11",
-      "badge": "第18集 · 4K 仙俠",
-      "shorts": [
-        {
-          "id": "7CiAtKZCl-E",
-          "label": "Short A",
-          "url": "https://youtube.com/shorts/7CiAtKZCl-E",
-          "thumb": "https://i.ytimg.com/vi/7CiAtKZCl-E/hqdefault.jpg",
-          "views": 82,
-          "likes": 0
-        }
-      ],
+      "badge": "4K Release",
+      "shorts": [],
       "views": 4,
       "likes": 0,
       "channel_slug": "immortal_cinema",
@@ -9689,12 +9674,10 @@
     },
     {
       "id": "7CiAtKZCl-E",
-      "label": "Short A",
+      "label": "三更暴雨捞出镇海龙棺！铜铃一响雾煞袭港｜《镇海龙棺》 #shorts",
       "url": "https://youtube.com/shorts/7CiAtKZCl-E",
       "thumb": "https://i.ytimg.com/vi/7CiAtKZCl-E/hqdefault.jpg",
-      "views": 82,
-      "likes": 0,
-      "parent_title": "暴雨捞起镇海龙棺！｜《镇海龙棺》30分钟仙侠电影",
+      "parent_title": "三更暴雨捞出镇海龙棺！铜铃一响雾煞袭港｜《镇海龙棺》 #shorts",
       "date": "2026-12-30",
       "channel_handle": "@ImmortalCinema4K",
       "channel_name": "万剑仙侠剧场 · Immortal Cinema 4K",
