@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:32:13Z",
+  "generated_at": "2026-12-31T11:02:14Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -20,9 +20,9 @@
   "stats": {
     "active_channels": 17,
     "long_videos": 354,
-    "shorts": 457,
+    "shorts": 458,
     "mega_movies_and_mixes": 25,
-    "total_public_releases": 811,
+    "total_public_releases": 812,
     "total_channel_views": 83516,
     "total_subscribers": 123,
     "interactive_tools": 17,
@@ -402,7 +402,7 @@
               "likes": 2
             }
           ],
-          "views": 482,
+          "views": 479,
           "likes": 5
         },
         {
@@ -496,8 +496,8 @@
             "label": "Short B",
             "url": "https://youtube.com/shorts/v-cTdm_04AY",
             "thumb": "https://i.ytimg.com/vi/v-cTdm_04AY/hqdefault.jpg",
-            "views": 2,
-            "likes": 0
+            "views": 55,
+            "likes": 1
           }
         ],
         "views": 1,
@@ -528,8 +528,8 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/v-cTdm_04AY",
               "thumb": "https://i.ytimg.com/vi/v-cTdm_04AY/hqdefault.jpg",
-              "views": 2,
-              "likes": 0
+              "views": 55,
+              "likes": 1
             }
           ],
           "views": 1,
@@ -789,7 +789,7 @@
               "likes": 0
             }
           ],
-          "views": 26,
+          "views": 27,
           "likes": 0
         },
         {
@@ -5019,9 +5019,9 @@
         "1小時歌單"
       ],
       "long_count": 83,
-      "shorts_count": 82,
+      "shorts_count": 83,
       "mega_count": 19,
-      "total_releases": 165,
+      "total_releases": 166,
       "channel_views": 25328,
       "subscribers": 29,
       "hero_video": {
@@ -5034,7 +5034,16 @@
         "date": "2026-12-31",
         "duration": "3:37",
         "badge": "蘇晚 × 陸辰",
-        "shorts": [],
+        "shorts": [
+          {
+            "id": "0vlRyb9ks1U",
+            "label": "Chorus Short",
+            "url": "https://youtube.com/shorts/0vlRyb9ks1U",
+            "thumb": "https://i.ytimg.com/vi/0vlRyb9ks1U/hqdefault.jpg",
+            "views": 8,
+            "likes": 0
+          }
+        ],
         "views": 0,
         "likes": 0
       },
@@ -5049,7 +5058,16 @@
           "date": "2026-12-31",
           "duration": "3:37",
           "badge": "蘇晚 × 陸辰",
-          "shorts": [],
+          "shorts": [
+            {
+              "id": "0vlRyb9ks1U",
+              "label": "Chorus Short",
+              "url": "https://youtube.com/shorts/0vlRyb9ks1U",
+              "thumb": "https://i.ytimg.com/vi/0vlRyb9ks1U/hqdefault.jpg",
+              "views": 8,
+              "likes": 0
+            }
+          ],
           "views": 0,
           "likes": 0
         },
@@ -6161,7 +6179,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/n7bcciHleIA",
             "thumb": "https://i.ytimg.com/vi/n7bcciHleIA/hqdefault.jpg",
-            "views": 419,
+            "views": 416,
             "likes": 0
           }
         ],
@@ -6185,7 +6203,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/n7bcciHleIA",
               "thumb": "https://i.ytimg.com/vi/n7bcciHleIA/hqdefault.jpg",
-              "views": 419,
+              "views": 416,
               "likes": 0
             }
           ],
@@ -7702,7 +7720,7 @@
       "pitch_zh": "固定歌手宇宙打造 90 年代港風粵語、絕美國風戲腔與古詩搖滾 4K 動態歌詞 MV，週末推出 1 小時無間斷金曲。",
       "cadence_en": "Mon–Fri 1 Rotating 4K MV/Day · Sat Cantonese 1-Hr · Sun Guofeng 1-Hr",
       "cadence_zh": "週一至五每日 1 支輪播 4K MV · 週六粵語 1 小時 · 週日國風 1 小時",
-      "total_releases": 165,
+      "total_releases": 166,
       "channel_views": 25328,
       "subscribers": 29,
       "top_video": {
@@ -7913,7 +7931,7 @@
           "likes": 2
         }
       ],
-      "views": 482,
+      "views": 479,
       "likes": 5,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -8199,8 +8217,8 @@
           "label": "Short B",
           "url": "https://youtube.com/shorts/v-cTdm_04AY",
           "thumb": "https://i.ytimg.com/vi/v-cTdm_04AY/hqdefault.jpg",
-          "views": 2,
-          "likes": 0
+          "views": 55,
+          "likes": 1
         }
       ],
       "views": 1,
@@ -8253,7 +8271,16 @@
       "date": "2026-12-31",
       "duration": "3:37",
       "badge": "蘇晚 × 陸辰",
-      "shorts": [],
+      "shorts": [
+        {
+          "id": "0vlRyb9ks1U",
+          "label": "Chorus Short",
+          "url": "https://youtube.com/shorts/0vlRyb9ks1U",
+          "thumb": "https://i.ytimg.com/vi/0vlRyb9ks1U/hqdefault.jpg",
+          "views": 8,
+          "likes": 0
+        }
+      ],
       "views": 0,
       "likes": 0,
       "channel_slug": "star_isle_music",
@@ -8460,7 +8487,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/n7bcciHleIA",
           "thumb": "https://i.ytimg.com/vi/n7bcciHleIA/hqdefault.jpg",
-          "views": 419,
+          "views": 416,
           "likes": 0
         }
       ],
@@ -9641,8 +9668,8 @@
       "label": "Short B",
       "url": "https://youtube.com/shorts/v-cTdm_04AY",
       "thumb": "https://i.ytimg.com/vi/v-cTdm_04AY/hqdefault.jpg",
-      "views": 2,
-      "likes": 0,
+      "views": 55,
+      "likes": 1,
       "parent_title": "暴雨捞起镇海龙棺！｜《镇海龙棺》30分钟仙侠电影",
       "date": "2026-12-31",
       "channel_handle": "@ImmortalCinema4K",
@@ -9667,6 +9694,22 @@
       "channel_accent": "#38bdf8",
       "universe": "tech",
       "language": "EN"
+    },
+    {
+      "id": "0vlRyb9ks1U",
+      "label": "Chorus Short",
+      "url": "https://youtube.com/shorts/0vlRyb9ks1U",
+      "thumb": "https://i.ytimg.com/vi/0vlRyb9ks1U/hqdefault.jpg",
+      "views": 8,
+      "likes": 0,
+      "parent_title": "雨夜維港半山舊夢思念蔓延｜90年代港風粵語男女深情對唱《半山煙雨》蘇晚 × 陸辰",
+      "date": "2026-12-31",
+      "channel_handle": "@StarIsleMusic4K",
+      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
+      "channel_accent": "#f59e0b",
+      "universe": "music",
+      "language": "ZH"
     },
     {
       "id": "mg2nf6UNypw",
@@ -9785,7 +9828,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/n7bcciHleIA",
       "thumb": "https://i.ytimg.com/vi/n7bcciHleIA/hqdefault.jpg",
-      "views": 419,
+      "views": 416,
       "likes": 0,
       "parent_title": "愛沙尼亞號35分鐘沉沒波羅的海：55噸船首艙門為何半夜撕裂？",
       "date": "2026-12-30",
@@ -9891,22 +9934,6 @@
       "channel_accent": "#06b6d4",
       "universe": "science",
       "language": "ZH"
-    },
-    {
-      "id": "C9AqArMdch8",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/C9AqArMdch8",
-      "thumb": "https://i.ytimg.com/vi/C9AqArMdch8/hqdefault.jpg",
-      "views": 0,
-      "likes": 0,
-      "parent_title": "Uranus & Its Frozen Moons (40 Min) — Deep Space Sleep Story",
-      "date": "2026-12-29",
-      "channel_handle": "@QuietCosmos4K",
-      "channel_name": "Quiet Cosmos 4K",
-      "channel_url": "https://www.youtube.com/@QuietCosmos4K",
-      "channel_accent": "#6366f1",
-      "universe": "science",
-      "language": "EN"
     }
   ]
 }
