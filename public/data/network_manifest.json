@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T03:35:33Z",
+  "generated_at": "2026-12-31T03:40:16Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -20,9 +20,9 @@
   "stats": {
     "active_channels": 17,
     "long_videos": 352,
-    "shorts": 454,
+    "shorts": 455,
     "mega_movies_and_mixes": 25,
-    "total_public_releases": 806,
+    "total_public_releases": 807,
     "total_channel_views": 81771,
     "total_subscribers": 123,
     "interactive_tools": 17,
@@ -488,7 +488,7 @@
             "label": "Short A",
             "url": "https://youtube.com/shorts/7CiAtKZCl-E",
             "thumb": "https://i.ytimg.com/vi/7CiAtKZCl-E/hqdefault.jpg",
-            "views": 79,
+            "views": 65,
             "likes": 0
           }
         ],
@@ -512,7 +512,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/7CiAtKZCl-E",
               "thumb": "https://i.ytimg.com/vi/7CiAtKZCl-E/hqdefault.jpg",
-              "views": 79,
+              "views": 65,
               "likes": 0
             }
           ],
@@ -1317,7 +1317,7 @@
             "label": "Short 1",
             "url": "https://youtube.com/shorts/mDm9i5Yjv7A",
             "thumb": "https://i.ytimg.com/vi/mDm9i5Yjv7A/hqdefault.jpg",
-            "views": 0,
+            "views": 4,
             "likes": 0
           }
         ],
@@ -1341,7 +1341,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/mDm9i5Yjv7A",
               "thumb": "https://i.ytimg.com/vi/mDm9i5Yjv7A/hqdefault.jpg",
-              "views": 0,
+              "views": 4,
               "likes": 0
             }
           ],
@@ -1391,7 +1391,7 @@
               "likes": 4
             }
           ],
-          "views": 60,
+          "views": 55,
           "likes": 0
         },
         {
@@ -4836,7 +4836,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/WPvGQsmn3Lk",
             "thumb": "https://i.ytimg.com/vi/WPvGQsmn3Lk/hqdefault.jpg",
-            "views": 34,
+            "views": 32,
             "likes": 0
           }
         ],
@@ -4860,7 +4860,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/WPvGQsmn3Lk",
               "thumb": "https://i.ytimg.com/vi/WPvGQsmn3Lk/hqdefault.jpg",
-              "views": 34,
+              "views": 32,
               "likes": 0
             }
           ],
@@ -6857,9 +6857,9 @@
         "Astronomy"
       ],
       "long_count": 12,
-      "shorts_count": 11,
+      "shorts_count": 12,
       "mega_count": 2,
-      "total_releases": 23,
+      "total_releases": 24,
       "channel_views": 18,
       "subscribers": 0,
       "hero_video": {
@@ -6872,7 +6872,16 @@
         "date": "2026-12-31",
         "duration": "2:11:54",
         "badge": "2-Hr 4K Sleep Omnibus",
-        "shorts": [],
+        "shorts": [
+          {
+            "id": "mg2nf6UNypw",
+            "label": "4K Short",
+            "url": "https://youtube.com/shorts/mg2nf6UNypw",
+            "thumb": "https://i.ytimg.com/vi/mg2nf6UNypw/hqdefault.jpg",
+            "views": 0,
+            "likes": 0
+          }
+        ],
         "views": 0,
         "likes": 0
       },
@@ -6887,7 +6896,16 @@
           "date": "2026-12-31",
           "duration": "2:11:54",
           "badge": "2-Hr 4K Sleep Omnibus",
-          "shorts": [],
+          "shorts": [
+            {
+              "id": "mg2nf6UNypw",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/mg2nf6UNypw",
+              "thumb": "https://i.ytimg.com/vi/mg2nf6UNypw/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
           "views": 0,
           "likes": 0
         },
@@ -7491,7 +7509,7 @@
           "label": "21600公里横穿美国22州实拍！亚利桑那荒漠到休斯敦 #shorts",
           "title": "21600公里横穿美国22州实拍！亚利桑那荒漠到休斯敦 #shorts",
           "date": "2026-12-27",
-          "views": 741,
+          "views": 742,
           "likes": 0,
           "url": "https://youtube.com/shorts/Br_vCr3mUSQ",
           "thumb": "https://i.ytimg.com/vi/Br_vCr3mUSQ/hqdefault.jpg"
@@ -8116,7 +8134,16 @@
       "date": "2026-12-31",
       "duration": "2:11:54",
       "badge": "2-Hr 4K Sleep Omnibus",
-      "shorts": [],
+      "shorts": [
+        {
+          "id": "mg2nf6UNypw",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/mg2nf6UNypw",
+          "thumb": "https://i.ytimg.com/vi/mg2nf6UNypw/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
       "views": 0,
       "likes": 0,
       "channel_slug": "quiet_cosmos",
@@ -8143,7 +8170,7 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/mDm9i5Yjv7A",
           "thumb": "https://i.ytimg.com/vi/mDm9i5Yjv7A/hqdefault.jpg",
-          "views": 0,
+          "views": 4,
           "likes": 0
         }
       ],
@@ -8203,7 +8230,7 @@
           "label": "Short A",
           "url": "https://youtube.com/shorts/7CiAtKZCl-E",
           "thumb": "https://i.ytimg.com/vi/7CiAtKZCl-E/hqdefault.jpg",
-          "views": 79,
+          "views": 65,
           "likes": 0
         }
       ],
@@ -8503,7 +8530,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/WPvGQsmn3Lk",
           "thumb": "https://i.ytimg.com/vi/WPvGQsmn3Lk/hqdefault.jpg",
-          "views": 34,
+          "views": 32,
           "likes": 0
         }
       ],
@@ -8689,7 +8716,7 @@
           "likes": 4
         }
       ],
-      "views": 60,
+      "views": 55,
       "likes": 0,
       "channel_slug": "cyber_orbit",
       "channel_handle": "@CyberAndOrbit",
@@ -8861,7 +8888,16 @@
       "date": "2026-12-31",
       "duration": "2:11:54",
       "badge": "2-Hr 4K Sleep Omnibus",
-      "shorts": [],
+      "shorts": [
+        {
+          "id": "mg2nf6UNypw",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/mg2nf6UNypw",
+          "thumb": "https://i.ytimg.com/vi/mg2nf6UNypw/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
       "views": 0,
       "likes": 0,
       "channel_slug": "quiet_cosmos",
@@ -9569,7 +9605,7 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/mDm9i5Yjv7A",
       "thumb": "https://i.ytimg.com/vi/mDm9i5Yjv7A/hqdefault.jpg",
-      "views": 0,
+      "views": 4,
       "likes": 0,
       "parent_title": "TSLA $383 vs. 481,871 Cars: Will Megapack Save Q4?",
       "date": "2026-12-31",
@@ -9578,6 +9614,22 @@
       "channel_url": "https://www.youtube.com/@CyberAndOrbit",
       "channel_accent": "#38bdf8",
       "universe": "tech",
+      "language": "EN"
+    },
+    {
+      "id": "mg2nf6UNypw",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/mg2nf6UNypw",
+      "thumb": "https://i.ytimg.com/vi/mg2nf6UNypw/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "2 Hours of Cosmos & Ancient History for Deep Sleep (Vol. 2)",
+      "date": "2026-12-31",
+      "channel_handle": "@QuietCosmos4K",
+      "channel_name": "Quiet Cosmos 4K",
+      "channel_url": "https://www.youtube.com/@QuietCosmos4K",
+      "channel_accent": "#6366f1",
+      "universe": "science",
       "language": "EN"
     },
     {
@@ -9601,7 +9653,7 @@
       "label": "Short A",
       "url": "https://youtube.com/shorts/7CiAtKZCl-E",
       "thumb": "https://i.ytimg.com/vi/7CiAtKZCl-E/hqdefault.jpg",
-      "views": 79,
+      "views": 65,
       "likes": 0,
       "parent_title": "暴雨捞起镇海龙棺！｜《镇海龙棺》30分钟仙侠电影",
       "date": "2026-12-30",
@@ -9761,7 +9813,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/WPvGQsmn3Lk",
       "thumb": "https://i.ytimg.com/vi/WPvGQsmn3Lk/hqdefault.jpg",
-      "views": 34,
+      "views": 32,
       "likes": 0,
       "parent_title": "When Should Kids Get a First Smartphone? NIH ABCD Brain Data",
       "date": "2026-12-29",
@@ -9826,22 +9878,6 @@
       "url": "https://youtube.com/shorts/sWcChbtwJZQ",
       "thumb": "https://i.ytimg.com/vi/sWcChbtwJZQ/hqdefault.jpg",
       "views": 66,
-      "likes": 0,
-      "parent_title": "18km Under Europa: 42 Mins to Stop a Blowout | 4K Sci-Fi Movie",
-      "date": "2026-12-28",
-      "channel_handle": "@CyberOrbitCinema",
-      "channel_name": "Cyber & Orbit Cinema",
-      "channel_url": "https://www.youtube.com/@CyberOrbitCinema",
-      "channel_accent": "#a855f7",
-      "universe": "cinema",
-      "language": "EN"
-    },
-    {
-      "id": "3eH-SE4KDLU",
-      "label": "Short C",
-      "url": "https://youtube.com/shorts/3eH-SE4KDLU",
-      "thumb": "https://i.ytimg.com/vi/3eH-SE4KDLU/hqdefault.jpg",
-      "views": 576,
       "likes": 0,
       "parent_title": "18km Under Europa: 42 Mins to Stop a Blowout | 4K Sci-Fi Movie",
       "date": "2026-12-28",
