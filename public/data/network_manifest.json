@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:38:35Z",
+  "generated_at": "2026-12-31T14:13:38Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -19,10 +19,10 @@
   },
   "stats": {
     "active_channels": 17,
-    "long_videos": 355,
+    "long_videos": 357,
     "shorts": 460,
     "mega_movies_and_mixes": 25,
-    "total_public_releases": 815,
+    "total_public_releases": 817,
     "total_channel_views": 83516,
     "total_subscribers": 123,
     "interactive_tools": 17,
@@ -504,11 +504,11 @@
             "label": "Short C",
             "url": "https://youtube.com/shorts/AKScUcXx1f8",
             "thumb": "https://i.ytimg.com/vi/AKScUcXx1f8/hqdefault.jpg",
-            "views": 0,
+            "views": 1,
             "likes": 0
           }
         ],
-        "views": 2,
+        "views": 1,
         "likes": 0
       },
       "videos": [
@@ -544,11 +544,11 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/AKScUcXx1f8",
               "thumb": "https://i.ytimg.com/vi/AKScUcXx1f8/hqdefault.jpg",
-              "views": 0,
+              "views": 1,
               "likes": 0
             }
           ],
-          "views": 2,
+          "views": 1,
           "likes": 0
         },
         {
@@ -1349,7 +1349,7 @@
             "label": "Short 1",
             "url": "https://youtube.com/shorts/mDm9i5Yjv7A",
             "thumb": "https://i.ytimg.com/vi/mDm9i5Yjv7A/hqdefault.jpg",
-            "views": 25,
+            "views": 30,
             "likes": 0
           }
         ],
@@ -1373,7 +1373,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/mDm9i5Yjv7A",
               "thumb": "https://i.ytimg.com/vi/mDm9i5Yjv7A/hqdefault.jpg",
-              "views": 25,
+              "views": 30,
               "likes": 0
             }
           ],
@@ -1396,7 +1396,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/QRbOGxoy4lg",
               "thumb": "https://i.ytimg.com/vi/QRbOGxoy4lg/hqdefault.jpg",
-              "views": 301,
+              "views": 303,
               "likes": 2
             }
           ],
@@ -3140,36 +3140,41 @@
         "LLMs",
         "Self-Hosting"
       ],
-      "long_count": 16,
+      "long_count": 17,
       "shorts_count": 16,
       "mega_count": 0,
-      "total_releases": 32,
+      "total_releases": 33,
       "channel_views": 1533,
       "subscribers": 3,
       "hero_video": {
-        "id": "33HCZQhN0nQ",
-        "title": "Open WebUI + LiteLLM + Ollama: Self-Hosted Team AI Gateway?",
+        "id": "M3TzkOFnOY8",
+        "title": "4x Mac Mini M4 Cluster vs Single GPU: Real 70B Speed Math?",
         "kind": "long",
-        "url": "https://youtu.be/33HCZQhN0nQ",
-        "thumb": "https://i.ytimg.com/vi/33HCZQhN0nQ/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/33HCZQhN0nQ/hqdefault.jpg",
-        "date": "2026-12-30",
-        "duration": "10:49",
+        "url": "https://youtu.be/M3TzkOFnOY8",
+        "thumb": "https://i.ytimg.com/vi/M3TzkOFnOY8/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/M3TzkOFnOY8/hqdefault.jpg",
+        "date": "2026-12-31",
+        "duration": "10:54",
         "badge": "4K Deep Dive",
-        "shorts": [
-          {
-            "id": "Ujbe8gAnGvc",
-            "label": "4K Short",
-            "url": "https://youtube.com/shorts/Ujbe8gAnGvc",
-            "thumb": "https://i.ytimg.com/vi/Ujbe8gAnGvc/hqdefault.jpg",
-            "views": 19,
-            "likes": 0
-          }
-        ],
-        "views": 4,
+        "shorts": [],
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "M3TzkOFnOY8",
+          "title": "4x Mac Mini M4 Cluster vs Single GPU: Real 70B Speed Math?",
+          "kind": "long",
+          "url": "https://youtu.be/M3TzkOFnOY8",
+          "thumb": "https://i.ytimg.com/vi/M3TzkOFnOY8/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/M3TzkOFnOY8/hqdefault.jpg",
+          "date": "2026-12-31",
+          "duration": "10:54",
+          "badge": "4K Deep Dive",
+          "shorts": [],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "33HCZQhN0nQ",
           "title": "Open WebUI + LiteLLM + Ollama: Self-Hosted Team AI Gateway?",
@@ -3209,7 +3214,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/RjAcymSA89U",
               "thumb": "https://i.ytimg.com/vi/RjAcymSA89U/hqdefault.jpg",
-              "views": 87,
+              "views": 88,
               "likes": 0
             }
           ],
@@ -4412,36 +4417,41 @@
         "Clinical Science",
         "Healthspan"
       ],
-      "long_count": 17,
+      "long_count": 18,
       "shorts_count": 17,
       "mega_count": 0,
-      "total_releases": 34,
+      "total_releases": 35,
       "channel_views": 565,
       "subscribers": 2,
       "hero_video": {
-        "id": "w44_MoKkLuo",
-        "title": "Overnight Resting Heart Rate: What Long-Term Studies Show?",
+        "id": "w8s09O5cwcc",
+        "title": "Post-Meal Walking & Glucose Spikes: What CGM Trials Measure?",
         "kind": "long",
-        "url": "https://youtu.be/w44_MoKkLuo",
-        "thumb": "https://i.ytimg.com/vi/w44_MoKkLuo/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/w44_MoKkLuo/hqdefault.jpg",
-        "date": "2026-12-29",
-        "duration": "10:43",
+        "url": "https://youtu.be/w8s09O5cwcc",
+        "thumb": "https://i.ytimg.com/vi/w8s09O5cwcc/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/w8s09O5cwcc/hqdefault.jpg",
+        "date": "2026-12-31",
+        "duration": "11:07",
         "badge": "4K Deep Dive",
-        "shorts": [
-          {
-            "id": "shon6BVsct0",
-            "label": "4K Short",
-            "url": "https://youtube.com/shorts/shon6BVsct0",
-            "thumb": "https://i.ytimg.com/vi/shon6BVsct0/hqdefault.jpg",
-            "views": 10,
-            "likes": 1
-          }
-        ],
-        "views": 2,
+        "shorts": [],
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "w8s09O5cwcc",
+          "title": "Post-Meal Walking & Glucose Spikes: What CGM Trials Measure?",
+          "kind": "long",
+          "url": "https://youtu.be/w8s09O5cwcc",
+          "thumb": "https://i.ytimg.com/vi/w8s09O5cwcc/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/w8s09O5cwcc/hqdefault.jpg",
+          "date": "2026-12-31",
+          "duration": "11:07",
+          "badge": "4K Deep Dive",
+          "shorts": [],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "w44_MoKkLuo",
           "title": "Overnight Resting Heart Rate: What Long-Term Studies Show?",
@@ -5079,7 +5089,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/0vlRyb9ks1U",
             "thumb": "https://i.ytimg.com/vi/0vlRyb9ks1U/hqdefault.jpg",
-            "views": 420,
+            "views": 501,
             "likes": 3
           }
         ],
@@ -5103,7 +5113,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/0vlRyb9ks1U",
               "thumb": "https://i.ytimg.com/vi/0vlRyb9ks1U/hqdefault.jpg",
-              "views": 420,
+              "views": 501,
               "likes": 3
             }
           ],
@@ -5130,7 +5140,7 @@
               "likes": 5
             }
           ],
-          "views": 64,
+          "views": 65,
           "likes": 3
         },
         {
@@ -6218,7 +6228,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/n7bcciHleIA",
             "thumb": "https://i.ytimg.com/vi/n7bcciHleIA/hqdefault.jpg",
-            "views": 428,
+            "views": 439,
             "likes": 0
           }
         ],
@@ -6242,7 +6252,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/n7bcciHleIA",
               "thumb": "https://i.ytimg.com/vi/n7bcciHleIA/hqdefault.jpg",
-              "views": 428,
+              "views": 439,
               "likes": 0
             }
           ],
@@ -8264,11 +8274,11 @@
           "label": "Short C",
           "url": "https://youtube.com/shorts/AKScUcXx1f8",
           "thumb": "https://i.ytimg.com/vi/AKScUcXx1f8/hqdefault.jpg",
-          "views": 0,
+          "views": 1,
           "likes": 0
         }
       ],
-      "views": 2,
+      "views": 1,
       "likes": 0,
       "channel_slug": "immortal_cinema",
       "channel_handle": "@ImmortalCinema4K",
@@ -8294,7 +8304,7 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/mDm9i5Yjv7A",
           "thumb": "https://i.ytimg.com/vi/mDm9i5Yjv7A/hqdefault.jpg",
-          "views": 25,
+          "views": 30,
           "likes": 0
         }
       ],
@@ -8305,6 +8315,27 @@
       "channel_name": "Cyber & Orbit",
       "channel_url": "https://www.youtube.com/@CyberAndOrbit",
       "channel_accent": "#38bdf8",
+      "universe": "tech",
+      "language": "EN"
+    },
+    {
+      "id": "M3TzkOFnOY8",
+      "title": "4x Mac Mini M4 Cluster vs Single GPU: Real 70B Speed Math?",
+      "kind": "long",
+      "url": "https://youtu.be/M3TzkOFnOY8",
+      "thumb": "https://i.ytimg.com/vi/M3TzkOFnOY8/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/M3TzkOFnOY8/hqdefault.jpg",
+      "date": "2026-12-31",
+      "duration": "10:54",
+      "badge": "4K Deep Dive",
+      "shorts": [],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "localstack_ai",
+      "channel_handle": "@LocalStackAI",
+      "channel_name": "LocalStack AI",
+      "channel_url": "https://www.youtube.com/@LocalStackAI",
+      "channel_accent": "#6366f1",
       "universe": "tech",
       "language": "EN"
     },
@@ -8339,6 +8370,27 @@
       "language": "ZH"
     },
     {
+      "id": "w8s09O5cwcc",
+      "title": "Post-Meal Walking & Glucose Spikes: What CGM Trials Measure?",
+      "kind": "long",
+      "url": "https://youtu.be/w8s09O5cwcc",
+      "thumb": "https://i.ytimg.com/vi/w8s09O5cwcc/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/w8s09O5cwcc/hqdefault.jpg",
+      "date": "2026-12-31",
+      "duration": "11:07",
+      "badge": "4K Deep Dive",
+      "shorts": [],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "clearspan_longevity",
+      "channel_handle": "@ClearSpanLongevity",
+      "channel_name": "ClearSpan Longevity",
+      "channel_url": "https://www.youtube.com/@ClearSpanLongevity",
+      "channel_accent": "#14b8a6",
+      "universe": "science",
+      "language": "EN"
+    },
+    {
       "id": "47ZfqgNQs9w",
       "title": "雨夜維港半山舊夢思念蔓延｜90年代港風粵語男女深情對唱《半山煙雨》蘇晚 × 陸辰",
       "kind": "long",
@@ -8354,7 +8406,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/0vlRyb9ks1U",
           "thumb": "https://i.ytimg.com/vi/0vlRyb9ks1U/hqdefault.jpg",
-          "views": 420,
+          "views": 501,
           "likes": 3
         }
       ],
@@ -8538,7 +8590,7 @@
           "likes": 5
         }
       ],
-      "views": 64,
+      "views": 65,
       "likes": 3,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -8564,7 +8616,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/n7bcciHleIA",
           "thumb": "https://i.ytimg.com/vi/n7bcciHleIA/hqdefault.jpg",
-          "views": 428,
+          "views": 439,
           "likes": 0
         }
       ],
@@ -8624,7 +8676,7 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/QRbOGxoy4lg",
           "thumb": "https://i.ytimg.com/vi/QRbOGxoy4lg/hqdefault.jpg",
-          "views": 301,
+          "views": 303,
           "likes": 2
         }
       ],
@@ -8909,66 +8961,6 @@
       "channel_accent": "#38bdf8",
       "universe": "tech",
       "language": "EN"
-    },
-    {
-      "id": "6F8g8v28KAQ",
-      "title": "Retire at 55 Penalty-Free? Rule of 55 vs SEPP 72t Math",
-      "kind": "long",
-      "url": "https://youtu.be/6F8g8v28KAQ",
-      "thumb": "https://i.ytimg.com/vi/6F8g8v28KAQ/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/6F8g8v28KAQ/hqdefault.jpg",
-      "date": "2026-12-28",
-      "duration": "11:25",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "mbogLryQ_vI",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/mbogLryQ_vI",
-          "thumb": "https://i.ytimg.com/vi/mbogLryQ_vI/hqdefault.jpg",
-          "views": 7,
-          "likes": 0
-        }
-      ],
-      "views": 0,
-      "likes": 0,
-      "channel_slug": "clearyield_math",
-      "channel_handle": "@ClearYieldMath",
-      "channel_name": "ClearYield Retirement",
-      "channel_url": "https://www.youtube.com/@ClearYieldMath",
-      "channel_accent": "#10b981",
-      "universe": "finance",
-      "language": "EN"
-    },
-    {
-      "id": "HzfnlZSG1aI",
-      "title": "ASML高數值孔徑EUV為何難有對手？57.5%毛利與維護現金流",
-      "kind": "long",
-      "url": "https://youtu.be/HzfnlZSG1aI",
-      "thumb": "https://i.ytimg.com/vi/HzfnlZSG1aI/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/HzfnlZSG1aI/hqdefault.jpg",
-      "date": "2026-12-28",
-      "duration": "10:10",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "rGjN5kFW0i0",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/rGjN5kFW0i0",
-          "thumb": "https://i.ytimg.com/vi/rGjN5kFW0i0/hqdefault.jpg",
-          "views": 0,
-          "likes": 0
-        }
-      ],
-      "views": 8,
-      "likes": 0,
-      "channel_slug": "silicon_alpha_zh",
-      "channel_handle": "@SiliconAlpha4K",
-      "channel_name": "矽谷美股算帳 SiliconAlpha 4K",
-      "channel_url": "https://www.youtube.com/@SiliconAlpha4K",
-      "channel_accent": "#22c55e",
-      "universe": "finance",
-      "language": "ZH"
     }
   ],
   "featured_megas": [
@@ -9731,7 +9723,7 @@
       "label": "Short C",
       "url": "https://youtube.com/shorts/AKScUcXx1f8",
       "thumb": "https://i.ytimg.com/vi/AKScUcXx1f8/hqdefault.jpg",
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "parent_title": "暴雨捞起镇海龙棺！｜《镇海龙棺》30分钟仙侠电影",
       "date": "2026-12-31",
@@ -9747,7 +9739,7 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/mDm9i5Yjv7A",
       "thumb": "https://i.ytimg.com/vi/mDm9i5Yjv7A/hqdefault.jpg",
-      "views": 25,
+      "views": 30,
       "likes": 0,
       "parent_title": "TSLA $383 vs. 481,871 Cars: Will Megapack Save Q4?",
       "date": "2026-12-31",
@@ -9779,7 +9771,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/0vlRyb9ks1U",
       "thumb": "https://i.ytimg.com/vi/0vlRyb9ks1U/hqdefault.jpg",
-      "views": 420,
+      "views": 501,
       "likes": 3,
       "parent_title": "雨夜維港半山舊夢思念蔓延｜90年代港風粵語男女深情對唱《半山煙雨》蘇晚 × 陸辰",
       "date": "2026-12-31",
@@ -9907,7 +9899,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/n7bcciHleIA",
       "thumb": "https://i.ytimg.com/vi/n7bcciHleIA/hqdefault.jpg",
-      "views": 428,
+      "views": 439,
       "likes": 0,
       "parent_title": "愛沙尼亞號35分鐘沉沒波羅的海：55噸船首艙門為何半夜撕裂？",
       "date": "2026-12-30",
@@ -9939,7 +9931,7 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/QRbOGxoy4lg",
       "thumb": "https://i.ytimg.com/vi/QRbOGxoy4lg/hqdefault.jpg",
-      "views": 301,
+      "views": 303,
       "likes": 2,
       "parent_title": "NHTSA Expands Tesla Door Probe to 3.7M Cars: Recall?",
       "date": "2026-12-29",
