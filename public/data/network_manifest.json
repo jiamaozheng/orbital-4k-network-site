@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T07:52:31Z",
+  "generated_at": "2027-01-01T08:22:32Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -19,10 +19,10 @@
   },
   "stats": {
     "active_channels": 17,
-    "long_videos": 366,
-    "shorts": 469,
+    "long_videos": 360,
+    "shorts": 466,
     "mega_movies_and_mixes": 25,
-    "total_public_releases": 835,
+    "total_public_releases": 826,
     "total_channel_views": 85386,
     "total_subscribers": 123,
     "interactive_tools": 17,
@@ -488,7 +488,7 @@
             "label": "Short A",
             "url": "https://youtube.com/shorts/6r1M8_0beaY",
             "thumb": "https://i.ytimg.com/vi/6r1M8_0beaY/hqdefault.jpg",
-            "views": 54,
+            "views": 50,
             "likes": 1
           },
           {
@@ -496,7 +496,7 @@
             "label": "Short B",
             "url": "https://youtube.com/shorts/v-cTdm_04AY",
             "thumb": "https://i.ytimg.com/vi/v-cTdm_04AY/hqdefault.jpg",
-            "views": 179,
+            "views": 180,
             "likes": 0
           },
           {
@@ -504,7 +504,7 @@
             "label": "Short C",
             "url": "https://youtube.com/shorts/AKScUcXx1f8",
             "thumb": "https://i.ytimg.com/vi/AKScUcXx1f8/hqdefault.jpg",
-            "views": 10,
+            "views": 9,
             "likes": 0
           },
           {
@@ -516,8 +516,8 @@
             "likes": 0
           }
         ],
-        "views": 69,
-        "likes": 0
+        "views": 70,
+        "likes": 1
       },
       "videos": [
         {
@@ -536,7 +536,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/6r1M8_0beaY",
               "thumb": "https://i.ytimg.com/vi/6r1M8_0beaY/hqdefault.jpg",
-              "views": 54,
+              "views": 50,
               "likes": 1
             },
             {
@@ -544,7 +544,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/v-cTdm_04AY",
               "thumb": "https://i.ytimg.com/vi/v-cTdm_04AY/hqdefault.jpg",
-              "views": 179,
+              "views": 180,
               "likes": 0
             },
             {
@@ -552,7 +552,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/AKScUcXx1f8",
               "thumb": "https://i.ytimg.com/vi/AKScUcXx1f8/hqdefault.jpg",
-              "views": 10,
+              "views": 9,
               "likes": 0
             },
             {
@@ -564,8 +564,8 @@
               "likes": 0
             }
           ],
-          "views": 69,
-          "likes": 0
+          "views": 70,
+          "likes": 1
         },
         {
           "id": "HXsgl9_mZOw",
@@ -1343,10 +1343,10 @@
         "Starship",
         "Deep Dive"
       ],
-      "long_count": 72,
-      "shorts_count": 128,
+      "long_count": 66,
+      "shorts_count": 125,
       "mega_count": 0,
-      "total_releases": 200,
+      "total_releases": 191,
       "channel_views": 28379,
       "subscribers": 44,
       "hero_video": {
@@ -1365,7 +1365,7 @@
             "label": "Short 1",
             "url": "https://youtube.com/shorts/-iy-O6XxukY",
             "thumb": "https://i.ytimg.com/vi/-iy-O6XxukY/hqdefault.jpg",
-            "views": 15,
+            "views": 16,
             "likes": 0
           }
         ],
@@ -1389,7 +1389,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/-iy-O6XxukY",
               "thumb": "https://i.ytimg.com/vi/-iy-O6XxukY/hqdefault.jpg",
-              "views": 15,
+              "views": 16,
               "likes": 0
             }
           ],
@@ -1416,7 +1416,7 @@
               "likes": 0
             }
           ],
-          "views": 11,
+          "views": 10,
           "likes": 0
         },
         {
@@ -3178,11 +3178,11 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/ZydHhajm-mI",
             "thumb": "https://i.ytimg.com/vi/ZydHhajm-mI/hqdefault.jpg",
-            "views": 64,
+            "views": 69,
             "likes": 0
           }
         ],
-        "views": 4,
+        "views": 6,
         "likes": 0
       },
       "videos": [
@@ -3202,11 +3202,11 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/ZydHhajm-mI",
               "thumb": "https://i.ytimg.com/vi/ZydHhajm-mI/hqdefault.jpg",
-              "views": 64,
+              "views": 69,
               "likes": 0
             }
           ],
-          "views": 4,
+          "views": 6,
           "likes": 0
         },
         {
@@ -5279,7 +5279,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/3kIr8MOAHSo",
               "thumb": "https://i.ytimg.com/vi/3kIr8MOAHSo/hqdefault.jpg",
-              "views": 937,
+              "views": 939,
               "likes": 5
             }
           ],
@@ -5440,7 +5440,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/etMKiNG2qWQ",
               "thumb": "https://i.ytimg.com/vi/etMKiNG2qWQ/hqdefault.jpg",
-              "views": 560,
+              "views": 561,
               "likes": 3
             }
           ],
@@ -5647,7 +5647,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/FcmUWEQ-Svg",
               "thumb": "https://i.ytimg.com/vi/FcmUWEQ-Svg/hqdefault.jpg",
-              "views": 246,
+              "views": 245,
               "likes": 0
             }
           ],
@@ -6279,7 +6279,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/n7bcciHleIA",
             "thumb": "https://i.ytimg.com/vi/n7bcciHleIA/hqdefault.jpg",
-            "views": 512,
+            "views": 521,
             "likes": 0
           }
         ],
@@ -6303,7 +6303,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/n7bcciHleIA",
               "thumb": "https://i.ytimg.com/vi/n7bcciHleIA/hqdefault.jpg",
-              "views": 512,
+              "views": 521,
               "likes": 0
             }
           ],
@@ -7701,7 +7701,7 @@
           "label": "美国最美101海岸公路！太平洋巨浪与两千年巨型红杉 #shorts",
           "title": "美国最美101海岸公路！太平洋巨浪与两千年巨型红杉 #shorts",
           "date": "2026-12-27",
-          "views": 160,
+          "views": 161,
           "likes": 0,
           "url": "https://youtube.com/shorts/tkMk822ANMk",
           "thumb": "https://i.ytimg.com/vi/tkMk822ANMk/hqdefault.jpg"
@@ -7821,22 +7821,31 @@
       "pitch_zh": "每週一／三機構級 Tesla、SpaceX 與星鏈工程深度簡報，週六 16–22 分鐘量化研報，搭配每月 30+ 分鐘 4K 完整紀錄片。",
       "cadence_en": "Mon / Wed 08:02 CT Deep News + Sat 08:15 CT 16–22m $TSLA / $SPCX + Monthly 30m Doc",
       "cadence_zh": "每週一 / 三 08:02 CT 深度簡報 + 週六 08:15 CT 16–22分研報 + 月度30分紀錄片",
-      "total_releases": 200,
+      "total_releases": 191,
       "channel_views": 28379,
       "subscribers": 44,
       "top_video": {
-        "id": "Ru3UsVn-SJk",
-        "title": "We Drove a Cybertruck 13,430 Miles Across 22 States (6 Hours)",
+        "id": "Brm-zfjSBBw",
+        "title": "Tesla + SpaceX $10.7T Merger Math (2027–2030)",
         "kind": "long",
-        "url": "https://youtu.be/Ru3UsVn-SJk",
-        "thumb": "https://i.ytimg.com/vi/Ru3UsVn-SJk/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/Ru3UsVn-SJk/hqdefault.jpg",
-        "date": "2026-11-03",
-        "duration": "5:57:27",
-        "badge": "4K Release",
-        "shorts": [],
-        "views": 1057,
-        "likes": 3
+        "url": "https://youtu.be/Brm-zfjSBBw",
+        "thumb": "https://i.ytimg.com/vi/Brm-zfjSBBw/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/Brm-zfjSBBw/hqdefault.jpg",
+        "date": "2026-11-10",
+        "duration": "15:30",
+        "badge": "4K Deep Briefing",
+        "shorts": [
+          {
+            "id": "fL-staWRtcs",
+            "label": "Short 1",
+            "url": "https://youtube.com/shorts/fL-staWRtcs",
+            "thumb": "https://i.ytimg.com/vi/fL-staWRtcs/hqdefault.jpg",
+            "views": 105,
+            "likes": 3
+          }
+        ],
+        "views": 949,
+        "likes": 8
       }
     },
     {
@@ -7984,28 +7993,6 @@
   ],
   "popular_videos": [
     {
-      "id": "Ru3UsVn-SJk",
-      "title": "We Drove a Cybertruck 13,430 Miles Across 22 States (6 Hours)",
-      "kind": "long",
-      "url": "https://youtu.be/Ru3UsVn-SJk",
-      "thumb": "https://i.ytimg.com/vi/Ru3UsVn-SJk/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/Ru3UsVn-SJk/hqdefault.jpg",
-      "date": "2026-11-03",
-      "duration": "5:57:27",
-      "badge": "4K Release",
-      "shorts": [],
-      "views": 1057,
-      "likes": 3,
-      "channel_slug": "cyber_orbit",
-      "channel_handle": "@CyberAndOrbit",
-      "channel_name": "Cyber & Orbit",
-      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
-      "channel_accent": "#38bdf8",
-      "universe": "tech",
-      "language": "EN",
-      "rank": 1
-    },
-    {
       "id": "Brm-zfjSBBw",
       "title": "Tesla + SpaceX $10.7T Merger Math (2027–2030)",
       "kind": "long",
@@ -8027,6 +8014,37 @@
       ],
       "views": 949,
       "likes": 8,
+      "channel_slug": "cyber_orbit",
+      "channel_handle": "@CyberAndOrbit",
+      "channel_name": "Cyber & Orbit",
+      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
+      "channel_accent": "#38bdf8",
+      "universe": "tech",
+      "language": "EN",
+      "rank": 1
+    },
+    {
+      "id": "2CJ7Wwid2bo",
+      "title": "Why HSBC Just Priced a $507 SpaceX Buyout of Tesla",
+      "kind": "long",
+      "url": "https://youtu.be/2CJ7Wwid2bo",
+      "thumb": "https://i.ytimg.com/vi/2CJ7Wwid2bo/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/2CJ7Wwid2bo/hqdefault.jpg",
+      "date": "2026-11-20",
+      "duration": "9:37",
+      "badge": "4K Deep Briefing",
+      "shorts": [
+        {
+          "id": "EJSkRivK9CE",
+          "label": "Short 1",
+          "url": "https://youtube.com/shorts/EJSkRivK9CE",
+          "thumb": "https://i.ytimg.com/vi/EJSkRivK9CE/hqdefault.jpg",
+          "views": 42,
+          "likes": 3
+        }
+      ],
+      "views": 859,
+      "likes": 5,
       "channel_slug": "cyber_orbit",
       "channel_handle": "@CyberAndOrbit",
       "channel_name": "Cyber & Orbit",
@@ -8304,7 +8322,7 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/-iy-O6XxukY",
           "thumb": "https://i.ytimg.com/vi/-iy-O6XxukY/hqdefault.jpg",
-          "views": 15,
+          "views": 16,
           "likes": 0
         }
       ],
@@ -8394,7 +8412,7 @@
           "label": "Short A",
           "url": "https://youtube.com/shorts/6r1M8_0beaY",
           "thumb": "https://i.ytimg.com/vi/6r1M8_0beaY/hqdefault.jpg",
-          "views": 54,
+          "views": 50,
           "likes": 1
         },
         {
@@ -8402,7 +8420,7 @@
           "label": "Short B",
           "url": "https://youtube.com/shorts/v-cTdm_04AY",
           "thumb": "https://i.ytimg.com/vi/v-cTdm_04AY/hqdefault.jpg",
-          "views": 179,
+          "views": 180,
           "likes": 0
         },
         {
@@ -8410,7 +8428,7 @@
           "label": "Short C",
           "url": "https://youtube.com/shorts/AKScUcXx1f8",
           "thumb": "https://i.ytimg.com/vi/AKScUcXx1f8/hqdefault.jpg",
-          "views": 10,
+          "views": 9,
           "likes": 0
         },
         {
@@ -8422,8 +8440,8 @@
           "likes": 0
         }
       ],
-      "views": 69,
-      "likes": 0,
+      "views": 70,
+      "likes": 1,
       "channel_slug": "immortal_cinema",
       "channel_handle": "@ImmortalCinema4K",
       "channel_name": "万剑仙侠剧场 · Immortal Cinema 4K",
@@ -8452,7 +8470,7 @@
           "likes": 0
         }
       ],
-      "views": 11,
+      "views": 10,
       "likes": 0,
       "channel_slug": "cyber_orbit",
       "channel_handle": "@CyberAndOrbit",
@@ -8478,11 +8496,11 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/ZydHhajm-mI",
           "thumb": "https://i.ytimg.com/vi/ZydHhajm-mI/hqdefault.jpg",
-          "views": 64,
+          "views": 69,
           "likes": 0
         }
       ],
-      "views": 4,
+      "views": 6,
       "likes": 0,
       "channel_slug": "localstack_ai",
       "channel_handle": "@LocalStackAI",
@@ -8808,7 +8826,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/n7bcciHleIA",
           "thumb": "https://i.ytimg.com/vi/n7bcciHleIA/hqdefault.jpg",
-          "views": 512,
+          "views": 521,
           "likes": 0
         }
       ],
@@ -9761,7 +9779,7 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/-iy-O6XxukY",
       "thumb": "https://i.ytimg.com/vi/-iy-O6XxukY/hqdefault.jpg",
-      "views": 15,
+      "views": 16,
       "likes": 0,
       "parent_title": "Tesla & SpaceX 2026 Review: Will $61B Win 2027?",
       "date": "2027-01-01",
@@ -9793,7 +9811,7 @@
       "label": "Short A",
       "url": "https://youtube.com/shorts/6r1M8_0beaY",
       "thumb": "https://i.ytimg.com/vi/6r1M8_0beaY/hqdefault.jpg",
-      "views": 54,
+      "views": 50,
       "likes": 1,
       "parent_title": "暴雨捞起镇海龙棺！｜《镇海龙棺》30分钟仙侠电影",
       "date": "2026-12-31",
@@ -9809,7 +9827,7 @@
       "label": "Short B",
       "url": "https://youtube.com/shorts/v-cTdm_04AY",
       "thumb": "https://i.ytimg.com/vi/v-cTdm_04AY/hqdefault.jpg",
-      "views": 179,
+      "views": 180,
       "likes": 0,
       "parent_title": "暴雨捞起镇海龙棺！｜《镇海龙棺》30分钟仙侠电影",
       "date": "2026-12-31",
@@ -9825,7 +9843,7 @@
       "label": "Short C",
       "url": "https://youtube.com/shorts/AKScUcXx1f8",
       "thumb": "https://i.ytimg.com/vi/AKScUcXx1f8/hqdefault.jpg",
-      "views": 10,
+      "views": 9,
       "likes": 0,
       "parent_title": "暴雨捞起镇海龙棺！｜《镇海龙棺》30分钟仙侠电影",
       "date": "2026-12-31",
@@ -9873,7 +9891,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/ZydHhajm-mI",
       "thumb": "https://i.ytimg.com/vi/ZydHhajm-mI/hqdefault.jpg",
-      "views": 64,
+      "views": 69,
       "likes": 0,
       "parent_title": "4x Mac Mini M4 Cluster vs Single GPU: Real 70B Speed Math?",
       "date": "2026-12-31",
