@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T13:43:03Z",
+  "generated_at": "2027-01-01T14:41:41Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -19,11 +19,11 @@
   },
   "stats": {
     "active_channels": 17,
-    "long_videos": 360,
-    "shorts": 466,
+    "long_videos": 362,
+    "shorts": 467,
     "mega_movies_and_mixes": 25,
-    "total_public_releases": 826,
-    "total_channel_views": 85386,
+    "total_public_releases": 829,
+    "total_channel_views": 85427,
     "total_subscribers": 123,
     "interactive_tools": 17,
     "universes": 6,
@@ -118,52 +118,59 @@
         "Space Combat",
         "Action"
       ],
-      "long_count": 8,
-      "shorts_count": 18,
+      "long_count": 9,
+      "shorts_count": 19,
       "mega_count": 1,
-      "total_releases": 26,
-      "channel_views": 3402,
+      "total_releases": 28,
+      "channel_views": 3443,
       "subscribers": 6,
       "hero_video": {
-        "id": "GO68BkMai8I",
-        "title": "18km Under Europa: 42 Mins to Stop a Blowout | 4K Sci-Fi Movie",
+        "id": "QsfwyPXjFgs",
+        "title": "52km Above Venus: 38 Mins to Acid Crush | 4K Sci-Fi Movie",
         "kind": "long",
-        "url": "https://youtu.be/GO68BkMai8I",
-        "thumb": "https://i.ytimg.com/vi/GO68BkMai8I/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/GO68BkMai8I/hqdefault.jpg",
-        "date": "2026-12-28",
-        "duration": "32:39",
-        "badge": "Ep 07 · 4K Feature",
+        "url": "https://youtu.be/QsfwyPXjFgs",
+        "thumb": "https://i.ytimg.com/vi/QsfwyPXjFgs/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/QsfwyPXjFgs/hqdefault.jpg",
+        "date": "2027-01-01",
+        "duration": "31:54",
+        "badge": "Ep 08 · 4K Feature",
         "shorts": [
           {
-            "id": "ufOkPp1oifE",
+            "id": "kapSVzZgDYY",
             "label": "Short A",
-            "url": "https://youtube.com/shorts/ufOkPp1oifE",
-            "thumb": "https://i.ytimg.com/vi/ufOkPp1oifE/hqdefault.jpg",
-            "views": 6,
-            "likes": 0
-          },
-          {
-            "id": "sWcChbtwJZQ",
-            "label": "Short B",
-            "url": "https://youtube.com/shorts/sWcChbtwJZQ",
-            "thumb": "https://i.ytimg.com/vi/sWcChbtwJZQ/hqdefault.jpg",
-            "views": 66,
-            "likes": 0
-          },
-          {
-            "id": "3eH-SE4KDLU",
-            "label": "Short C",
-            "url": "https://youtube.com/shorts/3eH-SE4KDLU",
-            "thumb": "https://i.ytimg.com/vi/3eH-SE4KDLU/hqdefault.jpg",
-            "views": 711,
+            "url": "https://youtube.com/shorts/kapSVzZgDYY",
+            "thumb": "https://i.ytimg.com/vi/kapSVzZgDYY/hqdefault.jpg",
+            "views": 1,
             "likes": 0
           }
         ],
-        "views": 192,
+        "views": 1,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "QsfwyPXjFgs",
+          "title": "52km Above Venus: 38 Mins to Acid Crush | 4K Sci-Fi Movie",
+          "kind": "long",
+          "url": "https://youtu.be/QsfwyPXjFgs",
+          "thumb": "https://i.ytimg.com/vi/QsfwyPXjFgs/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/QsfwyPXjFgs/hqdefault.jpg",
+          "date": "2027-01-01",
+          "duration": "31:54",
+          "badge": "Ep 08 · 4K Feature",
+          "shorts": [
+            {
+              "id": "kapSVzZgDYY",
+              "label": "Short A",
+              "url": "https://youtube.com/shorts/kapSVzZgDYY",
+              "thumb": "https://i.ytimg.com/vi/kapSVzZgDYY/hqdefault.jpg",
+              "views": 1,
+              "likes": 0
+            }
+          ],
+          "views": 1,
+          "likes": 0
+        },
         {
           "id": "GO68BkMai8I",
           "title": "18km Under Europa: 42 Mins to Stop a Blowout | 4K Sci-Fi Movie",
@@ -488,7 +495,7 @@
             "label": "Short A",
             "url": "https://youtube.com/shorts/6r1M8_0beaY",
             "thumb": "https://i.ytimg.com/vi/6r1M8_0beaY/hqdefault.jpg",
-            "views": 60,
+            "views": 65,
             "likes": 1
           },
           {
@@ -496,7 +503,7 @@
             "label": "Short B",
             "url": "https://youtube.com/shorts/v-cTdm_04AY",
             "thumb": "https://i.ytimg.com/vi/v-cTdm_04AY/hqdefault.jpg",
-            "views": 193,
+            "views": 191,
             "likes": 0
           },
           {
@@ -516,7 +523,7 @@
             "likes": 0
           }
         ],
-        "views": 107,
+        "views": 108,
         "likes": 1
       },
       "videos": [
@@ -536,7 +543,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/6r1M8_0beaY",
               "thumb": "https://i.ytimg.com/vi/6r1M8_0beaY/hqdefault.jpg",
-              "views": 60,
+              "views": 65,
               "likes": 1
             },
             {
@@ -544,7 +551,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/v-cTdm_04AY",
               "thumb": "https://i.ytimg.com/vi/v-cTdm_04AY/hqdefault.jpg",
-              "views": 193,
+              "views": 191,
               "likes": 0
             },
             {
@@ -564,7 +571,7 @@
               "likes": 0
             }
           ],
-          "views": 107,
+          "views": 108,
           "likes": 1
         },
         {
@@ -622,7 +629,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/Bzdo0FrY2nM",
               "thumb": "https://i.ytimg.com/vi/Bzdo0FrY2nM/hqdefault.jpg",
-              "views": 86,
+              "views": 88,
               "likes": 1
             },
             {
@@ -801,7 +808,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/JrNibrQk2cg",
               "thumb": "https://i.ytimg.com/vi/JrNibrQk2cg/hqdefault.jpg",
-              "views": 47,
+              "views": 48,
               "likes": 2
             },
             {
@@ -1365,7 +1372,7 @@
             "label": "Short 1",
             "url": "https://youtube.com/shorts/-iy-O6XxukY",
             "thumb": "https://i.ytimg.com/vi/-iy-O6XxukY/hqdefault.jpg",
-            "views": 34,
+            "views": 45,
             "likes": 0
           }
         ],
@@ -1389,7 +1396,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/-iy-O6XxukY",
               "thumb": "https://i.ytimg.com/vi/-iy-O6XxukY/hqdefault.jpg",
-              "views": 34,
+              "views": 45,
               "likes": 0
             }
           ],
@@ -1412,7 +1419,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/mDm9i5Yjv7A",
               "thumb": "https://i.ytimg.com/vi/mDm9i5Yjv7A/hqdefault.jpg",
-              "views": 39,
+              "views": 43,
               "likes": 0
             }
           ],
@@ -2175,7 +2182,7 @@
               "likes": 0
             }
           ],
-          "views": 0,
+          "views": 1,
           "likes": 0
         },
         {
@@ -3178,11 +3185,11 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/ZydHhajm-mI",
             "thumb": "https://i.ytimg.com/vi/ZydHhajm-mI/hqdefault.jpg",
-            "views": 78,
+            "views": 84,
             "likes": 0
           }
         ],
-        "views": 7,
+        "views": 8,
         "likes": 0
       },
       "videos": [
@@ -3202,11 +3209,11 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/ZydHhajm-mI",
               "thumb": "https://i.ytimg.com/vi/ZydHhajm-mI/hqdefault.jpg",
-              "views": 78,
+              "views": 84,
               "likes": 0
             }
           ],
-          "views": 7,
+          "views": 8,
           "likes": 0
         },
         {
@@ -3432,7 +3439,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/m9s0HdiyibU",
               "thumb": "https://i.ytimg.com/vi/m9s0HdiyibU/hqdefault.jpg",
-              "views": 33,
+              "views": 34,
               "likes": 0
             }
           ],
@@ -4012,7 +4019,7 @@
             "likes": 1
           }
         ],
-        "views": 36,
+        "views": 38,
         "likes": 0
       },
       "videos": [
@@ -4036,7 +4043,7 @@
               "likes": 1
             }
           ],
-          "views": 36,
+          "views": 38,
           "likes": 0
         },
         {
@@ -5118,36 +5125,41 @@
         "古詩搖滾",
         "1小時歌單"
       ],
-      "long_count": 83,
+      "long_count": 84,
       "shorts_count": 83,
       "mega_count": 19,
-      "total_releases": 166,
+      "total_releases": 167,
       "channel_views": 26337,
       "subscribers": 29,
       "hero_video": {
-        "id": "47ZfqgNQs9w",
-        "title": "雨夜維港半山舊夢思念蔓延｜90年代港風粵語男女深情對唱《半山煙雨》蘇晚 × 陸辰",
+        "id": "mOn1lv4Fq5M",
+        "title": "90年代港風粵語山頂冷霧漫過萬家燈火淚眼道別《夜雨留痕》蘇晚",
         "kind": "long",
-        "url": "https://youtu.be/47ZfqgNQs9w",
-        "thumb": "https://i.ytimg.com/vi/47ZfqgNQs9w/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/47ZfqgNQs9w/hqdefault.jpg",
-        "date": "2026-12-31",
-        "duration": "3:37",
-        "badge": "蘇晚 × 陸辰",
-        "shorts": [
-          {
-            "id": "0vlRyb9ks1U",
-            "label": "Chorus Short",
-            "url": "https://youtube.com/shorts/0vlRyb9ks1U",
-            "thumb": "https://i.ytimg.com/vi/0vlRyb9ks1U/hqdefault.jpg",
-            "views": 936,
-            "likes": 2
-          }
-        ],
-        "views": 29,
+        "url": "https://youtu.be/mOn1lv4Fq5M",
+        "thumb": "https://i.ytimg.com/vi/mOn1lv4Fq5M/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/mOn1lv4Fq5M/hqdefault.jpg",
+        "date": "2027-01-01",
+        "duration": "3:15",
+        "badge": "蘇晚 Su Wan",
+        "shorts": [],
+        "views": 1,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "mOn1lv4Fq5M",
+          "title": "90年代港風粵語山頂冷霧漫過萬家燈火淚眼道別《夜雨留痕》蘇晚",
+          "kind": "long",
+          "url": "https://youtu.be/mOn1lv4Fq5M",
+          "thumb": "https://i.ytimg.com/vi/mOn1lv4Fq5M/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/mOn1lv4Fq5M/hqdefault.jpg",
+          "date": "2027-01-01",
+          "duration": "3:15",
+          "badge": "蘇晚 Su Wan",
+          "shorts": [],
+          "views": 1,
+          "likes": 0
+        },
         {
           "id": "47ZfqgNQs9w",
           "title": "雨夜維港半山舊夢思念蔓延｜90年代港風粵語男女深情對唱《半山煙雨》蘇晚 × 陸辰",
@@ -5164,7 +5176,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/0vlRyb9ks1U",
               "thumb": "https://i.ytimg.com/vi/0vlRyb9ks1U/hqdefault.jpg",
-              "views": 936,
+              "views": 940,
               "likes": 2
             }
           ],
@@ -5675,29 +5687,6 @@
             }
           ],
           "views": 16,
-          "likes": 0
-        },
-        {
-          "id": "TttMv-HM1zA",
-          "title": "深宵彌敦道霓虹雨夜中獨自落淚 《寂寞彌敦》 蘇晚 Su Wan",
-          "kind": "long",
-          "url": "https://youtu.be/TttMv-HM1zA",
-          "thumb": "https://i.ytimg.com/vi/TttMv-HM1zA/maxresdefault.jpg",
-          "thumb_fallback": "https://i.ytimg.com/vi/TttMv-HM1zA/hqdefault.jpg",
-          "date": "2026-12-08",
-          "duration": "2:58",
-          "badge": "蘇晚 Su Wan",
-          "shorts": [
-            {
-              "id": "AmemyD22CK8",
-              "label": "Chorus Short",
-              "url": "https://youtube.com/shorts/AmemyD22CK8",
-              "thumb": "https://i.ytimg.com/vi/AmemyD22CK8/hqdefault.jpg",
-              "views": 405,
-              "likes": 2
-            }
-          ],
-          "views": 7,
           "likes": 0
         }
       ],
@@ -6279,11 +6268,11 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/n7bcciHleIA",
             "thumb": "https://i.ytimg.com/vi/n7bcciHleIA/hqdefault.jpg",
-            "views": 534,
+            "views": 538,
             "likes": 0
           }
         ],
-        "views": 6,
+        "views": 7,
         "likes": 0
       },
       "videos": [
@@ -6303,11 +6292,11 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/n7bcciHleIA",
               "thumb": "https://i.ytimg.com/vi/n7bcciHleIA/hqdefault.jpg",
-              "views": 534,
+              "views": 538,
               "likes": 0
             }
           ],
-          "views": 6,
+          "views": 7,
           "likes": 0
         },
         {
@@ -6330,7 +6319,7 @@
               "likes": 3
             }
           ],
-          "views": 1,
+          "views": 2,
           "likes": 0
         },
         {
@@ -7365,7 +7354,7 @@
             "likes": 0
           }
         ],
-        "views": 0,
+        "views": 1,
         "likes": 0
       },
       "videos": [
@@ -7389,7 +7378,7 @@
               "likes": 0
             }
           ],
-          "views": 0,
+          "views": 1,
           "likes": 0
         },
         {
@@ -7863,7 +7852,7 @@
       "pitch_zh": "固定歌手宇宙打造 90 年代港風粵語、絕美國風戲腔與古詩搖滾 4K 動態歌詞 MV，週末推出 1 小時無間斷金曲。",
       "cadence_en": "Mon–Fri 1 Rotating 4K MV/Day · Sat Cantonese 1-Hr · Sun Guofeng 1-Hr",
       "cadence_zh": "週一至五每日 1 支輪播 4K MV · 週六粵語 1 小時 · 週日國風 1 小時",
-      "total_releases": 166,
+      "total_releases": 167,
       "channel_views": 26337,
       "subscribers": 29,
       "top_video": {
@@ -8307,6 +8296,36 @@
   ],
   "featured_videos": [
     {
+      "id": "QsfwyPXjFgs",
+      "title": "52km Above Venus: 38 Mins to Acid Crush | 4K Sci-Fi Movie",
+      "kind": "long",
+      "url": "https://youtu.be/QsfwyPXjFgs",
+      "thumb": "https://i.ytimg.com/vi/QsfwyPXjFgs/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/QsfwyPXjFgs/hqdefault.jpg",
+      "date": "2027-01-01",
+      "duration": "31:54",
+      "badge": "Ep 08 · 4K Feature",
+      "shorts": [
+        {
+          "id": "kapSVzZgDYY",
+          "label": "Short A",
+          "url": "https://youtube.com/shorts/kapSVzZgDYY",
+          "thumb": "https://i.ytimg.com/vi/kapSVzZgDYY/hqdefault.jpg",
+          "views": 1,
+          "likes": 0
+        }
+      ],
+      "views": 1,
+      "likes": 0,
+      "channel_slug": "scifi_cinema",
+      "channel_handle": "@CyberOrbitCinema",
+      "channel_name": "Cyber & Orbit Cinema",
+      "channel_url": "https://www.youtube.com/@CyberOrbitCinema",
+      "channel_accent": "#a855f7",
+      "universe": "cinema",
+      "language": "EN"
+    },
+    {
       "id": "-F6d_S1waCU",
       "title": "Tesla & SpaceX 2026 Review: Will $61B Win 2027?",
       "kind": "long",
@@ -8322,7 +8341,7 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/-iy-O6XxukY",
           "thumb": "https://i.ytimg.com/vi/-iy-O6XxukY/hqdefault.jpg",
-          "views": 34,
+          "views": 45,
           "likes": 0
         }
       ],
@@ -8335,6 +8354,27 @@
       "channel_accent": "#38bdf8",
       "universe": "tech",
       "language": "EN"
+    },
+    {
+      "id": "mOn1lv4Fq5M",
+      "title": "90年代港風粵語山頂冷霧漫過萬家燈火淚眼道別《夜雨留痕》蘇晚",
+      "kind": "long",
+      "url": "https://youtu.be/mOn1lv4Fq5M",
+      "thumb": "https://i.ytimg.com/vi/mOn1lv4Fq5M/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/mOn1lv4Fq5M/hqdefault.jpg",
+      "date": "2027-01-01",
+      "duration": "3:15",
+      "badge": "蘇晚 Su Wan",
+      "shorts": [],
+      "views": 1,
+      "likes": 0,
+      "channel_slug": "star_isle_music",
+      "channel_handle": "@StarIsleMusic4K",
+      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
+      "channel_accent": "#f59e0b",
+      "universe": "music",
+      "language": "ZH"
     },
     {
       "id": "vCJ2pam3IZg",
@@ -8356,7 +8396,7 @@
           "likes": 0
         }
       ],
-      "views": 0,
+      "views": 1,
       "likes": 0,
       "channel_slug": "velvet_rain_music_4k",
       "channel_handle": "@VelvetRainMusic4K",
@@ -8412,7 +8452,7 @@
           "label": "Short A",
           "url": "https://youtube.com/shorts/6r1M8_0beaY",
           "thumb": "https://i.ytimg.com/vi/6r1M8_0beaY/hqdefault.jpg",
-          "views": 60,
+          "views": 65,
           "likes": 1
         },
         {
@@ -8420,7 +8460,7 @@
           "label": "Short B",
           "url": "https://youtube.com/shorts/v-cTdm_04AY",
           "thumb": "https://i.ytimg.com/vi/v-cTdm_04AY/hqdefault.jpg",
-          "views": 193,
+          "views": 191,
           "likes": 0
         },
         {
@@ -8440,7 +8480,7 @@
           "likes": 0
         }
       ],
-      "views": 107,
+      "views": 108,
       "likes": 1,
       "channel_slug": "immortal_cinema",
       "channel_handle": "@ImmortalCinema4K",
@@ -8466,7 +8506,7 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/mDm9i5Yjv7A",
           "thumb": "https://i.ytimg.com/vi/mDm9i5Yjv7A/hqdefault.jpg",
-          "views": 39,
+          "views": 43,
           "likes": 0
         }
       ],
@@ -8496,11 +8536,11 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/ZydHhajm-mI",
           "thumb": "https://i.ytimg.com/vi/ZydHhajm-mI/hqdefault.jpg",
-          "views": 78,
+          "views": 84,
           "likes": 0
         }
       ],
-      "views": 7,
+      "views": 8,
       "likes": 0,
       "channel_slug": "localstack_ai",
       "channel_handle": "@LocalStackAI",
@@ -8586,7 +8626,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/0vlRyb9ks1U",
           "thumb": "https://i.ytimg.com/vi/0vlRyb9ks1U/hqdefault.jpg",
-          "views": 936,
+          "views": 940,
           "likes": 2
         }
       ],
@@ -8826,11 +8866,11 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/n7bcciHleIA",
           "thumb": "https://i.ytimg.com/vi/n7bcciHleIA/hqdefault.jpg",
-          "views": 534,
+          "views": 538,
           "likes": 0
         }
       ],
-      "views": 6,
+      "views": 7,
       "likes": 0,
       "channel_slug": "blackbox_files",
       "channel_handle": "@BlackBoxFiles4K",
@@ -8920,7 +8960,7 @@
           "likes": 1
         }
       ],
-      "views": 36,
+      "views": 38,
       "likes": 0,
       "channel_slug": "biz_autopsy_zh",
       "channel_handle": "@BizAutopsy4K",
@@ -8987,66 +9027,6 @@
       "channel_name": "Healthy Digital Childhood",
       "channel_url": "https://www.youtube.com/@HealthyDigitalKids4K",
       "channel_accent": "#22c55e",
-      "universe": "science",
-      "language": "EN"
-    },
-    {
-      "id": "gz9uidyfPXk",
-      "title": "龐貝維蘇威火山最後一夜？17分鐘碎屑流如何定格整座古城",
-      "kind": "long",
-      "url": "https://youtu.be/gz9uidyfPXk",
-      "thumb": "https://i.ytimg.com/vi/gz9uidyfPXk/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/gz9uidyfPXk/hqdefault.jpg",
-      "date": "2026-12-29",
-      "duration": "10:24",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "KwPdzrhl8eU",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/KwPdzrhl8eU",
-          "thumb": "https://i.ytimg.com/vi/KwPdzrhl8eU/hqdefault.jpg",
-          "views": 0,
-          "likes": 0
-        }
-      ],
-      "views": 4,
-      "likes": 0,
-      "channel_slug": "mystery_files",
-      "channel_handle": "@SingularityFiles4K",
-      "channel_name": "奇點檔案 4K",
-      "channel_url": "https://www.youtube.com/@SingularityFiles4K",
-      "channel_accent": "#06b6d4",
-      "universe": "science",
-      "language": "ZH"
-    },
-    {
-      "id": "3FI-mbTQp0M",
-      "title": "Uranus & Its Frozen Moons (40 Min) — Deep Space Sleep Story",
-      "kind": "long",
-      "url": "https://youtu.be/3FI-mbTQp0M",
-      "thumb": "https://i.ytimg.com/vi/3FI-mbTQp0M/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/3FI-mbTQp0M/hqdefault.jpg",
-      "date": "2026-12-29",
-      "duration": "42:04",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "C9AqArMdch8",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/C9AqArMdch8",
-          "thumb": "https://i.ytimg.com/vi/C9AqArMdch8/hqdefault.jpg",
-          "views": 0,
-          "likes": 0
-        }
-      ],
-      "views": 0,
-      "likes": 0,
-      "channel_slug": "quiet_cosmos",
-      "channel_handle": "@QuietCosmos4K",
-      "channel_name": "Quiet Cosmos 4K",
-      "channel_url": "https://www.youtube.com/@QuietCosmos4K",
-      "channel_accent": "#6366f1",
       "universe": "science",
       "language": "EN"
     }
@@ -9775,11 +9755,27 @@
   ],
   "featured_shorts": [
     {
+      "id": "kapSVzZgDYY",
+      "label": "Short A",
+      "url": "https://youtube.com/shorts/kapSVzZgDYY",
+      "thumb": "https://i.ytimg.com/vi/kapSVzZgDYY/hqdefault.jpg",
+      "views": 1,
+      "likes": 0,
+      "parent_title": "52km Above Venus: 38 Mins to Acid Crush | 4K Sci-Fi Movie",
+      "date": "2027-01-01",
+      "channel_handle": "@CyberOrbitCinema",
+      "channel_name": "Cyber & Orbit Cinema",
+      "channel_url": "https://www.youtube.com/@CyberOrbitCinema",
+      "channel_accent": "#a855f7",
+      "universe": "cinema",
+      "language": "EN"
+    },
+    {
       "id": "-iy-O6XxukY",
       "label": "Short 1",
       "url": "https://youtube.com/shorts/-iy-O6XxukY",
       "thumb": "https://i.ytimg.com/vi/-iy-O6XxukY/hqdefault.jpg",
-      "views": 34,
+      "views": 45,
       "likes": 0,
       "parent_title": "Tesla & SpaceX 2026 Review: Will $61B Win 2027?",
       "date": "2027-01-01",
@@ -9811,7 +9807,7 @@
       "label": "Short A",
       "url": "https://youtube.com/shorts/6r1M8_0beaY",
       "thumb": "https://i.ytimg.com/vi/6r1M8_0beaY/hqdefault.jpg",
-      "views": 60,
+      "views": 65,
       "likes": 1,
       "parent_title": "暴雨捞起镇海龙棺！｜《镇海龙棺》30分钟仙侠电影",
       "date": "2026-12-31",
@@ -9827,7 +9823,7 @@
       "label": "Short B",
       "url": "https://youtube.com/shorts/v-cTdm_04AY",
       "thumb": "https://i.ytimg.com/vi/v-cTdm_04AY/hqdefault.jpg",
-      "views": 193,
+      "views": 191,
       "likes": 0,
       "parent_title": "暴雨捞起镇海龙棺！｜《镇海龙棺》30分钟仙侠电影",
       "date": "2026-12-31",
@@ -9875,7 +9871,7 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/mDm9i5Yjv7A",
       "thumb": "https://i.ytimg.com/vi/mDm9i5Yjv7A/hqdefault.jpg",
-      "views": 39,
+      "views": 43,
       "likes": 0,
       "parent_title": "TSLA $383 vs. 481,871 Cars: Will Megapack Save Q4?",
       "date": "2026-12-31",
@@ -9891,7 +9887,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/ZydHhajm-mI",
       "thumb": "https://i.ytimg.com/vi/ZydHhajm-mI/hqdefault.jpg",
-      "views": 78,
+      "views": 84,
       "likes": 0,
       "parent_title": "4x Mac Mini M4 Cluster vs Single GPU: Real 70B Speed Math?",
       "date": "2026-12-31",
@@ -9939,7 +9935,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/0vlRyb9ks1U",
       "thumb": "https://i.ytimg.com/vi/0vlRyb9ks1U/hqdefault.jpg",
-      "views": 936,
+      "views": 940,
       "likes": 2,
       "parent_title": "雨夜維港半山舊夢思念蔓延｜90年代港風粵語男女深情對唱《半山煙雨》蘇晚 × 陸辰",
       "date": "2026-12-31",
@@ -10044,22 +10040,6 @@
       "channel_url": "https://www.youtube.com/@ClearYieldMath",
       "channel_accent": "#10b981",
       "universe": "finance",
-      "language": "EN"
-    },
-    {
-      "id": "Ujbe8gAnGvc",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/Ujbe8gAnGvc",
-      "thumb": "https://i.ytimg.com/vi/Ujbe8gAnGvc/hqdefault.jpg",
-      "views": 19,
-      "likes": 0,
-      "parent_title": "Open WebUI + LiteLLM + Ollama: Self-Hosted Team AI Gateway?",
-      "date": "2026-12-30",
-      "channel_handle": "@LocalStackAI",
-      "channel_name": "LocalStack AI",
-      "channel_url": "https://www.youtube.com/@LocalStackAI",
-      "channel_accent": "#6366f1",
-      "universe": "tech",
       "language": "EN"
     }
   ]
