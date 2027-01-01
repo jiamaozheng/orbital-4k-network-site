@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:43:01Z",
+  "generated_at": "2027-01-01T11:58:01Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -402,7 +402,7 @@
               "likes": 2
             }
           ],
-          "views": 488,
+          "views": 489,
           "likes": 5
         },
         {
@@ -488,7 +488,7 @@
             "label": "Short A",
             "url": "https://youtube.com/shorts/6r1M8_0beaY",
             "thumb": "https://i.ytimg.com/vi/6r1M8_0beaY/hqdefault.jpg",
-            "views": 60,
+            "views": 61,
             "likes": 1
           },
           {
@@ -496,7 +496,7 @@
             "label": "Short B",
             "url": "https://youtube.com/shorts/v-cTdm_04AY",
             "thumb": "https://i.ytimg.com/vi/v-cTdm_04AY/hqdefault.jpg",
-            "views": 183,
+            "views": 191,
             "likes": 0
           },
           {
@@ -516,7 +516,7 @@
             "likes": 0
           }
         ],
-        "views": 90,
+        "views": 91,
         "likes": 1
       },
       "videos": [
@@ -536,7 +536,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/6r1M8_0beaY",
               "thumb": "https://i.ytimg.com/vi/6r1M8_0beaY/hqdefault.jpg",
-              "views": 60,
+              "views": 61,
               "likes": 1
             },
             {
@@ -544,7 +544,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/v-cTdm_04AY",
               "thumb": "https://i.ytimg.com/vi/v-cTdm_04AY/hqdefault.jpg",
-              "views": 183,
+              "views": 191,
               "likes": 0
             },
             {
@@ -564,7 +564,7 @@
               "likes": 0
             }
           ],
-          "views": 90,
+          "views": 91,
           "likes": 1
         },
         {
@@ -1365,7 +1365,7 @@
             "label": "Short 1",
             "url": "https://youtube.com/shorts/-iy-O6XxukY",
             "thumb": "https://i.ytimg.com/vi/-iy-O6XxukY/hqdefault.jpg",
-            "views": 36,
+            "views": 35,
             "likes": 0
           }
         ],
@@ -1389,7 +1389,7 @@
               "label": "Short 1",
               "url": "https://youtube.com/shorts/-iy-O6XxukY",
               "thumb": "https://i.ytimg.com/vi/-iy-O6XxukY/hqdefault.jpg",
-              "views": 36,
+              "views": 35,
               "likes": 0
             }
           ],
@@ -2525,7 +2525,7 @@
         },
         {
           "id": "X2hWJSb295c",
-          "title": "Why Two Companies Control 75% of U.S. Dialysis (The DaVita 400% Margin Autopsy)",
+          "title": "Two Companies Control 75% of U.S. Dialysis: DaVita's 400% Spread",
           "kind": "long",
           "url": "https://youtu.be/X2hWJSb295c",
           "thumb": "https://i.ytimg.com/vi/X2hWJSb295c/maxresdefault.jpg",
@@ -5140,11 +5140,11 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/0vlRyb9ks1U",
             "thumb": "https://i.ytimg.com/vi/0vlRyb9ks1U/hqdefault.jpg",
-            "views": 932,
+            "views": 933,
             "likes": 2
           }
         ],
-        "views": 29,
+        "views": 14,
         "likes": 0
       },
       "videos": [
@@ -5164,11 +5164,11 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/0vlRyb9ks1U",
               "thumb": "https://i.ytimg.com/vi/0vlRyb9ks1U/hqdefault.jpg",
-              "views": 932,
+              "views": 933,
               "likes": 2
             }
           ],
-          "views": 29,
+          "views": 14,
           "likes": 0
         },
         {
@@ -5187,7 +5187,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/gLwTyNyc14Y",
               "thumb": "https://i.ytimg.com/vi/gLwTyNyc14Y/hqdefault.jpg",
-              "views": 859,
+              "views": 1006,
               "likes": 5
             }
           ],
@@ -8074,7 +8074,7 @@
           "likes": 2
         }
       ],
-      "views": 488,
+      "views": 489,
       "likes": 5,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -8251,6 +8251,24 @@
       "rank": 3
     },
     {
+      "id": "gLwTyNyc14Y",
+      "label": "Chorus Short",
+      "url": "https://youtube.com/shorts/gLwTyNyc14Y",
+      "thumb": "https://i.ytimg.com/vi/gLwTyNyc14Y/hqdefault.jpg",
+      "views": 1006,
+      "likes": 5,
+      "parent_title": "桐油紙傘下素手輕彈琵琶訴盡離別思念｜《錦字書》青鸞",
+      "date": "2026-12-30",
+      "channel_slug": "star_isle_music",
+      "channel_handle": "@StarIsleMusic4K",
+      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
+      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
+      "channel_accent": "#f59e0b",
+      "universe": "music",
+      "language": "ZH",
+      "rank": 4
+    },
+    {
       "id": "iosJ6WHrkRI",
       "label": "4K Short",
       "url": "https://youtube.com/shorts/iosJ6WHrkRI",
@@ -8265,24 +8283,6 @@
       "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
       "channel_accent": "#64748b",
       "universe": "science",
-      "language": "ZH",
-      "rank": 4
-    },
-    {
-      "id": "ELNf5kvTNyc",
-      "label": "Chorus Short",
-      "url": "https://youtube.com/shorts/ELNf5kvTNyc",
-      "thumb": "https://i.ytimg.com/vi/ELNf5kvTNyc/hqdefault.jpg",
-      "views": 990,
-      "likes": 5,
-      "parent_title": "雨打維港霓虹淚光裡憶舊人｜90年代港風粵語《維港秋雨》蘇晚",
-      "date": "2026-12-25",
-      "channel_slug": "star_isle_music",
-      "channel_handle": "@StarIsleMusic4K",
-      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
-      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
-      "channel_accent": "#f59e0b",
-      "universe": "music",
       "language": "ZH",
       "rank": 5
     },
@@ -8322,7 +8322,7 @@
           "label": "Short 1",
           "url": "https://youtube.com/shorts/-iy-O6XxukY",
           "thumb": "https://i.ytimg.com/vi/-iy-O6XxukY/hqdefault.jpg",
-          "views": 36,
+          "views": 35,
           "likes": 0
         }
       ],
@@ -8412,7 +8412,7 @@
           "label": "Short A",
           "url": "https://youtube.com/shorts/6r1M8_0beaY",
           "thumb": "https://i.ytimg.com/vi/6r1M8_0beaY/hqdefault.jpg",
-          "views": 60,
+          "views": 61,
           "likes": 1
         },
         {
@@ -8420,7 +8420,7 @@
           "label": "Short B",
           "url": "https://youtube.com/shorts/v-cTdm_04AY",
           "thumb": "https://i.ytimg.com/vi/v-cTdm_04AY/hqdefault.jpg",
-          "views": 183,
+          "views": 191,
           "likes": 0
         },
         {
@@ -8440,7 +8440,7 @@
           "likes": 0
         }
       ],
-      "views": 90,
+      "views": 91,
       "likes": 1,
       "channel_slug": "immortal_cinema",
       "channel_handle": "@ImmortalCinema4K",
@@ -8586,11 +8586,11 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/0vlRyb9ks1U",
           "thumb": "https://i.ytimg.com/vi/0vlRyb9ks1U/hqdefault.jpg",
-          "views": 932,
+          "views": 933,
           "likes": 2
         }
       ],
-      "views": 29,
+      "views": 14,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -8796,7 +8796,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/gLwTyNyc14Y",
           "thumb": "https://i.ytimg.com/vi/gLwTyNyc14Y/hqdefault.jpg",
-          "views": 859,
+          "views": 1006,
           "likes": 5
         }
       ],
@@ -9779,7 +9779,7 @@
       "label": "Short 1",
       "url": "https://youtube.com/shorts/-iy-O6XxukY",
       "thumb": "https://i.ytimg.com/vi/-iy-O6XxukY/hqdefault.jpg",
-      "views": 36,
+      "views": 35,
       "likes": 0,
       "parent_title": "Tesla & SpaceX 2026 Review: Will $61B Win 2027?",
       "date": "2027-01-01",
@@ -9811,7 +9811,7 @@
       "label": "Short A",
       "url": "https://youtube.com/shorts/6r1M8_0beaY",
       "thumb": "https://i.ytimg.com/vi/6r1M8_0beaY/hqdefault.jpg",
-      "views": 60,
+      "views": 61,
       "likes": 1,
       "parent_title": "暴雨捞起镇海龙棺！｜《镇海龙棺》30分钟仙侠电影",
       "date": "2026-12-31",
@@ -9827,7 +9827,7 @@
       "label": "Short B",
       "url": "https://youtube.com/shorts/v-cTdm_04AY",
       "thumb": "https://i.ytimg.com/vi/v-cTdm_04AY/hqdefault.jpg",
-      "views": 183,
+      "views": 191,
       "likes": 0,
       "parent_title": "暴雨捞起镇海龙棺！｜《镇海龙棺》30分钟仙侠电影",
       "date": "2026-12-31",
@@ -9939,7 +9939,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/0vlRyb9ks1U",
       "thumb": "https://i.ytimg.com/vi/0vlRyb9ks1U/hqdefault.jpg",
-      "views": 932,
+      "views": 933,
       "likes": 2,
       "parent_title": "雨夜維港半山舊夢思念蔓延｜90年代港風粵語男女深情對唱《半山煙雨》蘇晚 × 陸辰",
       "date": "2026-12-31",
