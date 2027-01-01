@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:50:06Z",
+  "generated_at": "2027-01-01T00:04:59Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -7319,10 +7319,16 @@
       "language_label_en": "English · 4K R&B & Jazz-Soul Studio",
       "language_label_zh": "英語 · 4K 深夜靈魂爵士現場",
       "accent": "#ec4899",
-      "cadence_en": "Wed · 18:00 CT",
-      "cadence_zh": "每週三 · 18:00 CT",
+      "cadence_en": "Daily · 18:00 CT",
+      "cadence_zh": "每日 · 18:00 CT",
       "schedule_dows": [
-        3
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
       ],
       "schedule_time_cst": "18:00 CT",
       "pitch_en": "Original 4K late-night 90s R&B, smooth jazz-soul duets, and 1-hour rainy-night studio sessions crafted for deep focus, driving, and midnight unwinding.",
