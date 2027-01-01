@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T00:37:13Z",
+  "generated_at": "2027-01-01T01:01:13Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -19,10 +19,10 @@
   },
   "stats": {
     "active_channels": 17,
-    "long_videos": 358,
-    "shorts": 464,
+    "long_videos": 359,
+    "shorts": 465,
     "mega_movies_and_mixes": 25,
-    "total_public_releases": 822,
+    "total_public_releases": 824,
     "total_channel_views": 83908,
     "total_subscribers": 123,
     "interactive_tools": 17,
@@ -488,7 +488,7 @@
             "label": "Short A",
             "url": "https://youtube.com/shorts/6r1M8_0beaY",
             "thumb": "https://i.ytimg.com/vi/6r1M8_0beaY/hqdefault.jpg",
-            "views": 31,
+            "views": 38,
             "likes": 0
           },
           {
@@ -496,7 +496,7 @@
             "label": "Short B",
             "url": "https://youtube.com/shorts/v-cTdm_04AY",
             "thumb": "https://i.ytimg.com/vi/v-cTdm_04AY/hqdefault.jpg",
-            "views": 146,
+            "views": 151,
             "likes": 0
           },
           {
@@ -504,7 +504,7 @@
             "label": "Short C",
             "url": "https://youtube.com/shorts/AKScUcXx1f8",
             "thumb": "https://i.ytimg.com/vi/AKScUcXx1f8/hqdefault.jpg",
-            "views": 8,
+            "views": 9,
             "likes": 0
           },
           {
@@ -516,7 +516,7 @@
             "likes": 0
           }
         ],
-        "views": 46,
+        "views": 47,
         "likes": 0
       },
       "videos": [
@@ -536,7 +536,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/6r1M8_0beaY",
               "thumb": "https://i.ytimg.com/vi/6r1M8_0beaY/hqdefault.jpg",
-              "views": 31,
+              "views": 38,
               "likes": 0
             },
             {
@@ -544,7 +544,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/v-cTdm_04AY",
               "thumb": "https://i.ytimg.com/vi/v-cTdm_04AY/hqdefault.jpg",
-              "views": 146,
+              "views": 151,
               "likes": 0
             },
             {
@@ -552,7 +552,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/AKScUcXx1f8",
               "thumb": "https://i.ytimg.com/vi/AKScUcXx1f8/hqdefault.jpg",
-              "views": 8,
+              "views": 9,
               "likes": 0
             },
             {
@@ -564,7 +564,7 @@
               "likes": 0
             }
           ],
-          "views": 46,
+          "views": 47,
           "likes": 0
         },
         {
@@ -591,7 +591,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/I_o1a4cdDUA",
               "thumb": "https://i.ytimg.com/vi/I_o1a4cdDUA/hqdefault.jpg",
-              "views": 561,
+              "views": 560,
               "likes": 0
             },
             {
@@ -630,7 +630,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/dTb1aSA88sc",
               "thumb": "https://i.ytimg.com/vi/dTb1aSA88sc/hqdefault.jpg",
-              "views": 195,
+              "views": 193,
               "likes": 1
             },
             {
@@ -762,7 +762,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/g1vetc_ax6E",
               "thumb": "https://i.ytimg.com/vi/g1vetc_ax6E/hqdefault.jpg",
-              "views": 91,
+              "views": 97,
               "likes": 1
             },
             {
@@ -778,7 +778,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/aPSqZ_XUYY0",
               "thumb": "https://i.ytimg.com/vi/aPSqZ_XUYY0/hqdefault.jpg",
-              "views": 66,
+              "views": 67,
               "likes": 0
             }
           ],
@@ -1416,7 +1416,7 @@
               "likes": 2
             }
           ],
-          "views": 31,
+          "views": 33,
           "likes": 0
         },
         {
@@ -1439,7 +1439,7 @@
               "likes": 4
             }
           ],
-          "views": 97,
+          "views": 98,
           "likes": 0
         },
         {
@@ -3178,7 +3178,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/ZydHhajm-mI",
             "thumb": "https://i.ytimg.com/vi/ZydHhajm-mI/hqdefault.jpg",
-            "views": 42,
+            "views": 57,
             "likes": 0
           }
         ],
@@ -3202,7 +3202,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/ZydHhajm-mI",
               "thumb": "https://i.ytimg.com/vi/ZydHhajm-mI/hqdefault.jpg",
-              "views": 42,
+              "views": 57,
               "likes": 0
             }
           ],
@@ -3248,7 +3248,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/RjAcymSA89U",
               "thumb": "https://i.ytimg.com/vi/RjAcymSA89U/hqdefault.jpg",
-              "views": 88,
+              "views": 89,
               "likes": 0
             }
           ],
@@ -3413,7 +3413,7 @@
               "likes": 1
             }
           ],
-          "views": 41,
+          "views": 40,
           "likes": 0
         },
         {
@@ -4012,7 +4012,7 @@
             "likes": 1
           }
         ],
-        "views": 28,
+        "views": 32,
         "likes": 0
       },
       "videos": [
@@ -4036,7 +4036,7 @@
               "likes": 1
             }
           ],
-          "views": 28,
+          "views": 32,
           "likes": 0
         },
         {
@@ -5283,7 +5283,7 @@
               "likes": 5
             }
           ],
-          "views": 15,
+          "views": 14,
           "likes": 0
         },
         {
@@ -6537,7 +6537,7 @@
               "likes": 7
             }
           ],
-          "views": 19,
+          "views": 18,
           "likes": 0
         },
         {
@@ -7339,36 +7339,59 @@
         "4K Music",
         "1-Hr Mixes"
       ],
-      "long_count": 4,
-      "shorts_count": 4,
+      "long_count": 5,
+      "shorts_count": 5,
       "mega_count": 0,
-      "total_releases": 8,
+      "total_releases": 10,
       "channel_views": 551,
       "subscribers": 1,
       "hero_video": {
-        "id": "hgcYGEARtr4",
-        "title": "Silky 90s R&B for Sleepless Rainy Nights | Blue Hour Confession",
+        "id": "vCJ2pam3IZg",
+        "title": "Smoky Jazz-Soul for Rainy 1 AM Cafes | After Hours on Bleecker",
         "kind": "long",
-        "url": "https://youtu.be/hgcYGEARtr4",
-        "thumb": "https://i.ytimg.com/vi/hgcYGEARtr4/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/hgcYGEARtr4/hqdefault.jpg",
-        "date": "2026-12-31",
-        "duration": "3:36",
-        "badge": "Elena Vance",
+        "url": "https://youtu.be/vCJ2pam3IZg",
+        "thumb": "https://i.ytimg.com/vi/vCJ2pam3IZg/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/vCJ2pam3IZg/hqdefault.jpg",
+        "date": "2027-01-01",
+        "duration": "4:06",
+        "badge": "Marcus Cole",
         "shorts": [
           {
-            "id": "b48YweJMWbk",
+            "id": "LqmwDyM_y4E",
             "label": "Chorus Short",
-            "url": "https://youtube.com/shorts/b48YweJMWbk",
-            "thumb": "https://i.ytimg.com/vi/b48YweJMWbk/hqdefault.jpg",
-            "views": 2,
+            "url": "https://youtube.com/shorts/LqmwDyM_y4E",
+            "thumb": "https://i.ytimg.com/vi/LqmwDyM_y4E/hqdefault.jpg",
+            "views": 0,
             "likes": 0
           }
         ],
-        "views": 3,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "vCJ2pam3IZg",
+          "title": "Smoky Jazz-Soul for Rainy 1 AM Cafes | After Hours on Bleecker",
+          "kind": "long",
+          "url": "https://youtu.be/vCJ2pam3IZg",
+          "thumb": "https://i.ytimg.com/vi/vCJ2pam3IZg/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/vCJ2pam3IZg/hqdefault.jpg",
+          "date": "2027-01-01",
+          "duration": "4:06",
+          "badge": "Marcus Cole",
+          "shorts": [
+            {
+              "id": "LqmwDyM_y4E",
+              "label": "Chorus Short",
+              "url": "https://youtube.com/shorts/LqmwDyM_y4E",
+              "thumb": "https://i.ytimg.com/vi/LqmwDyM_y4E/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "hgcYGEARtr4",
           "title": "Silky 90s R&B for Sleepless Rainy Nights | Blue Hour Confession",
@@ -8284,6 +8307,36 @@
   ],
   "featured_videos": [
     {
+      "id": "vCJ2pam3IZg",
+      "title": "Smoky Jazz-Soul for Rainy 1 AM Cafes | After Hours on Bleecker",
+      "kind": "long",
+      "url": "https://youtu.be/vCJ2pam3IZg",
+      "thumb": "https://i.ytimg.com/vi/vCJ2pam3IZg/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/vCJ2pam3IZg/hqdefault.jpg",
+      "date": "2027-01-01",
+      "duration": "4:06",
+      "badge": "Marcus Cole",
+      "shorts": [
+        {
+          "id": "LqmwDyM_y4E",
+          "label": "Chorus Short",
+          "url": "https://youtube.com/shorts/LqmwDyM_y4E",
+          "thumb": "https://i.ytimg.com/vi/LqmwDyM_y4E/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "velvet_rain_music_4k",
+      "channel_handle": "@VelvetRainMusic4K",
+      "channel_name": "Velvet Rain Music 4K",
+      "channel_url": "https://www.youtube.com/@VelvetRainMusic4K",
+      "channel_accent": "#ec4899",
+      "universe": "music",
+      "language": "EN"
+    },
+    {
       "id": "pt7xZjNWUoU",
       "title": "2 Hours of Cosmos & Ancient History for Deep Sleep (Vol. 2)",
       "kind": "mega",
@@ -8329,7 +8382,7 @@
           "label": "Short A",
           "url": "https://youtube.com/shorts/6r1M8_0beaY",
           "thumb": "https://i.ytimg.com/vi/6r1M8_0beaY/hqdefault.jpg",
-          "views": 31,
+          "views": 38,
           "likes": 0
         },
         {
@@ -8337,7 +8390,7 @@
           "label": "Short B",
           "url": "https://youtube.com/shorts/v-cTdm_04AY",
           "thumb": "https://i.ytimg.com/vi/v-cTdm_04AY/hqdefault.jpg",
-          "views": 146,
+          "views": 151,
           "likes": 0
         },
         {
@@ -8345,7 +8398,7 @@
           "label": "Short C",
           "url": "https://youtube.com/shorts/AKScUcXx1f8",
           "thumb": "https://i.ytimg.com/vi/AKScUcXx1f8/hqdefault.jpg",
-          "views": 8,
+          "views": 9,
           "likes": 0
         },
         {
@@ -8357,7 +8410,7 @@
           "likes": 0
         }
       ],
-      "views": 46,
+      "views": 47,
       "likes": 0,
       "channel_slug": "immortal_cinema",
       "channel_handle": "@ImmortalCinema4K",
@@ -8413,7 +8466,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/ZydHhajm-mI",
           "thumb": "https://i.ytimg.com/vi/ZydHhajm-mI/hqdefault.jpg",
-          "views": 42,
+          "views": 57,
           "likes": 0
         }
       ],
@@ -8807,7 +8860,7 @@
           "likes": 2
         }
       ],
-      "views": 31,
+      "views": 33,
       "likes": 0,
       "channel_slug": "cyber_orbit",
       "channel_handle": "@CyberAndOrbit",
@@ -8837,7 +8890,7 @@
           "likes": 1
         }
       ],
-      "views": 28,
+      "views": 32,
       "likes": 0,
       "channel_slug": "biz_autopsy_zh",
       "channel_handle": "@BizAutopsy4K",
@@ -9012,52 +9065,6 @@
       "channel_accent": "#a855f7",
       "universe": "cinema",
       "language": "EN"
-    },
-    {
-      "id": "HXsgl9_mZOw",
-      "title": "九尾狐破长安鬼市！12书生失踪案｜《百鬼长街》60分钟仙侠电影",
-      "kind": "long",
-      "url": "https://youtu.be/HXsgl9_mZOw",
-      "thumb": "https://i.ytimg.com/vi/HXsgl9_mZOw/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/HXsgl9_mZOw/hqdefault.jpg",
-      "date": "2026-12-28",
-      "duration": "1:03:06",
-      "badge": "第17集 · 4K 仙俠",
-      "shorts": [
-        {
-          "id": "pTjUBUy-hIs",
-          "label": "Short A",
-          "url": "https://youtube.com/shorts/pTjUBUy-hIs",
-          "thumb": "https://i.ytimg.com/vi/pTjUBUy-hIs/hqdefault.jpg",
-          "views": 176,
-          "likes": 6
-        },
-        {
-          "id": "I_o1a4cdDUA",
-          "label": "Short B",
-          "url": "https://youtube.com/shorts/I_o1a4cdDUA",
-          "thumb": "https://i.ytimg.com/vi/I_o1a4cdDUA/hqdefault.jpg",
-          "views": 561,
-          "likes": 0
-        },
-        {
-          "id": "kSiM3PotESE",
-          "label": "Short C",
-          "url": "https://youtube.com/shorts/kSiM3PotESE",
-          "thumb": "https://i.ytimg.com/vi/kSiM3PotESE/hqdefault.jpg",
-          "views": 252,
-          "likes": 3
-        }
-      ],
-      "views": 8,
-      "likes": 0,
-      "channel_slug": "immortal_cinema",
-      "channel_handle": "@ImmortalCinema4K",
-      "channel_name": "万剑仙侠剧场 · Immortal Cinema 4K",
-      "channel_url": "https://www.youtube.com/@ImmortalCinema4K",
-      "channel_accent": "#c084fc",
-      "universe": "cinema",
-      "language": "ZH"
     }
   ],
   "featured_megas": [
@@ -9784,11 +9791,27 @@
   ],
   "featured_shorts": [
     {
+      "id": "LqmwDyM_y4E",
+      "label": "Chorus Short",
+      "url": "https://youtube.com/shorts/LqmwDyM_y4E",
+      "thumb": "https://i.ytimg.com/vi/LqmwDyM_y4E/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "Smoky Jazz-Soul for Rainy 1 AM Cafes | After Hours on Bleecker",
+      "date": "2027-01-01",
+      "channel_handle": "@VelvetRainMusic4K",
+      "channel_name": "Velvet Rain Music 4K",
+      "channel_url": "https://www.youtube.com/@VelvetRainMusic4K",
+      "channel_accent": "#ec4899",
+      "universe": "music",
+      "language": "EN"
+    },
+    {
       "id": "6r1M8_0beaY",
       "label": "Short A",
       "url": "https://youtube.com/shorts/6r1M8_0beaY",
       "thumb": "https://i.ytimg.com/vi/6r1M8_0beaY/hqdefault.jpg",
-      "views": 31,
+      "views": 38,
       "likes": 0,
       "parent_title": "暴雨捞起镇海龙棺！｜《镇海龙棺》30分钟仙侠电影",
       "date": "2026-12-31",
@@ -9804,7 +9827,7 @@
       "label": "Short B",
       "url": "https://youtube.com/shorts/v-cTdm_04AY",
       "thumb": "https://i.ytimg.com/vi/v-cTdm_04AY/hqdefault.jpg",
-      "views": 146,
+      "views": 151,
       "likes": 0,
       "parent_title": "暴雨捞起镇海龙棺！｜《镇海龙棺》30分钟仙侠电影",
       "date": "2026-12-31",
@@ -9820,7 +9843,7 @@
       "label": "Short C",
       "url": "https://youtube.com/shorts/AKScUcXx1f8",
       "thumb": "https://i.ytimg.com/vi/AKScUcXx1f8/hqdefault.jpg",
-      "views": 8,
+      "views": 9,
       "likes": 0,
       "parent_title": "暴雨捞起镇海龙棺！｜《镇海龙棺》30分钟仙侠电影",
       "date": "2026-12-31",
@@ -9868,7 +9891,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/ZydHhajm-mI",
       "thumb": "https://i.ytimg.com/vi/ZydHhajm-mI/hqdefault.jpg",
-      "views": 42,
+      "views": 57,
       "likes": 0,
       "parent_title": "4x Mac Mini M4 Cluster vs Single GPU: Real 70B Speed Math?",
       "date": "2026-12-31",
@@ -10053,22 +10076,6 @@
       "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
       "channel_accent": "#f59e0b",
       "universe": "music",
-      "language": "ZH"
-    },
-    {
-      "id": "n7bcciHleIA",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/n7bcciHleIA",
-      "thumb": "https://i.ytimg.com/vi/n7bcciHleIA/hqdefault.jpg",
-      "views": 483,
-      "likes": 0,
-      "parent_title": "愛沙尼亞號35分鐘沉沒波羅的海：55噸船首艙門為何半夜撕裂？",
-      "date": "2026-12-30",
-      "channel_handle": "@BlackBoxFiles4K",
-      "channel_name": "黑匣檔案 4K",
-      "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
-      "channel_accent": "#64748b",
-      "universe": "science",
       "language": "ZH"
     }
   ]
