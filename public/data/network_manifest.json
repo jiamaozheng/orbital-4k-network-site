@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T05:39:44Z",
+  "generated_at": "2027-01-01T06:07:31Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -19,11 +19,11 @@
   },
   "stats": {
     "active_channels": 17,
-    "long_videos": 359,
-    "shorts": 465,
+    "long_videos": 360,
+    "shorts": 466,
     "mega_movies_and_mixes": 25,
-    "total_public_releases": 824,
-    "total_channel_views": 84252,
+    "total_public_releases": 826,
+    "total_channel_views": 84294,
     "total_subscribers": 123,
     "interactive_tools": 17,
     "universes": 6,
@@ -1343,36 +1343,59 @@
         "Starship",
         "Deep Dive"
       ],
-      "long_count": 65,
-      "shorts_count": 124,
+      "long_count": 66,
+      "shorts_count": 125,
       "mega_count": 0,
-      "total_releases": 189,
-      "channel_views": 28337,
+      "total_releases": 191,
+      "channel_views": 28379,
       "subscribers": 44,
       "hero_video": {
-        "id": "gdBa0U11VYs",
-        "title": "TSLA $383 vs. 481,871 Cars: Will Megapack Save Q4?",
+        "id": "-F6d_S1waCU",
+        "title": "Tesla & SpaceX 2026 Review: Will $61B Win 2027?",
         "kind": "long",
-        "url": "https://youtu.be/gdBa0U11VYs",
-        "thumb": "https://i.ytimg.com/vi/gdBa0U11VYs/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/gdBa0U11VYs/hqdefault.jpg",
-        "date": "2026-12-31",
-        "duration": "11:08",
+        "url": "https://youtu.be/-F6d_S1waCU",
+        "thumb": "https://i.ytimg.com/vi/-F6d_S1waCU/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/-F6d_S1waCU/hqdefault.jpg",
+        "date": "2027-01-01",
+        "duration": "11:57",
         "badge": "4K Deep Briefing",
         "shorts": [
           {
-            "id": "mDm9i5Yjv7A",
+            "id": "-iy-O6XxukY",
             "label": "Short 1",
-            "url": "https://youtube.com/shorts/mDm9i5Yjv7A",
-            "thumb": "https://i.ytimg.com/vi/mDm9i5Yjv7A/hqdefault.jpg",
-            "views": 37,
+            "url": "https://youtube.com/shorts/-iy-O6XxukY",
+            "thumb": "https://i.ytimg.com/vi/-iy-O6XxukY/hqdefault.jpg",
+            "views": 0,
             "likes": 0
           }
         ],
-        "views": 10,
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "-F6d_S1waCU",
+          "title": "Tesla & SpaceX 2026 Review: Will $61B Win 2027?",
+          "kind": "long",
+          "url": "https://youtu.be/-F6d_S1waCU",
+          "thumb": "https://i.ytimg.com/vi/-F6d_S1waCU/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/-F6d_S1waCU/hqdefault.jpg",
+          "date": "2027-01-01",
+          "duration": "11:57",
+          "badge": "4K Deep Briefing",
+          "shorts": [
+            {
+              "id": "-iy-O6XxukY",
+              "label": "Short 1",
+              "url": "https://youtube.com/shorts/-iy-O6XxukY",
+              "thumb": "https://i.ytimg.com/vi/-iy-O6XxukY/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "gdBa0U11VYs",
           "title": "TSLA $383 vs. 481,871 Cars: Will Megapack Save Q4?",
@@ -1439,7 +1462,7 @@
               "likes": 4
             }
           ],
-          "views": 110,
+          "views": 111,
           "likes": 0
         },
         {
@@ -1873,29 +1896,6 @@
             }
           ],
           "views": 23,
-          "likes": 0
-        },
-        {
-          "id": "ujsRoVg6zFk",
-          "title": "Why Mexico Wants SpaceX Starbase Pad Relocated",
-          "kind": "long",
-          "url": "https://youtu.be/ujsRoVg6zFk",
-          "thumb": "https://i.ytimg.com/vi/ujsRoVg6zFk/maxresdefault.jpg",
-          "thumb_fallback": "https://i.ytimg.com/vi/ujsRoVg6zFk/hqdefault.jpg",
-          "date": "2026-11-27",
-          "duration": "16:25",
-          "badge": "4K Deep Briefing",
-          "shorts": [
-            {
-              "id": "6Y6sey-de8o",
-              "label": "Short 1",
-              "url": "https://youtube.com/shorts/6Y6sey-de8o",
-              "thumb": "https://i.ytimg.com/vi/6Y6sey-de8o/hqdefault.jpg",
-              "views": 6,
-              "likes": 1
-            }
-          ],
-          "views": 5,
           "likes": 0
         }
       ],
@@ -3248,7 +3248,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/RjAcymSA89U",
               "thumb": "https://i.ytimg.com/vi/RjAcymSA89U/hqdefault.jpg",
-              "views": 91,
+              "views": 89,
               "likes": 0
             }
           ],
@@ -3413,7 +3413,7 @@
               "likes": 1
             }
           ],
-          "views": 42,
+          "views": 41,
           "likes": 0
         },
         {
@@ -3639,7 +3639,7 @@
             "likes": 0
           }
         ],
-        "views": 4,
+        "views": 5,
         "likes": 0
       },
       "videos": [
@@ -3663,7 +3663,7 @@
               "likes": 0
             }
           ],
-          "views": 4,
+          "views": 5,
           "likes": 0
         },
         {
@@ -4012,7 +4012,7 @@
             "likes": 1
           }
         ],
-        "views": 33,
+        "views": 35,
         "likes": 0
       },
       "videos": [
@@ -4036,7 +4036,7 @@
               "likes": 1
             }
           ],
-          "views": 33,
+          "views": 35,
           "likes": 0
         },
         {
@@ -5279,7 +5279,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/3kIr8MOAHSo",
               "thumb": "https://i.ytimg.com/vi/3kIr8MOAHSo/hqdefault.jpg",
-              "views": 936,
+              "views": 937,
               "likes": 5
             }
           ],
@@ -6279,7 +6279,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/n7bcciHleIA",
             "thumb": "https://i.ytimg.com/vi/n7bcciHleIA/hqdefault.jpg",
-            "views": 503,
+            "views": 512,
             "likes": 0
           }
         ],
@@ -6303,7 +6303,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/n7bcciHleIA",
               "thumb": "https://i.ytimg.com/vi/n7bcciHleIA/hqdefault.jpg",
-              "views": 503,
+              "views": 512,
               "likes": 0
             }
           ],
@@ -7821,8 +7821,8 @@
       "pitch_zh": "每週一／三機構級 Tesla、SpaceX 與星鏈工程深度簡報，週六 16–22 分鐘量化研報，搭配每月 30+ 分鐘 4K 完整紀錄片。",
       "cadence_en": "Mon / Wed 08:02 CT Deep News + Sat 08:15 CT 16–22m $TSLA / $SPCX + Monthly 30m Doc",
       "cadence_zh": "每週一 / 三 08:02 CT 深度簡報 + 週六 08:15 CT 16–22分研報 + 月度30分紀錄片",
-      "total_releases": 189,
-      "channel_views": 28337,
+      "total_releases": 191,
+      "channel_views": 28379,
       "subscribers": 44,
       "top_video": {
         "id": "Brm-zfjSBBw",
@@ -8307,6 +8307,36 @@
   ],
   "featured_videos": [
     {
+      "id": "-F6d_S1waCU",
+      "title": "Tesla & SpaceX 2026 Review: Will $61B Win 2027?",
+      "kind": "long",
+      "url": "https://youtu.be/-F6d_S1waCU",
+      "thumb": "https://i.ytimg.com/vi/-F6d_S1waCU/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/-F6d_S1waCU/hqdefault.jpg",
+      "date": "2027-01-01",
+      "duration": "11:57",
+      "badge": "4K Deep Briefing",
+      "shorts": [
+        {
+          "id": "-iy-O6XxukY",
+          "label": "Short 1",
+          "url": "https://youtube.com/shorts/-iy-O6XxukY",
+          "thumb": "https://i.ytimg.com/vi/-iy-O6XxukY/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "cyber_orbit",
+      "channel_handle": "@CyberAndOrbit",
+      "channel_name": "Cyber & Orbit",
+      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
+      "channel_accent": "#38bdf8",
+      "universe": "tech",
+      "language": "EN"
+    },
+    {
       "id": "vCJ2pam3IZg",
       "title": "Smoky Jazz-Soul for Rainy 1 AM Cafes | After Hours on Bleecker",
       "kind": "long",
@@ -8500,7 +8530,7 @@
           "likes": 0
         }
       ],
-      "views": 4,
+      "views": 5,
       "likes": 0,
       "channel_slug": "silicon_alpha_zh",
       "channel_handle": "@SiliconAlpha4K",
@@ -8796,7 +8826,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/n7bcciHleIA",
           "thumb": "https://i.ytimg.com/vi/n7bcciHleIA/hqdefault.jpg",
-          "views": 503,
+          "views": 512,
           "likes": 0
         }
       ],
@@ -8890,7 +8920,7 @@
           "likes": 1
         }
       ],
-      "views": 33,
+      "views": 35,
       "likes": 0,
       "channel_slug": "biz_autopsy_zh",
       "channel_handle": "@BizAutopsy4K",
@@ -9018,52 +9048,6 @@
       "channel_url": "https://www.youtube.com/@QuietCosmos4K",
       "channel_accent": "#6366f1",
       "universe": "science",
-      "language": "EN"
-    },
-    {
-      "id": "GO68BkMai8I",
-      "title": "18km Under Europa: 42 Mins to Stop a Blowout | 4K Sci-Fi Movie",
-      "kind": "long",
-      "url": "https://youtu.be/GO68BkMai8I",
-      "thumb": "https://i.ytimg.com/vi/GO68BkMai8I/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/GO68BkMai8I/hqdefault.jpg",
-      "date": "2026-12-28",
-      "duration": "32:39",
-      "badge": "Ep 07 · 4K Feature",
-      "shorts": [
-        {
-          "id": "ufOkPp1oifE",
-          "label": "Short A",
-          "url": "https://youtube.com/shorts/ufOkPp1oifE",
-          "thumb": "https://i.ytimg.com/vi/ufOkPp1oifE/hqdefault.jpg",
-          "views": 6,
-          "likes": 0
-        },
-        {
-          "id": "sWcChbtwJZQ",
-          "label": "Short B",
-          "url": "https://youtube.com/shorts/sWcChbtwJZQ",
-          "thumb": "https://i.ytimg.com/vi/sWcChbtwJZQ/hqdefault.jpg",
-          "views": 66,
-          "likes": 0
-        },
-        {
-          "id": "3eH-SE4KDLU",
-          "label": "Short C",
-          "url": "https://youtube.com/shorts/3eH-SE4KDLU",
-          "thumb": "https://i.ytimg.com/vi/3eH-SE4KDLU/hqdefault.jpg",
-          "views": 687,
-          "likes": 0
-        }
-      ],
-      "views": 191,
-      "likes": 0,
-      "channel_slug": "scifi_cinema",
-      "channel_handle": "@CyberOrbitCinema",
-      "channel_name": "Cyber & Orbit Cinema",
-      "channel_url": "https://www.youtube.com/@CyberOrbitCinema",
-      "channel_accent": "#a855f7",
-      "universe": "cinema",
       "language": "EN"
     }
   ],
@@ -9791,6 +9775,22 @@
   ],
   "featured_shorts": [
     {
+      "id": "-iy-O6XxukY",
+      "label": "Short 1",
+      "url": "https://youtube.com/shorts/-iy-O6XxukY",
+      "thumb": "https://i.ytimg.com/vi/-iy-O6XxukY/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "Tesla & SpaceX 2026 Review: Will $61B Win 2027?",
+      "date": "2027-01-01",
+      "channel_handle": "@CyberAndOrbit",
+      "channel_name": "Cyber & Orbit",
+      "channel_url": "https://www.youtube.com/@CyberAndOrbit",
+      "channel_accent": "#38bdf8",
+      "universe": "tech",
+      "language": "EN"
+    },
+    {
       "id": "LqmwDyM_y4E",
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/LqmwDyM_y4E",
@@ -10061,22 +10061,6 @@
       "channel_accent": "#6366f1",
       "universe": "tech",
       "language": "EN"
-    },
-    {
-      "id": "gLwTyNyc14Y",
-      "label": "Chorus Short",
-      "url": "https://youtube.com/shorts/gLwTyNyc14Y",
-      "thumb": "https://i.ytimg.com/vi/gLwTyNyc14Y/hqdefault.jpg",
-      "views": 859,
-      "likes": 5,
-      "parent_title": "桐油紙傘下素手輕彈琵琶訴盡離別思念｜《錦字書》青鸞",
-      "date": "2026-12-30",
-      "channel_handle": "@StarIsleMusic4K",
-      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
-      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
-      "channel_accent": "#f59e0b",
-      "universe": "music",
-      "language": "ZH"
     }
   ]
 }
