@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T14:00:30Z",
+  "generated_at": "2027-01-02T14:04:09Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -19,10 +19,10 @@
   },
   "stats": {
     "active_channels": 17,
-    "long_videos": 369,
+    "long_videos": 370,
     "shorts": 475,
     "mega_movies_and_mixes": 25,
-    "total_public_releases": 844,
+    "total_public_releases": 845,
     "total_channel_views": 87301,
     "total_subscribers": 124,
     "interactive_tools": 17,
@@ -144,7 +144,7 @@
             "likes": 0
           }
         ],
-        "views": 13,
+        "views": 12,
         "likes": 0
       },
       "videos": [
@@ -168,7 +168,7 @@
               "likes": 0
             }
           ],
-          "views": 13,
+          "views": 12,
           "likes": 0
         },
         {
@@ -637,7 +637,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/dTb1aSA88sc",
               "thumb": "https://i.ytimg.com/vi/dTb1aSA88sc/hqdefault.jpg",
-              "views": 197,
+              "views": 198,
               "likes": 1
             },
             {
@@ -738,7 +738,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/cfyS9mFA7yI",
               "thumb": "https://i.ytimg.com/vi/cfyS9mFA7yI/hqdefault.jpg",
-              "views": 236,
+              "views": 237,
               "likes": 2
             },
             {
@@ -855,7 +855,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/kH3e1GTWXpM",
               "thumb": "https://i.ytimg.com/vi/kH3e1GTWXpM/hqdefault.jpg",
-              "views": 215,
+              "views": 216,
               "likes": 1
             },
             {
@@ -3186,36 +3186,41 @@
         "LLMs",
         "Self-Hosting"
       ],
-      "long_count": 17,
+      "long_count": 18,
       "shorts_count": 17,
       "mega_count": 0,
-      "total_releases": 34,
+      "total_releases": 35,
       "channel_views": 1682,
       "subscribers": 3,
       "hero_video": {
-        "id": "M3TzkOFnOY8",
-        "title": "4x Mac Mini M4 Cluster vs Single GPU: Real 70B Speed Math?",
+        "id": "DqRV28buDcs",
+        "title": "Continuous Batching: Why 10 Concurrent Users Crawl Locally?",
         "kind": "long",
-        "url": "https://youtu.be/M3TzkOFnOY8",
-        "thumb": "https://i.ytimg.com/vi/M3TzkOFnOY8/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/M3TzkOFnOY8/hqdefault.jpg",
-        "date": "2026-12-31",
-        "duration": "10:54",
+        "url": "https://youtu.be/DqRV28buDcs",
+        "thumb": "https://i.ytimg.com/vi/DqRV28buDcs/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/DqRV28buDcs/hqdefault.jpg",
+        "date": "2027-01-02",
+        "duration": "10:51",
         "badge": "4K Deep Dive",
-        "shorts": [
-          {
-            "id": "ZydHhajm-mI",
-            "label": "4K Short",
-            "url": "https://youtube.com/shorts/ZydHhajm-mI",
-            "thumb": "https://i.ytimg.com/vi/ZydHhajm-mI/hqdefault.jpg",
-            "views": 100,
-            "likes": 0
-          }
-        ],
-        "views": 15,
+        "shorts": [],
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "DqRV28buDcs",
+          "title": "Continuous Batching: Why 10 Concurrent Users Crawl Locally?",
+          "kind": "long",
+          "url": "https://youtu.be/DqRV28buDcs",
+          "thumb": "https://i.ytimg.com/vi/DqRV28buDcs/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/DqRV28buDcs/hqdefault.jpg",
+          "date": "2027-01-02",
+          "duration": "10:51",
+          "badge": "4K Deep Dive",
+          "shorts": [],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "M3TzkOFnOY8",
           "title": "4x Mac Mini M4 Cluster vs Single GPU: Real 70B Speed Math?",
@@ -3232,7 +3237,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/ZydHhajm-mI",
               "thumb": "https://i.ytimg.com/vi/ZydHhajm-mI/hqdefault.jpg",
-              "views": 100,
+              "views": 101,
               "likes": 0
             }
           ],
@@ -5451,7 +5456,7 @@
               "likes": 5
             }
           ],
-          "views": 92,
+          "views": 91,
           "likes": 1
         },
         {
@@ -7826,7 +7831,7 @@
           "duration": "14:11",
           "badge": "4K Release",
           "shorts": [],
-          "views": 275,
+          "views": 277,
           "likes": 0
         },
         {
@@ -8484,6 +8489,27 @@
   ],
   "featured_videos": [
     {
+      "id": "DqRV28buDcs",
+      "title": "Continuous Batching: Why 10 Concurrent Users Crawl Locally?",
+      "kind": "long",
+      "url": "https://youtu.be/DqRV28buDcs",
+      "thumb": "https://i.ytimg.com/vi/DqRV28buDcs/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/DqRV28buDcs/hqdefault.jpg",
+      "date": "2027-01-02",
+      "duration": "10:51",
+      "badge": "4K Deep Dive",
+      "shorts": [],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "localstack_ai",
+      "channel_handle": "@LocalStackAI",
+      "channel_name": "LocalStack AI",
+      "channel_url": "https://www.youtube.com/@LocalStackAI",
+      "channel_accent": "#6366f1",
+      "universe": "tech",
+      "language": "EN"
+    },
+    {
       "id": "YrWisShwH1Y",
       "title": "1908通古斯大爆炸夷平2150平方公里？為何找不到隕石坑",
       "kind": "long",
@@ -8614,7 +8640,7 @@
           "likes": 0
         }
       ],
-      "views": 13,
+      "views": 12,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -8934,7 +8960,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/ZydHhajm-mI",
           "thumb": "https://i.ytimg.com/vi/ZydHhajm-mI/hqdefault.jpg",
-          "views": 100,
+          "views": 101,
           "likes": 0
         }
       ],
@@ -9186,36 +9212,6 @@
       "channel_url": "https://www.youtube.com/@ClearYieldMath",
       "channel_accent": "#10b981",
       "universe": "finance",
-      "language": "EN"
-    },
-    {
-      "id": "33HCZQhN0nQ",
-      "title": "Open WebUI + LiteLLM + Ollama: Self-Hosted Team AI Gateway?",
-      "kind": "long",
-      "url": "https://youtu.be/33HCZQhN0nQ",
-      "thumb": "https://i.ytimg.com/vi/33HCZQhN0nQ/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/33HCZQhN0nQ/hqdefault.jpg",
-      "date": "2026-12-30",
-      "duration": "10:49",
-      "badge": "4K Deep Dive",
-      "shorts": [
-        {
-          "id": "Ujbe8gAnGvc",
-          "label": "4K Short",
-          "url": "https://youtube.com/shorts/Ujbe8gAnGvc",
-          "thumb": "https://i.ytimg.com/vi/Ujbe8gAnGvc/hqdefault.jpg",
-          "views": 19,
-          "likes": 0
-        }
-      ],
-      "views": 11,
-      "likes": 0,
-      "channel_slug": "localstack_ai",
-      "channel_handle": "@LocalStackAI",
-      "channel_name": "LocalStack AI",
-      "channel_url": "https://www.youtube.com/@LocalStackAI",
-      "channel_accent": "#6366f1",
-      "universe": "tech",
       "language": "EN"
     }
   ],
@@ -10201,7 +10197,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/ZydHhajm-mI",
       "thumb": "https://i.ytimg.com/vi/ZydHhajm-mI/hqdefault.jpg",
-      "views": 100,
+      "views": 101,
       "likes": 0,
       "parent_title": "4x Mac Mini M4 Cluster vs Single GPU: Real 70B Speed Math?",
       "date": "2026-12-31",
