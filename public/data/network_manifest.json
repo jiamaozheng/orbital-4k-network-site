@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T13:35:42Z",
+  "generated_at": "2027-01-02T13:45:31Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -20,9 +20,9 @@
   "stats": {
     "active_channels": 17,
     "long_videos": 369,
-    "shorts": 474,
+    "shorts": 475,
     "mega_movies_and_mixes": 25,
-    "total_public_releases": 843,
+    "total_public_releases": 844,
     "total_channel_views": 87301,
     "total_subscribers": 124,
     "interactive_tools": 17,
@@ -523,7 +523,7 @@
             "likes": 0
           }
         ],
-        "views": 182,
+        "views": 175,
         "likes": 1
       },
       "videos": [
@@ -571,7 +571,7 @@
               "likes": 0
             }
           ],
-          "views": 182,
+          "views": 175,
           "likes": 1
         },
         {
@@ -855,7 +855,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/kH3e1GTWXpM",
               "thumb": "https://i.ytimg.com/vi/kH3e1GTWXpM/hqdefault.jpg",
-              "views": 215,
+              "views": 216,
               "likes": 1
             },
             {
@@ -3208,7 +3208,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/ZydHhajm-mI",
             "thumb": "https://i.ytimg.com/vi/ZydHhajm-mI/hqdefault.jpg",
-            "views": 101,
+            "views": 100,
             "likes": 0
           }
         ],
@@ -3232,7 +3232,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/ZydHhajm-mI",
               "thumb": "https://i.ytimg.com/vi/ZydHhajm-mI/hqdefault.jpg",
-              "views": 101,
+              "views": 100,
               "likes": 0
             }
           ],
@@ -6357,9 +6357,9 @@
         "硬核調查"
       ],
       "long_count": 18,
-      "shorts_count": 17,
+      "shorts_count": 18,
       "mega_count": 0,
-      "total_releases": 35,
+      "total_releases": 36,
       "channel_views": 5346,
       "subscribers": 6,
       "hero_video": {
@@ -6372,7 +6372,16 @@
         "date": "2027-01-02",
         "duration": "10:49",
         "badge": "4K Deep Dive",
-        "shorts": [],
+        "shorts": [
+          {
+            "id": "dhl4tBZHcNA",
+            "label": "4K Short",
+            "url": "https://youtube.com/shorts/dhl4tBZHcNA",
+            "thumb": "https://i.ytimg.com/vi/dhl4tBZHcNA/hqdefault.jpg",
+            "views": 0,
+            "likes": 0
+          }
+        ],
         "views": 0,
         "likes": 0
       },
@@ -6387,7 +6396,16 @@
           "date": "2027-01-02",
           "duration": "10:49",
           "badge": "4K Deep Dive",
-          "shorts": [],
+          "shorts": [
+            {
+              "id": "dhl4tBZHcNA",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/dhl4tBZHcNA",
+              "thumb": "https://i.ytimg.com/vi/dhl4tBZHcNA/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
           "views": 0,
           "likes": 0
         },
@@ -6407,7 +6425,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/n7bcciHleIA",
               "thumb": "https://i.ytimg.com/vi/n7bcciHleIA/hqdefault.jpg",
-              "views": 544,
+              "views": 540,
               "likes": 0
             }
           ],
@@ -7808,7 +7826,7 @@
           "duration": "14:11",
           "badge": "4K Release",
           "shorts": [],
-          "views": 277,
+          "views": 275,
           "likes": 0
         },
         {
@@ -8103,7 +8121,7 @@
             "likes": 0
           }
         ],
-        "views": 182,
+        "views": 175,
         "likes": 1
       }
     },
@@ -8122,7 +8140,7 @@
       "pitch_zh": "調閱 NTSB 飛航黑匣子遙測與解密情報檔案，以物理證據硬核還原全球懸案與世紀謎團。",
       "cadence_en": "Mon / Wed / Sat · 07:05 CT (21:05 CST / 20:05 CDT HKT)",
       "cadence_zh": "每週一 / 三 / 六 · 21:05/20:05 HKT (07:05 CT)",
-      "total_releases": 35,
+      "total_releases": 36,
       "channel_views": 5346,
       "subscribers": 6,
       "top_video": {
@@ -8505,7 +8523,16 @@
       "date": "2027-01-02",
       "duration": "10:49",
       "badge": "4K Deep Dive",
-      "shorts": [],
+      "shorts": [
+        {
+          "id": "dhl4tBZHcNA",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/dhl4tBZHcNA",
+          "thumb": "https://i.ytimg.com/vi/dhl4tBZHcNA/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
       "views": 0,
       "likes": 0,
       "channel_slug": "blackbox_files",
@@ -8851,7 +8878,7 @@
           "likes": 0
         }
       ],
-      "views": 182,
+      "views": 175,
       "likes": 1,
       "channel_slug": "immortal_cinema",
       "channel_handle": "@ImmortalCinema4K",
@@ -8907,7 +8934,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/ZydHhajm-mI",
           "thumb": "https://i.ytimg.com/vi/ZydHhajm-mI/hqdefault.jpg",
-          "views": 101,
+          "views": 100,
           "likes": 0
         }
       ],
@@ -9932,6 +9959,22 @@
       "language": "ZH"
     },
     {
+      "id": "dhl4tBZHcNA",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/dhl4tBZHcNA",
+      "thumb": "https://i.ytimg.com/vi/dhl4tBZHcNA/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "歌詩達協和號觸礁傾覆：為何拖延69分鐘才棄船？船長錄音曝光",
+      "date": "2027-01-02",
+      "channel_handle": "@BlackBoxFiles4K",
+      "channel_name": "黑匣檔案 4K",
+      "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
+      "channel_accent": "#64748b",
+      "universe": "science",
+      "language": "ZH"
+    },
+    {
       "id": "SQBbWxwxgCY",
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/SQBbWxwxgCY",
@@ -10158,7 +10201,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/ZydHhajm-mI",
       "thumb": "https://i.ytimg.com/vi/ZydHhajm-mI/hqdefault.jpg",
-      "views": 101,
+      "views": 100,
       "likes": 0,
       "parent_title": "4x Mac Mini M4 Cluster vs Single GPU: Real 70B Speed Math?",
       "date": "2026-12-31",
@@ -10184,22 +10227,6 @@
       "channel_accent": "#22c55e",
       "universe": "finance",
       "language": "ZH"
-    },
-    {
-      "id": "bAWZMjn8KIo",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/bAWZMjn8KIo",
-      "thumb": "https://i.ytimg.com/vi/bAWZMjn8KIo/hqdefault.jpg",
-      "views": 5,
-      "likes": 0,
-      "parent_title": "Post-Meal Walking & Glucose Spikes: What CGM Trials Measure?",
-      "date": "2026-12-31",
-      "channel_handle": "@ClearSpanLongevity",
-      "channel_name": "ClearSpan Longevity",
-      "channel_url": "https://www.youtube.com/@ClearSpanLongevity",
-      "channel_accent": "#14b8a6",
-      "universe": "science",
-      "language": "EN"
     }
   ]
 }
