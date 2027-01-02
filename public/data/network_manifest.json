@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T14:37:01Z",
+  "generated_at": "2027-01-02T15:37:01Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -23,7 +23,7 @@
     "shorts": 477,
     "mega_movies_and_mixes": 25,
     "total_public_releases": 847,
-    "total_channel_views": 87301,
+    "total_channel_views": 87327,
     "total_subscribers": 124,
     "interactive_tools": 17,
     "universes": 6,
@@ -122,7 +122,7 @@
       "shorts_count": 20,
       "mega_count": 1,
       "total_releases": 29,
-      "channel_views": 3457,
+      "channel_views": 3483,
       "subscribers": 6,
       "hero_video": {
         "id": "QsfwyPXjFgs",
@@ -148,7 +148,7 @@
             "label": "Short B",
             "url": "https://youtube.com/shorts/L5cyIe8vCqg",
             "thumb": "https://i.ytimg.com/vi/L5cyIe8vCqg/hqdefault.jpg",
-            "views": 0,
+            "views": 2,
             "likes": 0
           }
         ],
@@ -180,7 +180,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/L5cyIe8vCqg",
               "thumb": "https://i.ytimg.com/vi/L5cyIe8vCqg/hqdefault.jpg",
-              "views": 0,
+              "views": 2,
               "likes": 0
             }
           ],
@@ -2720,7 +2720,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/pIaIcWQC8MM",
             "thumb": "https://i.ytimg.com/vi/pIaIcWQC8MM/hqdefault.jpg",
-            "views": 10,
+            "views": 13,
             "likes": 0
           }
         ],
@@ -2744,7 +2744,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/pIaIcWQC8MM",
               "thumb": "https://i.ytimg.com/vi/pIaIcWQC8MM/hqdefault.jpg",
-              "views": 10,
+              "views": 13,
               "likes": 0
             }
           ],
@@ -3271,7 +3271,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/ZydHhajm-mI",
               "thumb": "https://i.ytimg.com/vi/ZydHhajm-mI/hqdefault.jpg",
-              "views": 100,
+              "views": 101,
               "likes": 0
             }
           ],
@@ -4081,7 +4081,7 @@
             "likes": 0
           }
         ],
-        "views": 3,
+        "views": 4,
         "likes": 0
       },
       "videos": [
@@ -4105,7 +4105,7 @@
               "likes": 0
             }
           ],
-          "views": 3,
+          "views": 4,
           "likes": 0
         },
         {
@@ -5044,7 +5044,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/Bv6SIepgKcU",
             "thumb": "https://i.ytimg.com/vi/Bv6SIepgKcU/hqdefault.jpg",
-            "views": 3,
+            "views": 4,
             "likes": 0
           }
         ],
@@ -5068,7 +5068,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/Bv6SIepgKcU",
               "thumb": "https://i.ytimg.com/vi/Bv6SIepgKcU/hqdefault.jpg",
-              "views": 3,
+              "views": 4,
               "likes": 0
             }
           ],
@@ -5578,7 +5578,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/etMKiNG2qWQ",
               "thumb": "https://i.ytimg.com/vi/etMKiNG2qWQ/hqdefault.jpg",
-              "views": 569,
+              "views": 567,
               "likes": 3
             }
           ],
@@ -6464,7 +6464,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/n7bcciHleIA",
               "thumb": "https://i.ytimg.com/vi/n7bcciHleIA/hqdefault.jpg",
-              "views": 540,
+              "views": 544,
               "likes": 0
             }
           ],
@@ -6514,7 +6514,7 @@
               "likes": 2
             }
           ],
-          "views": 146,
+          "views": 147,
           "likes": 0
         },
         {
@@ -7865,7 +7865,7 @@
           "duration": "14:11",
           "badge": "4K Release",
           "shorts": [],
-          "views": 275,
+          "views": 277,
           "likes": 0
         },
         {
@@ -8687,7 +8687,7 @@
           "label": "Short B",
           "url": "https://youtube.com/shorts/L5cyIe8vCqg",
           "thumb": "https://i.ytimg.com/vi/L5cyIe8vCqg/hqdefault.jpg",
-          "views": 0,
+          "views": 2,
           "likes": 0
         }
       ],
@@ -8747,7 +8747,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/pIaIcWQC8MM",
           "thumb": "https://i.ytimg.com/vi/pIaIcWQC8MM/hqdefault.jpg",
-          "views": 10,
+          "views": 13,
           "likes": 0
         }
       ],
@@ -8781,7 +8781,7 @@
           "likes": 0
         }
       ],
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "channel_slug": "biz_autopsy_zh",
       "channel_handle": "@BizAutopsy4K",
@@ -8807,7 +8807,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/Bv6SIepgKcU",
           "thumb": "https://i.ytimg.com/vi/Bv6SIepgKcU/hqdefault.jpg",
-          "views": 3,
+          "views": 4,
           "likes": 0
         }
       ],
@@ -9011,7 +9011,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/ZydHhajm-mI",
           "thumb": "https://i.ytimg.com/vi/ZydHhajm-mI/hqdefault.jpg",
-          "views": 100,
+          "views": 101,
           "likes": 0
         }
       ],
@@ -10088,7 +10088,7 @@
       "label": "Short B",
       "url": "https://youtube.com/shorts/L5cyIe8vCqg",
       "thumb": "https://i.ytimg.com/vi/L5cyIe8vCqg/hqdefault.jpg",
-      "views": 0,
+      "views": 2,
       "likes": 0,
       "parent_title": "52km Above Venus: 38 Mins to Acid Crush | 4K Sci-Fi Movie",
       "date": "2027-01-01",
@@ -10120,7 +10120,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/pIaIcWQC8MM",
       "thumb": "https://i.ytimg.com/vi/pIaIcWQC8MM/hqdefault.jpg",
-      "views": 10,
+      "views": 13,
       "likes": 0,
       "parent_title": "10-Year Inherited IRA Rule: Wait to Year 10 or Draw Yearly?",
       "date": "2027-01-01",
@@ -10152,7 +10152,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/Bv6SIepgKcU",
       "thumb": "https://i.ytimg.com/vi/Bv6SIepgKcU/hqdefault.jpg",
-      "views": 3,
+      "views": 4,
       "likes": 0,
       "parent_title": "Nintendo Switch vs iPad: Which Hurts Focus? 8,324-Kid Data",
       "date": "2027-01-01",
