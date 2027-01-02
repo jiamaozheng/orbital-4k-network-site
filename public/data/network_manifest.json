@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T12:55:41Z",
+  "generated_at": "2027-01-02T13:35:42Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -19,10 +19,10 @@
   },
   "stats": {
     "active_channels": 17,
-    "long_videos": 368,
+    "long_videos": 369,
     "shorts": 474,
     "mega_movies_and_mixes": 25,
-    "total_public_releases": 842,
+    "total_public_releases": 843,
     "total_channel_views": 87301,
     "total_subscribers": 124,
     "interactive_tools": 17,
@@ -144,7 +144,7 @@
             "likes": 0
           }
         ],
-        "views": 11,
+        "views": 12,
         "likes": 0
       },
       "videos": [
@@ -168,7 +168,7 @@
               "likes": 0
             }
           ],
-          "views": 11,
+          "views": 12,
           "likes": 0
         },
         {
@@ -269,7 +269,7 @@
               "likes": 0
             }
           ],
-          "views": 212,
+          "views": 211,
           "likes": 1
         },
         {
@@ -523,7 +523,7 @@
             "likes": 0
           }
         ],
-        "views": 175,
+        "views": 182,
         "likes": 1
       },
       "videos": [
@@ -571,7 +571,7 @@
               "likes": 0
             }
           ],
-          "views": 175,
+          "views": 182,
           "likes": 1
         },
         {
@@ -637,7 +637,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/dTb1aSA88sc",
               "thumb": "https://i.ytimg.com/vi/dTb1aSA88sc/hqdefault.jpg",
-              "views": 197,
+              "views": 198,
               "likes": 1
             },
             {
@@ -738,7 +738,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/cfyS9mFA7yI",
               "thumb": "https://i.ytimg.com/vi/cfyS9mFA7yI/hqdefault.jpg",
-              "views": 236,
+              "views": 237,
               "likes": 2
             },
             {
@@ -1127,7 +1127,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/wKM0W8buGEc",
               "thumb": "https://i.ytimg.com/vi/wKM0W8buGEc/hqdefault.jpg",
-              "views": 186,
+              "views": 187,
               "likes": 3
             },
             {
@@ -1376,7 +1376,7 @@
             "likes": 0
           }
         ],
-        "views": 48,
+        "views": 47,
         "likes": 0
       },
       "videos": [
@@ -1400,7 +1400,7 @@
               "likes": 0
             }
           ],
-          "views": 48,
+          "views": 47,
           "likes": 0
         },
         {
@@ -3208,7 +3208,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/ZydHhajm-mI",
             "thumb": "https://i.ytimg.com/vi/ZydHhajm-mI/hqdefault.jpg",
-            "views": 100,
+            "views": 101,
             "likes": 0
           }
         ],
@@ -3232,7 +3232,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/ZydHhajm-mI",
               "thumb": "https://i.ytimg.com/vi/ZydHhajm-mI/hqdefault.jpg",
-              "views": 100,
+              "views": 101,
               "likes": 0
             }
           ],
@@ -5216,7 +5216,7 @@
             "label": "Chorus Short",
             "url": "https://youtube.com/shorts/h1F_ROoEKUg",
             "thumb": "https://i.ytimg.com/vi/h1F_ROoEKUg/hqdefault.jpg",
-            "views": 956,
+            "views": 957,
             "likes": 9
           }
         ],
@@ -5240,7 +5240,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/h1F_ROoEKUg",
               "thumb": "https://i.ytimg.com/vi/h1F_ROoEKUg/hqdefault.jpg",
-              "views": 956,
+              "views": 957,
               "likes": 9
             }
           ],
@@ -6356,36 +6356,41 @@
         "世紀懸案",
         "硬核調查"
       ],
-      "long_count": 17,
+      "long_count": 18,
       "shorts_count": 17,
       "mega_count": 0,
-      "total_releases": 34,
+      "total_releases": 35,
       "channel_views": 5346,
       "subscribers": 6,
       "hero_video": {
-        "id": "43pDxKFgHiw",
-        "title": "愛沙尼亞號35分鐘沉沒波羅的海：55噸船首艙門為何半夜撕裂？",
+        "id": "xJyG5t8Lj5c",
+        "title": "歌詩達協和號觸礁傾覆：為何拖延69分鐘才棄船？船長錄音曝光",
         "kind": "long",
-        "url": "https://youtu.be/43pDxKFgHiw",
-        "thumb": "https://i.ytimg.com/vi/43pDxKFgHiw/maxresdefault.jpg",
-        "thumb_fallback": "https://i.ytimg.com/vi/43pDxKFgHiw/hqdefault.jpg",
-        "date": "2026-12-30",
-        "duration": "11:25",
+        "url": "https://youtu.be/xJyG5t8Lj5c",
+        "thumb": "https://i.ytimg.com/vi/xJyG5t8Lj5c/maxresdefault.jpg",
+        "thumb_fallback": "https://i.ytimg.com/vi/xJyG5t8Lj5c/hqdefault.jpg",
+        "date": "2027-01-02",
+        "duration": "10:49",
         "badge": "4K Deep Dive",
-        "shorts": [
-          {
-            "id": "n7bcciHleIA",
-            "label": "4K Short",
-            "url": "https://youtube.com/shorts/n7bcciHleIA",
-            "thumb": "https://i.ytimg.com/vi/n7bcciHleIA/hqdefault.jpg",
-            "views": 540,
-            "likes": 0
-          }
-        ],
-        "views": 10,
+        "shorts": [],
+        "views": 0,
         "likes": 0
       },
       "videos": [
+        {
+          "id": "xJyG5t8Lj5c",
+          "title": "歌詩達協和號觸礁傾覆：為何拖延69分鐘才棄船？船長錄音曝光",
+          "kind": "long",
+          "url": "https://youtu.be/xJyG5t8Lj5c",
+          "thumb": "https://i.ytimg.com/vi/xJyG5t8Lj5c/maxresdefault.jpg",
+          "thumb_fallback": "https://i.ytimg.com/vi/xJyG5t8Lj5c/hqdefault.jpg",
+          "date": "2027-01-02",
+          "duration": "10:49",
+          "badge": "4K Deep Dive",
+          "shorts": [],
+          "views": 0,
+          "likes": 0
+        },
         {
           "id": "43pDxKFgHiw",
           "title": "愛沙尼亞號35分鐘沉沒波羅的海：55噸船首艙門為何半夜撕裂？",
@@ -6402,7 +6407,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/n7bcciHleIA",
               "thumb": "https://i.ytimg.com/vi/n7bcciHleIA/hqdefault.jpg",
-              "views": 540,
+              "views": 544,
               "likes": 0
             }
           ],
@@ -7803,7 +7808,7 @@
           "duration": "14:11",
           "badge": "4K Release",
           "shorts": [],
-          "views": 275,
+          "views": 277,
           "likes": 0
         },
         {
@@ -8098,7 +8103,7 @@
             "likes": 0
           }
         ],
-        "views": 175,
+        "views": 182,
         "likes": 1
       }
     },
@@ -8117,7 +8122,7 @@
       "pitch_zh": "調閱 NTSB 飛航黑匣子遙測與解密情報檔案，以物理證據硬核還原全球懸案與世紀謎團。",
       "cadence_en": "Mon / Wed / Sat · 07:05 CT (21:05 CST / 20:05 CDT HKT)",
       "cadence_zh": "每週一 / 三 / 六 · 21:05/20:05 HKT (07:05 CT)",
-      "total_releases": 34,
+      "total_releases": 35,
       "channel_views": 5346,
       "subscribers": 6,
       "top_video": {
@@ -8491,6 +8496,27 @@
       "language": "ZH"
     },
     {
+      "id": "xJyG5t8Lj5c",
+      "title": "歌詩達協和號觸礁傾覆：為何拖延69分鐘才棄船？船長錄音曝光",
+      "kind": "long",
+      "url": "https://youtu.be/xJyG5t8Lj5c",
+      "thumb": "https://i.ytimg.com/vi/xJyG5t8Lj5c/maxresdefault.jpg",
+      "thumb_fallback": "https://i.ytimg.com/vi/xJyG5t8Lj5c/hqdefault.jpg",
+      "date": "2027-01-02",
+      "duration": "10:49",
+      "badge": "4K Deep Dive",
+      "shorts": [],
+      "views": 0,
+      "likes": 0,
+      "channel_slug": "blackbox_files",
+      "channel_handle": "@BlackBoxFiles4K",
+      "channel_name": "黑匣檔案 4K",
+      "channel_url": "https://www.youtube.com/@BlackBoxFiles4K",
+      "channel_accent": "#64748b",
+      "universe": "science",
+      "language": "ZH"
+    },
+    {
       "id": "Njf04K9cVDM",
       "title": "Intimate 90s R&B Duet in Neon Rain | Under the Marquee Lights",
       "kind": "long",
@@ -8561,7 +8587,7 @@
           "likes": 0
         }
       ],
-      "views": 11,
+      "views": 12,
       "likes": 0,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -8591,7 +8617,7 @@
           "likes": 0
         }
       ],
-      "views": 48,
+      "views": 47,
       "likes": 0,
       "channel_slug": "cyber_orbit",
       "channel_handle": "@CyberAndOrbit",
@@ -8707,7 +8733,7 @@
           "label": "Chorus Short",
           "url": "https://youtube.com/shorts/h1F_ROoEKUg",
           "thumb": "https://i.ytimg.com/vi/h1F_ROoEKUg/hqdefault.jpg",
-          "views": 956,
+          "views": 957,
           "likes": 9
         }
       ],
@@ -8825,7 +8851,7 @@
           "likes": 0
         }
       ],
-      "views": 175,
+      "views": 182,
       "likes": 1,
       "channel_slug": "immortal_cinema",
       "channel_handle": "@ImmortalCinema4K",
@@ -8881,7 +8907,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/ZydHhajm-mI",
           "thumb": "https://i.ytimg.com/vi/ZydHhajm-mI/hqdefault.jpg",
-          "views": 100,
+          "views": 101,
           "likes": 0
         }
       ],
@@ -9164,36 +9190,6 @@
       "channel_accent": "#6366f1",
       "universe": "tech",
       "language": "EN"
-    },
-    {
-      "id": "7cJo1vztJxk",
-      "title": "桐油紙傘下素手輕彈琵琶訴盡離別思念｜《錦字書》青鸞",
-      "kind": "long",
-      "url": "https://youtu.be/7cJo1vztJxk",
-      "thumb": "https://i.ytimg.com/vi/7cJo1vztJxk/maxresdefault.jpg",
-      "thumb_fallback": "https://i.ytimg.com/vi/7cJo1vztJxk/hqdefault.jpg",
-      "date": "2026-12-30",
-      "duration": "4:21",
-      "badge": "青鸞 Qingluan",
-      "shorts": [
-        {
-          "id": "gLwTyNyc14Y",
-          "label": "Chorus Short",
-          "url": "https://youtube.com/shorts/gLwTyNyc14Y",
-          "thumb": "https://i.ytimg.com/vi/gLwTyNyc14Y/hqdefault.jpg",
-          "views": 1004,
-          "likes": 5
-        }
-      ],
-      "views": 109,
-      "likes": 3,
-      "channel_slug": "star_isle_music",
-      "channel_handle": "@StarIsleMusic4K",
-      "channel_name": "星嶼華語音樂 · Star Isle Music 4K",
-      "channel_url": "https://www.youtube.com/@StarIsleMusic4K",
-      "channel_accent": "#f59e0b",
-      "universe": "music",
-      "language": "ZH"
     }
   ],
   "featured_megas": [
@@ -9547,7 +9543,7 @@
           "likes": 0
         }
       ],
-      "views": 212,
+      "views": 211,
       "likes": 1,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -10050,7 +10046,7 @@
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/h1F_ROoEKUg",
       "thumb": "https://i.ytimg.com/vi/h1F_ROoEKUg/hqdefault.jpg",
-      "views": 956,
+      "views": 957,
       "likes": 9,
       "parent_title": "90年代港風粵語山頂冷霧漫過萬家燈火淚眼道別《夜雨留痕》蘇晚",
       "date": "2027-01-01",
@@ -10162,7 +10158,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/ZydHhajm-mI",
       "thumb": "https://i.ytimg.com/vi/ZydHhajm-mI/hqdefault.jpg",
-      "views": 100,
+      "views": 101,
       "likes": 0,
       "parent_title": "4x Mac Mini M4 Cluster vs Single GPU: Real 70B Speed Math?",
       "date": "2026-12-31",
