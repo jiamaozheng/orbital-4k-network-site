@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T15:37:01Z",
+  "generated_at": "2027-01-02T16:07:02Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -23,7 +23,7 @@
     "shorts": 477,
     "mega_movies_and_mixes": 25,
     "total_public_releases": 847,
-    "total_channel_views": 87327,
+    "total_channel_views": 87423,
     "total_subscribers": 124,
     "interactive_tools": 17,
     "universes": 6,
@@ -148,7 +148,7 @@
             "label": "Short B",
             "url": "https://youtube.com/shorts/L5cyIe8vCqg",
             "thumb": "https://i.ytimg.com/vi/L5cyIe8vCqg/hqdefault.jpg",
-            "views": 2,
+            "views": 3,
             "likes": 0
           }
         ],
@@ -180,7 +180,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/L5cyIe8vCqg",
               "thumb": "https://i.ytimg.com/vi/L5cyIe8vCqg/hqdefault.jpg",
-              "views": 2,
+              "views": 3,
               "likes": 0
             }
           ],
@@ -1159,7 +1159,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/R09gm98_tLs",
               "thumb": "https://i.ytimg.com/vi/R09gm98_tLs/hqdefault.jpg",
-              "views": 103,
+              "views": 104,
               "likes": 4
             }
           ],
@@ -1462,7 +1462,7 @@
               "likes": 2
             }
           ],
-          "views": 38,
+          "views": 39,
           "likes": 0
         },
         {
@@ -3224,7 +3224,7 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/gqtC0iTQaOY",
             "thumb": "https://i.ytimg.com/vi/gqtC0iTQaOY/hqdefault.jpg",
-            "views": 1,
+            "views": 3,
             "likes": 0
           }
         ],
@@ -3248,7 +3248,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/gqtC0iTQaOY",
               "thumb": "https://i.ytimg.com/vi/gqtC0iTQaOY/hqdefault.jpg",
-              "views": 1,
+              "views": 3,
               "likes": 0
             }
           ],
@@ -3275,7 +3275,7 @@
               "likes": 0
             }
           ],
-          "views": 15,
+          "views": 16,
           "likes": 0
         },
         {
@@ -5026,7 +5026,7 @@
       "shorts_count": 6,
       "mega_count": 0,
       "total_releases": 12,
-      "channel_views": 180,
+      "channel_views": 185,
       "subscribers": 0,
       "hero_video": {
         "id": "2pYjoXq4mPo",
@@ -5417,7 +5417,7 @@
               "label": "Chorus Short",
               "url": "https://youtube.com/shorts/3kIr8MOAHSo",
               "thumb": "https://i.ytimg.com/vi/3kIr8MOAHSo/hqdefault.jpg",
-              "views": 946,
+              "views": 947,
               "likes": 5
             }
           ],
@@ -5467,7 +5467,7 @@
               "likes": 3
             }
           ],
-          "views": 24,
+          "views": 25,
           "likes": 0
         },
         {
@@ -5601,7 +5601,7 @@
               "label": "Short",
               "url": "https://youtube.com/shorts/O0kO9Q-DU-s",
               "thumb": "https://i.ytimg.com/vi/O0kO9Q-DU-s/hqdefault.jpg",
-              "views": 217,
+              "views": 218,
               "likes": 1
             }
           ],
@@ -5628,7 +5628,7 @@
               "likes": 6
             }
           ],
-          "views": 288,
+          "views": 289,
           "likes": 0
         },
         {
@@ -6487,7 +6487,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/V6GrbUYK1lI",
               "thumb": "https://i.ytimg.com/vi/V6GrbUYK1lI/hqdefault.jpg",
-              "views": 706,
+              "views": 712,
               "likes": 3
             }
           ],
@@ -7711,7 +7711,7 @@
       "shorts_count": 11,
       "mega_count": 0,
       "total_releases": 22,
-      "channel_views": 2429,
+      "channel_views": 2520,
       "subscribers": 5,
       "hero_video": {
         "id": "pR01BxuOyg4",
@@ -8538,7 +8538,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/gqtC0iTQaOY",
           "thumb": "https://i.ytimg.com/vi/gqtC0iTQaOY/hqdefault.jpg",
-          "views": 1,
+          "views": 3,
           "likes": 0
         }
       ],
@@ -8687,7 +8687,7 @@
           "label": "Short B",
           "url": "https://youtube.com/shorts/L5cyIe8vCqg",
           "thumb": "https://i.ytimg.com/vi/L5cyIe8vCqg/hqdefault.jpg",
-          "views": 2,
+          "views": 3,
           "likes": 0
         }
       ],
@@ -9015,7 +9015,7 @@
           "likes": 0
         }
       ],
-      "views": 15,
+      "views": 16,
       "likes": 0,
       "channel_slug": "localstack_ai",
       "channel_handle": "@LocalStackAI",
@@ -9463,7 +9463,7 @@
           "label": "Short",
           "url": "https://youtube.com/shorts/O0kO9Q-DU-s",
           "thumb": "https://i.ytimg.com/vi/O0kO9Q-DU-s/hqdefault.jpg",
-          "views": 217,
+          "views": 218,
           "likes": 1
         }
       ],
@@ -9994,7 +9994,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/gqtC0iTQaOY",
       "thumb": "https://i.ytimg.com/vi/gqtC0iTQaOY/hqdefault.jpg",
-      "views": 1,
+      "views": 3,
       "likes": 0,
       "parent_title": "Continuous Batching: Why 10 Concurrent Users Crawl Locally?",
       "date": "2027-01-02",
@@ -10088,7 +10088,7 @@
       "label": "Short B",
       "url": "https://youtube.com/shorts/L5cyIe8vCqg",
       "thumb": "https://i.ytimg.com/vi/L5cyIe8vCqg/hqdefault.jpg",
-      "views": 2,
+      "views": 3,
       "likes": 0,
       "parent_title": "52km Above Venus: 38 Mins to Acid Crush | 4K Sci-Fi Movie",
       "date": "2027-01-01",
