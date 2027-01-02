@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T01:41:36Z",
+  "generated_at": "2027-01-02T01:45:31Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -20,9 +20,9 @@
   "stats": {
     "active_channels": 17,
     "long_videos": 367,
-    "shorts": 472,
+    "shorts": 473,
     "mega_movies_and_mixes": 25,
-    "total_public_releases": 839,
+    "total_public_releases": 840,
     "total_channel_views": 85974,
     "total_subscribers": 124,
     "interactive_tools": 17,
@@ -242,7 +242,7 @@
               "label": "Short C",
               "url": "https://youtube.com/shorts/n6Fnbbyxl5I",
               "thumb": "https://i.ytimg.com/vi/n6Fnbbyxl5I/hqdefault.jpg",
-              "views": 61,
+              "views": 62,
               "likes": 2
             }
           ],
@@ -523,7 +523,7 @@
             "likes": 0
           }
         ],
-        "views": 146,
+        "views": 150,
         "likes": 1
       },
       "videos": [
@@ -571,7 +571,7 @@
               "likes": 0
             }
           ],
-          "views": 146,
+          "views": 150,
           "likes": 1
         },
         {
@@ -691,7 +691,7 @@
               "label": "Short A",
               "url": "https://youtube.com/shorts/GBhmaHET7BI",
               "thumb": "https://i.ytimg.com/vi/GBhmaHET7BI/hqdefault.jpg",
-              "views": 51,
+              "views": 52,
               "likes": 0
             },
             {
@@ -2704,11 +2704,11 @@
             "label": "4K Short",
             "url": "https://youtube.com/shorts/pIaIcWQC8MM",
             "thumb": "https://i.ytimg.com/vi/pIaIcWQC8MM/hqdefault.jpg",
-            "views": 7,
+            "views": 6,
             "likes": 0
           }
         ],
-        "views": 1,
+        "views": 2,
         "likes": 0
       },
       "videos": [
@@ -2728,11 +2728,11 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/pIaIcWQC8MM",
               "thumb": "https://i.ytimg.com/vi/pIaIcWQC8MM/hqdefault.jpg",
-              "views": 7,
+              "views": 6,
               "likes": 0
             }
           ],
-          "views": 1,
+          "views": 2,
           "likes": 0
         },
         {
@@ -4089,7 +4089,7 @@
               "likes": 1
             }
           ],
-          "views": 38,
+          "views": 39,
           "likes": 0
         },
         {
@@ -5220,7 +5220,7 @@
             "likes": 9
           }
         ],
-        "views": 15,
+        "views": 14,
         "likes": 0
       },
       "videos": [
@@ -5244,7 +5244,7 @@
               "likes": 9
             }
           ],
-          "views": 15,
+          "views": 14,
           "likes": 0
         },
         {
@@ -5892,9 +5892,9 @@
         "科學說書"
       ],
       "long_count": 17,
-      "shorts_count": 16,
+      "shorts_count": 17,
       "mega_count": 0,
-      "total_releases": 33,
+      "total_releases": 34,
       "channel_views": 4325,
       "subscribers": 5,
       "hero_video": {
@@ -5907,7 +5907,16 @@
         "date": "2027-01-02",
         "duration": "12:19",
         "badge": "4K Deep Dive",
-        "shorts": [],
+        "shorts": [
+          {
+            "id": "MVPMN-p_WVE",
+            "label": "4K Short",
+            "url": "https://youtube.com/shorts/MVPMN-p_WVE",
+            "thumb": "https://i.ytimg.com/vi/MVPMN-p_WVE/hqdefault.jpg",
+            "views": 0,
+            "likes": 0
+          }
+        ],
         "views": 0,
         "likes": 0
       },
@@ -5922,7 +5931,16 @@
           "date": "2027-01-02",
           "duration": "12:19",
           "badge": "4K Deep Dive",
-          "shorts": [],
+          "shorts": [
+            {
+              "id": "MVPMN-p_WVE",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/MVPMN-p_WVE",
+              "thumb": "https://i.ytimg.com/vi/MVPMN-p_WVE/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
           "views": 0,
           "likes": 0
         },
@@ -6364,7 +6382,7 @@
             "likes": 0
           }
         ],
-        "views": 9,
+        "views": 10,
         "likes": 0
       },
       "videos": [
@@ -6388,7 +6406,7 @@
               "likes": 0
             }
           ],
-          "views": 9,
+          "views": 10,
           "likes": 0
         },
         {
@@ -7376,7 +7394,7 @@
               "likes": 0
             }
           ],
-          "views": 4,
+          "views": 5,
           "likes": 0
         }
       ],
@@ -8056,7 +8074,7 @@
             "likes": 0
           }
         ],
-        "views": 146,
+        "views": 150,
         "likes": 1
       }
     },
@@ -8428,7 +8446,16 @@
       "date": "2027-01-02",
       "duration": "12:19",
       "badge": "4K Deep Dive",
-      "shorts": [],
+      "shorts": [
+        {
+          "id": "MVPMN-p_WVE",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/MVPMN-p_WVE",
+          "thumb": "https://i.ytimg.com/vi/MVPMN-p_WVE/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
       "views": 0,
       "likes": 0,
       "channel_slug": "mystery_files",
@@ -8545,11 +8572,11 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/pIaIcWQC8MM",
           "thumb": "https://i.ytimg.com/vi/pIaIcWQC8MM/hqdefault.jpg",
-          "views": 7,
+          "views": 6,
           "likes": 0
         }
       ],
-      "views": 1,
+      "views": 2,
       "likes": 0,
       "channel_slug": "clearyield_math",
       "channel_handle": "@ClearYieldMath",
@@ -8639,7 +8666,7 @@
           "likes": 9
         }
       ],
-      "views": 15,
+      "views": 14,
       "likes": 0,
       "channel_slug": "star_isle_music",
       "channel_handle": "@StarIsleMusic4K",
@@ -8753,7 +8780,7 @@
           "likes": 0
         }
       ],
-      "views": 146,
+      "views": 150,
       "likes": 1,
       "channel_slug": "immortal_cinema",
       "channel_handle": "@ImmortalCinema4K",
@@ -9143,7 +9170,7 @@
           "likes": 0
         }
       ],
-      "views": 9,
+      "views": 10,
       "likes": 0,
       "channel_slug": "blackbox_files",
       "channel_handle": "@BlackBoxFiles4K",
@@ -9878,6 +9905,22 @@
   ],
   "featured_shorts": [
     {
+      "id": "MVPMN-p_WVE",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/MVPMN-p_WVE",
+      "thumb": "https://i.ytimg.com/vi/MVPMN-p_WVE/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "1908通古斯大爆炸夷平2150平方公里？為何找不到隕石坑",
+      "date": "2027-01-02",
+      "channel_handle": "@SingularityFiles4K",
+      "channel_name": "奇點檔案 4K",
+      "channel_url": "https://www.youtube.com/@SingularityFiles4K",
+      "channel_accent": "#06b6d4",
+      "universe": "science",
+      "language": "ZH"
+    },
+    {
       "id": "SQBbWxwxgCY",
       "label": "Chorus Short",
       "url": "https://youtube.com/shorts/SQBbWxwxgCY",
@@ -9930,7 +9973,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/pIaIcWQC8MM",
       "thumb": "https://i.ytimg.com/vi/pIaIcWQC8MM/hqdefault.jpg",
-      "views": 7,
+      "views": 6,
       "likes": 0,
       "parent_title": "10-Year Inherited IRA Rule: Wait to Year 10 or Draw Yearly?",
       "date": "2027-01-01",
@@ -10148,22 +10191,6 @@
       "channel_accent": "#f59e0b",
       "universe": "music",
       "language": "ZH"
-    },
-    {
-      "id": "1GVWPF3kUO4",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/1GVWPF3kUO4",
-      "thumb": "https://i.ytimg.com/vi/1GVWPF3kUO4/hqdefault.jpg",
-      "views": 0,
-      "likes": 0,
-      "parent_title": "Therac-25 Bug: 8 Seconds of Fast Typing, 25,000-Rad Overdose",
-      "date": "2026-12-31",
-      "channel_handle": "@SignalZero4K",
-      "channel_name": "Signal Zero 4K",
-      "channel_url": "https://www.youtube.com/@SignalZero4K",
-      "channel_accent": "#f59e0b",
-      "universe": "science",
-      "language": "EN"
     }
   ]
 }
