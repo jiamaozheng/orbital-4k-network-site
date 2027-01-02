@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T14:04:09Z",
+  "generated_at": "2027-01-02T14:06:50Z",
   "network": {
     "brand_en": "ORBITAL 4K NETWORK",
     "brand_zh": "星嶼 4K 影音矩陣",
@@ -20,9 +20,9 @@
   "stats": {
     "active_channels": 17,
     "long_videos": 370,
-    "shorts": 475,
+    "shorts": 476,
     "mega_movies_and_mixes": 25,
-    "total_public_releases": 845,
+    "total_public_releases": 846,
     "total_channel_views": 87301,
     "total_subscribers": 124,
     "interactive_tools": 17,
@@ -269,7 +269,7 @@
               "likes": 0
             }
           ],
-          "views": 211,
+          "views": 212,
           "likes": 1
         },
         {
@@ -598,7 +598,7 @@
               "label": "Short B",
               "url": "https://youtube.com/shorts/I_o1a4cdDUA",
               "thumb": "https://i.ytimg.com/vi/I_o1a4cdDUA/hqdefault.jpg",
-              "views": 566,
+              "views": 568,
               "likes": 1
             },
             {
@@ -3187,9 +3187,9 @@
         "Self-Hosting"
       ],
       "long_count": 18,
-      "shorts_count": 17,
+      "shorts_count": 18,
       "mega_count": 0,
-      "total_releases": 35,
+      "total_releases": 36,
       "channel_views": 1682,
       "subscribers": 3,
       "hero_video": {
@@ -3202,7 +3202,16 @@
         "date": "2027-01-02",
         "duration": "10:51",
         "badge": "4K Deep Dive",
-        "shorts": [],
+        "shorts": [
+          {
+            "id": "gqtC0iTQaOY",
+            "label": "4K Short",
+            "url": "https://youtube.com/shorts/gqtC0iTQaOY",
+            "thumb": "https://i.ytimg.com/vi/gqtC0iTQaOY/hqdefault.jpg",
+            "views": 0,
+            "likes": 0
+          }
+        ],
         "views": 0,
         "likes": 0
       },
@@ -3217,7 +3226,16 @@
           "date": "2027-01-02",
           "duration": "10:51",
           "badge": "4K Deep Dive",
-          "shorts": [],
+          "shorts": [
+            {
+              "id": "gqtC0iTQaOY",
+              "label": "4K Short",
+              "url": "https://youtube.com/shorts/gqtC0iTQaOY",
+              "thumb": "https://i.ytimg.com/vi/gqtC0iTQaOY/hqdefault.jpg",
+              "views": 0,
+              "likes": 0
+            }
+          ],
           "views": 0,
           "likes": 0
         },
@@ -3237,7 +3255,7 @@
               "label": "4K Short",
               "url": "https://youtube.com/shorts/ZydHhajm-mI",
               "thumb": "https://i.ytimg.com/vi/ZydHhajm-mI/hqdefault.jpg",
-              "views": 101,
+              "views": 100,
               "likes": 0
             }
           ],
@@ -5456,7 +5474,7 @@
               "likes": 5
             }
           ],
-          "views": 91,
+          "views": 92,
           "likes": 1
         },
         {
@@ -7831,7 +7849,7 @@
           "duration": "14:11",
           "badge": "4K Release",
           "shorts": [],
-          "views": 277,
+          "views": 275,
           "likes": 0
         },
         {
@@ -8498,7 +8516,16 @@
       "date": "2027-01-02",
       "duration": "10:51",
       "badge": "4K Deep Dive",
-      "shorts": [],
+      "shorts": [
+        {
+          "id": "gqtC0iTQaOY",
+          "label": "4K Short",
+          "url": "https://youtube.com/shorts/gqtC0iTQaOY",
+          "thumb": "https://i.ytimg.com/vi/gqtC0iTQaOY/hqdefault.jpg",
+          "views": 0,
+          "likes": 0
+        }
+      ],
       "views": 0,
       "likes": 0,
       "channel_slug": "localstack_ai",
@@ -8960,7 +8987,7 @@
           "label": "4K Short",
           "url": "https://youtube.com/shorts/ZydHhajm-mI",
           "thumb": "https://i.ytimg.com/vi/ZydHhajm-mI/hqdefault.jpg",
-          "views": 101,
+          "views": 100,
           "likes": 0
         }
       ],
@@ -9566,7 +9593,7 @@
           "likes": 0
         }
       ],
-      "views": 211,
+      "views": 212,
       "likes": 1,
       "channel_slug": "scifi_cinema",
       "channel_handle": "@CyberOrbitCinema",
@@ -9939,6 +9966,22 @@
   ],
   "featured_shorts": [
     {
+      "id": "gqtC0iTQaOY",
+      "label": "4K Short",
+      "url": "https://youtube.com/shorts/gqtC0iTQaOY",
+      "thumb": "https://i.ytimg.com/vi/gqtC0iTQaOY/hqdefault.jpg",
+      "views": 0,
+      "likes": 0,
+      "parent_title": "Continuous Batching: Why 10 Concurrent Users Crawl Locally?",
+      "date": "2027-01-02",
+      "channel_handle": "@LocalStackAI",
+      "channel_name": "LocalStack AI",
+      "channel_url": "https://www.youtube.com/@LocalStackAI",
+      "channel_accent": "#6366f1",
+      "universe": "tech",
+      "language": "EN"
+    },
+    {
       "id": "MVPMN-p_WVE",
       "label": "4K Short",
       "url": "https://youtube.com/shorts/MVPMN-p_WVE",
@@ -10197,7 +10240,7 @@
       "label": "4K Short",
       "url": "https://youtube.com/shorts/ZydHhajm-mI",
       "thumb": "https://i.ytimg.com/vi/ZydHhajm-mI/hqdefault.jpg",
-      "views": 101,
+      "views": 100,
       "likes": 0,
       "parent_title": "4x Mac Mini M4 Cluster vs Single GPU: Real 70B Speed Math?",
       "date": "2026-12-31",
@@ -10207,22 +10250,6 @@
       "channel_accent": "#6366f1",
       "universe": "tech",
       "language": "EN"
-    },
-    {
-      "id": "wpUzZUxOqL0",
-      "label": "4K Short",
-      "url": "https://youtube.com/shorts/wpUzZUxOqL0",
-      "thumb": "https://i.ytimg.com/vi/wpUzZUxOqL0/hqdefault.jpg",
-      "views": 0,
-      "likes": 0,
-      "parent_title": "Oracle握6380億訂單卻狂燒現金？2630億表外租約與負債壓力",
-      "date": "2026-12-31",
-      "channel_handle": "@SiliconAlpha4K",
-      "channel_name": "矽谷美股算帳 SiliconAlpha 4K",
-      "channel_url": "https://www.youtube.com/@SiliconAlpha4K",
-      "channel_accent": "#22c55e",
-      "universe": "finance",
-      "language": "ZH"
     }
   ]
 }
